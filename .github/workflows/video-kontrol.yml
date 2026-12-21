@@ -1,0 +1,36 @@
+name: video-kontrol
+# yatay-render bitince videoyu Release'ten indirir, otomatik kontrol eder;
+# kontrol.txt + kontrol.jpg (her sahneden bir kare) aynı Release'e yüklenir. Son göz kontrolünü Claude yapar.
+on:
+  workflow_run:
+    workflows: [yatay-render]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      ad: {description: "bölüm klasör adı (ör. b01)", required: true}
+permissions:
+  contents: write
+jobs:
+  kontrol:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 5}
+      - name: Kurulum
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q opencv-python-headless numpy
+      - name: Hangi bölüm
+        run: |
+          A="${{ github.event.inputs.ad }}"
+          # workflow_run: render'ı tetikleyen commit'te değişen plan.json'dan bul
+          [ -z "$A" ] && A=$(git log -5 --name-only --format= -- 'yatay/*/plan.json' | head -1 | cut -d/ -f2)
+          echo "A=$A" >> $GITHUB_ENV; echo "bölüm: $A"
+      - name: Kontrol
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release download "$A" -p "*.mp4" -D /tmp/v
+          python3 tools/video_kontrol.py /tmp/v/*.mp4 "yatay/$A" /tmp/k || echo "KONTROL_HATA=1" >> $GITHUB_ENV
+          gh release upload "$A" /tmp/k/kontrol.txt /tmp/k/kontrol.jpg --clobber
+          [ -z "$KONTROL_HATA" ]
