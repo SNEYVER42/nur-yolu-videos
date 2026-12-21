@@ -52,8 +52,9 @@ def sayac(c, t, d, p):
     """Deve sayacı. p: a, b (onlar), adim (sn), deve: True ise 100'lük ızgara"""
     _zemin(c, 23, "#2a1d12")
     a, b, adim = p.get("a", 10), p.get("b", 10), p.get("adim", 0.9)
-    k = int(cl(t / adim, 0, (b - a) / 10)) if b > a else 0
-    n = a + 10 * k
+    birim = 10 if b - a >= 10 else 1  # 1-10 arası tek tek, üstü onar onar
+    k = int(cl(t / adim, 0, (b - a) / birim)) if b > a else 0
+    n = a + birim * k
     # 10x10 deve ızgarası
     for i in range(100):
         r, q = divmod(i, 20)
