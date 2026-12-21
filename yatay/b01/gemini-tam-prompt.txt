@@ -6,7 +6,7 @@ YASAK: Hiçbir görselde minare, kule, kubbe (yalnız 22. görseldeki San'a kili
 
 KÂBE KURALI (Kâbe görünen her görselde): Kâbe kaba yontulmuş koyu gri taşlardan sade küp bir yapı; üzerinde işlemesiz, düz, koyu renkli sade bir örtü; altın kuşak yok, altın şerit yok, altın yazı yok, altın kapı yok; kapısı küçük ve sade ahşap. Etrafı açık toprak meydan.
 
-KİŞİ KURALI: Peygamberlerin yüzü asla görünmez; yüzlerinin yerinde parlak beyaz-altın nur ışığı vardır. Kadınlar tamamen kapalı, sade kıyafetli ve arkadan görünür. Diğer kişiler arkadan, uzaktan ya da yüzleri gölgede.
+KİŞİ KURALI: Peygamberlerin yüzü ve bedeninin görünen hiçbir yeri (yüz, eller, kollar, ayaklar, saç, ten) gerçekçi çizilmez; görünen her bölge parlak beyaz-altın nur ışığıdır. Kıyafetleri görünebilir, ama kıyafetten çıkan her yer ışıktır. Kadınlar tamamen kapalı, sade kıyafetli ve arkadan görünür. Diğer kişiler arkadan, uzaktan ya da yüzleri gölgede.
 
 PUT KURALI: Putlar Cahiliye dönemi Arap putlarıdır: kaba dikili taşlar, işaretli taş bloklar, basit kaba insan biçimli taş ve ahşap figürler. Budist, Hint, Mısır veya Yunan heykeline benzeyen figür yok.
 
@@ -18,9 +18,9 @@ GÖRSELLER:
 
 2) Gün batımında, kayalık dağlarla çevrili Mekke vadisi; yüksekten geniş açı. Vadinin ortasında sade taş Kâbe (Kâbe kuralına uy). Etrafında dağınık, alçak, taş ve kerpiç karışımı sade evler; aralarda develer ve küçük insan siluetleri, bir kervan vadiye giriyor. Kâbe'nin üzerine vadiye süzülen altın güneş ışınları düşüyor.
 
-3) Öğle sıcağında boş, kurak, kayalık bir vadi; hiçbir ev ve kuyu yok. Kadrajın ortasında, arkadan görünen, uzun koyu renkli sade elbiseler ve baş örtüsüyle tamamen kapalı genç bir anne; kucağında beze sarılı küçük bir bebek. Yanında boş bir deri su tulumu. Uzakta iki alçak tepe (Safa ve Merve). Yakıcı güneş, titreyen sıcak hava, uzun gölgeler.
+3) Öğle sıcağında boş, kurak, kayalık bir vadi; hiçbir ev ve kuyu yok. Kadrajın ortasında, arkadan görünen, uzun koyu renkli sade elbiseler ve baş örtüsüyle tamamen kapalı genç bir anne; kucağında beze tamamen sarılı küçük bir bebek (bebek bir peygamberdir: başı ve bedeni bezle örtülü, bezin içinden yumuşak bir nur ışığı süzülüyor; hiçbir ten görünmüyor). Yanında boş bir deri su tulumu. Uzakta iki alçak tepe (Safa ve Merve). Yakıcı güneş, titreyen sıcak hava, uzun gölgeler.
 
-4) Gün batımında, yarısı yükselmiş sade taş Kâbe duvarı (Kâbe kuralına uy, henüz örtüsüz, sadece taş). Önde iki peygamber: yaşlı, uzun beyaz sakallı, beyaz-bej sade cübbeli Hz. İbrahim ve genç, koyu saçlı, açık kahverengi cübbeli Hz. İsmail birlikte büyük bir taşı kaldırıp duvara yerleştiriyor. İkisinin de yüzü görünmüyor, yüzlerinin yerinde parlak beyaz-altın nur ışığı var. Etrafta kesilmiş taşlar, toz, sıcak altın ışık.
+4) Gün batımında, yarısı yükselmiş sade taş Kâbe duvarı (Kâbe kuralına uy, henüz örtüsüz, sadece taş). Önde iki peygamber: yaşlı, uzun beyaz sakallı, beyaz-bej sade cübbeli Hz. İbrahim ve genç, koyu saçlı, açık kahverengi cübbeli Hz. İsmail birlikte büyük bir taşı kaldırıp duvara yerleştiriyor. İkisinin de yüzü, elleri ve ayakları görünmüyor; kıyafetlerinden çıkan her yer (yüz, eller, ayaklar) parlak beyaz-altın nur ışığı. Taşı tutan eller de ışıktan. Etrafta kesilmiş taşlar, toz, sıcak altın ışık.
 
 5) Gün doğumu, çöl ufku. Arkadan görünen iki kişi yan yana yürüyor: solda beyaz sakallı, uzun beyaz sade kıyafetli, sırtı dik yaşlı bir adam (Abdülmuttalib); sağda genç, uzun boylu, açık bej kıyafetli, beyaz sarıklı bir genç (Abdullah). Yüzleri görünmüyor. Arkalarında ufka doğru uzun bir sıra halinde dizilmiş yüzlerce deve. Gökyüzü pembe-altın, yumuşak sabah ışığı, umut duygusu.
 
@@ -36,7 +36,7 @@ GÖRSELLER:
 
 11) Gece, sade taş Kâbe'nin çevresi (Kâbe kuralına uy). Etrafına dağınık biçimde dikilmiş Cahiliye dönemi Arap putları: kaba yontulmuş dikili taşlar, üstü işaretli taş bloklar ve basit, kaba insan biçimli taş ve ahşap figürler; bazılarının önünde küçük adak kapları. Budist, Hint, Mısır veya Yunan heykeline benzeyen hiçbir figür yok; bağdaş kurmuş oturan heykel yok. Meşale ve mangal ateşi ışığı; uzakta birkaç insan silueti. Karanlık, ağır bir hava.
 
-12) Yakın çekim: kuru, çatlamış toprağın içinden fışkıran berrak su; güneş ışığında parlayan su damlaları. Kenarda beze sarılı küçük bir bebeğin sadece minik eli görünüyor. Mucizevi, ışıltılı bir an.
+12) Yakın çekim: kuru, çatlamış toprağın içinden fışkıran berrak su; güneş ışığında parlayan su damlaları. Kenarda beze tamamen sarılı küçük bir bebeğin bezle örtülü bedeni; bezin içinden yumuşak bir nur ışığı süzülüyor, hiçbir ten görünmüyor. Mucizevi, ışıltılı bir an.
 
 13) Kurak vadide küçük bir su kaynağının etrafına deri çadırlar kuran göçebe bir kabile; develer su içiyor, insanlar uzaktan. İlk yerleşimin doğuşu, sabah ışığı.
 
@@ -66,7 +66,7 @@ GÖRSELLER:
 
 26) Öğle sıcağı, iki alçak kayalık tepe arasındaki kurak düzlükte koşan, tamamen kapalı uzun koyu elbiseli bir kadın; uzaktan ve arkadan, eteği ve örtüsü rüzgârda savruluyor. Ayak izleri kumda iki tepe arasında uzanıyor. Yakıcı güneş, titreyen sıcak hava.
 
-27) Gün batımı. Yeni tamamlanmış sade taş Kâbe (Kâbe kuralına uy, henüz örtüsüz, sadece taş); önünde uzaktan, arkadan görünen iki peygamber silueti ellerini dua için açmış; yüzleri görünmüyor, başlarının çevresinde hafif nur ışığı. Vadide henüz hiç ev yok, yalnız birkaç çadır.
+27) Gün batımı. Yeni tamamlanmış sade taş Kâbe (Kâbe kuralına uy, henüz örtüsüz, sadece taş); önünde uzaktan, arkadan görünen iki peygamber silueti ellerini dua için açmış; yüzleri, elleri ve görünen bütün ten bölgeleri parlak nur ışığı; açılmış eller de ışıktan. Vadide henüz hiç ev yok, yalnız birkaç çadır.
 
 28) Hac zamanı, öğle. Kâbe'nin yanında, büyük toprak küplerden deri kaplara su dolduran ve kuyruktaki yorgun hacılara su dağıtan, arkadan görünen beyaz sakallı, beyaz kıyafetli vakur yaşlı bir adam (Abdülmuttalib). Develer, toz, kalabalık; hacılar uzaktan.
 
