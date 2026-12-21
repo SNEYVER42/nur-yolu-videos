@@ -14,13 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
+      fail-fast: false
       matrix: {i: [0, 1, 2, 3, 4, 5]}
     steps:
       - uses: actions/checkout@v4
         with: {fetch-depth: 2}
       - name: Kurulum
         run: |
-          sudo apt-get update -qq
+          for i in 1 2 3; do sudo apt-get update -qq && break; sleep 15; done
           sudo apt-get install -y -qq ffmpeg libraqm0 fonts-freefont-ttf
           mkdir -p ~/.fonts && cp yatay/fontlar/* ~/.fonts/ && fc-cache -f
           pip install -q cairocffi opencv-python-headless numpy pillow
@@ -53,7 +54,7 @@ jobs:
         with: {fetch-depth: 2}
       - name: Kurulum
         run: |
-          sudo apt-get update -qq
+          for i in 1 2 3; do sudo apt-get update -qq && break; sleep 15; done
           sudo apt-get install -y -qq ffmpeg libraqm0 fonts-freefont-ttf
           mkdir -p ~/.fonts && cp yatay/fontlar/* ~/.fonts/ && fc-cache -f
           pip install -q cairocffi opencv-python-headless numpy pillow
