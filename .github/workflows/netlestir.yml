@@ -16,9 +16,12 @@ jobs:
       matrix: {i: [0, 1, 2, 3, 4, 5]}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
       - name: Kurulum
         run: |
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          # torch ve torchvision aynı CPU kaynağından (karışınca "torchvision::nms does not exist")
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
           pip install -q spandrel opencv-python-headless numpy
           curl -sSL -o x2.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth
       - name: Netleştir

@@ -231,8 +231,6 @@ pad = np.zeros(N)
 for f, a in ((73.42, .5), (110.0, .35), (146.83, .3), (174.61, .18), (220.0, .12)):
     pad += a * np.sin(2 * np.pi * f * tt + 0.3 * np.sin(2 * np.pi * 0.07 * tt + f)) * (0.75 + 0.25 * np.sin(2 * np.pi * 0.05 * tt + f))
 pad = sosfilt(butter(2, 900, "lp", fs=SR, output="sos"), pad)
-ruzgar = sosfilt(butter(2, [250, 900], "bp", fs=SR, output="sos"), rng.standard_normal(N)) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.09 * tt))
-ruzgar *= 0.5 / (np.abs(ruzgar).max() + 1e-9)
 pad *= 1 / (np.abs(pad).max() + 1e-9)
 
 PENCERE = [(0, tz("Bu bölümde")), (tz("Altıncı yüzyıl"), tz("Hacer önce Safa")), (tz("Suyun etrafına"), tz("Ey Rabbimiz")),
@@ -242,7 +240,7 @@ PENCERE = [(0, tz("Bu bölümde")), (tz("Altıncı yüzyıl"), tz("Hacer önce S
 env = np.zeros(N)
 for a, b in PENCERE:
     env = np.maximum(env, zarf(a, b + 1.0, 3.0))
-fon = (pad * 0.032 + ruzgar * 0.02) * env
+fon = pad * 0.03 * env  # rüzgâr artık kütüphaneden (ambiyans)
 
 
 def ekle(t0, sig):
@@ -250,63 +248,95 @@ def ekle(t0, sig):
     fon[i:i + n] += sig[:n]
 
 
-def adim(t0, n=4, ara=1.1):  # fil adımı: alçak gümbürtü
-    for k in range(n):
-        x = np.arange(int(0.6 * SR)) / SR
-        ekle(t0 + k * ara, 0.16 * np.sin(2 * np.pi * (45 - 20 * x) * x) * np.exp(-x * 7))
+import subprocess
+KUT = os.path.join(K, "..", "..", "ses-kutuphanesi")
 
 
-def su(t0, d=3.0):
-    x = rng.standard_normal(int(d * SR))
-    x = sosfilt(butter(2, [600, 4000], "bp", fs=SR, output="sos"), x)
-    m = (rng.random(len(x)) < 0.002).astype(float)
-    bub = np.convolve(m, np.exp(-np.arange(400) / 60) * np.sin(np.arange(400) * 0.25), "same")
-    e = np.minimum(1, np.arange(len(x)) / SR / 0.4) * np.exp(-np.arange(len(x)) / SR / d * 1.2)
-    ekle(t0, (0.05 * x / np.abs(x).max() + 0.05 * bub / (np.abs(bub).max() + 1e-9)) * e)
+def sfx(ad):
+    """kütüphane efekti -> mono 44.1 kHz, tepe 1.0"""
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(KUT, ad + ".mp3"), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, "<i2").astype(np.float32) / 32768
+    return x / (np.abs(x).max() + 1e-9)
 
 
-def kazma(t0, n=3, ara=0.7):
-    for k in range(n):
-        x = np.arange(int(0.5 * SR)) / SR
-        s = sum(np.sin(2 * np.pi * f * x) * np.exp(-x * dd) for f, dd in ((1850, 14), (2760, 18), (4100, 25)))
-        s += 0.6 * rng.standard_normal(len(x)) * np.exp(-x * 60)
-        ekle(t0 + k * ara, 0.05 * s)
+SEV = {"vurgu": 0.30, "olay": 0.20, "hafif": 0.12}  # tepe genliği; anlatım baskın kalsın
 
 
-def kanat(t0, d=5.0):
-    x = np.arange(int(d * SR)) / SR
-    n_ = sosfilt(butter(2, [300, 2500], "bp", fs=SR, output="sos"), rng.standard_normal(len(x)))
-    am = np.clip(np.sin(2 * np.pi * 7 * x + 2 * np.sin(2 * np.pi * 0.7 * x)), 0, 1) ** 2
-    e = np.minimum(1, x / 1.5) * np.minimum(1, (d - x) / 1.5)
-    ekle(t0, 0.09 * n_ / np.abs(n_).max() * am * e)
+def koy(ad, t0, sev="olay", fade=0.3):
+    x = sfx(ad) * SEV[sev]
+    n = int(fade * SR); x[-n:] *= np.linspace(1, 0, n)
+    ekle(t0, x)
 
 
-def tik(t0, n=5, ara=0.18):  # kura okları
-    for k in range(n):
-        x = np.arange(int(0.08 * SR)) / SR
-        ekle(t0 + k * ara + rng.random() * 0.05, 0.06 * rng.standard_normal(len(x)) * np.exp(-x * 90))
+def kelime_t(kelime, sonra=0.0):
+    """anlatımda <sonra> saniyesinden sonraki ilk kelimenin başlangıcı"""
+    for w, nw in zip(W, NW):
+        if w["start"] >= sonra and nw.startswith(nrm(kelime)):
+            return w["start"]
+    raise SystemExit(f"kelime yok: {kelime}")
 
 
-def gum(t0):
-    x = np.arange(int(1.5 * SR)) / SR
-    ekle(t0, 0.18 * np.sin(2 * np.pi * (60 - 25 * x) * x) * np.exp(-x * 3))
+def ambiyans(ad, a, b, gen=0.05):
+    x = sfx(ad); n = int((b - a) * SR)
+    x = np.tile(x, n // len(x) + 1)[:n] * gen
+    f = int(2.5 * SR); x[:f] *= np.linspace(0, 1, f); x[-f:] *= np.linspace(1, 0, f)
+    ekle(a, x)
 
 
-adim(0.3, 6, 1.3)
-su(tz("Bebeğinin yanına") + 1.0, 4.0)
-kazma(tz("Ve bir gün kazmanın") + 0.6)
-tik(tz("Oğullar arasında") + 0.3)
-gum(tz("Kura, Abdullah'a"))
-adim(tz("Sabah oldu") + 0.5, 4, 1.2)
-gum(tz("Mekke'ye çevirdiler") + 0.3)
-kanat(tz("Ve tam o anda") + 1.0, 5.5)
-gum(tz("Ebrehe kararını"))
+# ortam: gündüz çöl rüzgârı, gece sahnelerinde cırcır böcekleri (ayet kartlarında yok)
+ambiyans("col_ruzgari", 0, tz("Bu bölümde"), 0.05)
+ambiyans("col_ruzgari", tz("Altıncı yüzyıl"), tz("Ey Rabbimiz"), 0.04)
+ambiyans("col_ruzgari", tz("Yüzyıllar geçti"), tz("Siyer rivayetine göre o gün"), 0.04)
+ambiyans("gece_col", tz("Siyer rivayetine göre o gün"), tz("Yıllar geçti. Oğulları"), 0.05)
+ambiyans("col_ruzgari", tz("Abdülmuttalib, oğlu Abdullah'ı"), tz("Mekkeliler dağlara çekildi"), 0.035)
+ambiyans("gece_col", tz("Mekkeliler dağlara çekildi"), tz("Sabah oldu"), 0.06)
+ambiyans("col_ruzgari", tz("Sabah oldu"), tz("Rabbinin fil"), 0.04)
+ambiyans("col_ruzgari", tz("Kâbe'yi yıkmaya gelen"), SURE - 3, 0.035)
+
+# olay ve vurgu sesleri (kütüphane: ses-kutuphanesi/)
+koy("ordu_yuruyus", 0.0, "olay"); koy("fil_adim", 0.4, "olay")
+koy("fil_bogurmesi", tz("Önünde dev bir fil") + 0.3, "olay")
+koy("kus_suru", tz("Ama o orduyu") + 0.2, "hafif")
+koy("vurgu_huzun", tz("Babasını hiç"), "hafif")
+koy("vurgu_yukselen_darbe", tz("Bu bölümde") - 2.6, "vurgu")
+koy("vurgu_gizem", tz("Tarihî rivayetlere"), "hafif")
+koy("su_fiskirma", tz("Bebeğinin yanına") + 0.8, "olay")
+koy("vurgu_ilahi_isik", tz("Bu su, Zemzem'di"), "hafif")
+koy("deve_suru", tz("Suyun etrafına") + 0.5, "hafif")
+koy("tas_yerlestirme", tz("Kâbe'nin temellerini") + 0.4, "olay")
+koy("tas_yerlestirme", tz("Baba ve oğul") + 0.8, "hafif")
+koy("kalabalik", tz("Hacılara su"), "hafif")
+koy("kazma_tas", tz("Ama Abdülmuttalib kararlılığından") + 0.5, "olay")
+koy("kazma_tas", tz("Ve bir gün kazmanın") + 0.6, "olay")
+koy("vurgu_darbe", tz("Zemzem kuyusu, yüzyıllar"), "vurgu")
+koy("kura_oklari", tz("Oğullar arasında") + 0.3, "olay")
+koy("vurgu_darbe", tz("Kura, Abdullah'a"), "vurgu")
+koy("kalabalik", tz("Ailesi ve Kureyş'in"), "hafif")
+koy("deve_suru", tz("Deve sayısı onar") + 0.3, "hafif")
+koy("vurgu_yukselen_darbe", tz("Sayı yüze ulaştığında") - 1.5, "vurgu")
+koy("vurgu_huzun", tz("Ve orada vefat"), "hafif")
+koy("vurgu_yukselen_darbe", kelime_t("tehlikelerinden", tz("Ama o çocuk")) - 2.6, "vurgu")
+koy("vurgu_darbe", tz("Ebrehe kararını"), "vurgu")
+koy("ordu_yuruyus", tz("Büyük bir ordu"), "olay")
+koy("fil_adim", tz("Ordunun önünde") + 0.2, "olay"); koy("fil_bogurmesi", tz("Ordunun önünde") + 2.0, "hafif")
+koy("deve_suru", tz("Bunların arasında"), "hafif")
+koy("vurgu_gizem", tz("Ebrehe şaşırdı"), "hafif")
+koy("vurgu_darbe", tz("Ben develerin"), "vurgu")
+koy("mesale", tz("Mekkeliler dağlara çekildi") + 0.5, "hafif")
+koy("fil_adim", tz("Sabah oldu") + 0.5, "olay")
+koy("fil_bogurmesi", tz("Yemen yönüne") + 0.3, "hafif")
+koy("vurgu_darbe", tz("Mekke'ye çevirdiler") + 0.3, "vurgu")
+koy("kus_suru", tz("Ve tam o anda") + 0.6, "olay"); koy("vurgu_ilahi_isik", tz("Ve tam o anda"), "hafif")
+koy("gok_gurultusu", tz("Kâbe'yi yıkmaya gelen") + 0.4, "hafif")
+koy("vurgu_gizem", tz("Ama şehrin bilmediği"), "hafif")
+koy("vurgu_ilahi_isik", tz("Bütün bu olaylar"), "hafif")
+koy("vurgu_yukselen_darbe", tz("Nur Yolu'nda buluşmak") - 2.6, "vurgu")
 fon = np.clip(fon, -1, 1)
 with wave.open(os.path.join(K, "fon.wav"), "wb") as f:
     f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR)
     f.writeframes((fon * 32767).astype("<i2").tobytes())
 
-import subprocess
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(K, "fon.wav"), "-b:a", "160k", os.path.join(K, "fon.mp3")], check=True)
 os.remove(os.path.join(K, "fon.wav"))
 plan = {"ad": "nur_yolu_b01", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "fon_db": 0,

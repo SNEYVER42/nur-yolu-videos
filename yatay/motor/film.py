@@ -195,7 +195,7 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:0.45"
     if ses and fon:
         db = plan.get("fon_db", -24)
-        cmd += ["-filter_complex", f"[2:a]volume={db}dB[f];[f][1:a]sidechaincompress=threshold=0.03:ratio=6:release=400[d];[1:a][d]amix=inputs=2:duration=first:normalize=0,apad[a]" + ("" if girdi else f";[0:v]{vf}[v]"),
+        cmd += ["-filter_complex", f"[2:a]volume={db}dB[f];[f][1:a]sidechaincompress=threshold=0.03:ratio=3:release=400[d];[1:a][d]amix=inputs=2:duration=first:normalize=0,apad[a]" + ("" if girdi else f";[0:v]{vf}[v]"),
                 "-map", "0:v" if girdi else "[v]", "-map", "[a]"]
     else:
         if not girdi:
