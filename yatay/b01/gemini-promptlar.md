@@ -100,8 +100,8 @@ Görselleri sırayla üret ve her birini g10, g11, … g24 adıyla ver. Mümkün
 Karar: videonun ağırlığı Gemini (~%60). Kod tarzları yalnız haritalar, ayet ekranları, sayı/sayaç (10→100 deve), yıl kartları ve geçişler için.
 ~40 Gemini görseli; bir kısmı iki farklı kadrajla iki sahnede kullanılır.
 
-ÖNEMLİ: Görselleri Gemini'den ZIP ile değil, her birini **tek tek "İndir"** ile indir (tam boyut 2688x1512). ZIP'teki 1344x756 boyut videoda bulanık görünür.
-g01–g07, g09, g12–g24 yeniden üretilmez; sadece tam boyutlu indirilir. g08, g10, g11 yeniden üretilir. g25–g40 yeni.
+NOT (13:28): ZIP ile indirmek yeterli. 1344x756 görseller render öncesi 2560x1440'a büyütülüp hafif keskinleştirilir; yağlı boya tarzında fark çok az (test edildi).
+g01–g07, g09, g12–g24 olduğu gibi kullanılır. g08, g10, g11 yeniden üretilir. g25–g40 yeni.
 
 ## Blok A — düzeltilecek 3 görsel (g08, g10, g11)
 
