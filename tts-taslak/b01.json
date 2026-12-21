@@ -1,0 +1,336 @@
+{
+ "ad": "b01",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Bir ordu, yeryüzünün en kutsal evini yıkmak için yola çıkmıştı. Önünde dev bir fil yürüyordu. Arkasında büyük bir ordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ama o orduyu durduracak olan, onların hiç hesaba katmadığı bir ilahî müdahaleydi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ve bütün bunlar yaşanırken, Mekke'de henüz dünyaya gelmemiş bir çocuk vardı. Babasını hiç göremeyecek bir çocuk.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu bölümde, o çocuk dünyaya gelmeden önce yaşanan üç büyük olayı izleyeceksiniz: çölde doğan bir suyu, bir dedenin verdiği ağır sözü ve filli bir ordunun başına gelenleri. Ama bu hikâyeyi anlamak için, önce çok daha eski bir zamana dönmemiz gerekiyor.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Altıncı yüzyıl. Arabistan'da kabile bağları, ticaret, ittifaklar ve zaman zaman kanlı çatışmalar hayatın parçasıydı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kayalık dağlarla çevrili bir vadide, Kâbe'nin etrafında gelişen bir şehir vardı: Mekke. Şehir, hac ve ticaretle önem kazanmıştı. Kalbinde ise taştan, sade bir yapı duruyordu. Kâbe.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Fakat zamanla Kâbe'nin çevresine çok sayıda put yerleştirilmişti. Mekke müşrikleri bu putlara kurbanlar sunuyor, onların kendilerini Allah'a yaklaştıracağına inanıyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Tarihî rivayetlere göre Kâbe'nin çevresinde üç yüz altmış kadar put bulunuyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki, bu ev en başta kimin için yapılmıştı? Ve bu ıssız vadiye hayatı getiren şey neydi?",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Çok eski zamanlarda Hz. İbrahim, Allah'ın emriyle eşi Hacer'i ve bebek oğlu İsmail'i bu vadide bıraktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O sırada burada yerleşmiş insanlar yoktu, ulaşabilecekleri bir su da yoktu. Yanlarındaki az miktardaki su kısa sürede tükendi. Küçük İsmail susuzluktan ağlamaya başladı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hacer önce Safa tepesine çıktı, etrafa baktı. Kimse yoktu. Sonra Merve'ye koştu. Yine kimse yoktu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Su bulmak umuduyla bu iki tepe arasında yedi kez gidip geldi. Bugün hac ve umrede yapılan sa'y, işte bu annenin tevekkül ve gayretle dolu koşusunun hatırasıdır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hacer Merve'deyken bir ses işitti. Bebeğinin yanına döndüğünde, Allah'ın gönderdiği meleğin kazdığı yerden suyun fışkırdığını gördü. Bu su, Zemzem'di.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz yıllar sonra bu anı anlatırken,",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Allah, İsmail'in annesine rahmet etsin. Eğer suyu toplamaya başlamasaydı, Zemzem akan bir pınar hâline gelirdi.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "diye buyurmuştur. Suyun etrafına Cürhüm kabilesi geldi, çadırlar kuruldu. Çölün ortasında hayat başlamıştı.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yıllar sonra Hz. İbrahim bu vadiye geri döndü. Bu kez oğlu İsmail ile birlikte büyük bir görev için: Kâbe'nin temellerini yükseltmek, onu Allah'a kulluk edenler için yeniden inşa etmek için.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Baba ve oğul taşları birer birer üst üste koydular. Ve çalışırken dua ettiler.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ey Rabbimiz! Bizden kabul buyur. Şüphesiz Sen hakkıyla işitensin, hakkıyla bilensin.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yüzyıllar geçti. Şehir büyüdü. Ama zamanla Mekke'de putperestlik yayıldı. Rivayete göre Cürhümlüler şehirden ayrılırken Zemzem kuyusunu kapattı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kuyunun yeri zamanla unutuldu. Peki bu kayıp kuyuyu, yüzyıllar sonra kim bulacaktı?",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekke'nin en saygın adamlarından biri Abdülmuttalib'di. Hacılara su sağlamak onun göreviydi. Ve ileride, son peygamberin dedesi olacaktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyer kaynaklarının anlattığına göre, Abdülmuttalib gördüğü bir rüya üzerine Zemzem kuyusunun yerini aramaya başladı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O sırada tek oğlu olan Hâris'in yardımıyla kazmaya başladı. Kureyşliler kazıya itiraz etti; kuyunun kime ait olacağı tartışma konusu oldu. Ama Abdülmuttalib kararlılığından vazgeçmedi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ve bir gün kazmanın ucu eski taşlara çarptı. Kuyunun ağzı ortaya çıktı. Zemzem kuyusu, yüzyıllar sonra yeniden bulunmuştu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ama o kuyuyu kazarken yalnız kalması, Abdülmuttalib'i hayatının en ağır sözünü vermeye götürmüştü.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyer rivayetine göre o gün şöyle adadı: \"Eğer on oğlum olur da beni koruyacak yaşa gelirlerse, birini Kâbe'nin yanında Allah için kurban edeceğim.\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yıllar geçti. Oğulları çoğaldı, sayıları ona ulaştı ve babalarını koruyabilecek yaşa geldiler. Abdülmuttalib verdiği sözü hatırladı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Oğullar arasında oklarla kura çekildi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kura, Abdullah'a çıktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ailesi ve Kureyş'in ileri gelenleri buna karşı çıktı. Bir insanın kurban edilmesinin kötü bir âdet hâline gelebileceğini söylediler. Ve başka bir yol arandı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O dönemde diyet olarak kabul edilen on deveyle işe başlandı. Kura Abdullah ile on deve arasında çekildi. Ve yine Abdullah çıktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Deve sayısı onar onar artırıldı. Ama kura her defasında Abdullah'ı gösterdi. Peki yüz deve yetecek miydi?",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sayı yüze ulaştığında kura bu kez develere çıktı. Rivayete göre Abdülmuttalib emin olmak için kurayı yeniden çekti. Sonuç değişmedi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Abdullah kurtulmuştu. Onun yerine yüz deve kurban edildi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Nur Yolu'nda Peygamber Efendimiz'in hayatını, sahih kaynaklara bağlı kalarak, bölüm bölüm anlatıyoruz. Bu yolculuğa sizi de bekliyoruz; abone olursanız yeni bölümler çıktığında haberiniz olur.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Abdülmuttalib, oğlu Abdullah'ı Kureyş'in Zühreoğulları kolundan Vehb'in kızı Âmine ile evlendirdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu evlilik, ileride bütün insanlığın tanıyacağı bir peygamberin dünyaya gelişine vesile olacaktı. Ama bu küçük ailenin mutluluğu uzun sürmeyecekti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Abdullah, Şam yönüne giden bir ticaret yolculuğundan dönerken hastalandı. Medine'de, akrabaları Neccâroğullarının yanında kaldı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ve orada vefat etti. Henüz çok gençti; yaşı hakkında kaynaklarda farklı rivayetler vardır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Haber Mekke'ye ulaştığında Âmine hamileydi. Tercih edilen rivayete göre doğacak çocuk, babasını hiç göremeyecekti. Ama o çocuk dünyaya gelmeden önce Mekke, tarihinin en büyük tehlikelerinden biriyle karşılaşacaktı.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Güneyde, Yemen'de, Habeş hâkimiyeti altında güç kazanmış Ebrehe adında bir yönetici vardı. San'a'da büyük ve görkemli bir kilise yaptırmıştı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Arapların Kâbe yerine bu kiliseyi ziyaret etmesini istiyordu. Ama Araplar Kâbe'den vazgeçmedi. Ebrehe kararını verdi: Kâbe'yi yıkacaktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Büyük bir ordu hazırladı. Ordunun önünde, Arabistan'da pek alışılmış olmayan devasa bir hayvan yürüyordu: bir fil.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yol boyunca karşısına çıkan kabileleri yendi. Ve ordu, Mekke'nin hemen dışında, Mugammes denilen yerde konakladı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekkeliler, bu büyük orduyla açık bir savaşa girecek güçte değildi. Peki, şehrin büyükleri ne yapacaktı?",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ebrehe'nin askerleri Mekke'nin çevresindeki develere el koydu. Bunların arasında Abdülmuttalib'in iki yüz devesi de vardı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyer kaynaklarına göre Abdülmuttalib, Ebrehe'nin karargâhına gitti. Ebrehe onu huzuruna kabul etti ve ne istediğini sordu. Ebrehe, Kâbe hakkında konuşmasını bekliyordu. Ama o yalnızca develerinin geri verilmesini istedi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ebrehe şaşırdı. \"Seni görünce gözümde büyümüştün,\" dedi. \"Ama atalarının dinine ait evi yıkmaya geldim, sen bana develerinden söz ediyorsun.\" Abdülmuttalib'in cevabı, yüzyıllar boyunca anlatılacaktı: \"Ben develerin sahibiyim. O evin de bir sahibi var; onu O koruyacaktır.\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Abdülmuttalib develerini alıp döndü. Mekkelilere dağlara çekilmelerini söyledi. Sonra Kâbe'ye giderek Allah'a dua etti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekkeliler dağlara çekildi. Şehir, yaklaşan büyük olayın öncesinde sessizliğe büründü.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sabah oldu. Ebrehe ordusunu hazırladı ve fili Mekke'ye doğru sürdü.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyer kaynaklarına göre Mahmud adlı fil, Mekke yönüne çevrildiğinde yere çöktü ve ilerlemedi. Yemen yönüne çevirdiklerinde kalkıp yürüdü. Mekke'ye çevirdiler; yine çöktü.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ordunun en büyük gücü, tek bir adım bile atamıyordu. Ve tam o anda, gökyüzünde kuşlar belirdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kur'an-ı Kerim bu olayı Fil Sûresi'nde şöyle anlatır:",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Rabbinin fil sahiplerine neler yaptığını görmedin mi? Onların tuzaklarını boşa çıkarmadı mı?",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Üzerlerine sürü sürü kuşlar gönderdi. Onlara siccîlden taşlar atıyorlardı.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siccîl, müfessirlerin pişmiş ya da taşlaşmış çamur diye açıkladığı bir kelimedir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Böylece onları yenilip çiğnenmiş ekin yaprakları gibi yaptı.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kâbe'yi yıkmaya gelen ordu bozguna uğradı. Allah, kutsal evini saldırganların planından korudu. Kureyş, bu olayın yaşandığı yılı Fil Yılı olarak anmaya başladı. Miladi karşılığı ise kaynaklarda beş yüz yetmiş ya da beş yüz yetmiş bir olarak farklı şekillerde verilir.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekkeliler dağlardan indi. Kâbe saldırıdan kurtulmuştu. Zemzem kuyusu yeniden bulunmuştu. Abdullah ise yıllar önce yüz deveyle kurban edilmekten kurtulmuştu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ama şehrin bilmediği bir şey vardı. Küçük bir evde, kocasını kaybetmiş genç bir anne, Abdullah'ın emanetini taşıyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bütün bu olaylar, sanki tek bir gecenin hazırlığıydı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir sonraki bölümde o geceyi anlatacağız. Rivayetlerde anlatılan o ışığı… ve babasını hiç tanımayan bir çocuğun, bütün insanlığa rahmet olarak dünyaya gelişini.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Nur Yolu'nda buluşmak üzere.",
+   "bosluk": 1.5
+  }
+ ]
+}
