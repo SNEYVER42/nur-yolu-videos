@@ -68,3 +68,9 @@ Amaç: kanalın tutması. İlke: acele yok, temel sağlam; her bölüm doğrulan
 - Ses: bölüm başı ~10–12 bin ElevenLabs kredisi (yalnız Türkçe). Aylık 4 bölüm ≈ 45 bin kredi.
 - Görsel: bölüm başı ~13 Gemini sahnesi (kullanıcı üretir) + 3 thumbnail.
 - Render: GitHub Actions (ücretsiz, public depo).
+
+## 8. Ek araştırma — karar gerektiren 3 konu (21.12.2026, 2. tur)
+1. **Fon müziği:** Müslüman izleyicinin önemli bir kısmı enstrümanlı müziği sorunlu görüyor; dini içerikte vokal (nasheed tarzı mırıldanma) ve ortam sesi yaygın tercih. Öneri: enstrüman YOK; çöl rüzgârı, kum, kalabalık, ateş çıtırtısı gibi ortam sesleri + istenirse sözsüz vokal; ayet/hadis anında tamamen sessizlik. Kimseyi kaçırmaz, Content ID riski de yok.
+2. **Kur'an tilaveti:** Gerçek hafız kaydı kullanılırsa Content ID talebi gelebilir; lisanslı kaynak şart. Yapay zekâ ile Arapça tilavet ÜRETİLMEZ (tecvid hatası ve hassasiyet riski). Öneri: Arapça ayet metni ekranda, Türkçe meali ALINTI sesiyle; ileride lisanslı tilavet (ör. Kral Fahd Kur'an Kompleksi kullanım lisansı) araştırılabilir.
+3. **Anlatıcı sesi bağımlılığı:** ElevenLabs Voice Library'deki paylaşılan sesler, sahibinin belirlediği kullanım koşullarına ve geri çekme bildirim süresine bağlı; ses ileride kaldırılabilir. Kanalın kimliği bu sese bağlanacağı için: (a) AHMET AKYALÇIN PRO sesinin kullanım koşulları ve bildirim süresi kontrol edilsin, (b) her bölümün ham ses dosyası depoda saklansın, (c) uzun vadede kanala özel ses (Voice Design / kendi PVC) değerlendirilsin.
+4. **Kalite > sıklık:** Başarılı yüzsüz tarih kanalları (ör. Oversimplified) seyrek ama çok kaliteli içerikle büyüdü; tarih içeriği yıllarca izlenmeye devam eder (evergreen). Haftalık düzen korunamazsa kaliteden değil, takvimden taviz verilir.
