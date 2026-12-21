@@ -93,3 +93,80 @@ KİŞİ KURALI: Peygamberlerin yüzü asla görünmez, yüz yerine parlak nur ı
 
 Görselleri sırayla üret ve her birini g10, g11, … g24 adıyla ver. Mümkünse hepsini tek bir ZIP dosyasında, bu adlarla ver.
 ```
+
+---
+# GÜNCELLEME 21.12.2026 13:25 — Gemini ağırlıklı video (~%60)
+
+Karar: videonun ağırlığı Gemini (~%60). Kod tarzları yalnız haritalar, ayet ekranları, sayı/sayaç (10→100 deve), yıl kartları ve geçişler için.
+~40 Gemini görseli; bir kısmı iki farklı kadrajla iki sahnede kullanılır.
+
+ÖNEMLİ: Görselleri Gemini'den ZIP ile değil, her birini **tek tek "İndir"** ile indir (tam boyut 2688x1512). ZIP'teki 1344x756 boyut videoda bulanık görünür.
+g01–g07, g09, g12–g24 yeniden üretilmez; sadece tam boyutlu indirilir. g08, g10, g11 yeniden üretilir. g25–g40 yeni.
+
+## Blok A — düzeltilecek 3 görsel (g08, g10, g11)
+
+```
+Aynı belgesel için 3 görseli yeniden üretmeni istiyorum.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri. Yatay 16:9. Sıcak altın-amber ışık, tozlu çöl havası, dramatik gökyüzü, derin gölgeler. Altıncı yüzyıl Arabistan'ı, Mekke: kayalık kahverengi dağlar, taş ağırlıklı alçak sade evler. Ana öğe kadrajın ortasına yakın. Hiçbir yazı, harf, logo veya filigran yok. Kan, yara, ceset yok.
+
+YASAK (çok önemli): Görselde hiçbir minare, kule, kubbe, kemerli revak, sütunlu avlu, mermer zemin veya cami benzeri yapı olmayacak. Bu dönemde Mekke'de bunların hiçbiri yoktu.
+
+KÂBE KURALI: Kâbe kaba yontulmuş koyu gri taşlardan sade küp yapı; işlemesiz, düz, koyu renkli sade örtü; altın kuşak yok, altın şerit yok, altın yazı yok, altın kapı yok; küçük sade ahşap kapı. Etrafı açık toprak meydan.
+
+g08) Sabahın ilk ışığı. Mekke'ye bakan bir vadi ağzında dizilmiş antik bir ordu. Ön planda devasa bir Afrika fili, zırhsız, sırtında sade deri koşum; ön ayaklarını kırmış, yere çökmüş, başı vadiye dönük. Yanında ellerinde uzun değnekler olan birkaç asker onu kaldırmaya çalışıyor, yüzleri uzaktan ve detaysız. Uzakta, dağların arasında çok küçük görünen sade taş Kâbe (Kâbe kuralına uy) ve etrafında yalnız alçak taş evler. Gökyüzü griden altına dönüyor; gerilimli bir sessizlik.
+
+g10) Gece, yüksekten Mekke vadisi. Karanlıkta yalnız alçak, düz damlı taş evler; aralarında ortada küçük sade taş Kâbe (Kâbe kuralına uy). Bütün şehir karanlık; yalnız bir evin küçük penceresinden sıcak bir kandil ışığı sızıyor. Üstte yıldızlarla ve samanyoluyla dolu gökyüzü. Hiçbir kule veya minare yok. Sessiz, bekleyiş dolu bir hava.
+
+g11) Gece, sade taş Kâbe'nin çevresi (Kâbe kuralına uy). Etrafına dağınık biçimde dikilmiş Cahiliye dönemi Arap putları: kaba yontulmuş dikili taşlar, üstü işaretli taş bloklar ve basit, kaba insan biçimli taş ve ahşap figürler; bazılarının önünde küçük adak kapları. Budist, Hint, Mısır veya Yunan heykeline benzeyen hiçbir figür yok; bağdaş kurmuş oturan heykel yok. Meşale ve mangal ateşi ışığı; uzakta birkaç insan silueti. Karanlık, ağır bir hava.
+
+Görselleri g08, g10, g11 adıyla ver.
+```
+
+## Blok B — 16 yeni görsel (g25–g40)
+
+```
+Aynı belgesel için 16 görsel daha üretmeni istiyorum. Tarz ve kurallar öncekiyle tamamen aynı:
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri. Yatay 16:9. Sıcak altın-amber ışık, tozlu çöl havası, dramatik gökyüzü, derin gölgeler. Altıncı yüzyıl Arabistan'ı. Ana öğe kadrajın ortasına yakın. Hiçbir yazı, harf, logo veya filigran yok. Kan, yara, ceset yok.
+
+YASAK: Hiçbir minare, kule, kubbe (San'a kilisesi hariç), kemerli revak, mermer avlu veya cami benzeri yapı yok.
+
+KÂBE KURALI: Kâbe kaba yontulmuş koyu gri taşlardan sade küp yapı; işlemesiz düz koyu örtü; altın kuşak, altın şerit, altın yazı, altın kapı yok; küçük sade ahşap kapı.
+
+KİŞİ KURALI: Peygamberlerin yüzü asla görünmez, yüz yerine parlak nur ışığı. Kadınlar tamamen kapalı ve arkadan. Diğer kişiler arkadan, uzaktan ya da yüzleri gölgede.
+
+25) Gece, uzak ufukta meşalelerle ilerleyen uzun bir ordu silueti; önde tek bir filin büyük silueti. Ön planda kayalık bir tepe; uzakta, vadide, karanlık Mekke'nin belli belirsiz silueti. Soğuk lacivert gökyüzü, meşalelerin sıcak turuncu noktaları.
+
+26) Öğle sıcağı, iki alçak kayalık tepe arasındaki kurak düzlükte koşan, tamamen kapalı uzun koyu elbiseli bir kadın; uzaktan ve arkadan, eteği ve örtüsü rüzgârda savruluyor. Ayak izleri kumda iki tepe arasında uzanıyor. Yakıcı güneş, titreyen sıcak hava.
+
+27) Gün batımı. Yeni tamamlanmış sade taş Kâbe (Kâbe kuralına uy, henüz örtüsüz, sadece taş); önünde uzaktan, arkadan görünen iki peygamber silueti ellerini dua için açmış; yüzleri görünmüyor, başlarının çevresinde hafif nur ışığı. Vadide henüz hiç ev yok, yalnız birkaç çadır.
+
+28) Hac zamanı, öğle. Kâbe'nin yanında, büyük toprak küplerden deri kaplara su dolduran ve kuyruktaki yorgun hacılara su dağıtan, arkadan görünen beyaz sakallı, beyaz kıyafetli vakur yaşlı bir adam (Abdülmuttalib). Develer, toz, kalabalık; hacılar uzaktan.
+
+29) Gece, sade taş Kâbe'nin dibinde bir hasır üzerinde uyuyan beyaz kıyafetli yaşlı bir adam; yüzü gölgede, sırtı dönük. Üzerinde, karanlık gökyüzünden süzülen ince, altın bir ışık huzmesi; etrafta yıldızlar. Rüya gibi, gizemli bir hava.
+
+30) Akşam, kazılmış kuyunun taş ağzının başında yalnız oturan, arkadan görünen yaşlı adam (Abdülmuttalib); yanında yere bırakılmış kazma. Uzakta dağılan kalabalık. Güneş batıyor, uzun gölgeler; yalnızlık ve düşünceli bir hava.
+
+31) Sabah, Kâbe'nin çevresindeki meydanda ve vadide ufka kadar dizilmiş yüzlerce deve; aralarında küçük insan siluetleri. Yüksekten geniş açı, toz ve altın ışık.
+
+32) Akşam, sade bir taş evin avlusunda küçük bir aile toplantısı: kandiller, hasırlar, uzaktan görünen beyaz kıyafetli erkekler; bir köşede arkadan görünen, tamamen kapalı kadınlar. Sade, sıcak, mutlu bir nikâh havası; kimsenin yüzü net değil.
+
+33) Sabah, taş bir evin kapı eşiğinde duran, arkadan görünen tamamen kapalı genç bir kadın (Âmine); karşısında, uzaktan ve tozlu, kervandan yeni gelmiş başı eğik bir haberci. Arkada çöl ve dağlar; ağır, hüzünlü bir an.
+
+34) Gün ışığı, San'a'daki görkemli kilisenin önünde, yüksek bir sedirde oturan, Habeş-Yemen tarzı zengin kıyafetli ve mücevherli bir komutan (Ebrehe), yüzü gölgede; önünde sıra sıra dizilmiş askerler ve tek bir fil. Güç ve kibir duygusu.
+
+35) Mekke'nin dar sokakları, öğleden sonra: kapanan ahşap kapılar, telaşla evlerine giren insanlar, uzaktan ve arkadan; bir köşede endişeyle dağlara bakan yaşlılar. Gergin, korku dolu bir hava; uzakta yükselen toz bulutu.
+
+36) Vadi kenarında otlayan büyük bir deve sürüsünü önlerine katıp götüren mızraklı askerler; uzaktan, toz içinde. Kayalık tepeler, sıcak öğleden sonra ışığı.
+
+37) Yakın çekim: kayalık bir tepenin üzerinden aşağı bakan, arkadan görünen birkaç Mekkeli; aşağıda, vadide ordunun çadırları ve meşaleleri. Gece, soğuk mavi ışık ve uzaktaki ateşler.
+
+38) Gökyüzünde, Kâbe'nin üzerine doğru akan yoğun ve sürü sürü kuşlar; aşağıda küçük görünen sade taş Kâbe (Kâbe kuralına uy). Altın ışık hüzmeleri bulutları yarıyor. Kuşların boyutu belirsiz, uzaktan. İlahi, görkemli bir an.
+
+39) Savaştan sonra, sabah: terk edilmiş bir ordugâh; devrilmiş sancaklar, yarı yıkılmış çadırlar, yere düşmüş kalkanlar ve mızraklar, savrulan kum. Ortada sakin duran, yalnız kalmış bir fil. İnsan yok, ceset yok. Sessizlik.
+
+40) Gece, sade bir taş evin kapalı ahşap kapısı; kapının alt aralığından ve kenarlarından dışarıya taşan yumuşak, beyaz-altın bir nur ışığı; önündeki taşlara düşüyor. Üstte yıldızlı gökyüzü. İnsan yok. Huzur ve bekleyiş.
+
+Görselleri g25, g26, … g40 adıyla ver.
+```
