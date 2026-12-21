@@ -14,15 +14,15 @@
    "dosya": "gorsel/gemini/g01.png",
    "kb": [
     1.0,
-    1.18
+    1.06
    ],
    "f0": [
     0.45,
     0.6
    ],
    "f1": [
-    0.55,
-    0.5
+    0.5,
+    0.5499999999999999
    ],
    "bas": 0.0,
    "gecis": "kes",
@@ -33,7 +33,7 @@
    "dosya": "gorsel/gemini/g25.png",
    "kb": [
     1.12,
-    1.0
+    1.06
    ],
    "f0": [
     0.5,
@@ -51,14 +51,14 @@
    "dosya": "gorsel/gemini/g07.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.3,
     0.5
    ],
    "f1": [
-    0.6,
+    0.35,
     0.5
    ],
    "bas": 7.05,
@@ -69,7 +69,7 @@
    "dosya": "gorsel/gemini/g38.png",
    "kb": [
     1.0,
-    1.2
+    1.06
    ],
    "f0": [
     0.5,
@@ -77,7 +77,7 @@
    ],
    "f1": [
     0.5,
-    0.55
+    0.45
    ],
    "bas": 9.55,
    "gecis": "karar",
@@ -87,8 +87,8 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/g10.png",
    "kb": [
-    1.15,
-    1.0
+    1.12,
+    1.06
    ],
    "f0": [
     0.5,
@@ -106,7 +106,7 @@
    "dosya": "gorsel/gemini/g40.png",
    "kb": [
     1.0,
-    1.25
+    1.06
    ],
    "f0": [
     0.5,
@@ -136,7 +136,7 @@
    "dosya": "gorsel/gemini/g12.png",
    "kb": [
     1.0,
-    1.2
+    1.06
    ],
    "f0": [
     0.5,
@@ -153,8 +153,8 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/g18.png",
    "kb": [
-    1.15,
-    1.0
+    1.12,
+    1.06
    ],
    "f0": [
     0.5,
@@ -172,14 +172,14 @@
    "dosya": "gorsel/s10.jpg",
    "kb": [
     1.0,
-    1.12
+    1.06
    ],
    "f0": [
     0.4,
     0.5
    ],
    "f1": [
-    0.55,
+    0.45,
     0.5
    ],
    "bas": 33.35,
@@ -189,8 +189,8 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/g03.png",
    "kb": [
-    1.2,
-    1.0
+    1.12,
+    1.06
    ],
    "f0": [
     0.5,
@@ -216,9 +216,20 @@
    "son": 44.67
   },
   {
-   "tip": "hazir",
-   "stil": "E07",
-   "ofset": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g41.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.45,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
    "bas": 44.67,
    "son": 47.63
   },
@@ -227,7 +238,7 @@
    "dosya": "gorsel/gemini/g13.png",
    "kb": [
     1.1,
-    1.0
+    1.04
    ],
    "f0": [
     0.5,
@@ -245,7 +256,7 @@
    "dosya": "gorsel/gemini/g02.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -263,14 +274,14 @@
    "dosya": "gorsel/gemini/g09.png",
    "kb": [
     1.1,
-    1.0
+    1.04
    ],
    "f0": [
     0.4,
     0.5
    ],
    "f1": [
-    0.55,
+    0.45,
     0.55
    ],
    "bas": 58.05,
@@ -280,8 +291,8 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/g31.png",
    "kb": [
-    1.3,
-    1.45
+    1.12,
+    1.1800000000000002
    ],
    "f0": [
     0.52,
@@ -299,14 +310,14 @@
    "dosya": "gorsel/gemini/g11.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.35,
     0.55
    ],
    "f1": [
-    0.6,
+    0.39999999999999997,
     0.5
    ],
    "bas": 66.15,
@@ -326,32 +337,32 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g02.png",
+   "dosya": "gorsel/gemini/g42.png",
    "kb": [
-    1.3,
-    1.45
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
+    0.55,
     0.5
    ],
    "f1": [
     0.5,
-    0.55
+    0.5
    ],
    "bas": 83.23,
    "son": 86.83
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g10.png",
+   "dosya": "gorsel/gemini/g43.png",
    "kb": [
-    1.25,
-    1.1
+    1.0,
+    1.05
    ],
    "f0": [
     0.5,
-    0.6
+    0.55
    ],
    "f1": [
     0.5,
@@ -362,14 +373,14 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g03.png",
+   "dosya": "gorsel/gemini/g44.png",
    "kb": [
-    1.0,
-    1.15
+    1.05,
+    1.0
    ],
    "f0": [
     0.5,
-    0.5
+    0.45
    ],
    "f1": [
     0.5,
@@ -381,36 +392,36 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g03.png",
+   "dosya": "gorsel/gemini/g45.png",
    "kb": [
-    1.35,
-    1.2
+    1.0,
+    1.05
    ],
    "f0": [
-    0.6,
-    0.55
+    0.45,
+    0.5
    ],
    "f1": [
-    0.45,
-    0.55
+    0.5,
+    0.5
    ],
    "bas": 98.89,
    "son": 107.85
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g12.png",
+   "dosya": "gorsel/gemini/g46.png",
    "kb": [
-    1.4,
-    1.25
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
-    0.6
+    0.55,
+    0.5
    ],
    "f1": [
     0.5,
-    0.55
+    0.5
    ],
    "bas": 107.85,
    "son": 111.23
@@ -420,14 +431,14 @@
    "dosya": "gorsel/gemini/g26.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.35,
     0.5
    ],
    "f1": [
-    0.6,
+    0.39999999999999997,
     0.5
    ],
    "bas": 111.23,
@@ -446,14 +457,14 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g09.png",
+   "dosya": "gorsel/gemini/g47.png",
    "kb": [
     1.0,
-    1.15
+    1.05
    ],
    "f0": [
     0.5,
-    0.5
+    0.55
    ],
    "f1": [
     0.5,
@@ -464,17 +475,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g26.png",
+   "dosya": "gorsel/gemini/g48.png",
    "kb": [
-    1.33,
-    1.45
+    1.05,
+    1.0
    ],
    "f0": [
-    0.55,
-    0.5
+    0.5,
+    0.45
    ],
    "f1": [
-    0.55,
+    0.5,
     0.5
    ],
    "bas": 131.35,
@@ -482,13 +493,13 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g12.png",
+   "dosya": "gorsel/gemini/g49.png",
    "kb": [
     1.0,
-    1.2
+    1.05
    ],
    "f0": [
-    0.5,
+    0.45,
     0.5
    ],
    "f1": [
@@ -512,14 +523,14 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g12.png",
+   "dosya": "gorsel/gemini/g50.png",
    "kb": [
-    1.25,
-    1.1
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
-    0.45
+    0.55,
+    0.5
    ],
    "f1": [
     0.5,
@@ -542,9 +553,20 @@
    "son": 156.95
   },
   {
-   "tip": "hazir",
-   "stil": "B13",
-   "ofset": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g51.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.55
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
    "bas": 156.95,
    "son": 161.35
   },
@@ -553,7 +575,7 @@
    "dosya": "gorsel/s09.jpg",
    "kb": [
     1.12,
-    1.0
+    1.06
    ],
    "f0": [
     0.5,
@@ -567,9 +589,20 @@
    "son": 164.75
   },
   {
-   "tip": "hazir",
-   "stil": "E22",
-   "ofset": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g52.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
    "bas": 164.75,
    "gecis": "karar",
    "son": 172.35
@@ -578,8 +611,8 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/g04.png",
    "kb": [
-    1.15,
-    1.0
+    1.12,
+    1.06
    ],
    "f0": [
     0.5,
@@ -594,17 +627,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g04.png",
+   "dosya": "gorsel/gemini/g53.png",
    "kb": [
-    1.3,
-    1.45
+    1.0,
+    1.05
    ],
    "f0": [
     0.45,
     0.5
    ],
    "f1": [
-    0.55,
+    0.5,
     0.5
    ],
    "bas": 178.69,
@@ -615,7 +648,7 @@
    "dosya": "gorsel/gemini/g27.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -643,17 +676,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g09.png",
+   "dosya": "gorsel/gemini/g54.png",
    "kb": [
-    1.3,
-    1.1
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
+    0.55,
     0.5
    ],
    "f1": [
-    0.45,
+    0.5,
     0.5
    ],
    "bas": 192.92,
@@ -662,17 +695,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g11.png",
+   "dosya": "gorsel/gemini/g55.png",
    "kb": [
-    1.35,
-    1.2
+    1.0,
+    1.05
    ],
    "f0": [
-    0.6,
-    0.5
+    0.5,
+    0.55
    ],
    "f1": [
-    0.45,
+    0.5,
     0.5
    ],
    "bas": 195.72,
@@ -683,7 +716,7 @@
    "dosya": "gorsel/gemini/g14.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -697,17 +730,20 @@
    "son": 206.62
   },
   {
-   "tip": "param",
-   "sablon": "pano",
-   "p": {
-    "merkez": "Zemzem",
-    "notlar": [
-     "Cürhüm",
-     "kapatıldı",
-     "unutuldu",
-     "?"
-    ]
-   },
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g56.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
    "bas": 206.62,
    "son": 211.38
   },
@@ -716,7 +752,7 @@
    "dosya": "gorsel/gemini/g24.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -735,14 +771,14 @@
    "dosya": "gorsel/gemini/g28.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.3,
     0.5
    ],
    "f1": [
-    0.5,
+    0.35,
     0.5
    ],
    "bas": 215.3,
@@ -750,17 +786,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g24.png",
+   "dosya": "gorsel/gemini/g57.png",
    "kb": [
-    1.35,
-    1.2
+    1.0,
+    1.05
    ],
    "f0": [
     0.45,
-    0.45
+    0.5
    ],
    "f1": [
-    0.45,
+    0.5,
     0.5
    ],
    "bas": 217.78,
@@ -771,7 +807,7 @@
    "dosya": "gorsel/gemini/g29.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -789,7 +825,7 @@
    "dosya": "gorsel/gemini/g15.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -807,7 +843,7 @@
    "dosya": "gorsel/gemini/g19.png",
    "kb": [
     1.1,
-    1.0
+    1.04
    ],
    "f0": [
     0.5,
@@ -822,18 +858,18 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g15.png",
+   "dosya": "gorsel/gemini/g58.png",
    "kb": [
-    1.3,
-    1.45
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
-    0.55
+    0.55,
+    0.5
    ],
    "f1": [
     0.5,
-    0.6
+    0.5
    ],
    "bas": 238.58,
    "son": 242.16
@@ -843,7 +879,7 @@
    "dosya": "gorsel/gemini/g16.png",
    "kb": [
     1.0,
-    1.2
+    1.06
    ],
    "f0": [
     0.5,
@@ -862,7 +898,7 @@
    "dosya": "gorsel/gemini/g30.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -877,10 +913,10 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g29.png",
+   "dosya": "gorsel/gemini/g59.png",
    "kb": [
-    1.35,
-    1.2
+    1.0,
+    1.05
    ],
    "f0": [
     0.5,
@@ -896,18 +932,18 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g24.png",
+   "dosya": "gorsel/gemini/g60.png",
    "kb": [
-    1.33,
-    1.45
+    1.05,
+    1.0
    ],
    "f0": [
     0.5,
-    0.5
+    0.45
    ],
    "f1": [
     0.5,
-    0.45
+    0.5
    ],
    "bas": 259.74,
    "son": 270.4
@@ -917,14 +953,14 @@
    "dosya": "gorsel/gemini/g17.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.6,
     0.5
    ],
    "f1": [
-    0.5,
+    0.5499999999999999,
     0.5
    ],
    "bas": 270.4,
@@ -933,31 +969,31 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g17.png",
+   "dosya": "gorsel/gemini/g61.png",
    "kb": [
-    1.33,
-    1.45
+    1.0,
+    1.05
    ],
    "f0": [
-    0.4,
-    0.55
+    0.45,
+    0.5
    ],
    "f1": [
-    0.4,
-    0.55
+    0.5,
+    0.5
    ],
    "bas": 277.52,
    "son": 280.42
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g18.png",
+   "dosya": "gorsel/gemini/g62.png",
    "kb": [
-    1.0,
-    1.2
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
+    0.55,
     0.5
    ],
    "f1": [
@@ -985,17 +1021,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g19.png",
+   "dosya": "gorsel/gemini/g63.png",
    "kb": [
     1.0,
-    1.15
+    1.05
    ],
    "f0": [
-    0.4,
-    0.5
+    0.5,
+    0.55
    ],
    "f1": [
-    0.6,
+    0.5,
     0.5
    ],
    "bas": 285.98,
@@ -1003,17 +1039,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g18.png",
+   "dosya": "gorsel/gemini/g64.png",
    "kb": [
-    1.35,
-    1.2
+    1.05,
+    1.0
    ],
    "f0": [
-    0.4,
-    0.5
+    0.5,
+    0.45
    ],
    "f1": [
-    0.45,
+    0.5,
     0.5
    ],
    "bas": 294.46,
@@ -1044,15 +1080,20 @@
    "son": 312.02
   },
   {
-   "tip": "param",
-   "sablon": "secim",
-   "p": {
-    "a": "Abdullah",
-    "b": "100 Deve",
-    "a_alt": "kura",
-    "b_alt": "kura",
-    "cagri": "Yüz deve yetecek mi?"
-   },
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g65.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.45,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
    "bas": 312.02,
    "gecis": "karar",
    "son": 314.68
@@ -1090,13 +1131,13 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g31.png",
+   "dosya": "gorsel/gemini/g66.png",
    "kb": [
-    1.0,
-    1.15
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
+    0.55,
     0.5
    ],
    "f1": [
@@ -1124,7 +1165,7 @@
    "dosya": "gorsel/gemini/g32.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1143,7 +1184,7 @@
    "dosya": "gorsel/gemini/g33.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1158,14 +1199,14 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g33.png",
+   "dosya": "gorsel/gemini/g67.png",
    "kb": [
-    1.35,
-    1.2
+    1.0,
+    1.05
    ],
    "f0": [
     0.5,
-    0.45
+    0.55
    ],
    "f1": [
     0.5,
@@ -1178,15 +1219,15 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/g20.png",
    "kb": [
-    1.15,
-    1.0
+    1.12,
+    1.06
    ],
    "f0": [
     0.6,
     0.5
    ],
    "f1": [
-    0.4,
+    0.5499999999999999,
     0.5
    ],
    "bas": 360.0,
@@ -1217,7 +1258,7 @@
    "dosya": "gorsel/gemini/g21.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1236,7 +1277,7 @@
    "dosya": "gorsel/gemini/g06.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1251,18 +1292,18 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g10.png",
+   "dosya": "gorsel/gemini/g68.png",
    "kb": [
-    1.0,
-    1.15
+    1.05,
+    1.0
    ],
    "f0": [
     0.5,
-    0.5
+    0.45
    ],
    "f1": [
     0.5,
-    0.45
+    0.5
    ],
    "bas": 384.68,
    "son": 392.24
@@ -1287,7 +1328,7 @@
    "dosya": "gorsel/gemini/g22.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1302,40 +1343,51 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g22.png",
+   "dosya": "gorsel/gemini/g69.png",
    "kb": [
-    1.3,
-    1.15
+    1.0,
+    1.05
    ],
    "f0": [
-    0.55,
-    0.4
+    0.45,
+    0.5
    ],
    "f1": [
     0.5,
-    0.45
+    0.5
    ],
    "bas": 406.66,
    "son": 409.3
   },
   {
-   "tip": "hazir",
-   "stil": "B5",
-   "ofset": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g70.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.55,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
    "bas": 409.3,
    "gecis": "flas",
    "son": 413.16
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g07.png",
+   "dosya": "gorsel/gemini/g71.png",
    "kb": [
-    1.3,
-    1.15
+    1.0,
+    1.05
    ],
    "f0": [
-    0.55,
-    0.5
+    0.5,
+    0.55
    ],
    "f1": [
     0.5,
@@ -1346,14 +1398,14 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g25.png",
+   "dosya": "gorsel/gemini/g72.png",
    "kb": [
-    1.0,
-    1.2
+    1.05,
+    1.0
    ],
    "f0": [
     0.5,
-    0.5
+    0.45
    ],
    "f1": [
     0.5,
@@ -1383,13 +1435,13 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g25.png",
+   "dosya": "gorsel/gemini/g73.png",
    "kb": [
-    1.35,
-    1.2
+    1.0,
+    1.05
    ],
    "f0": [
-    0.6,
+    0.45,
     0.5
    ],
    "f1": [
@@ -1404,7 +1456,7 @@
    "dosya": "gorsel/gemini/g35.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1419,15 +1471,20 @@
    "son": 435.04
   },
   {
-   "tip": "param",
-   "sablon": "secim",
-   "p": {
-    "a": "Savaş",
-    "b": "Dağlar",
-    "a_alt": "orduya karşı",
-    "b_alt": "şehri boşalt",
-    "cagri": "Mekke ne yapacak?"
-   },
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g74.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.55,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
    "bas": 435.04,
    "gecis": "karar",
    "son": 438.44
@@ -1437,14 +1494,14 @@
    "dosya": "gorsel/gemini/g36.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.3,
     0.5
    ],
    "f1": [
-    0.6,
+    0.35,
     0.5
    ],
    "bas": 438.44,
@@ -1467,14 +1524,14 @@
    "dosya": "gorsel/gemini/g34.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
     0.5
    ],
    "f1": [
-    0.6,
+    0.55,
     0.5
    ],
    "bas": 446.94,
@@ -1483,32 +1540,32 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g34.png",
+   "dosya": "gorsel/gemini/g75.png",
    "kb": [
-    1.33,
-    1.45
+    1.0,
+    1.05
    ],
    "f0": [
-    0.2,
-    0.45
+    0.5,
+    0.55
    ],
    "f1": [
-    0.2,
-    0.4
+    0.5,
+    0.5
    ],
    "bas": 456.14,
    "son": 459.42
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g31.png",
+   "dosya": "gorsel/gemini/g76.png",
    "kb": [
-    1.3,
-    1.15
+    1.05,
+    1.0
    ],
    "f0": [
-    0.45,
-    0.5
+    0.5,
+    0.45
    ],
    "f1": [
     0.5,
@@ -1519,31 +1576,31 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g34.png",
+   "dosya": "gorsel/gemini/g77.png",
    "kb": [
-    1.33,
-    1.45
+    1.0,
+    1.05
    ],
    "f0": [
-    0.18,
-    0.4
+    0.45,
+    0.5
    ],
    "f1": [
-    0.18,
-    0.38
+    0.5,
+    0.5
    ],
    "bas": 463.44,
    "son": 473.44
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g24.png",
+   "dosya": "gorsel/gemini/g78.png",
    "kb": [
-    1.1,
-    1.25
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
+    0.55,
     0.5
    ],
    "f1": [
@@ -1568,17 +1625,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g31.png",
+   "dosya": "gorsel/gemini/g79.png",
    "kb": [
     1.0,
-    1.15
+    1.05
    ],
    "f0": [
     0.5,
-    0.5
+    0.55
    ],
    "f1": [
-    0.6,
+    0.5,
     0.5
    ],
    "bas": 483.14,
@@ -1586,17 +1643,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g24.png",
+   "dosya": "gorsel/gemini/g80.png",
    "kb": [
-    1.33,
-    1.45
+    1.05,
+    1.0
    ],
    "f0": [
     0.5,
-    0.5
+    0.45
    ],
    "f1": [
-    0.55,
+    0.5,
     0.5
    ],
    "bas": 488.82,
@@ -1607,7 +1664,7 @@
    "dosya": "gorsel/gemini/g23.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1626,7 +1683,7 @@
    "dosya": "gorsel/gemini/g37.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1644,14 +1701,14 @@
    "dosya": "gorsel/gemini/g08.png",
    "kb": [
     1.0,
-    1.12
+    1.06
    ],
    "f0": [
     0.4,
     0.5
    ],
    "f1": [
-    0.5,
+    0.45,
     0.5
    ],
    "bas": 499.44,
@@ -1660,31 +1717,31 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g08.png",
+   "dosya": "gorsel/gemini/g81.png",
    "kb": [
-    1.33,
-    1.45
+    1.0,
+    1.05
    ],
    "f0": [
-    0.3,
-    0.65
+    0.45,
+    0.5
    ],
    "f1": [
-    0.3,
-    0.6
+    0.5,
+    0.5
    ],
    "bas": 504.98,
    "son": 511.7
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/s10.jpg",
+   "dosya": "gorsel/gemini/g82.png",
    "kb": [
-    1.2,
-    1.05
+    1.05,
+    1.0
    ],
    "f0": [
-    0.4,
+    0.55,
     0.5
    ],
    "f1": [
@@ -1696,18 +1753,18 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g08.png",
+   "dosya": "gorsel/gemini/g83.png",
    "kb": [
-    1.2799999999999998,
-    1.4
+    1.0,
+    1.05
    ],
    "f0": [
-    0.28,
-    0.65
+    0.5,
+    0.55
    ],
    "f1": [
-    0.3,
-    0.6
+    0.5,
+    0.5
    ],
    "bas": 514.82,
    "gecis": "kes",
@@ -1715,31 +1772,31 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g01.png",
+   "dosya": "gorsel/gemini/g84.png",
    "kb": [
-    1.3,
-    1.15
+    1.05,
+    1.0
    ],
    "f0": [
     0.5,
-    0.5
+    0.45
    ],
    "f1": [
-    0.45,
-    0.55
+    0.5,
+    0.5
    ],
    "bas": 517.56,
    "son": 521.24
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g38.png",
+   "dosya": "gorsel/gemini/g85.png",
    "kb": [
     1.0,
-    1.2
+    1.05
    ],
    "f0": [
-    0.5,
+    0.45,
     0.5
    ],
    "f1": [
@@ -1755,7 +1812,7 @@
    "dosya": "gorsel/s11.jpg",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1772,7 +1829,10 @@
    "tip": "param",
    "sablon": "ayet",
    "p": {
-    "arapca": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
+    "arapca": [
+     "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
+     "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ"
+    ],
     "meal": "Rabbinin fil sahiplerine neler yaptığını görmedin mi? Onların tuzaklarını boşa çıkarmadı mı?",
     "kaynak": "Fîl Sûresi, 1–2"
    },
@@ -1785,7 +1845,10 @@
    "tip": "param",
    "sablon": "ayet",
    "p": {
-    "arapca": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+    "arapca": [
+     "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+     "تَرْمِيهِمْ بِحِجَارَةٍ مِنْ سِجِّيلٍ"
+    ],
     "meal": "Üzerlerine sürü sürü kuşlar gönderdi. Onlara siccîlden taşlar atıyorlardı.",
     "kaynak": "Fîl Sûresi, 3–4"
    },
@@ -1823,7 +1886,7 @@
    "dosya": "gorsel/gemini/g39.png",
    "kb": [
     1.0,
-    1.15
+    1.06
    ],
    "f0": [
     0.5,
@@ -1839,18 +1902,18 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g38.png",
+   "dosya": "gorsel/gemini/g86.png",
    "kb": [
-    1.3,
-    1.15
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
-    0.6
+    0.55,
+    0.5
    ],
    "f1": [
     0.5,
-    0.55
+    0.5
    ],
    "bas": 555.83,
    "son": 559.67
@@ -1860,7 +1923,7 @@
    "fonk": "kart",
    "p": {
     "baslik": "Fil Yılı",
-    "arapca": "عَام الْفِيل",
+    "arapca": "عَامُ الْفِيلِ",
     "seed": 29
    },
    "bas": 559.67,
@@ -1881,14 +1944,14 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g09.png",
+   "dosya": "gorsel/gemini/g87.png",
    "kb": [
-    1.15,
-    1.0
+    1.0,
+    1.05
    ],
    "f0": [
     0.5,
-    0.5
+    0.55
    ],
    "f1": [
     0.5,
@@ -1900,17 +1963,17 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g30.png",
+   "dosya": "gorsel/gemini/g88.png",
    "kb": [
-    1.3,
-    1.15
+    1.05,
+    1.0
    ],
    "f0": [
     0.5,
-    0.5
+    0.45
    ],
    "f1": [
-    0.45,
+    0.5,
     0.5
    ],
    "bas": 576.19,
@@ -1918,13 +1981,13 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g31.png",
+   "dosya": "gorsel/gemini/g89.png",
    "kb": [
-    1.45,
-    1.3
+    1.0,
+    1.05
    ],
    "f0": [
-    0.5,
+    0.45,
     0.5
    ],
    "f1": [
@@ -1936,18 +1999,18 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g10.png",
+   "dosya": "gorsel/gemini/g90.png",
    "kb": [
-    1.3,
-    1.45
+    1.05,
+    1.0
    ],
    "f0": [
-    0.5,
+    0.55,
     0.5
    ],
    "f1": [
     0.5,
-    0.55
+    0.5
    ],
    "bas": 583.57,
    "gecis": "karar",
@@ -1955,14 +2018,14 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g06.png",
+   "dosya": "gorsel/gemini/g91.png",
    "kb": [
-    1.3,
-    1.15
+    1.0,
+    1.05
    ],
    "f0": [
     0.5,
-    0.5
+    0.55
    ],
    "f1": [
     0.5,
@@ -1973,14 +2036,14 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g40.png",
+   "dosya": "gorsel/gemini/g92.png",
    "kb": [
-    1.0,
-    1.15
+    1.05,
+    1.0
    ],
    "f0": [
     0.5,
-    0.5
+    0.45
    ],
    "f1": [
     0.5,
@@ -1992,18 +2055,18 @@
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/g40.png",
+   "dosya": "gorsel/gemini/g93.png",
    "kb": [
-    1.3,
-    1.45
+    1.0,
+    1.05
    ],
    "f0": [
-    0.5,
+    0.45,
     0.5
    ],
    "f1": [
     0.5,
-    0.45
+    0.5
    ],
    "bas": 596.41,
    "son": 608.27
