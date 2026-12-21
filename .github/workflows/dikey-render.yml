@@ -1,0 +1,35 @@
+name: dikey-render
+# shorts/<ad>/sahneler.json push edilince dikey Shorts'u (1440x2560) çizer; video Release "shorts-<ad>"e yüklenir.
+on:
+  push:
+    paths: ["shorts/*/sahneler.json"]
+  workflow_dispatch:
+    inputs:
+      klasor: {description: "shorts/<ad>", required: true}
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Kurulum
+        run: |
+          for i in 1 2 3; do sudo apt-get update -qq && break; sleep 15; done
+          sudo apt-get install -y -qq ffmpeg libraqm0
+          pip install -q opencv-python-headless numpy pillow
+      - name: Klasör
+        run: |
+          K="${{ github.event.inputs.klasor }}"
+          [ -z "$K" ] && K=$(git diff --name-only HEAD~1 HEAD -- 'shorts/*/sahneler.json' | head -1 | xargs dirname)
+          echo "K=$K" >> $GITHUB_ENV; echo "klasör: $K"
+      - name: Render
+        run: python3 tools/dikey.py "$K"
+      - name: Release
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          A="shorts-$(basename "$K")"
+          gh release view "$A" >/dev/null 2>&1 || gh release create "$A" --title "$A" --notes "dikey shorts"
+          gh release upload "$A" "$K"/cikti/*.mp4 --clobber

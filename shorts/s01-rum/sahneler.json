@@ -1,0 +1,266 @@
+{
+ "tts": "tts/s01-rum.json",
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/s01.png",
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.06,
+    1.0
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/s02.png",
+   "f0": [
+    0.5,
+    0.42
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/s03.png",
+   "f0": [
+    0.5,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.38
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/s04.png",
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.48,
+    0.42
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/s05.png",
+   "f0": [
+    0.52,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/s06.png",
+   "f0": [
+    0.5,
+    0.55
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "ayet",
+   "arapca": [
+    "غُلِبَتِ الرُّومُ",
+    "فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ",
+    "فِي بِضْعِ سِنِينَ ۗ لِلَّهِ الْأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ ۚ وَيَوْمَئِذٍ يَفْرَحُ الْمُؤْمِنُونَ"
+   ],
+   "meal": "“Rumlar yakın bir yerde yenildi. Fakat onlar bu yenilgilerinin ardından birkaç yıl içinde galip gelecekler. Önce de sonra da emir Allah'ındır. O gün müminler sevinecek.”",
+   "kaynak": "Rûm Sûresi, 2–4"
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/s07.png",
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.44
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/s08.png",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.45,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/s09.png",
+   "f0": [
+    0.45,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/s10.png",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.05,
+    1.0
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_yukselen_darbe",
+   0,
+   -0.2,
+   "vurgu"
+  ],
+  [
+   "ordu_yuruyus",
+   0,
+   0.3,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   1,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_huzun",
+   2,
+   0,
+   "hafif"
+  ],
+  [
+   "kalabalik",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   5,
+   0,
+   "vurgu"
+  ],
+  [
+   "kalabalik",
+   7,
+   0.5,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   8,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   8,
+   1.5,
+   "hafif"
+  ],
+  [
+   "vurgu_darbe",
+   9,
+   2.6,
+   "vurgu"
+  ],
+  [
+   "ordu_yuruyus",
+   9,
+   3.0,
+   "olay"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   10,
+   0,
+   "hafif"
+  ]
+ ]
+}
