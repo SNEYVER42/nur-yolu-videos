@@ -1,0 +1,27 @@
+Sen hadis, tefsir ve siyer konusunda titiz bir kaynak denetçisisin. Aşağıda Türkçe bir YouTube Shorts videosunun (Nur Yolu kanalı, yaklaşık 50 saniye) seslendirme metni var. Konu: Rûm Sûresi 2–4. ayetlerin iniş sebebi.
+
+GÖREVİN: Metni cümle cümle denetle.
+1. Her tarihî, dinî iddia sahih kaynaklarda (Kur'an, Kütüb-i Sitte, muteber tefsir ve siyer: Taberî, İbn Kesîr, İbn Hişâm) geçiyor mu? Geçiyorsa kaynağını yaz; geçmiyorsa ya da zayıfsa açıkça "kaynaksız" / "zayıf" de.
+2. Tarih ve yıl bilgileri doğru mu? (Pers'in Kudüs'ü alması, ayetin iniş zamanı, Bizans'ın Persleri yenmesi.)
+3. Meal, ayetin anlamını doğru veriyor mu? Arapça metin doğru mu?
+4. İslam'a aykırı, abartılı, yanlış anlaşılabilecek ya da Hz. Ebû Bekir'e ve sahabeye saygısızlık sayılabilecek bir ifade var mı?
+5. Kumar/bahis meselesi doğru ve dengeli anlatılmış mı?
+KURAL: Sen de bilgi uydurma. Kaynak gösteremediğin iddiaya "emin değilim — kaynak gerekli" yaz. Var olmayan kitap, sayfa veya hadis numarası verme.
+CEVAP BİÇİMİ: Tablo — | Cümle | Sorun | Kaynak / dayanak | Önerilen düzeltme |. Sorunsuz cümleleri listeleme. En sonda düzeltilmiş tam metni ver.
+
+METİN (sahne numaralarıyla):
+
+[s01 – iki dev ordu] Dünyanın en güçlü iki imparatorluğu savaşıyordu. Ve Kur'an, kimin kazanacağını yıllar önceden haber verdi.
+[s02 – Pers kralı] Yıl altı yüz on dört. Pers ordusu Kudüs'ü almış, Bizans'ın topraklarını birer birer yutuyordu.
+[s03 – Bizans imparatoru] İmparator Herakleios'un elinde neredeyse hiçbir şey kalmamıştı.
+[s04 – Mekke çarşısı] Haber Mekke'ye ulaştığında müşrikler sevindi. Onlar da putperest Perslerin yanındaydı.
+[s05 – üzgün Müslümanlar] Müslümanlar ise üzgündü. Çünkü Rumlar, onlar gibi bir kitaba inanıyordu.
+[s06 – gökten inen ışık; ekranda Arapça ayet] Tam o günlerde şu ayetler indi:
+  (ekranda Arapça: غُلِبَتِ الرُّومُ ۝ فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ ۝ فِي بِضْعِ سِنِينَ)
+  (meal, ikinci sesle) "Rumlar yenildi, yakın bir yerde. Ama onlar bu yenilgilerinin ardından birkaç yıl içinde galip gelecekler."
+[s07 – Ebû Bekir ve müşrik] Hz. Ebû Bekir bu ayetleri Mekke'de yüksek sesle okudu. Müşrikler alay etti ve onunla bahse girdiler. Bu, bahsin henüz yasaklanmadığı dönemdi.
+[s08 – karlı dağlarda Bizans ordusu] Ayetteki "birkaç yıl", Arapçada üç ile dokuz arası demekti. Yıllar geçti. Herkes Bizans'ın bittiğini düşünüyordu.
+[s09 – Bizans zaferi] Ama Bizans ayağa kalktı. Herakleios, Persleri art arda yendi.
+[s10 – Mekke'de gün doğumu] Rivayete göre zafer haberi, Müslümanların Bedir'de kazandığı günlerde geldi. Ve o gün müminler sevindi. Sizce bu sadece bir tesadüf olabilir mi?
+
+Metnin dayandığı başlıca rivayetler (kontrol et): Tirmizî, Tefsîr (Rûm), Niyâr b. Mükrem el-Eslemî rivayeti (bahis, "bid'" = üç–dokuz, müşriklerin Perslerin, Müslümanların Rumların galibiyetini istemesi); Tirmizî, Tefsîr (Rûm), İbn Abbâs rivayeti (Peygamber'in Ebû Bekir'e "bid' üçten dokuza kadardır" demesi); Tirmizî, Tefsîr (Rûm), Ebû Saîd el-Hudrî rivayeti (zafer haberinin Bedir günü gelmesi).
