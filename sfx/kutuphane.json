@@ -10,15 +10,18 @@
   },
   {
    "ad": "vurgu_gizem",
-   "metin": "Dark mysterious ambient swell, low strings-like drone rising slowly, suspense"
+   "metin": "Dark mysterious ambient swell, low strings-like drone rising slowly, suspense",
+   "sure": 6
   },
   {
    "ad": "vurgu_huzun",
-   "metin": "Soft melancholic ambient pad swell, warm and sad, gentle fade, no melody"
+   "metin": "Soft melancholic ambient pad swell, warm and sad, gentle fade, no melody",
+   "sure": 6
   },
   {
    "ad": "vurgu_ilahi_isik",
-   "metin": "Ethereal shimmering choir-like ambient swell, heavenly light, soft and reverent, no words"
+   "metin": "Ethereal shimmering choir-like ambient swell, heavenly light, soft and reverent, no words",
+   "sure": 6
   },
   {
    "ad": "fil_bogurmesi",
@@ -30,15 +33,18 @@
   },
   {
    "ad": "ordu_yuruyus",
-   "metin": "Ancient army marching on sand, many footsteps, clinking spears and shields, distant shouts"
+   "metin": "Ancient army marching on sand, many footsteps, clinking spears and shields, distant shouts",
+   "sure": 8
   },
   {
    "ad": "kus_suru",
-   "metin": "Huge flock of birds flying overhead, thousands of wings flapping, rushing whoosh, birds chirping"
+   "metin": "Huge flock of birds flying overhead, thousands of wings flapping, rushing whoosh, birds chirping",
+   "sure": 6
   },
   {
    "ad": "su_fiskirma",
-   "metin": "Clear water suddenly gushing out of dry ground, bubbling spring, splashing"
+   "metin": "Clear water suddenly gushing out of dry ground, bubbling spring, splashing",
+   "sure": 4
   },
   {
    "ad": "kazma_tas",
@@ -50,27 +56,32 @@
   },
   {
    "ad": "deve_suru",
-   "metin": "Herd of camels grunting and moaning in the desert, hooves on sand"
+   "metin": "Herd of camels grunting and moaning in the desert, hooves on sand",
+   "sure": 5
   },
   {
    "ad": "col_ruzgari",
    "metin": "Desert wind blowing over sand dunes and rocks, soft whistling, ambience",
-   "dongu": true
+   "dongu": true,
+   "sure": 15
   },
   {
    "ad": "gece_col",
    "metin": "Quiet desert night ambience, crickets, gentle breeze, distant silence",
-   "dongu": true
+   "dongu": true,
+   "sure": 15
   },
   {
    "ad": "kalabalik",
    "metin": "Ancient outdoor crowd murmur, people talking softly in a stone town square, no modern sounds",
-   "dongu": true
+   "dongu": true,
+   "sure": 10
   },
   {
    "ad": "mesale",
    "metin": "Burning torch fire crackling close up, flames flickering",
-   "dongu": true
+   "dongu": true,
+   "sure": 8
   },
   {
    "ad": "tas_yerlestirme",
