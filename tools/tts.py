@@ -88,7 +88,7 @@ def main():
         return
 
     anahtar = os.environ.get("ELEVEN_API_KEY") or sys.exit("ELEVEN_API_KEY yok")
-    klasor = os.path.join("yatay", ad)
+    klasor = is_.get("klasor", os.path.join("yatay", ad))  # Shorts: "shorts/<ad>"
     pdir = os.path.join(klasor, "ses_parca")
     os.makedirs(pdir, exist_ok=True)
 

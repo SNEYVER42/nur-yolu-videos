@@ -1,0 +1,62 @@
+{
+ "ad": "s01-rum",
+ "klasor": "shorts/s01-rum",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Çağın iki dev imparatorluğu savaşıyordu: Bizans ve Pers. Ve Kur'an, yenilen tarafın birkaç yıl içinde kazanacağını haber verdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yıl altı yüz on dört. Persler Kudüs'ü almış, Suriye'yi ve Filistin'i ele geçirmişti.",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bizans İmparatoru Herakleios, imparatorluğunun en ağır kriziyle karşı karşıyaydı.",
+   "bosluk": 0.45
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Haber Mekke'ye ulaştığında müşrikler sevindi. Onlar, kitapsız Mecûsî Perslerin kazanmasını istiyordu.",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Müslümanlar ise üzüldü. Çünkü Rumlar Ehl-i kitaptı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İşte o günlerde şu ayetler indi:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Rumlar yakın bir yerde yenildi. Fakat onlar bu yenilgilerinin ardından birkaç yıl içinde galip gelecekler. Önce de sonra da emir Allah'ındır. O gün müminler sevinecek.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hazreti Ebû Bekir bu ayetleri Mekke'de duyurdu. Kureyş müşrikleri ona karşı çıktı ve bahse girdiler. Rivayete göre bu, bahsin henüz yasaklanmadığı dönemdeydi.",
+   "bosluk": 0.45
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Süre altı yıl olarak belirlendi. Altı yıl geçti, Rumlar hâlâ galip gelmemişti. Müşrikler bahsi kazandıklarını sandı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ama ayetteki birkaç yıl, Arapçada üç ile dokuz arası demekti. Ve yedinci yılda Rumlar, Perslere galip geldi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Rivayete göre bunu gören pek çok kişi Müslüman oldu. Kur'an'ın haberi, tam vaktinde gerçekleşmişti.",
+   "bosluk": 0.3
+  }
+ ]
+}
