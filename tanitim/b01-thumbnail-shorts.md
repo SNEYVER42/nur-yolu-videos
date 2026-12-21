@@ -22,6 +22,8 @@ Sinematik, gerçekçi yağlı boya tarzında epik bir tarih resmi, yatay 16:9. B
 
 ---
 
+> KARAR (21.12.2026): Shorts ayrı üretilmeyecek; B1 yatay video bittikten sonra ondan kesitler (dikey kırpma) alınacak. Aşağıdaki metinler yalnız hangi anların kesileceğine rehber.
+
 # Shorts metinleri (dikey 1440x2560, ~35–45 sn)
 
 Her biri: ilk 2 sn kanca, sonda "Tamamı kanalda, 1. bölüm: Fil Yılı." Anlatıcı AHMET AKYALÇIN PRO; ayet ALINTI sesi.
