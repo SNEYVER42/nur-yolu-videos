@@ -1,0 +1,14 @@
+Aynı belgesel için 4 görseli yeniden üretmeni istiyorum. Her sahne ayrı bir görsel; numarasıyla adlandır.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri, çok detaylı. Yatay 16:9, mümkün olan en yüksek çözünürlük. Sıcak altın-amber ışık, tozlu çöl havası. Önceki görsellerle aynı tarz ve renk paleti. Altıncı yüzyıl Arabistan'ı.
+
+KESİN KURAL: Bu sahnelerdeki kişinin (Abdülmuttalib; beyaz sarıklı, beyaz kıyafetli yaşlı adam) BAŞI ya hiç kadrajda yer almaz ya da kişi güneşe karşı tamamen kapkara bir siluettir ya da kadrajda çok küçük ve uzaktadır. Yüzünden, profilinden, burnundan, sakalından hiçbir parça görünmez. Yakın plan istenen sahnelerde kadraj yalnız eller, kollar ve nesnelerdir; omuzdan yukarısı kadraj dışındadır.
+KÂBE KURALI: Kâbe kaba yontulmuş koyu gri taşlardan sade küp; örtüsü düz, tek renk, mat koyu kahverengi-siyah; hiçbir altın kuşak, şerit, yazı, süs yok; kapı sade ahşap.
+YASAK: Yazı, harf, hilal, minare, kemer; çelik kürek, metal kova, camlı fener.
+
+15) Gün ortası, çok geniş açı ve yüksekten: Mekke vadisi, alçak kerpiç evler, ortada sade taş Kâbe. Kâbe'nin yakınındaki açıklıkta toprak kazan iki küçük figür (biri beyaz kıyafetli yaşlı adam, biri kahverengi kıyafetli genç delikanlı), kameradan uzakta ve sırtları dönük; figürler kadrajın yalnız küçük bir kısmını kaplıyor, yüzleri seçilemeyecek kadar uzakta. Kazı çukurunun etrafında toz; uzakta toplanmış, itiraz eden küçük, detaysız Kureyşli erkek kalabalığı.
+28) Yakın plan, yalnız eller ve nesneler (kadrajda hiçbir baş yok): beyaz yenli yaşlı bir elin tuttuğu toprak testiden berrak su, karşıdan uzatılan iki elin tuttuğu tahta kasenin içine dökülüyor; su kasenin içine akıyor. Arka planda bulanık: toprak küpler, deri kırbalar, develer, sade taş Kâbe'nin bir köşesi. Hac zamanı, öğle ışığı, cömertlik hissi.
+57) Gün doğumu, yüksek bir kayalık tepe. Güneş tam karşıda, ufukta. Ön planda güneşe karşı duran, asasına dayanmış yaşlı bir adamın TAMAMEN KAPKARA SİLUETİ (sarıklı baş, cübbe; hiçbir detay, renk, yüz hattı yok; ışık arkasından geliyor). Aşağıda vadide alçak, düz damlı kerpiç evler ve ortada küçük sade taş Kâbe (Kâbe kuralına uy), sabah ışığında.
+58) Yakın plan, yalnız eller ve alet (kadrajda hiçbir baş yok): yaşlı, damarlı iki elin kavradığı ahşap saplı, demir uçlu ilkel bir kazma sert toprağa ve taşa iniyor; toz ve taş parçaları havaya sıçrıyor. Kadrajın kenarında beyaz kıyafetin yeni ve bir hasır sepet. Öğle güneşi, kararlılık ve yorgunluk hissi.
+
+Görselleri g15, g28, g57, g58 adlarıyla, hepsini tek ZIP dosyasında, tam çözünürlükte ver.
