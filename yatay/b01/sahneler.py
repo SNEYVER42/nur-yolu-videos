@@ -27,7 +27,9 @@ def kart(c, t, d, p):
     if p.get("arapca"):
         if "_ar" not in p:
             p["_ar"] = arabic_rgba(p["arapca"], 120, (232, 196, 108))
-        paste(c, p["_ar"], CX, 400, seg(t, 0.3, 1.2))
+        # Amiri harekeli metin yüksek: alt kenarı başlığın üstünde kalsın
+        alt_kenar = 590 - p.get("boyut", 150) * 0.78 - 25
+        paste(c, p["_ar"], CX, alt_kenar - p["_ar"].shape[0] / 2, seg(t, 0.3, 1.2))
     text(c, p["baslik"], CX, 590, p.get("boyut", 150), "#f3e2b8", family="Cardo", a=u,
          stroke="#1a120b", sw=6)
     _cizgi(c, 640, ease(seg(t, 0.6, 1.4)))
