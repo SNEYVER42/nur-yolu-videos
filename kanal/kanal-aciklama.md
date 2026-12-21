@@ -1,6 +1,8 @@
 # Nur Yolu — kanal açıklaması (5 dil)
 
-YouTube Studio > Özelleştirme > Temel bilgiler > Açıklama (Türkçe). Diğer diller: aynı sayfada "Dil ekle" ile ad + açıklama çevirisi.
+YouTube Studio > Özelleştirme > Temel bilgiler > Açıklama (Türkçe). Diğer diller: aynı sayfada "Dil ekle" ile ad + açıklama çevirisi. Orijinal dil: Türkçe.
+
+Kanal adları: EN `Nur Yolu – The Path of Light` · AR `Nur Yolu – طريق النور` · ID `Nur Yolu – Jalan Cahaya` · UR `Nur Yolu – نور کا راستہ`
 
 ## Türkçe (ana)
 
