@@ -1,7 +1,7 @@
 # B1 — YouTube yükleme paketi (Doğmadan Önce — Fil Yılı)
 
 Video: https://github.com/SNEYVER42/nur-yolu-videos/releases/tag/b01 → `nur_yolu_b01.mp4` (2560x1440, 10:12)
-Türkçe altyazı: `yatay/b01/cikti/nur_yolu_b01.tr.srt` · Kapak adayları: `tanitim/b01-thumb/` m1, m2, m4 (Test ve karşılaştır)
+Türkçe altyazı: `yatay/b01/cikti/nur_yolu_b01.tr.srt` · Kapak adayları: `tanitim/b01-thumb/` m1_1280, m2b_1280 (yüzsüz yeni sürüm), m4_1280 (Test ve karşılaştır)
 
 ## Başlık (TR)
 Peygamberimiz Doğmadan Önce: Fil Yılı | Nur Yolu 1. Bölüm
