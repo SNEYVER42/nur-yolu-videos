@@ -1,5 +1,7 @@
 # Nur Yolu — Peygamber Efendimiz'in Hayatı: seri yol haritası (taslak v1)
 
+İÇ PLAN BELGESİ: video değil, izleyiciye gösterilmez. Bölüm sayısı ve sınırlar sabit değil; konular gerektikçe bölünür, birleşir, araya bölüm girer. Numaralar yalnız sıra içindir.
+
 A = ana bölüm (10–15 dk), R = ara bölüm (5–8 dk). Sıra kronolojik. Her bölümün son 20 sn'si bir sonrakine kanca atar.
 Her senaryo: yazım → 2 YZ kaynak doğrulaması → onay → üretim. Siyer rivayetleri "siyer kaynaklarına göre" ile, ihtilaflar açıkça.
 Hassas bölümler (savaş, işkence): kan/şiddet gösterilmez; siluet, harita, sonrası sahneleri.
