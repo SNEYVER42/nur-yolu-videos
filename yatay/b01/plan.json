@@ -1,0 +1,2056 @@
+{
+ "ad": "nur_yolu_b01",
+ "ses": "ses.mp3",
+ "kelimeler": "ses.json",
+ "fon": "fon.mp3",
+ "fon_db": 0,
+ "altyazi": {
+  "acik": false
+ },
+ "sure": 611.63,
+ "sahneler": [
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g01.png",
+   "kb": [
+    1.0,
+    1.18
+   ],
+   "f0": [
+    0.45,
+    0.6
+   ],
+   "f1": [
+    0.55,
+    0.5
+   ],
+   "bas": 0.0,
+   "gecis": "kes",
+   "son": 4.61
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g25.png",
+   "kb": [
+    1.12,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 4.61,
+   "son": 7.05
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g07.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.3,
+    0.5
+   ],
+   "f1": [
+    0.6,
+    0.5
+   ],
+   "bas": 7.05,
+   "son": 9.55
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g38.png",
+   "kb": [
+    1.0,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.55
+   ],
+   "bas": 9.55,
+   "gecis": "karar",
+   "son": 15.89
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g10.png",
+   "kb": [
+    1.15,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 15.89,
+   "son": 21.25
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g40.png",
+   "kb": [
+    1.0,
+    1.25
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 21.25,
+   "son": 23.91
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ust": "NUR YOLU · 1. BÖLÜM",
+    "baslik": "Doğmadan Önce",
+    "alt": "Fil Yılı"
+   },
+   "bas": 23.91,
+   "gecis": "karar",
+   "son": 29.35
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g12.png",
+   "kb": [
+    1.0,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 29.35,
+   "son": 31.11
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g18.png",
+   "kb": [
+    1.15,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 31.11,
+   "son": 33.35
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/s10.jpg",
+   "kb": [
+    1.0,
+    1.12
+   ],
+   "f0": [
+    0.4,
+    0.5
+   ],
+   "f1": [
+    0.55,
+    0.5
+   ],
+   "bas": 33.35,
+   "son": 36.15
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g03.png",
+   "kb": [
+    1.2,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 36.15,
+   "son": 42.11
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "VI. Yüzyıl",
+    "alt": "Arabistan",
+    "seed": 3
+   },
+   "bas": 42.11,
+   "gecis": "karar",
+   "son": 44.67
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g20.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.3,
+    0.5
+   ],
+   "f1": [
+    0.7,
+    0.5
+   ],
+   "bas": 44.67,
+   "son": 47.63
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g13.png",
+   "kb": [
+    1.1,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 47.63,
+   "son": 51.57
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g02.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 51.57,
+   "son": 58.05
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g09.png",
+   "kb": [
+    1.1,
+    1.0
+   ],
+   "f0": [
+    0.4,
+    0.5
+   ],
+   "f1": [
+    0.55,
+    0.55
+   ],
+   "bas": 58.05,
+   "son": 61.25
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g31.png",
+   "kb": [
+    1.3,
+    1.45
+   ],
+   "f0": [
+    0.52,
+    0.55
+   ],
+   "f1": [
+    0.52,
+    0.55
+   ],
+   "bas": 61.25,
+   "son": 66.15
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g11.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.35,
+    0.55
+   ],
+   "f1": [
+    0.6,
+    0.5
+   ],
+   "bas": 66.15,
+   "son": 77.45
+  },
+  {
+   "tip": "kod",
+   "fonk": "sayi",
+   "p": {
+    "a": 0,
+    "b": 360,
+    "etiket": "PUT · tarihî rivayetlere göre"
+   },
+   "bas": 77.45,
+   "gecis": "flas",
+   "son": 83.23
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g02.png",
+   "kb": [
+    1.3,
+    1.45
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.55
+   ],
+   "bas": 83.23,
+   "son": 86.83
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g10.png",
+   "kb": [
+    1.25,
+    1.1
+   ],
+   "f0": [
+    0.5,
+    0.6
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 86.83,
+   "son": 90.79
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g03.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 90.79,
+   "gecis": "karar",
+   "son": 98.89
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g03.png",
+   "kb": [
+    1.35,
+    1.2
+   ],
+   "f0": [
+    0.6,
+    0.55
+   ],
+   "f1": [
+    0.45,
+    0.55
+   ],
+   "bas": 98.89,
+   "son": 107.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g12.png",
+   "kb": [
+    1.4,
+    1.25
+   ],
+   "f0": [
+    0.5,
+    0.6
+   ],
+   "f1": [
+    0.5,
+    0.55
+   ],
+   "bas": 107.85,
+   "son": 111.23
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g26.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.35,
+    0.5
+   ],
+   "f1": [
+    0.6,
+    0.5
+   ],
+   "bas": 111.23,
+   "son": 119.65
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Safa ↔ Merve",
+    "alt": "yedi kez",
+    "seed": 5
+   },
+   "bas": 119.65,
+   "son": 124.21
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g09.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 124.21,
+   "son": 131.35
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g26.png",
+   "kb": [
+    1.35,
+    1.45
+   ],
+   "f0": [
+    0.55,
+    0.5
+   ],
+   "f1": [
+    0.55,
+    0.5
+   ],
+   "bas": 131.35,
+   "son": 134.07
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g12.png",
+   "kb": [
+    1.0,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 134.07,
+   "gecis": "flas",
+   "son": 140.15
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Zemzem",
+    "arapca": "زَمْزَم",
+    "seed": 9
+   },
+   "bas": 140.15,
+   "son": 142.33
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g12.png",
+   "kb": [
+    1.25,
+    1.1
+   ],
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 142.33,
+   "son": 146.2
+  },
+  {
+   "tip": "param",
+   "sablon": "ayet",
+   "p": {
+    "arapca": "يَرْحَمُ اللَّهُ أُمَّ إِسْمَاعِيلَ",
+    "meal": "“Allah, İsmail'in annesine rahmet etsin…”",
+    "kaynak": "Buhârî, Enbiyâ 9"
+   },
+   "bas": 146.2,
+   "gecis": "karar",
+   "altyazi": false,
+   "son": 156.95
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g13.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.4,
+    0.5
+   ],
+   "f1": [
+    0.6,
+    0.5
+   ],
+   "bas": 156.95,
+   "son": 161.35
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/s09.jpg",
+   "kb": [
+    1.12,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 161.35,
+   "son": 164.75
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g05.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 164.75,
+   "gecis": "karar",
+   "son": 172.35
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g04.png",
+   "kb": [
+    1.15,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 172.35,
+   "son": 178.69
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g04.png",
+   "kb": [
+    1.3,
+    1.45
+   ],
+   "f0": [
+    0.45,
+    0.5
+   ],
+   "f1": [
+    0.55,
+    0.5
+   ],
+   "bas": 178.69,
+   "son": 182.53
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g27.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 182.53,
+   "son": 184.88
+  },
+  {
+   "tip": "param",
+   "sablon": "ayet",
+   "p": {
+    "arapca": "رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+    "meal": "Ey Rabbimiz! Bizden kabul buyur. Şüphesiz Sen hakkıyla işitensin, hakkıyla bilensin.",
+    "kaynak": "Bakara Sûresi, 127"
+   },
+   "bas": 184.88,
+   "gecis": "karar",
+   "altyazi": false,
+   "son": 192.92
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g09.png",
+   "kb": [
+    1.3,
+    1.1
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.45,
+    0.5
+   ],
+   "bas": 192.92,
+   "gecis": "karar",
+   "son": 195.72
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g11.png",
+   "kb": [
+    1.35,
+    1.2
+   ],
+   "f0": [
+    0.6,
+    0.5
+   ],
+   "f1": [
+    0.45,
+    0.5
+   ],
+   "bas": 195.72,
+   "son": 198.84
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g14.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 198.84,
+   "son": 206.62
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g14.png",
+   "kb": [
+    1.35,
+    1.45
+   ],
+   "f0": [
+    0.5,
+    0.55
+   ],
+   "f1": [
+    0.5,
+    0.6
+   ],
+   "bas": 206.62,
+   "son": 211.38
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g24.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 211.38,
+   "gecis": "karar",
+   "son": 215.3
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g28.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.3,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 215.3,
+   "son": 217.78
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g24.png",
+   "kb": [
+    1.35,
+    1.2
+   ],
+   "f0": [
+    0.45,
+    0.45
+   ],
+   "f1": [
+    0.45,
+    0.5
+   ],
+   "bas": 217.78,
+   "son": 221.32
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g29.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 221.32,
+   "son": 229.18
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g15.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 229.18,
+   "son": 233.26
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g19.png",
+   "kb": [
+    1.1,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 233.26,
+   "son": 238.58
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g15.png",
+   "kb": [
+    1.3,
+    1.45
+   ],
+   "f0": [
+    0.5,
+    0.55
+   ],
+   "f1": [
+    0.5,
+    0.6
+   ],
+   "bas": 238.58,
+   "son": 242.16
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g16.png",
+   "kb": [
+    1.0,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 242.16,
+   "gecis": "flas",
+   "son": 247.92
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g30.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 247.92,
+   "son": 252.1
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g29.png",
+   "kb": [
+    1.35,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.55
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 252.1,
+   "gecis": "karar",
+   "son": 259.74
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g24.png",
+   "kb": [
+    1.45,
+    1.45
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "bas": 259.74,
+   "son": 270.4
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g17.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.6,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 270.4,
+   "gecis": "karar",
+   "son": 277.52
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g17.png",
+   "kb": [
+    1.35,
+    1.45
+   ],
+   "f0": [
+    0.4,
+    0.55
+   ],
+   "f1": [
+    0.4,
+    0.55
+   ],
+   "bas": 277.52,
+   "son": 280.42
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g18.png",
+   "kb": [
+    1.0,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 280.42,
+   "son": 283.64
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Abdullah",
+    "seed": 13
+   },
+   "bas": 283.64,
+   "gecis": "flas",
+   "son": 285.98
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g19.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.4,
+    0.5
+   ],
+   "f1": [
+    0.6,
+    0.5
+   ],
+   "bas": 285.98,
+   "son": 294.46
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g18.png",
+   "kb": [
+    1.35,
+    1.2
+   ],
+   "f0": [
+    0.4,
+    0.5
+   ],
+   "f1": [
+    0.45,
+    0.5
+   ],
+   "bas": 294.46,
+   "son": 296.48
+  },
+  {
+   "tip": "kod",
+   "fonk": "sayac",
+   "p": {
+    "a": 10,
+    "b": 10,
+    "not": "o dönemin diyeti"
+   },
+   "bas": 296.48,
+   "gecis": "karar",
+   "son": 306.18
+  },
+  {
+   "tip": "kod",
+   "fonk": "sayac",
+   "p": {
+    "a": 10,
+    "b": 90,
+    "adim": 0.9
+   },
+   "bas": 306.18,
+   "gecis": "kes",
+   "son": 314.68
+  },
+  {
+   "tip": "kod",
+   "fonk": "sayac",
+   "p": {
+    "a": 90,
+    "b": 100,
+    "adim": 0.6
+   },
+   "bas": 314.68,
+   "gecis": "kes",
+   "son": 318.68
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g18.png",
+   "kb": [
+    1.45,
+    1.35
+   ],
+   "f0": [
+    0.4,
+    0.5
+   ],
+   "f1": [
+    0.4,
+    0.5
+   ],
+   "bas": 318.68,
+   "son": 325.02
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g31.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 325.02,
+   "gecis": "karar",
+   "son": 329.84
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Nur Yolu",
+    "alt": "abone olun, yeni bölümleri kaçırmayın",
+    "seed": 17
+   },
+   "bas": 329.84,
+   "gecis": "karar",
+   "son": 342.6
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g32.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 342.6,
+   "gecis": "karar",
+   "son": 349.9
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g33.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 349.9,
+   "son": 356.14
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g33.png",
+   "kb": [
+    1.35,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 356.14,
+   "son": 360.0
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g20.png",
+   "kb": [
+    1.15,
+    1.0
+   ],
+   "f0": [
+    0.6,
+    0.5
+   ],
+   "f1": [
+    0.4,
+    0.5
+   ],
+   "bas": 360.0,
+   "gecis": "karar",
+   "son": 365.12
+  },
+  {
+   "tip": "kod",
+   "fonk": "harita",
+   "p": {
+    "rota": [
+     "Şam",
+     "Medine"
+    ],
+    "noktalar": [
+     "Şam",
+     "Medine",
+     "Mekke"
+    ],
+    "odak": "Medine",
+    "etiket": "Medine · Neccâroğulları"
+   },
+   "bas": 365.12,
+   "son": 369.22
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g21.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 369.22,
+   "gecis": "karar",
+   "son": 376.36
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g06.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 376.36,
+   "son": 384.68
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g10.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "bas": 384.68,
+   "son": 392.24
+  },
+  {
+   "tip": "kod",
+   "fonk": "harita",
+   "p": {
+    "noktalar": [
+     "San'a",
+     "Mekke"
+    ],
+    "odak": "San'a",
+    "etiket": "Yemen · San'a"
+   },
+   "bas": 392.24,
+   "gecis": "karar",
+   "son": 398.96
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g22.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 398.96,
+   "son": 406.66
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g22.png",
+   "kb": [
+    1.3,
+    1.15
+   ],
+   "f0": [
+    0.55,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "bas": 406.66,
+   "son": 409.3
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g34.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.3,
+    0.5
+   ],
+   "f1": [
+    0.35,
+    0.5
+   ],
+   "bas": 409.3,
+   "gecis": "flas",
+   "son": 413.16
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g07.png",
+   "kb": [
+    1.3,
+    1.15
+   ],
+   "f0": [
+    0.55,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 413.16,
+   "son": 415.12
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g25.png",
+   "kb": [
+    1.0,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 415.12,
+   "son": 421.98
+  },
+  {
+   "tip": "kod",
+   "fonk": "harita",
+   "p": {
+    "rota": [
+     "San'a",
+     "Mekke"
+    ],
+    "noktalar": [
+     "San'a",
+     "Mekke",
+     "Medine"
+    ],
+    "odak": "Mekke",
+    "etiket": "San'a → Mekke"
+   },
+   "bas": 421.98,
+   "son": 425.22
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g25.png",
+   "kb": [
+    1.35,
+    1.2
+   ],
+   "f0": [
+    0.6,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 425.22,
+   "son": 430.4
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g35.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 430.4,
+   "gecis": "karar",
+   "son": 435.04
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g24.png",
+   "kb": [
+    1.25,
+    1.1
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 435.04,
+   "son": 438.44
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g36.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.3,
+    0.5
+   ],
+   "f1": [
+    0.6,
+    0.5
+   ],
+   "bas": 438.44,
+   "son": 442.76
+  },
+  {
+   "tip": "kod",
+   "fonk": "sayi",
+   "p": {
+    "a": 0,
+    "b": 200,
+    "etiket": "DEVE · Abdülmuttalib'in"
+   },
+   "bas": 442.76,
+   "gecis": "flas",
+   "son": 446.94
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g34.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.6,
+    0.5
+   ],
+   "bas": 446.94,
+   "gecis": "karar",
+   "son": 456.14
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g34.png",
+   "kb": [
+    1.45,
+    1.45
+   ],
+   "f0": [
+    0.2,
+    0.45
+   ],
+   "f1": [
+    0.2,
+    0.4
+   ],
+   "bas": 456.14,
+   "son": 459.42
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g31.png",
+   "kb": [
+    1.3,
+    1.15
+   ],
+   "f0": [
+    0.45,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 459.42,
+   "son": 463.44
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g34.png",
+   "kb": [
+    1.45,
+    1.45
+   ],
+   "f0": [
+    0.18,
+    0.4
+   ],
+   "f1": [
+    0.18,
+    0.38
+   ],
+   "bas": 463.44,
+   "son": 473.44
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g24.png",
+   "kb": [
+    1.1,
+    1.25
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 473.44,
+   "son": 477.44
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "“O evin bir sahibi var”",
+    "alt": "Abdülmuttalib",
+    "boyut": 110,
+    "seed": 19
+   },
+   "bas": 477.44,
+   "gecis": "karar",
+   "son": 483.14
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g31.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.6,
+    0.5
+   ],
+   "bas": 483.14,
+   "son": 488.82
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g24.png",
+   "kb": [
+    1.4,
+    1.45
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.55,
+    0.5
+   ],
+   "bas": 488.82,
+   "son": 492.2
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g23.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 492.2,
+   "gecis": "karar",
+   "son": 494.44
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g37.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 494.44,
+   "son": 499.44
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g08.png",
+   "kb": [
+    1.0,
+    1.12
+   ],
+   "f0": [
+    0.4,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 499.44,
+   "gecis": "karar",
+   "son": 504.98
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g08.png",
+   "kb": [
+    1.4,
+    1.45
+   ],
+   "f0": [
+    0.3,
+    0.65
+   ],
+   "f1": [
+    0.3,
+    0.6
+   ],
+   "bas": 504.98,
+   "son": 511.7
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/s10.jpg",
+   "kb": [
+    1.2,
+    1.05
+   ],
+   "f0": [
+    0.4,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 511.7,
+   "son": 514.82
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g08.png",
+   "kb": [
+    1.45,
+    1.4
+   ],
+   "f0": [
+    0.28,
+    0.65
+   ],
+   "f1": [
+    0.3,
+    0.6
+   ],
+   "bas": 514.82,
+   "gecis": "kes",
+   "son": 517.56
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g01.png",
+   "kb": [
+    1.3,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.45,
+    0.55
+   ],
+   "bas": 517.56,
+   "son": 521.24
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g38.png",
+   "kb": [
+    1.0,
+    1.2
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 521.24,
+   "gecis": "flas",
+   "son": 524.86
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/s11.jpg",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 524.86,
+   "son": 528.81
+  },
+  {
+   "tip": "param",
+   "sablon": "ayet",
+   "p": {
+    "arapca": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
+    "meal": "Rabbinin fil sahiplerine neler yaptığını görmedin mi? Onların tuzaklarını boşa çıkarmadı mı?",
+    "kaynak": "Fîl Sûresi, 1–2"
+   },
+   "bas": 528.81,
+   "gecis": "karar",
+   "altyazi": false,
+   "son": 535.64
+  },
+  {
+   "tip": "param",
+   "sablon": "ayet",
+   "p": {
+    "arapca": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+    "meal": "Üzerlerine sürü sürü kuşlar gönderdi. Onlara siccîlden taşlar atıyorlardı.",
+    "kaynak": "Fîl Sûresi, 3–4"
+   },
+   "bas": 535.64,
+   "gecis": "erit",
+   "altyazi": false,
+   "son": 542.0
+  },
+  {
+   "tip": "kod",
+   "fonk": "sozluk",
+   "p": {
+    "arapca": "سِجِّيل",
+    "kelime": "Siccîl",
+    "anlam": "pişmiş ya da taşlaşmış çamur"
+   },
+   "bas": 542.0,
+   "altyazi": false,
+   "son": 547.87
+  },
+  {
+   "tip": "param",
+   "sablon": "ayet",
+   "p": {
+    "arapca": "فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ",
+    "meal": "Böylece onları yenilip çiğnenmiş ekin yaprakları gibi yaptı.",
+    "kaynak": "Fîl Sûresi, 5"
+   },
+   "bas": 547.87,
+   "altyazi": false,
+   "son": 552.63
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g39.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 552.63,
+   "gecis": "karar",
+   "son": 555.83
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g38.png",
+   "kb": [
+    1.3,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.6
+   ],
+   "f1": [
+    0.5,
+    0.55
+   ],
+   "bas": 555.83,
+   "son": 559.67
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Fil Yılı",
+    "arapca": "عَام الْفِيل",
+    "seed": 29
+   },
+   "bas": 559.67,
+   "gecis": "karar",
+   "son": 564.27
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "570 / 571",
+    "alt": "Miladi karşılığı · farklı rivayetler",
+    "seed": 29
+   },
+   "bas": 564.27,
+   "gecis": "kes",
+   "son": 571.71
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g09.png",
+   "kb": [
+    1.15,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 571.71,
+   "gecis": "karar",
+   "son": 576.19
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g30.png",
+   "kb": [
+    1.3,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.45,
+    0.5
+   ],
+   "bas": 576.19,
+   "son": 578.67
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g31.png",
+   "kb": [
+    1.45,
+    1.3
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 578.67,
+   "son": 583.57
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g10.png",
+   "kb": [
+    1.3,
+    1.45
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.55
+   ],
+   "bas": 583.57,
+   "gecis": "karar",
+   "son": 586.37
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g06.png",
+   "kb": [
+    1.3,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 586.37,
+   "son": 592.31
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g40.png",
+   "kb": [
+    1.0,
+    1.15
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "bas": 592.31,
+   "gecis": "karar",
+   "son": 596.41
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/g40.png",
+   "kb": [
+    1.3,
+    1.45
+   ],
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "bas": 596.41,
+   "son": 608.27
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ust": "2. BÖLÜM",
+    "baslik": "Nur Yolu",
+    "alt": "Doğum Gecesi",
+    "seed": 37
+   },
+   "bas": 608.27,
+   "gecis": "karar",
+   "son": 611.63
+  }
+ ]
+}
