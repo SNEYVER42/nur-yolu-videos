@@ -1,0 +1,31 @@
+name: sfx
+# sfx/*.json push edilince eksik ses efektlerini ElevenLabs ile üretir -> ses-kutuphanesi/ (ileriki videolar için kalıcı).
+on:
+  push:
+    paths: ["sfx/*.json"]
+  workflow_dispatch:
+    inputs:
+      dosya: {description: "sfx/<liste>.json", required: true}
+permissions:
+  contents: write
+concurrency: {group: sfx, cancel-in-progress: false}
+jobs:
+  efekt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - name: Dosya
+        run: |
+          if [ -n "${{ github.event.inputs.dosya }}" ]; then F="${{ github.event.inputs.dosya }}"
+          else F=$(git diff --name-only HEAD~1 HEAD -- 'sfx/*.json' | head -1); fi
+          echo "F=$F" >> $GITHUB_ENV
+      - name: Üret
+        env: {ELEVEN_API_KEY: "${{ secrets.NUR_YOLU_ELEVEN }}"}
+        run: python3 tools/sfx.py "$F"
+      - name: Gönder
+        run: |
+          git config user.name "sfx-bot"; git config user.email "sfx-bot@users.noreply.github.com"
+          git add ses-kutuphanesi/
+          git commit -m "sfx: $F" && (git push || (git pull --rebase && git push))

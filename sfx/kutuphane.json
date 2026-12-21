@@ -1,0 +1,84 @@
+{
+ "efektler": [
+  {
+   "ad": "vurgu_darbe",
+   "metin": "Deep cinematic impact hit, low boom with long reverb tail, dramatic trailer hit, no music"
+  },
+  {
+   "ad": "vurgu_yukselen_darbe",
+   "metin": "Cinematic tension riser whoosh building up and ending in a deep dramatic boom hit"
+  },
+  {
+   "ad": "vurgu_gizem",
+   "metin": "Dark mysterious ambient swell, low strings-like drone rising slowly, suspense"
+  },
+  {
+   "ad": "vurgu_huzun",
+   "metin": "Soft melancholic ambient pad swell, warm and sad, gentle fade, no melody"
+  },
+  {
+   "ad": "vurgu_ilahi_isik",
+   "metin": "Ethereal shimmering choir-like ambient swell, heavenly light, soft and reverent, no words"
+  },
+  {
+   "ad": "fil_bogurmesi",
+   "metin": "A large African elephant trumpeting loudly in an open desert valley, natural echo"
+  },
+  {
+   "ad": "fil_adim",
+   "metin": "Heavy slow footsteps of a giant elephant on dry ground, deep thuds, dust"
+  },
+  {
+   "ad": "ordu_yuruyus",
+   "metin": "Ancient army marching on sand, many footsteps, clinking spears and shields, distant shouts"
+  },
+  {
+   "ad": "kus_suru",
+   "metin": "Huge flock of birds flying overhead, thousands of wings flapping, rushing whoosh, birds chirping"
+  },
+  {
+   "ad": "su_fiskirma",
+   "metin": "Clear water suddenly gushing out of dry ground, bubbling spring, splashing"
+  },
+  {
+   "ad": "kazma_tas",
+   "metin": "Pickaxe digging into dry earth and striking old stones, metallic clink, dirt falling"
+  },
+  {
+   "ad": "kura_oklari",
+   "metin": "Wooden arrows rattling in a leather quiver, arrows drawn one by one"
+  },
+  {
+   "ad": "deve_suru",
+   "metin": "Herd of camels grunting and moaning in the desert, hooves on sand"
+  },
+  {
+   "ad": "col_ruzgari",
+   "metin": "Desert wind blowing over sand dunes and rocks, soft whistling, ambience",
+   "dongu": true
+  },
+  {
+   "ad": "gece_col",
+   "metin": "Quiet desert night ambience, crickets, gentle breeze, distant silence",
+   "dongu": true
+  },
+  {
+   "ad": "kalabalik",
+   "metin": "Ancient outdoor crowd murmur, people talking softly in a stone town square, no modern sounds",
+   "dongu": true
+  },
+  {
+   "ad": "mesale",
+   "metin": "Burning torch fire crackling close up, flames flickering",
+   "dongu": true
+  },
+  {
+   "ad": "tas_yerlestirme",
+   "metin": "Heavy stone blocks being lifted and placed on a stone wall, scraping, thuds"
+  },
+  {
+   "ad": "gok_gurultusu",
+   "metin": "Distant rolling thunder over a desert valley, ominous rumble"
+  }
+ ]
+}
