@@ -38,6 +38,14 @@ def kod(fonk, **p):
     return {"tip": "kod", "fonk": fonk, "p": p}
 
 
+def hz(stil, ofset=2):
+    return {"tip": "hazir", "stil": stil, "ofset": ofset}
+
+
+def pr(sablon, **p):
+    return {"tip": "param", "sablon": sablon, "p": p}
+
+
 def ayet(ar, meal, kaynak):
     return {"tip": "param", "sablon": "ayet", "p": {"arapca": ar, "meal": meal, "kaynak": kaynak}}
 
@@ -57,7 +65,7 @@ P = [
     ("ve filli bir", g(S10, 1.0, 1.12, (.4, .5), (.55, .5)), None),
     ("Ama bu hikâyeyi", g("g03", 1.2, 1.0), None),
     ("Altıncı yüzyıl", kod("kart", baslik="VI. Yüzyıl", alt="Arabistan", seed=3), "karar"),
-    ("kabile bağları", g("g20", 1.0, 1.15, (.3, .5), (.7, .5)), None),
+    ("kabile bağları", hz("E07", 1), None),
     ("ve zaman zaman", g("g13", 1.1, 1.0), None),
     ("Kayalık dağlarla", g("g02", 1.0, 1.15), None),
     ("Şehir, hac ve", g("g09", 1.1, 1.0, (.4, .5), (.55, .55)), None),
@@ -77,9 +85,9 @@ P = [
     ("Bu su, Zemzem'di", kod("kart", baslik="Zemzem", arapca="زَمْزَم", seed=9), None),
     ("Peygamber Efendimiz yıllar", g("g12", 1.25, 1.1, (.5, .45), (.5, .5)), None),
     ("Allah, İsmail'in", ayet("يَرْحَمُ اللَّهُ أُمَّ إِسْمَاعِيلَ", "“Allah, İsmail'in annesine rahmet etsin…”", "Buhârî, Enbiyâ 9"), "karar"),
-    ("Suyun etrafına", g("g13", 1.0, 1.15, (.4, .5), (.6, .5)), None),
+    ("Suyun etrafına", hz("B13", 0), None),
     ("Çölün ortasında", g(S09, 1.12, 1.0), None),
-    ("Yıllar sonra Hz. İbrahim", g("g05", 1.0, 1.15), "karar"),
+    ("Yıllar sonra Hz. İbrahim", hz("E22", 1), "karar"),
     ("Kâbe'nin temellerini", g("g04", 1.15, 1.0), None),
     ("Baba ve oğul", g("g04", 1.3, 1.45, (.45, .5), (.55, .5)), None),
     ("Ve çalışırken", g("g27", 1.0, 1.15), None),
@@ -89,7 +97,7 @@ P = [
     ("Yüzyıllar geçti", g("g09", 1.3, 1.1, (.5, .5), (.45, .5)), "karar"),
     ("Ama zamanla Mekke'de", g("g11", 1.35, 1.2, (.6, .5), (.45, .5)), None),
     ("Rivayete göre Cürhümlüler", g("g14", 1.0, 1.15), None),
-    ("Peki bu kayıp", g("g14", 1.35, 1.55, (.5, .55), (.5, .6)), None),
+    ("Peki bu kayıp", pr("pano", merkez="Zemzem", notlar=["Cürhüm", "kapatıldı", "unutuldu", "?"]), None),
     ("Mekke'nin en saygın", g("g24", 1.0, 1.15), "karar"),
     ("Hacılara su", g("g28", 1.0, 1.15, (.3, .5), (.5, .5)), None),
     ("Ve ileride", g("g24", 1.35, 1.2, (.45, .45), (.45, .5)), None),
@@ -104,13 +112,14 @@ P = [
     ("Yıllar geçti. Oğulları", g("g17", 1.0, 1.15, (.6, .5), (.5, .5)), "karar"),
     ("Abdülmuttalib verdiği", g("g17", 1.35, 1.5, (.4, .55), (.4, .55)), None),
     ("Oğullar arasında", g("g18", 1.0, 1.2), None),
-    ("Kura, Abdullah'a", kod("kart", baslik="Abdullah", seed=13), "flas"),
+    ("Kura, Abdullah'a", pr("kartlar", kartlar=[["Kura", "Abdullah'a çıktı"]], damga="ABDULLAH"), "flas"),
     ("Ailesi ve Kureyş'in", g("g19", 1.0, 1.15, (.4, .5), (.6, .5)), None),
     ("Ve başka bir yol", g("g18", 1.35, 1.2, (.4, .5), (.45, .5)), None),
     ("O dönemde diyet", kod("sayac", a=10, b=10, **{"not": "o dönemin diyeti"}), "karar"),
     ("Deve sayısı onar", kod("sayac", a=10, b=90, adim=0.9), "kes"),
+    ("Peki yüz deve", pr("secim", a="Abdullah", b="100 Deve", a_alt="kura", b_alt="kura", cagri="Yüz deve yetecek mi?"), "karar"),
     ("Sayı yüze ulaştığında", kod("sayac", a=90, b=100, adim=0.6), "kes"),
-    ("Rivayete göre Abdülmuttalib emin", g("g18", 1.5, 1.35, (.4, .5), (.4, .5)), None),
+    ("Rivayete göre Abdülmuttalib emin", pr("kartlar", kartlar=[["100 deve", "kura: develer"], ["Yeniden kura", "yine develer"]], damga="KESİN"), None),
     ("Abdullah kurtulmuştu", g("g31", 1.0, 1.15), "karar"),
     ("Nur Yolu'nda Peygamber", kod("kart", baslik="Nur Yolu", alt="abone olun, yeni bölümleri kaçırmayın", seed=17), "karar"),
     ("Abdülmuttalib, oğlu Abdullah'ı", g("g32", 1.0, 1.15), "karar"),
@@ -125,14 +134,14 @@ P = [
     ("Güneyde, Yemen'de", kod("harita", noktalar=["San'a", "Mekke"], odak="San'a", etiket="Yemen · San'a"), "karar"),
     ("San'a'da büyük", g("g22", 1.0, 1.15), None),
     ("Ama Araplar Kâbe'den", g("g22", 1.3, 1.15, (.55, .4), (.5, .45)), None),
-    ("Ebrehe kararını", g("g34", 1.0, 1.15, (.3, .5), (.35, .5)), "flas"),
+    ("Ebrehe kararını", hz("B5", 1), "flas"),
     ("Büyük bir ordu", g("g07", 1.3, 1.15, (.55, .5), (.5, .5)), None),
     ("Ordunun önünde", g("g25", 1.0, 1.2), None),
     ("Yol boyunca", kod("harita", rota=["San'a", "Mekke"], noktalar=["San'a", "Mekke", "Medine"], odak="Mekke",
                         etiket="San'a → Mekke"), None),
     ("Ve ordu, Mekke'nin", g("g25", 1.35, 1.2, (.6, .5), (.5, .5)), None),
     ("Mekkeliler, bu büyük", g("g35", 1.0, 1.15), "karar"),
-    ("Peki, şehrin", g("g24", 1.25, 1.1, (.5, .5), (.5, .5)), None),
+    ("Peki, şehrin", pr("secim", a="Savaş", b="Dağlar", a_alt="orduya karşı", b_alt="şehri boşalt", cagri="Mekke ne yapacak?"), "karar"),
     ("Ebrehe'nin askerleri", g("g36", 1.0, 1.15, (.3, .5), (.6, .5)), None),
     ("Bunların arasında", kod("sayi", a=0, b=200, etiket="DEVE · Abdülmuttalib'in"), "flas"),
     ("Siyer kaynaklarına göre Abdülmuttalib, Ebrehe'nin", g("g34", 1.0, 1.15, (.5, .5), (.6, .5)), "karar"),
@@ -183,7 +192,7 @@ for i, (cap, s, gec) in enumerate(P):
     s = dict(s, bas=bas)
     if gec:
         s["gecis"] = gec
-    if s["tip"] == "param" or s.get("fonk") in ("sozluk",):
+    if s.get("sablon") == "ayet" or s.get("fonk") in ("sozluk",):
         s["altyazi"] = False
     sahneler.append(s)
 for a, b in zip(sahneler, sahneler[1:]):

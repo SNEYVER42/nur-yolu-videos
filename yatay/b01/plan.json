@@ -216,20 +216,9 @@
    "son": 44.67
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/g20.png",
-   "kb": [
-    1.0,
-    1.15
-   ],
-   "f0": [
-    0.3,
-    0.5
-   ],
-   "f1": [
-    0.7,
-    0.5
-   ],
+   "tip": "hazir",
+   "stil": "E07",
+   "ofset": 1,
    "bas": 44.67,
    "son": 47.63
   },
@@ -553,20 +542,9 @@
    "son": 156.95
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/g13.png",
-   "kb": [
-    1.0,
-    1.15
-   ],
-   "f0": [
-    0.4,
-    0.5
-   ],
-   "f1": [
-    0.6,
-    0.5
-   ],
+   "tip": "hazir",
+   "stil": "B13",
+   "ofset": 0,
    "bas": 156.95,
    "son": 161.35
   },
@@ -589,20 +567,9 @@
    "son": 164.75
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/g05.png",
-   "kb": [
-    1.0,
-    1.15
-   ],
-   "f0": [
-    0.5,
-    0.5
-   ],
-   "f1": [
-    0.5,
-    0.5
-   ],
+   "tip": "hazir",
+   "stil": "E22",
+   "ofset": 1,
    "bas": 164.75,
    "gecis": "karar",
    "son": 172.35
@@ -730,20 +697,17 @@
    "son": 206.62
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/g14.png",
-   "kb": [
-    1.35,
-    1.45
-   ],
-   "f0": [
-    0.5,
-    0.55
-   ],
-   "f1": [
-    0.5,
-    0.6
-   ],
+   "tip": "param",
+   "sablon": "pano",
+   "p": {
+    "merkez": "Zemzem",
+    "notlar": [
+     "Cürhüm",
+     "kapatıldı",
+     "unutuldu",
+     "?"
+    ]
+   },
    "bas": 206.62,
    "son": 211.38
   },
@@ -1004,11 +968,16 @@
    "son": 283.64
   },
   {
-   "tip": "kod",
-   "fonk": "kart",
+   "tip": "param",
+   "sablon": "kartlar",
    "p": {
-    "baslik": "Abdullah",
-    "seed": 13
+    "kartlar": [
+     [
+      "Kura",
+      "Abdullah'a çıktı"
+     ]
+    ],
+    "damga": "ABDULLAH"
    },
    "bas": 283.64,
    "gecis": "flas",
@@ -1072,6 +1041,20 @@
    },
    "bas": 306.18,
    "gecis": "kes",
+   "son": 312.02
+  },
+  {
+   "tip": "param",
+   "sablon": "secim",
+   "p": {
+    "a": "Abdullah",
+    "b": "100 Deve",
+    "a_alt": "kura",
+    "b_alt": "kura",
+    "cagri": "Yüz deve yetecek mi?"
+   },
+   "bas": 312.02,
+   "gecis": "karar",
    "son": 314.68
   },
   {
@@ -1087,20 +1070,21 @@
    "son": 318.68
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/g18.png",
-   "kb": [
-    1.45,
-    1.35
-   ],
-   "f0": [
-    0.4,
-    0.5
-   ],
-   "f1": [
-    0.4,
-    0.5
-   ],
+   "tip": "param",
+   "sablon": "kartlar",
+   "p": {
+    "kartlar": [
+     [
+      "100 deve",
+      "kura: develer"
+     ],
+     [
+      "Yeniden kura",
+      "yine develer"
+     ]
+    ],
+    "damga": "KESİN"
+   },
    "bas": 318.68,
    "son": 325.02
   },
@@ -1335,20 +1319,9 @@
    "son": 409.3
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/g34.png",
-   "kb": [
-    1.0,
-    1.15
-   ],
-   "f0": [
-    0.3,
-    0.5
-   ],
-   "f1": [
-    0.35,
-    0.5
-   ],
+   "tip": "hazir",
+   "stil": "B5",
+   "ofset": 1,
    "bas": 409.3,
    "gecis": "flas",
    "son": 413.16
@@ -1446,21 +1419,17 @@
    "son": 435.04
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/g24.png",
-   "kb": [
-    1.25,
-    1.1
-   ],
-   "f0": [
-    0.5,
-    0.5
-   ],
-   "f1": [
-    0.5,
-    0.5
-   ],
+   "tip": "param",
+   "sablon": "secim",
+   "p": {
+    "a": "Savaş",
+    "b": "Dağlar",
+    "a_alt": "orduya karşı",
+    "b_alt": "şehri boşalt",
+    "cagri": "Mekke ne yapacak?"
+   },
    "bas": 435.04,
+   "gecis": "karar",
    "son": 438.44
   },
   {
