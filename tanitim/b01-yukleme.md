@@ -46,17 +46,61 @@ Kitle: çocuklara özel değil · Dil: Türkçe · Kategori: Eğitim · Sentetik
 
 ## Başlık ve açıklama çevirileri (Studio → Altyazılar → Dil ekle → Başlık ve açıklama)
 
-**EN** — Before the Prophet ﷺ Was Born: The Year of the Elephant | Nur Yolu Ep. 1
+### EN
+
+**Başlık:**
+
+```
+Before the Prophet ﷺ Was Born: The Year of the Elephant | Nur Yolu Ep. 1
+```
+
+**Açıklama:**
+
+```
 What happened in Mecca before the Prophet ﷺ was born? Prophet Ibrahim and Ismail building the Kaaba, Hajar and Zamzam, Abd al-Muttalib rediscovering the lost well of Zamzam, his vow and the hundred camels… and Abraha's elephant army marching to destroy the Kaaba. Sources: the Qur'an (al-Baqarah 127, Surah al-Fil), al-Bukhari, Ibn Hisham, Ibn Sa'd. Images and narration were produced with AI assistance; prophets are not depicted.
+```
 
-**AR** — قبل مولد النبي ﷺ: عام الفيل | نور يولو – الحلقة 1
+### AR
+
+**Başlık:**
+
+```
+قبل مولد النبي ﷺ: عام الفيل | نور يولو – الحلقة 1
+```
+
+**Açıklama:**
+
+```
 ماذا جرى في مكة قبل مولد النبي ﷺ؟ بناء إبراهيم وإسماعيل عليهما السلام للكعبة، وهاجر وزمزم، وعبد المطلب يعيد حفر بئر زمزم، ونذره والإبل المئة… ثم جيش أبرهة بفيله يسير لهدم الكعبة. المصادر: القرآن الكريم (البقرة 127، سورة الفيل)، البخاري، ابن هشام، ابن سعد. أُنتجت الصور والتعليق الصوتي بمساعدة الذكاء الاصطناعي، ولا يُصوَّر الأنبياء.
+```
 
-**ID** — Sebelum Nabi ﷺ Lahir: Tahun Gajah | Nur Yolu Episode 1
+### ID
+
+**Başlık:**
+
+```
+Sebelum Nabi ﷺ Lahir: Tahun Gajah | Nur Yolu Episode 1
+```
+
+**Açıklama:**
+
+```
 Apa yang terjadi di Makkah sebelum Nabi ﷺ lahir? Nabi Ibrahim dan Ismail membangun Ka'bah, Hajar dan Zamzam, Abdul Muthalib menemukan kembali sumur Zamzam, nazarnya dan seratus unta… lalu pasukan gajah Abrahah yang hendak menghancurkan Ka'bah. Sumber: Al-Qur'an (Al-Baqarah 127, Surah Al-Fil), Al-Bukhari, Ibnu Hisyam, Ibnu Sa'ad. Gambar dan narasi dibuat dengan bantuan AI; para nabi tidak digambarkan.
+```
 
-**UR** — نبی ﷺ کی ولادت سے پہلے: عام الفیل | نور یولو – قسط 1
+### UR
+
+**Başlık:**
+
+```
+نبی ﷺ کی ولادت سے پہلے: عام الفیل | نور یولو – قسط 1
+```
+
+**Açıklama:**
+
+```
 نبی ﷺ کی ولادت سے پہلے مکہ میں کیا ہوا؟ حضرت ابراہیم اور حضرت اسماعیل علیہما السلام کا کعبہ تعمیر کرنا، حضرت ہاجرہ اور زمزم، عبدالمطلب کا زمزم کا کنواں دوبارہ کھودنا، ان کی نذر اور سو اونٹ… اور ابرہہ کا ہاتھیوں والا لشکر جو کعبہ ڈھانے نکلا۔ ماخذ: قرآن کریم (البقرہ 127، سورۃ الفیل)، بخاری، ابن ہشام، ابن سعد۔ تصاویر اور آواز مصنوعی ذہانت کی مدد سے تیار کی گئیں؛ انبیاء کی تصویر کشی نہیں کی گئی۔
+```
 
 ## Henüz yok
 - EN/AR/ID/UR altyazı dosyaları (Türkçe SRT'den çeviri). Şimdilik YouTube'un otomatik altyazı çevirisi kullanılabilir; istenirse ayrıca çevrilir.
