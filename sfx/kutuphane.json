@@ -25,11 +25,15 @@
   },
   {
    "ad": "fil_bogurmesi",
-   "metin": "A large African elephant trumpeting loudly in an open desert valley, natural echo"
+   "metin": "Single loud close-up elephant trumpet call, powerful raw elephant roar, short natural outdoor reverb, no other sounds",
+   "sure": 4,
+   "etki": 0.8
   },
   {
    "ad": "fil_adim",
-   "metin": "Heavy slow footsteps of a giant elephant on dry ground, deep thuds, dust"
+   "metin": "Slow heavy elephant footsteps walking on hard dry ground, five deep ground-shaking thuds one after another, low rumble, dust",
+   "sure": 6,
+   "etki": 0.7
   },
   {
    "ad": "ordu_yuruyus",
@@ -56,8 +60,9 @@
   },
   {
    "ad": "deve_suru",
-   "metin": "Herd of camels grunting and moaning in the desert, hooves on sand",
-   "sure": 5
+   "metin": "Close recording of several dromedary camels groaning, gurgling and bellowing loudly, typical camel grunts, soft hooves on sand",
+   "sure": 8,
+   "etki": 0.8
   },
   {
    "ad": "col_ruzgari",
@@ -67,9 +72,10 @@
   },
   {
    "ad": "gece_col",
-   "metin": "Quiet desert night ambience, crickets, gentle breeze, distant silence",
+   "metin": "Desert night ambience, loud continuous chorus of crickets and night insects, steady soft wind gusts over sand, close and clearly audible, no music",
+   "sure": 15,
    "dongu": true,
-   "sure": 15
+   "etki": 0.7
   },
   {
    "ad": "kalabalik",
@@ -89,7 +95,9 @@
   },
   {
    "ad": "gok_gurultusu",
-   "metin": "Distant rolling thunder over a desert valley, ominous rumble"
+   "metin": "Loud powerful thunder crack followed by long deep rolling thunder rumble across a wide desert valley, storm approaching",
+   "sure": 7,
+   "etki": 0.7
   }
  ]
 }
