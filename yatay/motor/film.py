@@ -89,6 +89,8 @@ def sahne_kare(i, t):
     s = PLAN["sahneler"][i]
     tr, d = t - s["bas"], s["son"] - s["bas"]
     tip = s["tip"]
+    while len(_CACHE) > 12:  # uzun videoda bellek dolmasın: en eski sahne önbelleğini at
+        _CACHE.pop(next(k_ for k_ in _CACHE if k_ != "_mod"))
     if tip == "gorsel":
         key = ("g", i)
         if key not in _CACHE:
@@ -170,14 +172,22 @@ def kare(f):
     return img
 
 
-def render(klasor, plan, caps):
+def render(klasor, plan, caps, parca=None, girdi=None):
     ad = plan.get("ad", os.path.basename(os.path.abspath(klasor)))
     os.makedirs(os.path.join(klasor, "cikti"), exist_ok=True)
     out = os.path.join(klasor, "cikti", f"{ad}.mp4")
     n = int(plan["sure"] * FPS)
+    kareler = range(n)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
     ses = plan.get("ses")
     fon = plan.get("fon")
+    if parca:  # (i, adet): sessiz parça
+        i_, m_ = parca
+        kareler = range(n * i_ // m_, n * (i_ + 1) // m_)
+        out = os.path.join(klasor, "cikti", f"parca_{i_:02d}.mp4")
+        ses = fon = None
+    if girdi:  # parçaları birleştir: kare yerine hazır video
+        cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", girdi]
     if ses:
         cmd += ["-i", os.path.join(klasor, ses)]
     if fon:
@@ -185,22 +195,30 @@ def render(klasor, plan, caps):
     vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:0.45"
     if ses and fon:
         db = plan.get("fon_db", -24)
-        cmd += ["-filter_complex", f"[2:a]volume={db}dB[f];[f][1:a]sidechaincompress=threshold=0.03:ratio=6:release=400[d];[1:a][d]amix=inputs=2:duration=first:normalize=0,apad[a];[0:v]{vf}[v]",
-                "-map", "[v]", "-map", "[a]"]
+        cmd += ["-filter_complex", f"[2:a]volume={db}dB[f];[f][1:a]sidechaincompress=threshold=0.03:ratio=6:release=400[d];[1:a][d]amix=inputs=2:duration=first:normalize=0,apad[a]" + ("" if girdi else f";[0:v]{vf}[v]"),
+                "-map", "0:v" if girdi else "[v]", "-map", "[a]"]
     else:
-        cmd += ["-vf", vf]
+        if not girdi:
+            cmd += ["-vf", vf]
         if ses:
             cmd += ["-map", "0:v", "-map", "1:a", "-af", "apad"]
-    cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+    if girdi:  # parçalar zaten kodlandı: video kopyalanır
+        cmd += ["-c:v", "copy"]
+    else:
+        cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p", "-r", str(FPS)]
     if ses:
         cmd += ["-c:a", "aac", "-b:a", "192k", "-t", f"{n / FPS:.3f}"]  # ses kısa kalırsa sessizlikle uzar
     cmd += ["-movflags", "+faststart", out]
+    if girdi:
+        subprocess.run(cmd, check=True)
+        print("tamam", out)
+        return out
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     with mp.Pool(os.cpu_count() or 2, initializer=_init, initargs=(plan, klasor, caps)) as pool:
-        for k_, img in enumerate(pool.imap(kare, range(n), chunksize=4)):
+        for k_, img in enumerate(pool.imap(kare, kareler, chunksize=4)):
             ff.stdin.write(img.tobytes())
             if k_ % (FPS * 10) == 0:
-                print(f"{k_ / FPS:.0f}/{plan['sure']:.0f} sn", flush=True)
+                print(f"{(kareler[0] + k_) / FPS:.0f}/{plan['sure']:.0f} sn", flush=True)
     ff.stdin.close()
     if ff.wait():
         raise SystemExit("ffmpeg hata verdi")
@@ -244,6 +262,16 @@ def main():
         with open(os.path.join(klasor, "cikti", plan["ad"] + ".tr.srt"), "w", encoding="utf-8") as f:
             for i, (t0, t1, tx) in enumerate(altyazi_grupla(ws, 8, 60), 1):
                 f.write(f"{i}\n{st(t0)} --> {st(t1)}\n{tx}\n\n")
+    if "--parca" in a:
+        i_, m_ = map(int, a[a.index("--parca") + 1].split("/"))
+        return render(klasor, plan, caps, parca=(i_, m_))
+    if "--birlestir" in a:
+        m_ = int(a[a.index("--birlestir") + 1])
+        lst = os.path.join(klasor, "cikti", "parcalar.txt")
+        with open(lst, "w") as f:
+            for i_ in range(m_):
+                f.write(f"file '{os.path.abspath(os.path.join(klasor, 'cikti', f'parca_{i_:02d}.mp4'))}'\n")
+        return render(klasor, plan, caps, girdi=lst)
     render(klasor, plan, caps)
 
 
