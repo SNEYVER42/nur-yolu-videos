@@ -96,7 +96,7 @@ def ayet_kart(sh):
     zem = np.clip(1.15 - r * 1.3, 0.35, 1.0)[..., None] * np.array([24, 33, 46], np.float32)
     doku = cv2.GaussianBlur(np.random.default_rng(4).normal(0, 6, (H // 4, W // 4)).astype(np.float32), (0, 0), 1.2)
     zem = np.clip(zem + cv2.resize(doku, (W, H))[..., None], 0, 255).astype(np.uint8)  # sabit doku (titreme yok)
-    ar = [yazi_rgba(s, os.path.join(FONT, "Amiri-Regular.ttf"), 96, (232, 196, 108, 255), 1240, rtl=True) for s in sh["arapca"]]
+    ar = [yazi_rgba(s, os.path.join(FONT, "Amiri-Regular.ttf"), 84, (232, 196, 108, 255), 1300, rtl=True) for s in sh["arapca"]]
     meal = yazi_rgba(sh["meal"], os.path.join(FONT, "Lora-Italic-Variable.ttf"), 62, (246, 234, 208, 255), 1180, 1.35)
     kay = yazi_rgba(sh["kaynak"], os.path.join(FONT, "Cardo-Italic.ttf"), 50, (214, 178, 90, 255), 1100)
     return zem, ar, meal, kay
@@ -132,11 +132,14 @@ def main():
             cache[id(s)] = ayet_kart(s)
         zem, ar, meal, kay = cache[id(s)]
         im = zem.copy(); tt = t - s["bas"]
-        h = sum(x.shape[0] for x in ar) + 40 * (len(ar) - 1); y = 820 - h / 2
+        # blok (Arapça + meal + kaynak) dikeyde ortalanır; meal Arapçanın altından başlar (üst üste binmesin)
+        h_ar = sum(x.shape[0] for x in ar) + 45 * (len(ar) - 1)
+        y = 1100 - (h_ar + 110 + meal.shape[0] + 70 + kay.shape[0]) / 2
         for x in ar:
-            ust_uste(im, x, W / 2, y, oran(tt, 0.2, 1.0)); y += x.shape[0] + 40
-        ust_uste(im, meal, W / 2, 1180, oran(tt, 0.8, 1.6))
-        ust_uste(im, kay, W / 2, 1180 + meal.shape[0] + 70, oran(tt, 1.4, 2.0))
+            ust_uste(im, x, W / 2, y, oran(tt, 0.2, 1.0)); y += x.shape[0] + 45
+        y += 110 - 45
+        ust_uste(im, meal, W / 2, y, oran(tt, 0.8, 1.6))
+        ust_uste(im, kay, W / 2, y + meal.shape[0] + 70, oran(tt, 1.4, 2.0))
         return im
 
     # altyazı: 3 kelimelik gruplar, konuşulan kelime sarı; ayet kartında yok (meal kartta yazılı)
