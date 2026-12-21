@@ -47,3 +47,49 @@ KİŞİ KURALI: Peygamberlerin yüzü asla görünmez; yüzlerinin yerinde parla
 
 Görselleri sırayla üret ve her birini g01, g02, … g09 adıyla ver. Mümkünse hepsini tek bir ZIP dosyasında, bu adlarla ver.
 ```
+
+## Ek prompt — 15 görsel daha (g10–g24)
+
+Neden: ~9 dk'lık bölümde "her cümle yeni sahne" kuralı için ~100 sahne gerekiyor; Gemini payı ~%30 → ~27 görsel. İlk 9 + hazır 3 + bu 15 = 27.
+
+```
+Aynı belgesel için 15 görsel daha üretmeni istiyorum. Tarz ve kurallar öncekiyle tamamen aynı:
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri. Yatay 16:9. Sıcak altın-amber ışık, tozlu çöl havası, dramatik gökyüzü, derin gölgeler. Altıncı yüzyıl Arabistan'ı. Ana öğe kadrajın ortasına yakın. Hiçbir yazı, harf, logo veya filigran yok. Kan, yara, ceset yok.
+
+KÂBE KURALI: Kâbe kaba yontulmuş koyu gri taşlardan sade küp yapı; işlemesiz düz koyu örtü; altın kuşak yok, altın yazı yok, altın kapı yok; küçük sade ahşap kapı. Mermer avlu, minare, büyük bina yok.
+
+KİŞİ KURALI: Peygamberlerin yüzü asla görünmez, yüz yerine parlak nur ışığı. Kadınlar tamamen kapalı ve arkadan. Diğer kişiler arkadan, uzaktan ya da yüzleri gölgede.
+
+10) Gece, yüksekten Mekke vadisi. Karanlık şehirde yalnız bir evin küçük penceresinden sıcak bir kandil ışığı sızıyor; üstte yıldızlarla dolu gökyüzü. Sessiz, bekleyiş dolu bir hava.
+
+11) Gece, sade taş Kâbe'nin çevresi. Etrafına dizilmiş farklı boy ve malzemelerde (taş, ahşap, bakır) eski putlar; meşale ışığı; uzakta birkaç siluet. Karanlık, ağır bir hava.
+
+12) Yakın çekim: kuru, çatlamış toprağın içinden fışkıran berrak su; güneş ışığında parlayan su damlaları. Kenarda beze sarılı küçük bir bebeğin sadece minik eli görünüyor. Mucizevi, ışıltılı bir an.
+
+13) Kurak vadide küçük bir su kaynağının etrafına deri çadırlar kuran göçebe bir kabile; develer su içiyor, insanlar uzaktan. İlk yerleşimin doğuşu, sabah ışığı.
+
+14) Yüzyıllar sonrası: kumla yarı örtülmüş, unutulmuş eski bir kuyu ağzının taşları; etrafta rüzgârın savurduğu kum, uzakta şehir. Terk edilmişlik ve sessizlik.
+
+15) Gün ortası, Kâbe'nin yakınında toprak kazan iki kişi, arkadan: beyaz sakallı, beyaz kıyafetli yaşlı bir adam (Abdülmuttalib) ve genç oğlu (Hâris), ellerinde ilkel kazma ve kürek. Arka planda itiraz eden, el kol hareketi yapan Kureyşli kalabalık, yüzler uzaktan.
+
+16) Yakın çekim, kazı çukurunun içi: kazmanın ucu eski, kenarları düzgün taşlara çarpıyor; taşların arasında karanlık bir kuyu ağzı ve dipte parlayan su. Toz ve kıvılcım gibi parlayan kum taneleri.
+
+17) Gece, Kâbe'nin yanında; arkadan görünen yaşlı Abdülmuttalib, önünde yan yana dizilmiş, değişik yaşlarda on genç erkek (yüzleri gölgede). Meşale ışığı, ağır ve ciddi bir an.
+
+18) Yakın çekim: yaşlı, damarlı iki elin tuttuğu, üzerinde işaretler olan birkaç uzun tahta kura oku; arkada bulanık sade taş Kâbe. Sıcak meşale ışığı, gerilim.
+
+19) Kâbe önünde toplanmış Kureyş ileri gelenleri ve kalabalık; elleri havada, araya girip itiraz ediyorlar; ortada arkadan görünen yaşlı Abdülmuttalib ve genç Abdullah. Akşam ışığı, kalabalık hareketli.
+
+20) Gün doğumu, kuzeye, ufka doğru uzanan uzun bir ticaret kervanı; yük taşıyan develer, kervancılar uzaktan siluet. Kervanın sonunda, arkadan görünen beyaz sarıklı genç bir yolcu (Abdullah).
+
+21) Akşamüstü, hurmalıkların arasında sade, alçak taşlı tek bir mezar; hurma dalları eğilmiş, gölgeler uzun. İnsan yok. Hüzünlü, sakin bir hava.
+
+22) San'a'da görkemli bir kilise (Kulleys): yüksek kubbe ve kemerler, renkli mozaikler, mermer sütunlar, altın süslemeler; Bizans tarzı. Önünde küçük insan siluetleri, ihtişam duygusu.
+
+23) Gece, Mekke'nin çevresindeki kayalık dağlara meşalelerle tırmanan insanlar: aileler, yaşlılar, kapalı kadınlar, çocuklar; hepsi uzaktan ve arkadan. Aşağıda boşalmış karanlık şehir ve ortada sade taş Kâbe.
+
+24) Şafak, sade taş Kâbe'nin kapısı önü (Kâbe kuralına uy). Arkadan görünen beyaz sakallı yaşlı adam (Abdülmuttalib) bir elini kapının tahtasına dayamış, başını eğmiş dua ediyor. Boş meydan, ilk ışık kapının üzerine düşüyor.
+
+Görselleri sırayla üret ve her birini g10, g11, … g24 adıyla ver. Mümkünse hepsini tek bir ZIP dosyasında, bu adlarla ver.
+```
