@@ -30,9 +30,11 @@ def bul(cumle):
 
 def g(n, z0=1.0, z1=1.12, f0=(.5, .5), f1=(.5, .5)):
     d = n if "/" in n else f"gorsel/gemini/{n}.png"
-    z0, z1 = min(z0, 1.45), min(z1, 1.45)  # 1344px kaynakta fazla yakınlaşma bulanıklaşır
-    if abs(z1 - z0) < 0.1:  # sınır yüzünden sabit kalmasın: hafif yakınlaşma
-        z0 = z1 - 0.12
+    # B1 geri bildirimi: yakınlaşma az ve yavaş, kaydırma küçük
+    z0 = min(max(z0, 1.0), 1.12)
+    dz = max(-0.06, min(0.06, z1 - z0))
+    z1 = z0 + (dz if abs(dz) >= 0.03 else 0.04)
+    f1 = tuple(a + max(-0.05, min(0.05, b - a)) for a, b in zip(f0, f1))
     return {"tip": "gorsel", "dosya": d, "kb": [z0, z1], "f0": list(f0), "f1": list(f1)}
 
 

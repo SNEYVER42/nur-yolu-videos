@@ -97,7 +97,7 @@ def sahne_kare(i, t):
             _CACHE[key] = gorsel.yukle(os.path.join(KLASOR, s["dosya"]))
         kb = s.get("kb", [1.0, 1.12])
         img = gorsel.kb(_CACHE[key], cl(tr / d), kb[0], kb[1], tuple(s.get("f0", [0.5, 0.5])), tuple(s.get("f1", [0.5, 0.5])))
-        return grain(img, 3, int(t * 12))
+        return img
     if tip == "klip":  # önceden render edilmiş video (minyatür motoru vb.)
         key = ("k", i)
         if key not in _CACHE:

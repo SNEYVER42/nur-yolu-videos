@@ -63,7 +63,7 @@ def paint_img(c, img, alpha=1.0):
 
 def noise(seed, scale, w=W, h=H):
     """0..1 yumuşak gürültü (çok ölçekli)."""
-    r = np.random.default_rng(seed)
+    r = np.random.default_rng(0)  # sabit doku: her karede değişen grain titreme yapıyordu (B1 geri bildirimi)
     out = np.zeros((h, w), np.float32)
     amp, tot = 1.0, 0.0
     for sc in scale:
