@@ -1,0 +1,70 @@
+# Nur Yolu — Kanal stratejisi ve açılış planı (21.12.2026)
+
+Amaç: kanalın tutması. İlke: acele yok, temel sağlam; her bölüm doğrulanmış, profesyonel, tutarlı.
+
+## 1. Gerçekçi hedef ve süre
+- YPP (reklam geliri) şartı: 1.000 abone + 12 ayda 4.000 saat. 1 Şubat 2027'den itibaren yeni kanallar için 8.000 saat (abone şartı aynı). Yeni kanal Şubat'a kadar 4.000 saate yetişemez → hedef 8.000 saat.
+- 8.000 saat ≈ yılda 480.000 dk izlenme. Ortalama 5 dk izlenme ile ≈ 96.000 görüntüleme/yıl ≈ ayda 8.000. Bu ulaşılabilir bir hedef, ama 6–12 ay sürer.
+- 500 abone + 3.000 saat ile "fan funding" katmanı (Süper Teşekkür, kanal üyeliği) daha erken açılır.
+- Yeni kanallar çoğunlukla ilk aylarda yavaş büyür; kırılma genelde onlarca videodan sonra gelir. İlk 10 video öğrenme dönemidir.
+- Türkiye izleyicisinin reklam geliri (RPM) düşüktür; gelirin büyük kısmı yabancı (İngilizce dublaj) izleyiciden ve ileride Arapça/Endonezce sesten gelir. Bu yüzden çok dil planı gelir için de önemli.
+
+## 2. YouTube kuralları — risk ve önlem
+| Risk | Kural | Önlemimiz |
+|---|---|---|
+| Para kazanamama | "Generic/repetitive (eski adı inauthentic) content": şablon, seri üretim, kendi katkısı olmayan YZ içerik para kazanamaz. Kanal bütün olarak değerlendirilir. | Her bölüm özgün senaryo + kaynak doğrulaması; her videoda farklı sahne/tarz karışımı (karma kural); aynı kalıp video üst üste yok; açıklamada kaynakça. |
+| YZ etiketi | Gerçekçi görünen YZ içerik beyan edilmeli; YouTube beyan edilmeyeni de otomatik etiketleyebiliyor. | Yüklemede "YZ kullanımı: Evet" seç. Yağlı boya tarzı gerçekçi sayılmazsa etiket yalnız açıklamada görünür. Dini kitlede güven için açık olmak daha iyi. |
+| Reklam kısıtı (sarı simge) | Kan/şiddet odaklı içerik reklama uygun değil; eğitim/tarih bağlamında grafik olmayan anlatım uygun. | Savaş bölümlerinde kan yok, ceset yok; siluet, harita, sonrası. T2 gibi yerde ceset olan görsel thumbnail'de kullanılmaz. |
+| Dini hassasiyet / yanlış bilgi | Yanlış rivayet güveni ve kanalı öldürür. | Her senaryo 2 YZ doğrulaması + mümkünse bir ilahiyatçı kontrolü; "siyer kaynaklarına göre" dili; peygamber yüzü yok. |
+
+## 3. Farkımız (rakiplere göre)
+- Türkiye'de büyük dini kanallar YZ görselli siyer serisi yapıyor (ör. Sözler Köşkü "Ey Resul"). Biz şu yönlerle ayrışırız:
+  1. **Kaynak şeffaflığı:** ayet/hadis/rivayet ayrımı, ihtilafı söylemek, açıklamada kaynakça.
+  2. **Sinematik belgesel kalitesi:** yağlı boya sahneler + kod animasyon karması, yatay 2K, güçlü anlatıcı sesi.
+  3. **Seri bağlılığı:** her bölüm bir öncekine bağlı, cliffhanger'lı; izleyici "sıradaki"yi bekler.
+  4. **Çok dil:** Türkçe + otomatik İngilizce + Arapça/Endonezce/Urduca metin; ileride ses.
+
+## 4. Açılıştan önce hazır olması gerekenler (eksiksiz liste)
+### Kanal
+- [x] Ad, handle (@nur_yolu_tr), banner, logo
+- [x] Kanal açıklaması (5 dil) → Studio'ya girilecek
+- [ ] Kanal anahtar kelimeleri (Studio > Ayarlar > Kanal)
+- [ ] Yükleme varsayılanları: kategori "Eğitim", dil Türkçe, açıklama şablonu, etiketler, yorumlar "uygunsuz olabilecekleri incelemeye al"
+- [ ] Engellenen kelimeler listesi (hakaret/mezhep kavgası)
+- [ ] Oynatma listesi: "Peygamber Efendimiz'in Hayatı (Siyer)"
+- [ ] Kanal fragmanı (B1'den 40 sn) — B1 çıkınca
+- [ ] Bağlantılar: Instagram vb.
+
+### İçerik stoku (ÖNEMLİ)
+- [ ] Kanal açılmadan **en az 3 bölüm hazır** olsun (B1, B2, B3). Haftalık düzen hiç bozulmamalı; bir hafta kaçırmak yeni kanalda ivmeyi öldürür.
+- [ ] Her bölüm için: senaryo (doğrulanmış) → GEM görselleri → ses → render → 3 thumbnail → başlık/açıklama 4 dil → SRT 4 dil → sabit yorum → 3–4 Shorts kesiti.
+
+### Her video yükleme kontrol listesi
+- Başlık ≤ 60 karakter, merak + anahtar kelime
+- 3 thumbnail "Test ve karşılaştır"
+- Açıklama: ilk 2 satır özet + anahtar kelime; bölüm zaman damgaları; kaynakça; seri listesi bağlantısı
+- Altyazı: TR SRT + EN/AR/ID/UR çevirileri
+- Başlık/açıklama çevirileri (EN, AR, ID, UR)
+- YZ beyanı: Evet
+- Son ekran: sıradaki bölüm + abone ol
+- Kartlar: önceki bölüm
+- Oynatma listesine ekle
+- Sabit yorum (soru)
+- Yayın: Premiere değil, normal; perşembe 20:00 (TR)
+
+## 5. Yayın düzeni
+- Ana bölüm: haftada 1 (perşembe 20:00). Ara bölüm: hazır oldukça pazartesi.
+- Shorts: her bölümden 3–4 kesit, hafta içine yayılmış; her biri ilgili bölüme bağlantılı. Shorts izlenmesi saat şartına sayılmaz ama abone ve keşif getirir.
+- Topluluk sekmesi: haftada 2 gönderi (anket, ayet/hadis, sıradaki bölüm duyurusu).
+
+## 6. Ölçüm (her bölümden 48 saat ve 7 gün sonra)
+- Tıklama oranı (CTR): hedef %5+ (genel aralık %2–10)
+- İlk 30 sn tutma: hedef %70+
+- Ortalama izlenme süresi: hedef 12 dk'lık videoda 5 dk+
+- Hangi thumbnail kazandı → sonraki bölümlerde o tarz
+- Tutma grafiğinde düşüş noktaları → sonraki senaryoda o tür sahneyi düzelt
+
+## 7. Kaynak/bütçe gerçeği
+- Ses: bölüm başı ~10–12 bin ElevenLabs kredisi (yalnız Türkçe). Aylık 4 bölüm ≈ 45 bin kredi.
+- Görsel: bölüm başı ~13 Gemini sahnesi (kullanıcı üretir) + 3 thumbnail.
+- Render: GitHub Actions (ücretsiz, public depo).
