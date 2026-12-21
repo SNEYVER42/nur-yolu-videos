@@ -74,3 +74,12 @@ Amaç: kanalın tutması. İlke: acele yok, temel sağlam; her bölüm doğrulan
 2. **Kur'an tilaveti:** Gerçek hafız kaydı kullanılırsa Content ID talebi gelebilir; lisanslı kaynak şart. Yapay zekâ ile Arapça tilavet ÜRETİLMEZ (tecvid hatası ve hassasiyet riski). Öneri: Arapça ayet metni ekranda, Türkçe meali ALINTI sesiyle; ileride lisanslı tilavet (ör. Kral Fahd Kur'an Kompleksi kullanım lisansı) araştırılabilir.
 3. **Anlatıcı sesi bağımlılığı:** ElevenLabs Voice Library'deki paylaşılan sesler, sahibinin belirlediği kullanım koşullarına ve geri çekme bildirim süresine bağlı; ses ileride kaldırılabilir. Kanalın kimliği bu sese bağlanacağı için: (a) AHMET AKYALÇIN PRO sesinin kullanım koşulları ve bildirim süresi kontrol edilsin, (b) her bölümün ham ses dosyası depoda saklansın, (c) uzun vadede kanala özel ses (Voice Design / kendi PVC) değerlendirilsin.
 4. **Kalite > sıklık:** Başarılı yüzsüz tarih kanalları (ör. Oversimplified) seyrek ama çok kaliteli içerikle büyüdü; tarih içeriği yıllarca izlenmeye devam eder (evergreen). Haftalık düzen korunamazsa kaliteden değil, takvimden taviz verilir.
+
+## 9. Takvim fırsatları ve ek büyüme kanalları (3. tur)
+- Dini günler (Diyanet): Miraç Kandili 4 Ocak 2027, Berat Kandili 22 Ocak, Ramazan 8 Şubat–8 Mart, Kadir Gecesi 5 Mart. Bu dönemde dini içerik araması ve izlenmesi en yüksek seviyede.
+- Hedef: kanal Ramazan'dan önce (Ocak ortası–sonu) açılsın; Ramazan boyunca haftalık düzen kesintisiz.
+- Özel bölüm: "Hira'daki Ses" (ilk vahiy, Kadir Gecesi'nde indirildi) Kadir Gecesi'ne (5 Mart) yetiştirilir; sıradan çıkıp "özel bölüm" olarak yayınlanır, seri içindeki yerine sonra bağlanır.
+- Miraç Kandili (4 Ocak) aceleye gelir; bu yıl kanal tanıtım gönderisi/kısa ile değerlendirilir, tam bölüm yapılmaz.
+- WhatsApp Kanalı: Türkiye'de dini içerik en çok aile gruplarında paylaşılıyor; "Nur Yolu" WhatsApp kanalı açılıp her bölüm oradan duyurulur. Mevcut Instagram hesaplarından da duyuru.
+- Öğretmen kitlesi: ortaokulda "Peygamberimizin Hayatı" seçmeli dersi var; bölüm açıklamalarına ve oynatma listesine "Siyer dersi için" anahtar kelimeleri; öğretmenler sınıfta açar, izlenme süresi uzun olur.
+- Derleme: 5–6 bölüm biriktikçe "Peygamberimizin Hayatı – Mekke Dönemi (Tamamı)" gibi uzun derleme video; uzun tarih derlemeleri yüksek izlenme alıyor.
