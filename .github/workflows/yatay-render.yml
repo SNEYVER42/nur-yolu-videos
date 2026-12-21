@@ -44,7 +44,7 @@ jobs:
           [ -f "$K/sahneler.py" ] && python3 -m py_compile "$K/sahneler.py"
           python3 yatay/motor/film.py "$K" --parca ${{ matrix.i }}/6
       - uses: actions/upload-artifact@v4
-        with: {name: "parca-${{ matrix.i }}", path: "yatay/*/cikti/parca_*.mp4", retention-days: 1}
+        with: {name: "parca-${{ matrix.i }}", path: "${{ env.K }}/cikti/parca_*.mp4", retention-days: 1}
   birlestir:
     needs: parca
     runs-on: ubuntu-latest
