@@ -39,6 +39,16 @@ jobs:
           [ -n "$J" ] && python3 -c "import json,sys;d=json.load(open('$K/$J'));json.dump([{'w':w['text'],'s':w['start'],'e':w['end']} for w in d['words'] if w.get('type','word')=='word'],open('$K/minyatur/work/words.json','w'),ensure_ascii=False)"
           python3 "$K/minyatur/tools/render.py" "$K/minyatur" frames --cpu
           ffmpeg -v error -y -framerate 30 -i "$K/minyatur/frames/f%05d.jpg" -c:v libx264 -crf 14 -pix_fmt yuv420p "$K/minyatur/klip.mp4"
+      - name: Netleştirilmiş görseller (Release <ad>/gorsel_x2.zip varsa)
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          A=$(basename "$K")
+          gh release download "$A" -p gorsel_x2.zip -D /tmp 2>/dev/null || { echo "x2 yok, orijinaller"; exit 0; }
+          unzip -oq /tmp/gorsel_x2.zip -d /tmp/x2
+          # yalnız boyutu hâlâ küçük olanların yerine konur (sonradan yeniden üretilmiş büyük görselin üstüne yazılmaz)
+          for f in /tmp/x2/*.jpg; do b=$(basename "$f" .jpg); g="$K/gorsel/gemini/$b.png"
+            [ -f "$g" ] && python3 -c "import cv2,sys;sys.exit(0 if cv2.imread('$g').shape[1]<2000 else 1)" && cp "$f" "$g"; done
+          echo "x2 uygulandı"
       - name: Render parça
         run: |
           python3 -m py_compile yatay/motor/*.py

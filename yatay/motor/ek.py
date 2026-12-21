@@ -142,9 +142,10 @@ def halftone(img, cell=10, ink=(30, 30, 30), paperc=(235, 240, 245)):
     return out
 
 
-_AR = "/usr/share/fonts/truetype/freefont/FreeSerif.ttf"
-if not __import__("os").path.exists(_AR):  # Actions: skill ile gelen font
-    _AR = __import__("os").path.join(__import__("os").path.dirname(__file__), "..", "fontlar", "FreeSerif.ttf")
+# Arapça: Amiri (Kur'an/hat için doğru harf ve hareke biçimleri); yoksa FreeSerif
+_AR = __import__("os").path.join(__import__("os").path.dirname(__file__), "..", "fontlar", "Amiri-Regular.ttf")
+if not __import__("os").path.exists(_AR):
+    _AR = "/usr/share/fonts/truetype/freefont/FreeSerif.ttf"
 
 
 def arabic_rgba(s, size, color=(214, 178, 90), font=_AR):

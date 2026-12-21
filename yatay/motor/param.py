@@ -89,12 +89,21 @@ def kandil(c, t, d, p):
 def ayet(c, t, d, p):
     paint_img(c, _paper("#2a2118", 404))
     rgrad(c, CX, 420, 900, "#6b5636", None, 0.5, 0)
-    if p.get("arapca"):
+    ar = p.get("arapca")
+    satir = [ar] if isinstance(ar, str) else list(ar or [])  # birden çok ayet: her biri ayrı satır
+    if satir:
         if "_ar" not in p:
-            p["_ar"] = arabic_rgba(p["arapca"], 100, (232, 196, 108))
-        paste(c, p["_ar"], CX, 380, seg(t, 0.2, 1.0))
-    yazi(c, p.get("meal", ""), CX, 560, 50, "#f6ead0", family=SERIF, italic=True, maxw=1500, a=seg(t, 0.8, 1.6))
-    text(c, p.get("kaynak", ""), CX, 760, 36, "#d6b25a", family=SERIF, italic=True, a=seg(t, 1.4, 2.0))
+            boy = 92 if len(satir) == 1 else 76
+            imgs = [arabic_rgba(s_, boy, (232, 196, 108)) for s_ in satir]
+            p["_ar"] = [im if im.shape[1] <= 1640 else cv2.resize(im, (1640, int(im.shape[0] * 1640 / im.shape[1])), interpolation=cv2.INTER_AREA) for im in imgs]
+        h = sum(im.shape[0] for im in p["_ar"]) + 10 * (len(p["_ar"]) - 1)
+        y = 380 - h / 2 - (40 if len(satir) > 1 else 0)
+        for im in p["_ar"]:
+            paste(c, im, CX, y + im.shape[0] / 2, seg(t, 0.2, 1.0))
+            y += im.shape[0] + 10
+    ym = 560 + (50 if len(satir) > 1 else 0)
+    yazi(c, p.get("meal", ""), CX, ym, 50, "#f6ead0", family=SERIF, italic=True, maxw=1500, a=seg(t, 0.8, 1.6))
+    text(c, p.get("kaynak", ""), CX, ym + 200, 36, "#d6b25a", family=SERIF, italic=True, a=seg(t, 1.4, 2.0))
 
 
 # R5 Çöp adam diyalog (gece kıyı). p.konusan: [[saniye, 0|1], ...]

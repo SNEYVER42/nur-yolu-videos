@@ -1,0 +1,41 @@
+name: netlestir
+# Düşük çözünürlüklü Gemini görsellerini Real-ESRGAN x2 ile büyütür; sonucu Release <ad> içine gorsel_x2.zip olarak koyar.
+# yatay-render.yml bu zip varsa render öncesi görsellerin üstüne açar.
+on:
+  workflow_dispatch:
+    inputs:
+      klasor: {description: "yatay/<ad>", required: true}
+permissions:
+  contents: write
+jobs:
+  parca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix: {i: [0, 1, 2, 3, 4, 5]}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kurulum
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q spandrel opencv-python-headless numpy
+          curl -sSL -o x2.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth
+      - name: Netleştir
+        run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" x2 x2.pth ${{ matrix.i }}/6
+      - uses: actions/upload-artifact@v4
+        with: {name: "x2-${{ matrix.i }}", path: x2/, retention-days: 1}
+  yukle:
+    needs: parca
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "x2-*", merge-multiple: true, path: x2}
+      - name: Release'e yükle
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          A=$(basename "${{ inputs.klasor }}"); ls x2 | wc -l
+          (cd x2 && zip -q -0 ../gorsel_x2.zip *.jpg)
+          gh release view "$A" >/dev/null 2>&1 || gh release create "$A" --title "$A" --notes "yatay render"
+          gh release upload "$A" gorsel_x2.zip --clobber
