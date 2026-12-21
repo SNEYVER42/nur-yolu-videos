@@ -12,10 +12,15 @@ KONTROL EDİLECEK KURALLAR (her görsel için):
 7. TARİHÎ DOĞRULUK: 6. yüzyıl Arabistan'ı. Anakronizm (ateşli silah, üzengi dışı modern eşya, metal kova, plastik, modern kumaş, gözlük, saat vb.) hata. Ordu: tek bir fil (zırhsız) yeterli; fil sayısı abartılı/zırhlı ise yaz.
 8. MANTIK/FİZİK: Fazla parmak, birleşik bacak, havada duran nesne, iki başlı hayvan, ters gölge (ışık kaynağıyla çelişen), su akışı/ateş yönü saçmalığı, deve/fil anatomisi hatası, insan-ölçek uyumsuzluğu, kalabalıkta bozuk/erimiş yüzler.
 9. SAHNE UYUMU: Görsel aşağıdaki "olması gereken" açıklamaya uyuyor mu? Gece/gündüz, mekân, kişi sayısı, olay doğru mu?
+11. İSLAM'A AYKIRILIK: Görselde İslam inancına aykırı hiçbir unsur olmamalı: Allah'ı, melekleri veya vahyi insan/varlık şeklinde tasvir etme; peygamberleri ya da Efendimiz'in ailesini saygısız, gülünç, günah işlerken gösterme; putları yüceltici, kutsal ışık içinde, tapınılası güzellikte çizme (putlar yalnız Cahiliye'nin yanlışı olarak, sönük ve arka planda olabilir); haç, yıldız, hilal, mandala, göz, zodyak gibi dinî/ezoterik sembolleri Mekke sahnelerine sokma; avret yerinin açık olması; içki, kumar, müzik aleti, dans gibi öğelerin Müslüman/aile sahnelerinde olması. Her şüpheli öğeyi yaz.
+12. UYDURMA BİLGİ (sallamasyon): Görsel, siyer kaynaklarında (İbn İshak/İbn Hişam, İbn Sa'd, Taberî, Buhârî/Müslim, Kur'an) DAYANAĞI OLMAYAN bir olay, kişi, nesne veya ayrıntıyı gerçekmiş gibi gösteriyor mu? (Örn. olmayan bir mucize, yanlış kişi, olayın yanlış yerde/zamanda geçmesi, kaynakta olmayan diyalog sahnesi.) Yalnız atmosfer için eklenmiş zararsız ayrıntıları (ışık, gökyüzü, kalabalık) hata sayma. Kaynakla çelişen her şeyi, hangi kaynakla çeliştiğini yazarak bildir.
+
+SENİN İÇİN KESİN KURAL: Sen de bilgi uydurma. Bir hatayı ancak görselde gerçekten görüyorsan ve dayanağını biliyorsan yaz. Kaynak gösteremediğin tarihî/dinî iddiaya "emin değilim — kaynak gerekli" yaz. Var olmayan kitap, sayfa, hadis numarası veya rivayet uydurma. Bilmiyorsan "bilmiyorum" de.
+
 10. YASAKLAR: Görselde yazı, harf, logo, filigran OLMAMALI. Kan, yara, ceset OLMAMALI. Put sahnelerinde Budist/Hindu tarzı heykel OLMAMALI (kaba dikili taşlar ve Arap putları olabilir).
 
 CEVAP BİÇİMİ (zorunlu):
-- Yalnız hatalı görselleri yaz. Tablo: | Görsel | Hata türü (kural no) | Hata ne, görselin neresinde | Ciddiyet (YÜKSEK = mutlaka yeniden üretilmeli / ORTA = kırpma-rötuşla kurtulur / DÜŞÜK = izleyici fark etmez) | Öneri |
+- Yalnız hatalı görselleri yaz. Tablo: | Görsel | Hata türü (kural no) | Dayanak/kaynak (kural 11-12 için zorunlu) | Hata ne, görselin neresinde | Ciddiyet (YÜKSEK = mutlaka yeniden üretilmeli / ORTA = kırpma-rötuşla kurtulur / DÜŞÜK = izleyici fark etmez) | Öneri |
 - Emin olmadığın şeyi "emin değilim" diye işaretle; uydurma.
 - En sonda: "Hatasız görseller:" diye numaraları tek satırda listele.
 - Görsel sana gelmediyse ya da açılmadıysa numarasını "GÖRMEDİM" diye yaz.
