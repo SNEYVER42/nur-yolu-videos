@@ -6,8 +6,9 @@ from scipy.signal import butter, sosfilt
 
 K = os.path.dirname(os.path.abspath(__file__))
 W = [w for w in json.load(open(os.path.join(K, "ses.json")))["words"] if w.get("type", "word") == "word"]
-SURE = 745.5
-YASAK = {7, 8, 48, 49, 50, 51, 52, 57, 60, 69, 70, 71, 73, 74, 75, 76, 77, 78, 81}  # sahnesi metinden çıktı
+SURE = 759.5
+YASAK = {1, 17, 29, 34, 40, 41, 42, 63, 64, 65, 66, 67, 68, 96, 100, 103, 119,  # 22.12 geri bildirimi: tekrar, yüz
+         7, 8, 48, 49, 50, 51, 52, 57, 60, 69, 70, 71, 73, 74, 75, 76, 77, 78, 81}  # sahnesi metinden çıktı
 
 
 def nrm(s):
@@ -69,11 +70,11 @@ P = [
     ("Abdullah, bir ticaret", g(2), None),
     ("bugün Medine dediğimiz", g(3), None),
     ("Geride genç", g(5), None),
-    ("O çocuğun doğumu", g(53), None),
+    ("Peygamber Efendimiz'in doğumu hakkında", g(53), None),
     ("Biz bu bölümde", g(54), None),
     ("Annesi gerçekten", g(32), None),
     ("Gördüğü ışık", g(6), None),
-    ("Ve bu çocuk", g(95), None),
+    ("Ve Peygamber Efendimiz, küçük", g(95), None),
     ("Mekke, büyük", kart(ust="NUR YOLU · 2. BÖLÜM", baslik="Doğum Gecesi", alt="Fil Yılı, Mekke"), "karar"),
     ("Kâbe'yi yıkmaya", g(10), "karar"),
     ("dağlara sığınan", g(9), None),
@@ -84,12 +85,12 @@ P = [
     ("Birinin yaşı", g(19), None),
     ("Şehir, kurtuluşunu", g(27), None),
     ("Alçak taş evlerin", g(15), None),
-    ("Kaynaklar, Âmine'nin", g(16), None),
+    ("Kaynaklar, Hz. Âmine'nin", g(16), None),
     ("Eşini kaybetmişti", g(4), None),
     ("Siyer kaynaklarında yaygın", g(18), None),
     ("Fil Vakası'nın üzerinden", k(2), None),
     ("Bugün bir çocuğun", g(21), "karar"),
-    ("O günün Mekke'sinde", g(17), None),
+    ("O günün Mekke'sinde", g(132), None),
     ("Bu yüzden doğum", g(23), None),
     ("Miladi karşılığı", kart(baslik="570 / 571", alt="Miladi karşılığı · 569 diyenler de vardır", seed=3), "karar"),
     ("Ay için", kart(baslik="Rebîülevvel", arapca="رَبِيعُ الْأَوَّلِ", alt="en meşhur gün: 12", seed=3), None),
@@ -101,10 +102,9 @@ P = [
     ("Ama gün bellidir", kart(baslik="Pazartesi", alt="doğduğu gün · ilk vahyin geldiği gün", seed=9), None),
     ("Aradan yaklaşık", g(28), "karar"),
     ("Ama henüz", g(31), None),
-    ("O pazartesi, Mekke'de", k(3), "karar"),
+    ("Mekke'de Peygamber Efendimiz dünyaya", k(3), "karar"),
     ("Peki, annesi", g(37), "karar"),
-    ("Yıllar sonra, kendisinden", g(33), None),
-    ("Ben, atam", g(41), None),
+    ("Yıllar sonra, kendisinden", alinti(33, "Ben, atam", ["“Ben, atam İbrahim'in duası, İsa'nın müjdesi", "ve annemin gördüğü rüyayım…”"], "Ahmed b. Hanbel, Müsned"), None),
     ("Annem, kendisinden", k(4), None),
     ("Şam, o çağda", {"tip": "kod", "fonk": "yol_haritasi", "p": {}}, "karar"),
     ("Hadis âlimleri", g(59), None),
@@ -115,8 +115,8 @@ P = [
     ("Fakat bu cümlede", g(38), "karar"),
     ("Diğeri müjde", g(46), None),
     ("Çok eski", g(39), "karar"),
-    ("Aynı vadide", k(5), None),
-    ("Kur'an-ı Kerim, o", g(42), None),
+    ("Aynı vadide", g(137), None),
+    ("Kur'an-ı Kerim, o", g(136), None),
     ("Rabbimiz", ayet(["رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ", "وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ"],
                       "Rabbimiz! İçlerinden onlara bir peygamber gönder; onlara âyetlerini okusun, kitabı ve hikmeti öğretsin ve onları her kötülükten arındırsın.",
                       "Bakara Sûresi, 129'dan", kaynak_y=850), "karar"),
@@ -125,10 +125,10 @@ P = [
     ("Ey İsrâiloğulları", ayet(["يَا بَنِي إِسْرَائِيلَ إِنِّي رَسُولُ اللَّهِ إِلَيْكُمْ مُصَدِّقًا لِمَا بَيْنَ يَدَيَّ مِنَ التَّوْرَاةِ", "وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِنْ بَعْدِي اسْمُهُ أَحْمَدُ"],
                                "Ey İsrâiloğulları! Bilin ki benden önceki Tevrat'ı doğrulamak ve benden sonra gelecek Ahmed isimli elçiyi müjdelemek üzere size Allah tarafından gönderilmiş elçiyim.",
                                "Saff Sûresi, 6'dan", kaynak_y=905), "karar"),
-    ("Bir dua, Kâbe'nin", g(40), "karar"),
+    ("Bir dua, Kâbe'nin", g(135), "karar"),
     ("Bir müjde", g(44), None),
     ("Şimdi, duanın", g(47), None),
-    ("Peki ya", g(34), None),
+    ("Peki ya", g(134), None),
     ("Ama yıllar sonra", g(110), None),
     ("Aradan elli", g(86), "karar"),
     ("Ve Şam topraklarına", g(108), None),
@@ -147,18 +147,18 @@ P = [
     ("Allah, İsmail'in", {"tip": "kod", "fonk": "soy", "p": {"ust": "ALLAH'IN SEÇTİĞİ SOY", "adlar": ["İsmail'in oğulları", "Kinâne", "Kureyş", "Hâşimoğulları"], "kaynak": "Müslim, Fezâil 1"}}, "karar"),
     ("Demek ki", g(116), "karar"),
     ("o dua, nesilden", g(56), None),
-    ("ve bu eve", g(1), None),
+    ("ve bu eve", g(131), None),
     ("o ailenin büyüğüne", g(61), None),
-    ("Âmine, kayınpederi", g(62), None),
-    ("Bir torunu", g(63), None),
-    ("Zemzem'i yeniden", g(64), None),
-    ("Oğlu Abdullah'ı", g(65), None),
-    ("Sonra o oğlunu", g(66), None),
-    ("Şimdi Abdullah'ın", g(67), None),
+    ("Hz. Âmine, kayınpederi", g(62), None),
+    ("Bir torunu", g(123), None),
+    ("Zemzem'i yeniden", g(124), None),
+    ("Oğlu Abdullah'ı", g(125), None),
+    ("Sonra o oğlunu", g(126), None),
+    ("Şimdi Abdullah'ın", g(127), None),
     ("Abdülmuttalib geldi", k(6), None),
-    ("Kaynaklar, o an", g(68), None),
-    ("Annesi vefat", g(103), None),
-    ("Kureyş'in büyükleriyle", g(119), None),
+    ("Kaynaklar, o an", g(128), None),
+    ("Annesi vefat", g(129), None),
+    ("Kureyş'in büyükleriyle", g(130), None),
     ("Fakat önce", g(30), None),
     ("Siyer kaynaklarına göre torununa", g(72), None),
     ("Muhammed", kart(baslik="Muhammed", arapca="مُحَمَّد", alt="çokça övülen", seed=29), "karar"),
@@ -177,27 +177,27 @@ P = [
     ("Bunu nereden", g(20), None),
     ("sütkardeşlikten söz", alinti(105, "Beni ve", ["“Beni ve Ebû Seleme'yi Süveybe emzirdi.”"], "Buhârî, Nikâh 20"), None),
     ("Süveybe, amcası", kart(baslik="Hamza", arapca="حَمْزَة", alt="hem amcası hem sütkardeşi", seed=23), "karar"),
-    ("Bu çocuk büyüyüp", g(85), "karar"),
+    ("Peygamber Efendimiz zor", g(85), "karar"),
     ("Evde bir kişi", g(88), None),
     ("Tarih onu", kart(baslik="Hz. Ümmü Eymen", arapca="أُمُّ أَيْمَن", alt="Bereke", boyut=120, seed=23), None),
     ("Sahih Müslim'de", g(87), "karar"),
-    ("Peygamber Efendimiz büyüdüğünde", g(89), None),
+    ("Efendimiz büyüdüğünde", g(89), None),
     ("Babası yoktu", g(90), None),
     ("Yıllar sonra inen", ayet("أَلَمْ يَجِدْكَ يَتِيمًا فَآوَى", "O seni yetim bulup barındırmadı mı?", "Duhâ Sûresi, 6"), "karar"),
     ("Yetimliği küçük", g(121), "karar"),
-    ("Peygamber Efendimiz, Ben", alinti(120, "ve yetimi", ["“Ben ve yetimi himâye eden kimse,", "cennette şöylece beraber bulunacağız.”"], "Buhârî, Talâk 25", ust=True), None),
-    ("O evde", g(29), None),
+    ("Bir hadisinde", alinti(120, "ve yetimi", ["“Ben ve yetimi himâye eden kimse,", "cennette şöylece beraber bulunacağız.”"], "Buhârî, Talâk 25", ust=True), None),
+    ("Peygamber Efendimiz, o evde", g(133), None),
     ("Mekke'nin ileri", g(93), None),
     ("Şehir ise sıcak", g(91), None),
     ("Mekke'ye her yerden", g(92), None),
     ("Çöldeki kabilelerin", g(94), None),
-    ("Yani bu", g(96), None),
+    ("Yani bu", g(138), None),
     ("Üstelik kısa", kart(baslik="Dört beş yaşına kadar", alt="çölde geçecek yıllar", boyut=110, seed=37), "karar"),
-    ("Âmine, eşini", k(9), "karar"),
+    ("Hz. Âmine, eşini", k(9), "karar"),
     ("Kıtlık yılıydı", g(97), "karar"),
     ("hayvanların sütü", g(98), None),
     ("Benî Sa'd kabilesinden", g(99), None),
-    ("Bu iş, onların", g(100), None),
+    ("Bu iş, onların", g(139), None),
     ("Bu yüzden her", g(101), None),
     ("Kafile, Mekke'nin", k(10), None),
     ("Bir evde ise", g(102), None),
@@ -237,7 +237,7 @@ for s, (cap, *_x) in zip(sahneler, P):
 assert len(kull) == len(set(kull)), [x for x in kull if kull.count(x) > 1]
 no = {int(x[-7:-4]) for x in kull if "gemini" in x}
 assert not no & YASAK, no & YASAK
-print("kullanılmayan:", sorted(set(range(1, 123)) - YASAK - no))
+print("kullanılmayan:", sorted(set(range(1, 140)) - YASAK - no))
 
 # ---- fon + efekt, 44.1 kHz mono. Ayet/hadis kartlarında müzik yok.
 SR = 44100
@@ -249,9 +249,9 @@ for f, a in ((82.41, .4), (110.0, .45), (164.81, .3), (220.0, .16), (261.63, .12
     pad += a * np.sin(2 * np.pi * f * tt + 0.25 * np.sin(2 * np.pi * 0.06 * tt + f)) * (0.72 + 0.28 * np.sin(2 * np.pi * 0.04 * tt + f))
 pad = sosfilt(butter(2, 800, "lp", fs=SR, output="sos"), pad)
 pad /= np.abs(pad).max() + 1e-9
-PENCERE = [("Bu evin", "Mekke, büyük"), ("Şehir, kurtuluşunu", "Bugün bir çocuğun"), ("Aradan yaklaşık", "Ben, atam"), ("Bu ismi", "Rabbimiz"),
+PENCERE = [("Bu evin", "Mekke, büyük"), ("Şehir, kurtuluşunu", "Bugün bir çocuğun"), ("Aradan yaklaşık", "Annem, kendisinden"), ("Bu ismi", "Rabbimiz"),
            ("Peki ya", "Sahih Buhârî'de"), ("Annesinin gördüğü", "Allah, İsmail'in"), ("o ailenin büyüğüne", "Araplar arasında"),
-           ("Bugün ise dünyanın", "Ve seni ancak"), ("Bu çocuk büyüyüp", "Yıllar sonra inen"), ("Yani bu", "Kıtlık yılıydı"), ("Kafile, Mekke'nin", None)]
+           ("Bugün ise dünyanın", "Ve seni ancak"), ("Peygamber Efendimiz zor", "Yıllar sonra inen"), ("Yani bu", "Kıtlık yılıydı"), ("Kafile, Mekke'nin", None)]
 env = np.zeros(N)
 for a, b in PENCERE:
     a_, b_ = T[a], T[b] if b else SURE
@@ -271,7 +271,7 @@ def ekle(t0, sig):
     fon[i:i + n] += sig[:n]
 
 
-SEV = {"vurgu": 0.26, "olay": 0.17, "hafif": 0.10}
+SEV = {"tas": 0.6, "vurgu": 0.26, "olay": 0.17, "hafif": 0.10}
 
 
 def koy(ad, t0, sev="hafif", fade=0.4):
@@ -297,7 +297,7 @@ R, G = "col_ruzgari", "gece_col"
 ambiyans(R, "Bu evin", "Mekke, büyük", 0.045)
 ambiyans(R, "Kâbe'yi yıkmaya", "Alçak taş evlerin", 0.035)
 ambiyans(G, "Alçak taş evlerin", "Bu yüzden doğum", 0.04)
-ambiyans(G, "Aradan yaklaşık", "Ben, atam", 0.045)
+ambiyans(G, "Aradan yaklaşık", "Annem, kendisinden", 0.045)
 ambiyans(R, "Annem, kendisinden", "Hadis âlimleri", 0.04)
 ambiyans(G, "Bazı rivayetlerde bir", "Şam yolunda", 0.035)
 ambiyans(R, "Şam yolunda", "Rabbimiz", 0.035)
@@ -308,13 +308,13 @@ ambiyans(R, "Annesinin gördüğü", "Allah, İsmail'in", 0.035)
 ambiyans(G, "ve bu eve", "Zemzem'i yeniden", 0.045)
 ambiyans(R, "Zemzem'i yeniden", "Kureyş'in büyükleriyle", 0.03)
 ambiyans(R, "Evde bir kişi", "Yıllar sonra inen", 0.025)
-ambiyans(G, "O evde", "Mekke'nin ileri", 0.04)
+ambiyans(G, "Peygamber Efendimiz, o evde", "Mekke'nin ileri", 0.04)
 ambiyans(R, "Mekke'nin ileri", "Üstelik kısa", 0.03)
-ambiyans(R, "Âmine, eşini", "Bir evde ise", 0.045)
+ambiyans(R, "Hz. Âmine, eşini", "Bir evde ise", 0.045)
 ambiyans(G, "Bir evde ise", None, 0.04)
 
 koy("vurgu_huzun", T["bugün Medine dediğimiz"])
-koy("mesale", T["O çocuğun doğumu"])
+koy("mesale", T["Peygamber Efendimiz'in doğumu hakkında"])
 koy("vurgu_gizem", T["Annesi gerçekten"])
 koy("vurgu_yukselen_darbe", T["Mekke, büyük"] - 2.6, "vurgu")
 koy("deve_suru", T["Kervanlar yola"])
@@ -324,11 +324,12 @@ koy("vurgu_huzun", T["Eşini kaybetmişti"])
 koy("vurgu_ilahi_isik", T["Ama gün bellidir"] + 1.5)
 koy("vurgu_darbe_uzun", T["Ama gün bellidir"], "vurgu")
 koy("vurgu_ilahi_isik", T["Aradan yaklaşık"] + 1.0)
-koy("vurgu_ilahi_isik", T["O pazartesi, Mekke'de"] - 0.5, "olay")
+koy("vurgu_ilahi_isik", T["Mekke'de Peygamber Efendimiz dünyaya"] - 1.0, "olay")
 koy("vurgu_ilahi_isik", T["Annem, kendisinden"] + 2.0)
 koy("deve_suru", T["Şam yolunda"])
 koy("vurgu_gizem", T["Bu ismi"])
-koy("tas_yerlestirme_uzun", T["Aynı vadide"], "olay")
+t_tas = next(w["end"] for w in W if w["text"].startswith("yükseltiyordu"))  # ardından 1,8 sn boşluk var
+koy("tas_yerlestirme", t_tas + 0.10, "tas"); koy("tas_yerlestirme_uzun", t_tas + 0.15, "tas")
 koy("vurgu_gizem", T["Peki ya"])
 koy("mesale", T["Herakleios, bu"])
 koy("kalabalik", T["O günlerde ticaret"])
@@ -343,7 +344,7 @@ koy("vurgu_ilahi_isik", T["Çünkü o, yalnız"])
 koy("vurgu_huzun", T["Babası yoktu"])
 koy("kalabalik", T["Şehir ise sıcak"])
 koy("mesale", T["Çöldeki kabilelerin"])
-koy("vurgu_huzun", T["Âmine, eşini"])
+koy("vurgu_huzun", T["Hz. Âmine, eşini"])
 koy("deve_suru", T["Benî Sa'd kabilesinden"])
 koy("deve_suru", T["Kafile, Mekke'nin"])
 koy("vurgu_gizem", T["Bir evde ise"] + 2)

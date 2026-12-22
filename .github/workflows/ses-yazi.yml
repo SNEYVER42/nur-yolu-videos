@@ -1,0 +1,30 @@
+name: ses-yazi
+# Seslendirmeyi Whisper ile yazıya çevirir, metinle karşılaştırır (telaffuz/eksik kelime denetimi). Ücretsiz, elle başlatılır.
+on:
+  workflow_dispatch:
+    inputs:
+      ad: {description: "bölüm adı (ör. b02)", required: true}
+jobs:
+  yaz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q faster-whisper
+      - name: Karşılaştır
+        run: |
+          python3 - "${{ inputs.ad }}" <<'P'
+          import sys, json, re, difflib
+          from faster_whisper import WhisperModel
+          ad = sys.argv[1]
+          n = lambda s: re.sub(r"[^\w ]", "", s.lower().replace("i̇", "i").translate(str.maketrans("âîû", "aiu")).replace("'", "").replace("’", "")).split()
+          m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
+          seg, _ = m.transcribe(f"yatay/{ad}/ses.mp3", language="tr", word_timestamps=True, condition_on_previous_text=False)
+          duy = [(w2, w.start) for s in seg for w in s.words for w2 in n(w.word)]
+          met = [w2 for p in json.load(open(f"tts/{ad}.json"))["parcalar"] for w2 in n(p["metin"])]
+          d = difflib.SequenceMatcher(None, met, [x for x, _ in duy], autojunk=False)
+          print("benzerlik", round(d.ratio(), 4))
+          for t, a, b, c, e in d.get_opcodes():
+              if t != "equal":
+                  print("FARK", f"{duy[min(c, len(duy) - 1)][1]:.1f} sn", "metin:", " ".join(met[a:b]), "| duyulan:", " ".join(x for x, _ in duy[c:e]))
+          P
