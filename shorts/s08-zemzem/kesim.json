@@ -1,0 +1,54 @@
+{
+ "kaynak": "yatay/b01",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Bir anne, susuz kalan bebeği için yedi kez koştu."
+  },
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Hz. İbrahim, Allah'ın emriyle eşi Hz. Hacer'i ve bebek oğlu Hz. İsmail'i ıssız bir vadide bıraktı."
+  },
+  [
+   99.04,
+   107.52
+  ],
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Hz. İsmail susuzluktan ağlamaya başladı."
+  },
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Hz. Hacer önce Safa tepesine çıktı, etrafa baktı."
+  },
+  [
+   115.34,
+   131.08
+  ],
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Hz. Hacer Merve'deyken bir ses işitti."
+  },
+  [
+   134.22,
+   142.06
+  ]
+ ],
+ "parcalar": [
+  "Bir anne, susuz kalan bebeği için yedi kez koştu.",
+  "Hz. İbrahim, Allah'ın emriyle eşi Hz. Hacer'i ve bebek oğlu Hz. İsmail'i ıssız bir vadide bıraktı.",
+  "O sırada burada yerleşmiş insanlar yoktu, ulaşabilecekleri bir su da yoktu.",
+  "Yanlarındaki az miktardaki su kısa sürede tükendi.",
+  "Hz. İsmail susuzluktan ağlamaya başladı.",
+  "Hz. Hacer önce Safa tepesine çıktı, etrafa baktı. Kimse yoktu.",
+  "Sonra Merve'ye koştu. Yine kimse yoktu.",
+  "Su bulmak umuduyla bu iki tepe arasında yedi kez gidip geldi.",
+  "Bugün hac ve umrede yapılan sa'y, işte",
+  "bu annenin tevekkül ve gayretle dolu koşusunun hatırasıdır.",
+  "Hz. Hacer Merve'deyken bir ses işitti.",
+  "Bebeğinin yanına döndüğünde, Allah'ın gönderdiği meleğin kazdığı yerden",
+  "suyun fışkırdığını gördü.",
+  "Bu su, Zemzem'di."
+ ]
+}

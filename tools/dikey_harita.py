@@ -49,6 +49,24 @@ def zemin():
     return np.clip(im * (1 - 0.42 * np.clip(d, 0, 1.5))[:, :, None], 0, 255).astype(np.uint8)
 
 
+def tepeler_zemini():
+    """kuşbakışı boz toprak ve iki tepe: Merve (üstte, kuzeyde), Safa (altta)"""
+    r = np.random.default_rng(9)
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    z = sum(_gurultu(r, o) * a for o, a in ((190, .5), (80, .4), (34, .3), (14, .16)))
+    for x, y in (MERVE, SAFA):
+        d = np.sqrt(((xx - x) / 330) ** 2 + ((yy - y) / 215) ** 2)
+        t = np.exp(-d ** 2 * 1.3); z = z * (1 + 1.4 * t) + 8 * t + sum(_gurultu(r, o) * a for o, a in ((60, .9), (24, .5))) * t
+    isik = np.clip((cv2.Sobel(z, cv2.CV_32F, 1, 0, ksize=5) + cv2.Sobel(z, cv2.CV_32F, 0, 1, ksize=5)) * -0.05, -0.5, 0.38)[:, :, None]
+    leke = (_gurultu(r, 420) * .06 + _gurultu(r, 90) * .035 + cv2.GaussianBlur(r.normal(0, 1, (H, W)).astype(np.float32), (0, 0), 1.1) * .05)[:, :, None]
+    im = np.array([92, 144, 180], np.float32) * (1 + isik + leke)
+    d = ((xx - W / 2) / (W / 2)) ** 2 + ((yy - H * .42) / (H / 2)) ** 2
+    return np.clip(im * (1 - 0.5 * np.clip(d, 0, 1.5))[:, :, None], 0, 255).astype(np.uint8)
+
+
+MERVE, SAFA = (560, 520), (560, 1420)
+
+
 def yol_noktalari(n=240):
     P = np.array([pj(*q) for q in YOL])
     Q = np.vstack([2 * P[0] - P[1], P, 2 * P[-1] - P[-2]])  # Catmull-Rom eğrisi
@@ -60,8 +78,8 @@ def yol_noktalari(n=240):
     return np.array(out)
 
 
-def yol_ciz(im, pts, u):
-    """kesikli kırmızı yol, u: 0..1; alt-piksel çizim"""
+def yol_ciz(im, pts, u, bas=True):
+    """kesikli kırmızı yol, u: 0..1; alt-piksel çizim; bas: uçtaki nokta"""
     uz = np.r_[0, np.cumsum(np.hypot(*np.diff(pts, axis=0).T))]
     son = uz[-1] * u
     q = lambda s: (round(np.interp(s, uz, pts[:, 0]) * 16), round(np.interp(s, uz, pts[:, 1]) * 16))
@@ -69,7 +87,8 @@ def yol_ciz(im, pts, u):
         s = 0.0
         while s < son:
             cv2.polylines(im, [np.int32([q(v) for v in np.linspace(s, min(s + 34, son), 5)])], False, renk, kal, cv2.LINE_AA, 4); s += 58
-    nokta(im, *(v / 16 for v in q(son)), 22, (28, 41, 178))
+    if bas:
+        nokta(im, *(v / 16 for v in q(son)), 22, (28, 41, 178))
 
 
 def nokta(im, x, y, r=20, ic=(122, 207, 241)):

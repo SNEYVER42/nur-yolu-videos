@@ -1,0 +1,35 @@
+{
+ "kaynak": "yatay/b01",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Peygamber Efendimiz'in dedesi, bir oğlunu kurban etmeye söz vermişti."
+  },
+  [
+   270.55,
+   289.89
+  ],
+  [
+   294.61,
+   318.27
+  ],
+  [
+   325.17,
+   329.57
+  ]
+ ],
+ "parcalar": [
+  "Peygamber Efendimiz'in dedesi, bir oğlunu kurban etmeye söz vermişti.",
+  "Yıllar geçti. Oğulları çoğaldı, sayıları ona ulaştı ve babalarını koruyabilecek yaşa geldiler.",
+  "Abdülmuttalib verdiği sözü hatırladı.",
+  "Oğullar arasında oklarla kura çekildi.",
+  "Kura, Abdullah'a çıktı.",
+  "Ailesi ve Kureyş'in ileri gelenleri buna karşı çıktı.",
+  "Ve başka bir yol arandı.",
+  "O dönemde diyet olarak kabul edilen on deveyle işe başlandı.",
+  "Kura Abdullah ile on deve arasında çekildi. Ve yine Abdullah çıktı.",
+  "Deve sayısı onar onar artırıldı. Ama kura her defasında Abdullah'ı gösterdi. Peki yüz deve yetecek miydi? Sayı yüze ulaştığında kura bu kez develere çıktı.",
+  "Abdullah kurtulmuştu. Onun yerine yüz deve kurban edildi."
+ ]
+}

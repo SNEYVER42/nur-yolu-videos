@@ -1,0 +1,35 @@
+{
+ "kaynak": "yatay/b01",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Kâbe'nin çevresinde bir zamanlar üç yüz altmış put vardı."
+  },
+  [
+   71.02,
+   77.18
+  ],
+  [
+   83.38,
+   86.74
+  ],
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Hz. İbrahim ile oğlu Hz. İsmail, bu evi Allah'a kulluk için yükseltirken şöyle dua etmişti:"
+  },
+  [
+   185.03,
+   192.55
+  ]
+ ],
+ "parcalar": [
+  "Kâbe'nin çevresinde bir zamanlar üç yüz altmış put vardı.",
+  "Mekke müşrikleri bu putlara kurbanlar sunuyor,",
+  "onların kendilerini Allah'a yaklaştıracağına inanıyordu.",
+  "Peki, bu ev en başta kimin için yapılmıştı?",
+  "Hz. İbrahim ile oğlu Hz. İsmail,",
+  "bu evi Allah'a kulluk için yükseltirken şöyle dua etmişti:",
+  "Ey Rabbimiz! Bizden kabul buyur. Şüphesiz Sen hakkıyla işitensin, hakkıyla bilensin."
+ ]
+}

@@ -1,0 +1,526 @@
+{
+"words": [
+{
+"text": "Zemzem",
+"start": 0.04,
+"end": 0.52,
+"type": "word"
+},
+{
+"text": "kuyusu,",
+"start": 0.6,
+"end": 1.32,
+"type": "word"
+},
+{
+"text": "yüzyıllar",
+"start": 1.4,
+"end": 1.88,
+"type": "word"
+},
+{
+"text": "boyunca",
+"start": 1.96,
+"end": 2.28,
+"type": "word"
+},
+{
+"text": "kayıptı.",
+"start": 2.36,
+"end": 3.16,
+"type": "word"
+},
+{
+"text": "Rivayete",
+"start": 3.51,
+"end": 3.99,
+"type": "word"
+},
+{
+"text": "göre",
+"start": 4.07,
+"end": 4.31,
+"type": "word"
+},
+{
+"text": "Cürhümlüler",
+"start": 4.63,
+"end": 5.27,
+"type": "word"
+},
+{
+"text": "şehirden",
+"start": 5.35,
+"end": 5.75,
+"type": "word"
+},
+{
+"text": "ayrılırken",
+"start": 5.83,
+"end": 6.39,
+"type": "word"
+},
+{
+"text": "Zemzem",
+"start": 6.71,
+"end": 7.11,
+"type": "word"
+},
+{
+"text": "kuyusunu",
+"start": 7.19,
+"end": 7.59,
+"type": "word"
+},
+{
+"text": "kapattı.",
+"start": 7.67,
+"end": 8.39,
+"type": "word"
+},
+{
+"text": "Kuyunun",
+"start": 8.81,
+"end": 9.21,
+"type": "word"
+},
+{
+"text": "yeri",
+"start": 9.29,
+"end": 9.53,
+"type": "word"
+},
+{
+"text": "zamanla",
+"start": 9.69,
+"end": 10.09,
+"type": "word"
+},
+{
+"text": "unutuldu.",
+"start": 10.17,
+"end": 11.01,
+"type": "word"
+},
+{
+"text": "Peki",
+"start": 11.29,
+"end": 11.61,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 11.85,
+"end": 11.93,
+"type": "word"
+},
+{
+"text": "kayıp",
+"start": 12.01,
+"end": 12.33,
+"type": "word"
+},
+{
+"text": "kuyuyu,",
+"start": 12.41,
+"end": 13.05,
+"type": "word"
+},
+{
+"text": "yüzyıllar",
+"start": 13.13,
+"end": 13.61,
+"type": "word"
+},
+{
+"text": "sonra",
+"start": 13.69,
+"end": 13.93,
+"type": "word"
+},
+{
+"text": "kim",
+"start": 14.01,
+"end": 14.17,
+"type": "word"
+},
+{
+"text": "bulacaktı?",
+"start": 14.25,
+"end": 15.13,
+"type": "word"
+},
+{
+"text": "Mekke'nin",
+"start": 15.48,
+"end": 16.12,
+"type": "word"
+},
+{
+"text": "en",
+"start": 16.2,
+"end": 16.28,
+"type": "word"
+},
+{
+"text": "saygın",
+"start": 16.36,
+"end": 16.68,
+"type": "word"
+},
+{
+"text": "adamlarından",
+"start": 16.72,
+"end": 17.32,
+"type": "word"
+},
+{
+"text": "biri",
+"start": 17.4,
+"end": 17.64,
+"type": "word"
+},
+{
+"text": "Abdülmuttalib'di.",
+"start": 17.88,
+"end": 19.12,
+"type": "word"
+},
+{
+"text": "Siyer",
+"start": 19.47,
+"end": 19.79,
+"type": "word"
+},
+{
+"text": "kaynaklarının",
+"start": 19.87,
+"end": 20.51,
+"type": "word"
+},
+{
+"text": "anlattığına",
+"start": 20.59,
+"end": 21.15,
+"type": "word"
+},
+{
+"text": "göre,",
+"start": 21.19,
+"end": 21.79,
+"type": "word"
+},
+{
+"text": "Abdülmuttalib",
+"start": 21.87,
+"end": 22.67,
+"type": "word"
+},
+{
+"text": "gördüğü",
+"start": 22.83,
+"end": 23.23,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 23.31,
+"end": 23.39,
+"type": "word"
+},
+{
+"text": "rüya",
+"start": 23.47,
+"end": 23.71,
+"type": "word"
+},
+{
+"text": "üzerine",
+"start": 23.79,
+"end": 24.27,
+"type": "word"
+},
+{
+"text": "Zemzem",
+"start": 24.51,
+"end": 24.91,
+"type": "word"
+},
+{
+"text": "kuyusunun",
+"start": 24.99,
+"end": 25.47,
+"type": "word"
+},
+{
+"text": "yerini",
+"start": 25.55,
+"end": 25.79,
+"type": "word"
+},
+{
+"text": "aramaya",
+"start": 25.91,
+"end": 26.19,
+"type": "word"
+},
+{
+"text": "başladı.",
+"start": 26.23,
+"end": 26.91,
+"type": "word"
+},
+{
+"text": "O",
+"start": 27.33,
+"end": 27.41,
+"type": "word"
+},
+{
+"text": "sırada",
+"start": 27.49,
+"end": 27.89,
+"type": "word"
+},
+{
+"text": "tek",
+"start": 28.05,
+"end": 28.21,
+"type": "word"
+},
+{
+"text": "oğlu",
+"start": 28.29,
+"end": 28.53,
+"type": "word"
+},
+{
+"text": "olan",
+"start": 28.65,
+"end": 28.77,
+"type": "word"
+},
+{
+"text": "Hâris'in",
+"start": 28.85,
+"end": 29.33,
+"type": "word"
+},
+{
+"text": "yardımıyla",
+"start": 29.45,
+"end": 29.89,
+"type": "word"
+},
+{
+"text": "kazmaya",
+"start": 29.97,
+"end": 30.37,
+"type": "word"
+},
+{
+"text": "başladı.",
+"start": 30.41,
+"end": 31.13,
+"type": "word"
+},
+{
+"text": "Kureyşliler",
+"start": 31.41,
+"end": 32.05,
+"type": "word"
+},
+{
+"text": "kazıya",
+"start": 32.13,
+"end": 32.45,
+"type": "word"
+},
+{
+"text": "itiraz",
+"start": 32.57,
+"end": 32.93,
+"type": "word"
+},
+{
+"text": "etti;",
+"start": 33.01,
+"end": 33.73,
+"type": "word"
+},
+{
+"text": "kuyunun",
+"start": 33.77,
+"end": 34.13,
+"type": "word"
+},
+{
+"text": "kime",
+"start": 34.21,
+"end": 34.45,
+"type": "word"
+},
+{
+"text": "ait",
+"start": 34.57,
+"end": 34.69,
+"type": "word"
+},
+{
+"text": "olacağı",
+"start": 34.73,
+"end": 35.09,
+"type": "word"
+},
+{
+"text": "tartışma",
+"start": 35.13,
+"end": 35.57,
+"type": "word"
+},
+{
+"text": "konusu",
+"start": 35.65,
+"end": 35.97,
+"type": "word"
+},
+{
+"text": "oldu.",
+"start": 36.09,
+"end": 36.69,
+"type": "word"
+},
+{
+"text": "Ama",
+"start": 36.73,
+"end": 37.01,
+"type": "word"
+},
+{
+"text": "Abdülmuttalib",
+"start": 37.17,
+"end": 37.97,
+"type": "word"
+},
+{
+"text": "kararlılığından",
+"start": 38.13,
+"end": 38.93,
+"type": "word"
+},
+{
+"text": "vazgeçmedi.",
+"start": 38.97,
+"end": 39.89,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 40.31,
+"end": 40.55,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 40.63,
+"end": 40.71,
+"type": "word"
+},
+{
+"text": "gün",
+"start": 40.79,
+"end": 41.03,
+"type": "word"
+},
+{
+"text": "kazmanın",
+"start": 41.27,
+"end": 41.75,
+"type": "word"
+},
+{
+"text": "ucu",
+"start": 41.83,
+"end": 42.07,
+"type": "word"
+},
+{
+"text": "eski",
+"start": 42.15,
+"end": 42.39,
+"type": "word"
+},
+{
+"text": "taşlara",
+"start": 42.47,
+"end": 42.87,
+"type": "word"
+},
+{
+"text": "çarptı.",
+"start": 42.95,
+"end": 43.63,
+"type": "word"
+},
+{
+"text": "Kuyunun",
+"start": 43.91,
+"end": 44.31,
+"type": "word"
+},
+{
+"text": "ağzı",
+"start": 44.39,
+"end": 44.63,
+"type": "word"
+},
+{
+"text": "ortaya",
+"start": 44.71,
+"end": 45.11,
+"type": "word"
+},
+{
+"text": "çıktı.",
+"start": 45.19,
+"end": 45.79,
+"type": "word"
+},
+{
+"text": "Zemzem",
+"start": 46.07,
+"end": 46.47,
+"type": "word"
+},
+{
+"text": "kuyusu,",
+"start": 46.55,
+"end": 47.35,
+"type": "word"
+},
+{
+"text": "yüzyıllar",
+"start": 47.43,
+"end": 47.99,
+"type": "word"
+},
+{
+"text": "sonra",
+"start": 48.07,
+"end": 48.39,
+"type": "word"
+},
+{
+"text": "yeniden",
+"start": 48.47,
+"end": 48.87,
+"type": "word"
+},
+{
+"text": "bulunmuştu.",
+"start": 48.95,
+"end": 49.83,
+"type": "word"
+}
+]
+}

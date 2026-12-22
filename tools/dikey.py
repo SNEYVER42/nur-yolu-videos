@@ -7,6 +7,8 @@ sahneler.json: {"tts": "tts/<ad>.json", "sahneler": [{"parca": 0, "tip": "gorsel
                "f0": [.5,.5], "f1": [.5,.45], "z": [1.0, 1.05]}, {"parca": 6, "tip": "ayet", "arapca": [...],
                "meal": "...", "kaynak": "..."}, {"parca": 7, "tip": "harita", "noktalar": ["MEKKE", "YEMEN"], "yol": false}],
                "efekt": [["vurgu_darbe", parca, kayma_sn, "vurgu"], ...], "kapak": "kapak.jpg"}
+Diğer tipler: "sayac" (deve ızgarası; "adimlar": [[parca, kayma_sn, sayı, "alt yazı"], ...]), "sa'y" (Safa–Merve arası yedi gidiş geliş).
+"yazi": [{"metin": "360", "y": 330, "boy": 300, "say": 1.2, "an": 0.2, "renk": "sari"}]: görselin üstünde sabit yazı ("say": 0'dan sayma süresi).
 İsteğe bağlı: sahnede "gecis": 0 (sert kesme; varsayılan 0,5 sn erime), "kapak": son 1 saniyede gösterilen kapak görseli.
 Ses var olan bölümden kesilecekse önce tools/kes.py (tts alanı shorts/<ad>/parcalar.json olur).
 Her sahne tts parçasının ilk kelimesinde başlar; bir sonraki sahneye kadar sürer. Geçiş 0,5 sn erime.
@@ -93,17 +95,39 @@ def ust_uste(dst, rgba, cx, y, alfa=1.0):
     dst[y0:y1, x0:x1] = (dst[y0:y1, x0:x1] * (1 - a) + r[:, :, [2, 1, 0]] * a).astype(np.uint8)
 
 
-def ayet_kart(sh):
-    """koyu kahverengi zemin (B1'de beğenilen) + Amiri Arapça + meal + kaynak"""
+def zemin_kart():
+    """koyu kahverengi zemin (B1'de beğenilen)"""
     yy, xx = np.mgrid[0:H, 0:W]
     r = np.sqrt(((xx - W / 2) / W) ** 2 + ((yy - H * 0.42) / H) ** 2)
     zem = np.clip(1.15 - r * 1.3, 0.35, 1.0)[..., None] * np.array([24, 33, 46], np.float32)
     doku = cv2.GaussianBlur(np.random.default_rng(4).normal(0, 6, (H // 4, W // 4)).astype(np.float32), (0, 0), 1.2)
-    zem = np.clip(zem + cv2.resize(doku, (W, H))[..., None], 0, 255).astype(np.uint8)  # sabit doku (titreme yok)
+    return np.clip(zem + cv2.resize(doku, (W, H))[..., None], 0, 255).astype(np.uint8)  # sabit doku (titreme yok)
+
+
+def ayet_kart(sh):
+    """Amiri Arapça + meal + kaynak"""
+    zem = zemin_kart()
     ar = [yazi_rgba(s, os.path.join(FONT, "Amiri-Regular.ttf"), 84, (232, 196, 108, 255), 1300, rtl=True) for s in sh["arapca"]]
     meal = yazi_rgba(sh["meal"], os.path.join(FONT, "Lora-Italic-Variable.ttf"), 62, (246, 234, 208, 255), 1180, 1.35)
     kay = yazi_rgba(sh["kaynak"], os.path.join(FONT, "Cardo-Italic.ttf"), 50, (214, 178, 90, 255), 1100)
     return zem, ar, meal, kay
+
+
+def deve_izgara(n):
+    """10x10 deve; ilk n tanesi yanık"""
+    if "z" not in _IZ:
+        _IZ["z"] = zemin_kart()
+        for ad in ("acik", "koyu"):
+            im = Image.open(os.path.join(KOK, "tools", "varlik", f"deve_{ad}.png")); _IZ[ad] = np.array(im.resize((112, round(112 * im.height / im.width)), Image.LANCZOS))[:, :, :]
+    if n not in _IZ:
+        im = _IZ["z"].copy()
+        for i in range(100):
+            r, q = divmod(i, 10); ust_uste(im, _IZ["acik" if i < n else "koyu"], 720 + (q - 4.5) * 128, 640 + r * 108, 1.0 if i < n else 0.6)
+        _IZ[n] = im
+    return _IZ[n]
+
+
+_IZ = {}
 
 
 def oran(t, a, b):
@@ -150,12 +174,50 @@ def main():
     for s in sh:
         assert s["son"] - s["bas"] > 0.9, s
     cache = {}
+    RENK = {"sari": (255, 205, 60, 255), "krem": (246, 234, 208, 255), "beyaz": (255, 255, 255, 255)}
+
+    def etiket(metin, boy, renk="beyaz", font="Archivo"):
+        k = (metin, boy, renk, font)
+        if k not in cache:
+            yol = os.path.join(FONT, {"Archivo": "ArchivoBlack-Regular.ttf", "Cardo": "Cardo-Bold.ttf"}[font])
+            cache[k] = yazi_rgba(metin, yol, boy, RENK[renk], 1320, 1.15, kontur=max(5, boy // 20))
+        return cache[k]
 
     def sahne_kare(s, t):
+        im = sahne_ham(s, t); tt = t - s["bas"]
+        for y in s.get("yazi", []):
+            m, an = y["metin"], y.get("an", 0.15)
+            if y.get("say"):
+                m = str(round(int(m) * (1 - (1 - oran(tt, an, an + y["say"])) ** 2)))
+            r = etiket(m, y["boy"], y.get("renk", "beyaz"), y.get("font", "Archivo")); ust_uste(im, r, W / 2, y["y"], oran(tt, an, an + 0.3))
+        return im
+
+    def sahne_ham(s, t):
         if s["tip"] == "gorsel":
             if s["dosya"] not in cache:
                 cache[s["dosya"]] = kapla(os.path.join(kl, s["dosya"]))
             return kb_kare(cache[s["dosya"]], s, oran(t, s["bas"], s["son"] + GECIS))
+        if s["tip"] == "sayac":
+            n, alt = next(((n, a) for p, k, n, a in reversed(s["adimlar"]) if pbas[p] + k <= t), s["adimlar"][0][2:])
+            im = deve_izgara(n).copy()
+            ust_uste(im, etiket(f"{n} DEVE", 190, "krem", "Cardo"), W / 2, 330)
+            if alt:
+                ust_uste(im, etiket(alt, 70, "sari"), W / 2, 535)
+            return im
+        if s["tip"] == "sa'y":
+            if "say" not in cache:
+                cache["say"] = hr.tepeler_zemini()
+            im = cache["say"].copy(); tt = t - s["bas"]; adim = (s["son"] - s["bas"] - 0.6) / 7
+            for i in range(7):
+                u = oran(tt, 0.15 + i * adim, 0.15 + (i + 1) * adim)
+                if u > 0:
+                    v = np.linspace(0, 1, 40); y0, y1 = (hr.SAFA[1], hr.MERVE[1]) if i % 2 == 0 else (hr.MERVE[1], hr.SAFA[1])
+                    hr.yol_ciz(im, np.c_[hr.SAFA[0] + (i - 3) * 62 * np.sin(np.pi * v), y0 + (y1 - y0) * v], u, bas=i == 6 or u < 1)
+            for ad, (x, y) in (("MERVE", hr.MERVE), ("SAFA", hr.SAFA)):
+                hr.nokta(im, x, y); r = etiket(ad, 110, "krem", "Cardo"); ust_uste(im, r, x, y + 58 if ad == "SAFA" else y - 62 - r.shape[0])
+            n = min(int(max(tt - 0.15, 0) / adim) + 1, 7)
+            ust_uste(im, etiket(str(n), 420, "sari"), 1130, 760); ust_uste(im, etiket("KEZ", 120, "krem", "Cardo"), 1130, 1130)
+            return im
         if s["tip"] == "harita":
             if "hr" not in cache:
                 cache["hr"] = (hr.zemin(), hr.yol_noktalari())

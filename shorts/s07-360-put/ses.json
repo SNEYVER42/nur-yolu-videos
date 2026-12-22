@@ -1,0 +1,328 @@
+{
+"words": [
+{
+"text": "Kâbe'nin",
+"start": 0.04,
+"end": 0.52,
+"type": "word"
+},
+{
+"text": "çevresinde",
+"start": 0.6,
+"end": 1.24,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 1.4,
+"end": 1.56,
+"type": "word"
+},
+{
+"text": "zamanlar",
+"start": 1.64,
+"end": 2.2,
+"type": "word"
+},
+{
+"text": "üç",
+"start": 2.28,
+"end": 2.44,
+"type": "word"
+},
+{
+"text": "yüz",
+"start": 2.48,
+"end": 2.6,
+"type": "word"
+},
+{
+"text": "altmış",
+"start": 2.68,
+"end": 2.92,
+"type": "word"
+},
+{
+"text": "put",
+"start": 3.0,
+"end": 3.24,
+"type": "word"
+},
+{
+"text": "vardı.",
+"start": 3.4,
+"end": 3.88,
+"type": "word"
+},
+{
+"text": "Mekke",
+"start": 4.23,
+"end": 4.47,
+"type": "word"
+},
+{
+"text": "müşrikleri",
+"start": 4.55,
+"end": 5.11,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 5.27,
+"end": 5.35,
+"type": "word"
+},
+{
+"text": "putlara",
+"start": 5.47,
+"end": 5.75,
+"type": "word"
+},
+{
+"text": "kurbanlar",
+"start": 5.83,
+"end": 6.31,
+"type": "word"
+},
+{
+"text": "sunuyor,",
+"start": 6.39,
+"end": 7.19,
+"type": "word"
+},
+{
+"text": "onların",
+"start": 7.27,
+"end": 7.59,
+"type": "word"
+},
+{
+"text": "kendilerini",
+"start": 7.67,
+"end": 8.31,
+"type": "word"
+},
+{
+"text": "Allah'a",
+"start": 8.39,
+"end": 8.71,
+"type": "word"
+},
+{
+"text": "yaklaştıracağına",
+"start": 8.75,
+"end": 9.51,
+"type": "word"
+},
+{
+"text": "inanıyordu.",
+"start": 9.59,
+"end": 10.39,
+"type": "word"
+},
+{
+"text": "Peki,",
+"start": 10.74,
+"end": 11.34,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 11.54,
+"end": 11.62,
+"type": "word"
+},
+{
+"text": "ev",
+"start": 11.7,
+"end": 11.94,
+"type": "word"
+},
+{
+"text": "en",
+"start": 12.18,
+"end": 12.26,
+"type": "word"
+},
+{
+"text": "başta",
+"start": 12.34,
+"end": 12.66,
+"type": "word"
+},
+{
+"text": "kimin",
+"start": 12.74,
+"end": 12.98,
+"type": "word"
+},
+{
+"text": "için",
+"start": 13.02,
+"end": 13.22,
+"type": "word"
+},
+{
+"text": "yapılmıştı?",
+"start": 13.273,
+"end": 14.1,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 14.45,
+"end": 14.89,
+"type": "word"
+},
+{
+"text": "İbrahim",
+"start": 14.93,
+"end": 15.41,
+"type": "word"
+},
+{
+"text": "ile",
+"start": 15.49,
+"end": 15.73,
+"type": "word"
+},
+{
+"text": "oğlu",
+"start": 15.89,
+"end": 16.21,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 16.29,
+"end": 16.65,
+"type": "word"
+},
+{
+"text": "İsmail,",
+"start": 16.69,
+"end": 17.49,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 17.73,
+"end": 17.81,
+"type": "word"
+},
+{
+"text": "evi",
+"start": 17.89,
+"end": 18.13,
+"type": "word"
+},
+{
+"text": "Allah'a",
+"start": 18.37,
+"end": 18.77,
+"type": "word"
+},
+{
+"text": "kulluk",
+"start": 18.85,
+"end": 19.17,
+"type": "word"
+},
+{
+"text": "için",
+"start": 19.21,
+"end": 19.41,
+"type": "word"
+},
+{
+"text": "yükseltirken",
+"start": 19.49,
+"end": 20.21,
+"type": "word"
+},
+{
+"text": "şöyle",
+"start": 20.45,
+"end": 20.69,
+"type": "word"
+},
+{
+"text": "dua",
+"start": 20.77,
+"end": 20.93,
+"type": "word"
+},
+{
+"text": "etmişti:",
+"start": 21.01,
+"end": 21.73,
+"type": "word"
+},
+{
+"text": "Ey",
+"start": 22.08,
+"end": 22.4,
+"type": "word"
+},
+{
+"text": "Rabbimiz!",
+"start": 22.44,
+"end": 23.32,
+"type": "word"
+},
+{
+"text": "Bizden",
+"start": 23.6,
+"end": 24.0,
+"type": "word"
+},
+{
+"text": "kabul",
+"start": 24.08,
+"end": 24.4,
+"type": "word"
+},
+{
+"text": "buyur.",
+"start": 24.48,
+"end": 25.12,
+"type": "word"
+},
+{
+"text": "Şüphesiz",
+"start": 25.44,
+"end": 25.92,
+"type": "word"
+},
+{
+"text": "Sen",
+"start": 26.0,
+"end": 26.24,
+"type": "word"
+},
+{
+"text": "hakkıyla",
+"start": 26.48,
+"end": 26.88,
+"type": "word"
+},
+{
+"text": "işitensin,",
+"start": 26.96,
+"end": 28.08,
+"type": "word"
+},
+{
+"text": "hakkıyla",
+"start": 28.16,
+"end": 28.64,
+"type": "word"
+},
+{
+"text": "bilensin.",
+"start": 28.72,
+"end": 29.6,
+"type": "word"
+}
+]
+}

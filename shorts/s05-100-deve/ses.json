@@ -1,0 +1,598 @@
+{
+"words": [
+{
+"text": "Peygamber",
+"start": 0.0,
+"end": 0.48,
+"type": "word"
+},
+{
+"text": "Efendimiz'in",
+"start": 0.56,
+"end": 1.12,
+"type": "word"
+},
+{
+"text": "dedesi,",
+"start": 1.2,
+"end": 1.8,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 1.92,
+"end": 2.08,
+"type": "word"
+},
+{
+"text": "oğlunu",
+"start": 2.16,
+"end": 2.48,
+"type": "word"
+},
+{
+"text": "kurban",
+"start": 2.56,
+"end": 2.88,
+"type": "word"
+},
+{
+"text": "etmeye",
+"start": 2.96,
+"end": 3.28,
+"type": "word"
+},
+{
+"text": "söz",
+"start": 3.32,
+"end": 3.52,
+"type": "word"
+},
+{
+"text": "vermişti.",
+"start": 3.6,
+"end": 4.4,
+"type": "word"
+},
+{
+"text": "Yıllar",
+"start": 4.75,
+"end": 5.15,
+"type": "word"
+},
+{
+"text": "geçti.",
+"start": 5.23,
+"end": 5.87,
+"type": "word"
+},
+{
+"text": "Oğulları",
+"start": 6.11,
+"end": 6.59,
+"type": "word"
+},
+{
+"text": "çoğaldı,",
+"start": 6.67,
+"end": 7.55,
+"type": "word"
+},
+{
+"text": "sayıları",
+"start": 7.67,
+"end": 8.03,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 8.11,
+"end": 8.27,
+"type": "word"
+},
+{
+"text": "ulaştı",
+"start": 8.39,
+"end": 8.83,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 9.15,
+"end": 9.31,
+"type": "word"
+},
+{
+"text": "babalarını",
+"start": 9.39,
+"end": 9.87,
+"type": "word"
+},
+{
+"text": "koruyabilecek",
+"start": 9.95,
+"end": 10.59,
+"type": "word"
+},
+{
+"text": "yaşa",
+"start": 10.63,
+"end": 10.83,
+"type": "word"
+},
+{
+"text": "geldiler.",
+"start": 10.91,
+"end": 11.63,
+"type": "word"
+},
+{
+"text": "Abdülmuttalib",
+"start": 11.87,
+"end": 12.67,
+"type": "word"
+},
+{
+"text": "verdiği",
+"start": 12.83,
+"end": 13.23,
+"type": "word"
+},
+{
+"text": "sözü",
+"start": 13.27,
+"end": 13.51,
+"type": "word"
+},
+{
+"text": "hatırladı.",
+"start": 13.55,
+"end": 14.35,
+"type": "word"
+},
+{
+"text": "Oğullar",
+"start": 14.77,
+"end": 15.17,
+"type": "word"
+},
+{
+"text": "arasında",
+"start": 15.25,
+"end": 15.81,
+"type": "word"
+},
+{
+"text": "oklarla",
+"start": 15.97,
+"end": 16.45,
+"type": "word"
+},
+{
+"text": "kura",
+"start": 16.53,
+"end": 16.77,
+"type": "word"
+},
+{
+"text": "çekildi.",
+"start": 16.85,
+"end": 17.57,
+"type": "word"
+},
+{
+"text": "Kura,",
+"start": 17.99,
+"end": 18.63,
+"type": "word"
+},
+{
+"text": "Abdullah'a",
+"start": 18.71,
+"end": 19.27,
+"type": "word"
+},
+{
+"text": "çıktı.",
+"start": 19.31,
+"end": 19.91,
+"type": "word"
+},
+{
+"text": "Ailesi",
+"start": 20.33,
+"end": 20.89,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 20.97,
+"end": 21.05,
+"type": "word"
+},
+{
+"text": "Kureyş'in",
+"start": 21.21,
+"end": 21.69,
+"type": "word"
+},
+{
+"text": "ileri",
+"start": 21.81,
+"end": 21.97,
+"type": "word"
+},
+{
+"text": "gelenleri",
+"start": 22.01,
+"end": 22.57,
+"type": "word"
+},
+{
+"text": "buna",
+"start": 22.65,
+"end": 22.81,
+"type": "word"
+},
+{
+"text": "karşı",
+"start": 22.89,
+"end": 23.21,
+"type": "word"
+},
+{
+"text": "çıktı.",
+"start": 23.25,
+"end": 24.09,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 24.44,
+"end": 24.52,
+"type": "word"
+},
+{
+"text": "başka",
+"start": 24.76,
+"end": 25.0,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 25.08,
+"end": 25.16,
+"type": "word"
+},
+{
+"text": "yol",
+"start": 25.24,
+"end": 25.4,
+"type": "word"
+},
+{
+"text": "arandı.",
+"start": 25.44,
+"end": 26.04,
+"type": "word"
+},
+{
+"text": "O",
+"start": 26.46,
+"end": 26.54,
+"type": "word"
+},
+{
+"text": "dönemde",
+"start": 26.62,
+"end": 27.1,
+"type": "word"
+},
+{
+"text": "diyet",
+"start": 27.26,
+"end": 27.58,
+"type": "word"
+},
+{
+"text": "olarak",
+"start": 27.66,
+"end": 27.9,
+"type": "word"
+},
+{
+"text": "kabul",
+"start": 27.94,
+"end": 28.22,
+"type": "word"
+},
+{
+"text": "edilen",
+"start": 28.3,
+"end": 28.62,
+"type": "word"
+},
+{
+"text": "on",
+"start": 28.78,
+"end": 28.86,
+"type": "word"
+},
+{
+"text": "deveyle",
+"start": 28.94,
+"end": 29.34,
+"type": "word"
+},
+{
+"text": "işe",
+"start": 29.42,
+"end": 29.58,
+"type": "word"
+},
+{
+"text": "başlandı.",
+"start": 29.66,
+"end": 30.22,
+"type": "word"
+},
+{
+"text": "Kura",
+"start": 30.7,
+"end": 31.02,
+"type": "word"
+},
+{
+"text": "Abdullah",
+"start": 31.18,
+"end": 31.66,
+"type": "word"
+},
+{
+"text": "ile",
+"start": 31.78,
+"end": 31.9,
+"type": "word"
+},
+{
+"text": "on",
+"start": 32.06,
+"end": 32.22,
+"type": "word"
+},
+{
+"text": "deve",
+"start": 32.3,
+"end": 32.46,
+"type": "word"
+},
+{
+"text": "arasında",
+"start": 32.58,
+"end": 32.86,
+"type": "word"
+},
+{
+"text": "çekildi.",
+"start": 32.94,
+"end": 33.62,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 33.82,
+"end": 33.98,
+"type": "word"
+},
+{
+"text": "yine",
+"start": 34.14,
+"end": 34.38,
+"type": "word"
+},
+{
+"text": "Abdullah",
+"start": 34.54,
+"end": 35.02,
+"type": "word"
+},
+{
+"text": "çıktı.",
+"start": 35.1,
+"end": 35.74,
+"type": "word"
+},
+{
+"text": "Deve",
+"start": 36.16,
+"end": 36.4,
+"type": "word"
+},
+{
+"text": "sayısı",
+"start": 36.48,
+"end": 36.96,
+"type": "word"
+},
+{
+"text": "onar",
+"start": 37.12,
+"end": 37.44,
+"type": "word"
+},
+{
+"text": "onar",
+"start": 37.52,
+"end": 37.68,
+"type": "word"
+},
+{
+"text": "artırıldı.",
+"start": 37.76,
+"end": 38.52,
+"type": "word"
+},
+{
+"text": "Ama",
+"start": 38.72,
+"end": 38.96,
+"type": "word"
+},
+{
+"text": "kura",
+"start": 39.0,
+"end": 39.36,
+"type": "word"
+},
+{
+"text": "her",
+"start": 39.44,
+"end": 39.6,
+"type": "word"
+},
+{
+"text": "defasında",
+"start": 39.72,
+"end": 40.32,
+"type": "word"
+},
+{
+"text": "Abdullah'ı",
+"start": 40.4,
+"end": 40.8,
+"type": "word"
+},
+{
+"text": "gösterdi.",
+"start": 40.88,
+"end": 41.72,
+"type": "word"
+},
+{
+"text": "Peki",
+"start": 42.0,
+"end": 42.4,
+"type": "word"
+},
+{
+"text": "yüz",
+"start": 42.72,
+"end": 42.88,
+"type": "word"
+},
+{
+"text": "deve",
+"start": 42.96,
+"end": 43.12,
+"type": "word"
+},
+{
+"text": "yetecek",
+"start": 43.2,
+"end": 43.6,
+"type": "word"
+},
+{
+"text": "miydi?",
+"start": 43.64,
+"end": 44.24,
+"type": "word"
+},
+{
+"text": "Sayı",
+"start": 44.66,
+"end": 44.98,
+"type": "word"
+},
+{
+"text": "yüze",
+"start": 45.06,
+"end": 45.3,
+"type": "word"
+},
+{
+"text": "ulaştığında",
+"start": 45.42,
+"end": 46.1,
+"type": "word"
+},
+{
+"text": "kura",
+"start": 46.42,
+"end": 46.74,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 46.82,
+"end": 46.9,
+"type": "word"
+},
+{
+"text": "kez",
+"start": 46.98,
+"end": 47.14,
+"type": "word"
+},
+{
+"text": "develere",
+"start": 47.22,
+"end": 47.62,
+"type": "word"
+},
+{
+"text": "çıktı.",
+"start": 47.7,
+"end": 48.1,
+"type": "word"
+},
+{
+"text": "Abdullah",
+"start": 48.45,
+"end": 49.01,
+"type": "word"
+},
+{
+"text": "kurtulmuştu.",
+"start": 49.09,
+"end": 50.29,
+"type": "word"
+},
+{
+"text": "Onun",
+"start": 50.37,
+"end": 50.53,
+"type": "word"
+},
+{
+"text": "yerine",
+"start": 50.61,
+"end": 51.01,
+"type": "word"
+},
+{
+"text": "yüz",
+"start": 51.25,
+"end": 51.41,
+"type": "word"
+},
+{
+"text": "deve",
+"start": 51.49,
+"end": 51.73,
+"type": "word"
+},
+{
+"text": "kurban",
+"start": 51.77,
+"end": 52.13,
+"type": "word"
+},
+{
+"text": "edildi.",
+"start": 52.21,
+"end": 52.85,
+"type": "word"
+}
+]
+}

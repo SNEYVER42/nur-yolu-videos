@@ -1,0 +1,37 @@
+{
+ "kaynak": "yatay/b01",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b1",
+   "metin": "Zemzem kuyusu, yüzyıllar boyunca kayıptı."
+  },
+  [
+   198.99,
+   210.61
+  ],
+  [
+   211.53,
+   215.17
+  ],
+  [
+   221.47,
+   251.83
+  ]
+ ],
+ "parcalar": [
+  "Zemzem kuyusu, yüzyıllar boyunca kayıptı.",
+  "Rivayete göre Cürhümlüler şehirden ayrılırken",
+  "Zemzem kuyusunu kapattı.",
+  "Kuyunun yeri zamanla unutuldu.",
+  "Peki bu kayıp kuyuyu, yüzyıllar sonra kim bulacaktı?",
+  "Mekke'nin en saygın adamlarından biri Abdülmuttalib'di.",
+  "Siyer kaynaklarının anlattığına göre, Abdülmuttalib gördüğü bir rüya üzerine",
+  "Zemzem kuyusunun yerini aramaya başladı.",
+  "O sırada tek oğlu olan Hâris'in yardımıyla kazmaya başladı.",
+  "Kureyşliler kazıya itiraz etti; kuyunun kime ait olacağı tartışma konusu oldu.",
+  "Ama Abdülmuttalib kararlılığından vazgeçmedi.",
+  "Ve bir gün kazmanın ucu eski taşlara çarptı. Kuyunun ağzı ortaya çıktı.",
+  "Zemzem kuyusu, yüzyıllar sonra yeniden bulunmuştu."
+ ]
+}
