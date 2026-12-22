@@ -35,7 +35,7 @@ jobs:
           # otomatik düzeltme: ses YouTube hedefine (-14 LUFS, tepe -1 dB) çekilir; görüntü kopyalanır (yeniden kodlanmaz)
           I=$(ffmpeg -hide_banner -nostats -i "$V" -vn -af ebur128 -f null - 2>&1 | grep -oP 'I:\s+\K-?[\d.]+(?= LUFS)' | tail -1)
           echo "ölçülen: $I LUFS"
-          if python3 -c "import sys;sys.exit(0 if abs(float('$I')+14)>1.0 else 1)"; then
+          if python3 -c "import sys;sys.exit(0 if abs(float('$I')+14)>2.0 else 1)"; then
             ffmpeg -hide_banner -v error -y -i "$V" -c:v copy -af loudnorm=I=-14:TP=-1:LRA=11 -c:a aac -b:a 192k -movflags +faststart /tmp/v/duz.mp4
             mv /tmp/v/duz.mp4 "$V"; gh release upload "$A" "$V" --clobber; echo "ses seviyesi düzeltildi"
           fi
