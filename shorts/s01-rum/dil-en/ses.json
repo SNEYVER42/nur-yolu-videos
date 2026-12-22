@@ -1,0 +1,1330 @@
+{
+"words": [
+{
+"text": "The",
+"start": 0.0,
+"end": 0.16,
+"type": "word"
+},
+{
+"text": "two",
+"start": 0.24,
+"end": 0.4,
+"type": "word"
+},
+{
+"text": "great",
+"start": 0.48,
+"end": 0.72,
+"type": "word"
+},
+{
+"text": "empires",
+"start": 0.8,
+"end": 1.28,
+"type": "word"
+},
+{
+"text": "of",
+"start": 1.36,
+"end": 1.44,
+"type": "word"
+},
+{
+"text": "the",
+"start": 1.48,
+"end": 1.52,
+"type": "word"
+},
+{
+"text": "age",
+"start": 1.68,
+"end": 1.92,
+"type": "word"
+},
+{
+"text": "were",
+"start": 2.0,
+"end": 2.08,
+"type": "word"
+},
+{
+"text": "at",
+"start": 2.16,
+"end": 2.24,
+"type": "word"
+},
+{
+"text": "war:",
+"start": 2.32,
+"end": 3.04,
+"type": "word"
+},
+{
+"text": "Byzantium",
+"start": 3.12,
+"end": 3.76,
+"type": "word"
+},
+{
+"text": "and",
+"start": 3.92,
+"end": 4.0,
+"type": "word"
+},
+{
+"text": "Persia.",
+"start": 4.08,
+"end": 4.88,
+"type": "word"
+},
+{
+"text": "And",
+"start": 5.2,
+"end": 5.28,
+"type": "word"
+},
+{
+"text": "the",
+"start": 5.36,
+"end": 5.4,
+"type": "word"
+},
+{
+"text": "Qur'an",
+"start": 5.44,
+"end": 5.84,
+"type": "word"
+},
+{
+"text": "foretold",
+"start": 5.92,
+"end": 6.48,
+"type": "word"
+},
+{
+"text": "that",
+"start": 6.56,
+"end": 6.64,
+"type": "word"
+},
+{
+"text": "the",
+"start": 6.68,
+"end": 6.72,
+"type": "word"
+},
+{
+"text": "defeated",
+"start": 6.84,
+"end": 7.28,
+"type": "word"
+},
+{
+"text": "side",
+"start": 7.36,
+"end": 7.6,
+"type": "word"
+},
+{
+"text": "would",
+"start": 7.68,
+"end": 7.84,
+"type": "word"
+},
+{
+"text": "win",
+"start": 7.92,
+"end": 8.16,
+"type": "word"
+},
+{
+"text": "within",
+"start": 8.24,
+"end": 8.4,
+"type": "word"
+},
+{
+"text": "a",
+"start": 8.48,
+"end": 8.56,
+"type": "word"
+},
+{
+"text": "few",
+"start": 8.64,
+"end": 8.72,
+"type": "word"
+},
+{
+"text": "years.",
+"start": 8.88,
+"end": 9.52,
+"type": "word"
+},
+{
+"text": "The",
+"start": 9.74,
+"end": 9.9,
+"type": "word"
+},
+{
+"text": "year",
+"start": 9.98,
+"end": 10.14,
+"type": "word"
+},
+{
+"text": "was",
+"start": 10.22,
+"end": 10.38,
+"type": "word"
+},
+{
+"text": "six",
+"start": 10.46,
+"end": 10.62,
+"type": "word"
+},
+{
+"text": "hundred",
+"start": 10.7,
+"end": 10.94,
+"type": "word"
+},
+{
+"text": "and",
+"start": 11.06,
+"end": 11.18,
+"type": "word"
+},
+{
+"text": "fourteen.",
+"start": 11.3,
+"end": 12.22,
+"type": "word"
+},
+{
+"text": "The",
+"start": 12.3,
+"end": 12.38,
+"type": "word"
+},
+{
+"text": "Persians",
+"start": 12.5,
+"end": 12.86,
+"type": "word"
+},
+{
+"text": "had",
+"start": 12.94,
+"end": 13.02,
+"type": "word"
+},
+{
+"text": "taken",
+"start": 13.18,
+"end": 13.34,
+"type": "word"
+},
+{
+"text": "Jerusalem,",
+"start": 13.42,
+"end": 14.3,
+"type": "word"
+},
+{
+"text": "and",
+"start": 14.42,
+"end": 14.54,
+"type": "word"
+},
+{
+"text": "seized",
+"start": 14.58,
+"end": 14.94,
+"type": "word"
+},
+{
+"text": "Syria",
+"start": 15.02,
+"end": 15.5,
+"type": "word"
+},
+{
+"text": "and",
+"start": 15.58,
+"end": 15.66,
+"type": "word"
+},
+{
+"text": "Palestine.",
+"start": 15.74,
+"end": 16.54,
+"type": "word"
+},
+{
+"text": "The",
+"start": 16.76,
+"end": 16.84,
+"type": "word"
+},
+{
+"text": "Byzantine",
+"start": 16.92,
+"end": 17.48,
+"type": "word"
+},
+{
+"text": "emperor",
+"start": 17.6,
+"end": 17.88,
+"type": "word"
+},
+{
+"text": "Heraclius",
+"start": 17.96,
+"end": 18.68,
+"type": "word"
+},
+{
+"text": "faced",
+"start": 18.84,
+"end": 19.08,
+"type": "word"
+},
+{
+"text": "the",
+"start": 19.12,
+"end": 19.16,
+"type": "word"
+},
+{
+"text": "gravest",
+"start": 19.32,
+"end": 19.8,
+"type": "word"
+},
+{
+"text": "crisis",
+"start": 19.88,
+"end": 20.36,
+"type": "word"
+},
+{
+"text": "of",
+"start": 20.4,
+"end": 20.44,
+"type": "word"
+},
+{
+"text": "his",
+"start": 20.52,
+"end": 20.6,
+"type": "word"
+},
+{
+"text": "empire.",
+"start": 20.68,
+"end": 21.4,
+"type": "word"
+},
+{
+"text": "When",
+"start": 21.62,
+"end": 21.78,
+"type": "word"
+},
+{
+"text": "the",
+"start": 21.82,
+"end": 21.86,
+"type": "word"
+},
+{
+"text": "news",
+"start": 21.94,
+"end": 22.26,
+"type": "word"
+},
+{
+"text": "reached",
+"start": 22.3,
+"end": 22.5,
+"type": "word"
+},
+{
+"text": "Mecca,",
+"start": 22.58,
+"end": 23.3,
+"type": "word"
+},
+{
+"text": "the",
+"start": 23.34,
+"end": 23.38,
+"type": "word"
+},
+{
+"text": "idolaters",
+"start": 23.46,
+"end": 24.1,
+"type": "word"
+},
+{
+"text": "rejoiced.",
+"start": 24.22,
+"end": 25.3,
+"type": "word"
+},
+{
+"text": "They",
+"start": 25.38,
+"end": 25.46,
+"type": "word"
+},
+{
+"text": "wanted",
+"start": 25.62,
+"end": 25.78,
+"type": "word"
+},
+{
+"text": "the",
+"start": 25.86,
+"end": 25.94,
+"type": "word"
+},
+{
+"text": "Persians,",
+"start": 26.1,
+"end": 26.66,
+"type": "word"
+},
+{
+"text": "who",
+"start": 26.74,
+"end": 26.82,
+"type": "word"
+},
+{
+"text": "had",
+"start": 26.9,
+"end": 27.06,
+"type": "word"
+},
+{
+"text": "no",
+"start": 27.14,
+"end": 27.3,
+"type": "word"
+},
+{
+"text": "scripture,",
+"start": 27.38,
+"end": 28.02,
+"type": "word"
+},
+{
+"text": "to",
+"start": 28.06,
+"end": 28.1,
+"type": "word"
+},
+{
+"text": "win.",
+"start": 28.26,
+"end": 28.82,
+"type": "word"
+},
+{
+"text": "The",
+"start": 29.04,
+"end": 29.2,
+"type": "word"
+},
+{
+"text": "Muslims",
+"start": 29.4,
+"end": 29.68,
+"type": "word"
+},
+{
+"text": "were",
+"start": 29.8,
+"end": 29.92,
+"type": "word"
+},
+{
+"text": "saddened,",
+"start": 29.96,
+"end": 30.8,
+"type": "word"
+},
+{
+"text": "for",
+"start": 30.88,
+"end": 30.96,
+"type": "word"
+},
+{
+"text": "the",
+"start": 31.04,
+"end": 31.08,
+"type": "word"
+},
+{
+"text": "Romans",
+"start": 31.12,
+"end": 31.6,
+"type": "word"
+},
+{
+"text": "were",
+"start": 31.68,
+"end": 31.84,
+"type": "word"
+},
+{
+"text": "People",
+"start": 32.0,
+"end": 32.16,
+"type": "word"
+},
+{
+"text": "of",
+"start": 32.2,
+"end": 32.24,
+"type": "word"
+},
+{
+"text": "the",
+"start": 32.32,
+"end": 32.4,
+"type": "word"
+},
+{
+"text": "Book.",
+"start": 32.48,
+"end": 33.04,
+"type": "word"
+},
+{
+"text": "Then",
+"start": 33.26,
+"end": 33.58,
+"type": "word"
+},
+{
+"text": "these",
+"start": 33.82,
+"end": 34.06,
+"type": "word"
+},
+{
+"text": "verses",
+"start": 34.14,
+"end": 34.54,
+"type": "word"
+},
+{
+"text": "were",
+"start": 34.62,
+"end": 34.7,
+"type": "word"
+},
+{
+"text": "revealed:",
+"start": 34.86,
+"end": 35.58,
+"type": "word"
+},
+{
+"text": "The",
+"start": 35.8,
+"end": 35.96,
+"type": "word"
+},
+{
+"text": "Romans",
+"start": 36.08,
+"end": 36.36,
+"type": "word"
+},
+{
+"text": "have",
+"start": 36.44,
+"end": 36.52,
+"type": "word"
+},
+{
+"text": "been",
+"start": 36.6,
+"end": 36.68,
+"type": "word"
+},
+{
+"text": "defeated",
+"start": 36.8,
+"end": 37.24,
+"type": "word"
+},
+{
+"text": "in",
+"start": 37.28,
+"end": 37.32,
+"type": "word"
+},
+{
+"text": "a",
+"start": 37.4,
+"end": 37.44,
+"type": "word"
+},
+{
+"text": "nearby",
+"start": 37.48,
+"end": 37.88,
+"type": "word"
+},
+{
+"text": "land.",
+"start": 37.96,
+"end": 38.64,
+"type": "word"
+},
+{
+"text": "But",
+"start": 38.92,
+"end": 39.0,
+"type": "word"
+},
+{
+"text": "after",
+"start": 39.08,
+"end": 39.32,
+"type": "word"
+},
+{
+"text": "their",
+"start": 39.4,
+"end": 39.48,
+"type": "word"
+},
+{
+"text": "defeat,",
+"start": 39.6,
+"end": 40.28,
+"type": "word"
+},
+{
+"text": "they",
+"start": 40.32,
+"end": 40.36,
+"type": "word"
+},
+{
+"text": "will",
+"start": 40.44,
+"end": 40.52,
+"type": "word"
+},
+{
+"text": "be",
+"start": 40.6,
+"end": 40.68,
+"type": "word"
+},
+{
+"text": "victorious",
+"start": 40.72,
+"end": 41.4,
+"type": "word"
+},
+{
+"text": "within",
+"start": 41.48,
+"end": 41.64,
+"type": "word"
+},
+{
+"text": "a",
+"start": 41.72,
+"end": 41.8,
+"type": "word"
+},
+{
+"text": "few",
+"start": 41.88,
+"end": 42.04,
+"type": "word"
+},
+{
+"text": "years.",
+"start": 42.12,
+"end": 42.88,
+"type": "word"
+},
+{
+"text": "The",
+"start": 43.24,
+"end": 43.32,
+"type": "word"
+},
+{
+"text": "command",
+"start": 43.4,
+"end": 43.8,
+"type": "word"
+},
+{
+"text": "belongs",
+"start": 43.88,
+"end": 44.28,
+"type": "word"
+},
+{
+"text": "to",
+"start": 44.32,
+"end": 44.36,
+"type": "word"
+},
+{
+"text": "Allah,",
+"start": 44.52,
+"end": 45.16,
+"type": "word"
+},
+{
+"text": "before",
+"start": 45.32,
+"end": 45.8,
+"type": "word"
+},
+{
+"text": "and",
+"start": 46.04,
+"end": 46.2,
+"type": "word"
+},
+{
+"text": "after.",
+"start": 46.36,
+"end": 47.04,
+"type": "word"
+},
+{
+"text": "And",
+"start": 47.32,
+"end": 47.48,
+"type": "word"
+},
+{
+"text": "on",
+"start": 47.56,
+"end": 47.64,
+"type": "word"
+},
+{
+"text": "that",
+"start": 47.76,
+"end": 47.88,
+"type": "word"
+},
+{
+"text": "day,",
+"start": 48.04,
+"end": 48.44,
+"type": "word"
+},
+{
+"text": "the",
+"start": 48.52,
+"end": 48.56,
+"type": "word"
+},
+{
+"text": "believers",
+"start": 48.6,
+"end": 49.24,
+"type": "word"
+},
+{
+"text": "will",
+"start": 49.32,
+"end": 49.4,
+"type": "word"
+},
+{
+"text": "rejoice.",
+"start": 49.48,
+"end": 50.44,
+"type": "word"
+},
+{
+"text": "Abu",
+"start": 50.66,
+"end": 50.86,
+"type": "word"
+},
+{
+"text": "Bakr",
+"start": 50.9,
+"end": 51.22,
+"type": "word"
+},
+{
+"text": "proclaimed",
+"start": 51.3,
+"end": 51.78,
+"type": "word"
+},
+{
+"text": "these",
+"start": 51.9,
+"end": 52.02,
+"type": "word"
+},
+{
+"text": "verses",
+"start": 52.14,
+"end": 52.42,
+"type": "word"
+},
+{
+"text": "in",
+"start": 52.5,
+"end": 52.58,
+"type": "word"
+},
+{
+"text": "Mecca.",
+"start": 52.62,
+"end": 53.06,
+"type": "word"
+},
+{
+"text": "The",
+"start": 53.54,
+"end": 53.62,
+"type": "word"
+},
+{
+"text": "Quraysh",
+"start": 53.7,
+"end": 54.1,
+"type": "word"
+},
+{
+"text": "opposed",
+"start": 54.18,
+"end": 54.58,
+"type": "word"
+},
+{
+"text": "him,",
+"start": 54.7,
+"end": 55.06,
+"type": "word"
+},
+{
+"text": "and",
+"start": 55.14,
+"end": 55.22,
+"type": "word"
+},
+{
+"text": "they",
+"start": 55.3,
+"end": 55.38,
+"type": "word"
+},
+{
+"text": "made",
+"start": 55.46,
+"end": 55.54,
+"type": "word"
+},
+{
+"text": "a",
+"start": 55.62,
+"end": 55.66,
+"type": "word"
+},
+{
+"text": "wager.",
+"start": 55.7,
+"end": 56.38,
+"type": "word"
+},
+{
+"text": "According",
+"start": 56.66,
+"end": 57.06,
+"type": "word"
+},
+{
+"text": "to",
+"start": 57.1,
+"end": 57.14,
+"type": "word"
+},
+{
+"text": "the",
+"start": 57.18,
+"end": 57.22,
+"type": "word"
+},
+{
+"text": "narration,",
+"start": 57.3,
+"end": 58.1,
+"type": "word"
+},
+{
+"text": "this",
+"start": 58.18,
+"end": 58.34,
+"type": "word"
+},
+{
+"text": "was",
+"start": 58.42,
+"end": 58.5,
+"type": "word"
+},
+{
+"text": "before",
+"start": 58.7,
+"end": 58.9,
+"type": "word"
+},
+{
+"text": "wagering",
+"start": 58.98,
+"end": 59.38,
+"type": "word"
+},
+{
+"text": "was",
+"start": 59.46,
+"end": 59.54,
+"type": "word"
+},
+{
+"text": "forbidden.",
+"start": 59.62,
+"end": 60.34,
+"type": "word"
+},
+{
+"text": "The",
+"start": 60.56,
+"end": 60.72,
+"type": "word"
+},
+{
+"text": "term",
+"start": 60.88,
+"end": 61.04,
+"type": "word"
+},
+{
+"text": "was",
+"start": 61.12,
+"end": 61.2,
+"type": "word"
+},
+{
+"text": "set",
+"start": 61.32,
+"end": 61.44,
+"type": "word"
+},
+{
+"text": "at",
+"start": 61.56,
+"end": 61.68,
+"type": "word"
+},
+{
+"text": "six",
+"start": 61.76,
+"end": 62.0,
+"type": "word"
+},
+{
+"text": "years.",
+"start": 62.08,
+"end": 62.72,
+"type": "word"
+},
+{
+"text": "Six",
+"start": 62.96,
+"end": 63.2,
+"type": "word"
+},
+{
+"text": "years",
+"start": 63.32,
+"end": 63.44,
+"type": "word"
+},
+{
+"text": "passed,",
+"start": 63.52,
+"end": 64.16,
+"type": "word"
+},
+{
+"text": "and",
+"start": 64.2,
+"end": 64.24,
+"type": "word"
+},
+{
+"text": "the",
+"start": 64.32,
+"end": 64.36,
+"type": "word"
+},
+{
+"text": "Romans",
+"start": 64.4,
+"end": 64.88,
+"type": "word"
+},
+{
+"text": "still",
+"start": 65.04,
+"end": 65.2,
+"type": "word"
+},
+{
+"text": "had",
+"start": 65.28,
+"end": 65.36,
+"type": "word"
+},
+{
+"text": "not",
+"start": 65.44,
+"end": 65.6,
+"type": "word"
+},
+{
+"text": "won.",
+"start": 65.68,
+"end": 66.16,
+"type": "word"
+},
+{
+"text": "The",
+"start": 66.4,
+"end": 66.48,
+"type": "word"
+},
+{
+"text": "idolaters",
+"start": 66.56,
+"end": 67.2,
+"type": "word"
+},
+{
+"text": "thought",
+"start": 67.28,
+"end": 67.52,
+"type": "word"
+},
+{
+"text": "they",
+"start": 67.6,
+"end": 67.76,
+"type": "word"
+},
+{
+"text": "had",
+"start": 67.84,
+"end": 67.92,
+"type": "word"
+},
+{
+"text": "won",
+"start": 68.0,
+"end": 68.16,
+"type": "word"
+},
+{
+"text": "the",
+"start": 68.2,
+"end": 68.24,
+"type": "word"
+},
+{
+"text": "wager.",
+"start": 68.32,
+"end": 69.04,
+"type": "word"
+},
+{
+"text": "But",
+"start": 69.26,
+"end": 69.42,
+"type": "word"
+},
+{
+"text": "in",
+"start": 69.5,
+"end": 69.58,
+"type": "word"
+},
+{
+"text": "Arabic,",
+"start": 69.66,
+"end": 70.3,
+"type": "word"
+},
+{
+"text": "the",
+"start": 70.38,
+"end": 70.46,
+"type": "word"
+},
+{
+"text": "word",
+"start": 70.58,
+"end": 70.7,
+"type": "word"
+},
+{
+"text": "for",
+"start": 70.78,
+"end": 70.86,
+"type": "word"
+},
+{
+"text": "a",
+"start": 70.9,
+"end": 70.94,
+"type": "word"
+},
+{
+"text": "few",
+"start": 71.02,
+"end": 71.18,
+"type": "word"
+},
+{
+"text": "years",
+"start": 71.34,
+"end": 71.74,
+"type": "word"
+},
+{
+"text": "means",
+"start": 71.94,
+"end": 72.14,
+"type": "word"
+},
+{
+"text": "three",
+"start": 72.22,
+"end": 72.46,
+"type": "word"
+},
+{
+"text": "to",
+"start": 72.54,
+"end": 72.7,
+"type": "word"
+},
+{
+"text": "nine.",
+"start": 72.86,
+"end": 73.5,
+"type": "word"
+},
+{
+"text": "And",
+"start": 73.58,
+"end": 73.66,
+"type": "word"
+},
+{
+"text": "in",
+"start": 73.7,
+"end": 73.74,
+"type": "word"
+},
+{
+"text": "the",
+"start": 73.82,
+"end": 73.9,
+"type": "word"
+},
+{
+"text": "seventh",
+"start": 73.98,
+"end": 74.3,
+"type": "word"
+},
+{
+"text": "year,",
+"start": 74.38,
+"end": 74.86,
+"type": "word"
+},
+{
+"text": "the",
+"start": 74.9,
+"end": 74.94,
+"type": "word"
+},
+{
+"text": "Romans",
+"start": 75.02,
+"end": 75.42,
+"type": "word"
+},
+{
+"text": "defeated",
+"start": 75.5,
+"end": 75.98,
+"type": "word"
+},
+{
+"text": "the",
+"start": 76.02,
+"end": 76.06,
+"type": "word"
+},
+{
+"text": "Persians.",
+"start": 76.14,
+"end": 76.94,
+"type": "word"
+},
+{
+"text": "According",
+"start": 77.16,
+"end": 77.64,
+"type": "word"
+},
+{
+"text": "to",
+"start": 77.68,
+"end": 77.72,
+"type": "word"
+},
+{
+"text": "the",
+"start": 77.76,
+"end": 77.8,
+"type": "word"
+},
+{
+"text": "narration,",
+"start": 77.88,
+"end": 78.84,
+"type": "word"
+},
+{
+"text": "many",
+"start": 78.92,
+"end": 79.16,
+"type": "word"
+},
+{
+"text": "who",
+"start": 79.28,
+"end": 79.4,
+"type": "word"
+},
+{
+"text": "saw",
+"start": 79.44,
+"end": 79.64,
+"type": "word"
+},
+{
+"text": "this",
+"start": 79.72,
+"end": 79.88,
+"type": "word"
+},
+{
+"text": "became",
+"start": 79.96,
+"end": 80.28,
+"type": "word"
+},
+{
+"text": "Muslim.",
+"start": 80.36,
+"end": 81.32,
+"type": "word"
+},
+{
+"text": "What",
+"start": 81.4,
+"end": 81.48,
+"type": "word"
+},
+{
+"text": "the",
+"start": 81.56,
+"end": 81.6,
+"type": "word"
+},
+{
+"text": "Qur'an",
+"start": 81.64,
+"end": 82.04,
+"type": "word"
+},
+{
+"text": "foretold",
+"start": 82.12,
+"end": 82.76,
+"type": "word"
+},
+{
+"text": "had",
+"start": 82.88,
+"end": 83.0,
+"type": "word"
+},
+{
+"text": "come",
+"start": 83.12,
+"end": 83.24,
+"type": "word"
+},
+{
+"text": "true,",
+"start": 83.32,
+"end": 83.96,
+"type": "word"
+},
+{
+"text": "right",
+"start": 84.04,
+"end": 84.28,
+"type": "word"
+},
+{
+"text": "on",
+"start": 84.36,
+"end": 84.44,
+"type": "word"
+},
+{
+"text": "time.",
+"start": 84.52,
+"end": 85.16,
+"type": "word"
+}
+]
+}
