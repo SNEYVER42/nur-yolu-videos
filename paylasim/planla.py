@@ -23,10 +23,10 @@ kanallar = gql("query($o:OrganizationId!){channels(input:{organizationId:$o}){id
 kanal = {c["service"]: c["id"] for c in kanallar}
 print("SONUC hesaplar", [(c["service"], c["name"], c["displayName"]) for c in kanallar])
 
-ONBELLEK = {}
+ONBELLEK, TASINAN = {}, set()
 
-def gonderiler(c):  # deneme kipinde kanal başına tek istek (Buffer istek sınırı)
-    if CANLI or c not in ONBELLEK: ONBELLEK[c] = cek(c)
+def gonderiler(c):  # kanal başına tek istek (Buffer istek sınırı); yeni gönderiden sonra önbellek silinir
+    if c not in ONBELLEK: ONBELLEK[c] = cek(c)
     return ONBELLEK[c]
 
 def cek(c):  # shortcut: ilk 100 gönderi, kanal 100'ü geçince sayfalama ekle
@@ -51,12 +51,20 @@ for v in json.load(open("paylasim/plan.json", encoding="utf-8")):
         if eski and not var(c, v["dosya"]):  # planlı gönderinin videosunu/metnini değiştir
             print("SONUC DEĞİŞECEK", svc, v["eski"], "->", v["dosya"])
             if CANLI:
-                gonder("editPost", "EditPostInput", {"id": eski[0]["id"]}, svc, v, zaman)
+                gonder("editPost", "EditPostInput", {"id": eski[0]["id"]}, svc, v, zaman); ONBELLEK.pop(c)
                 print("SONUC Buffer'da", svc, [(p["status"], p["dueAt"], p["text"][:40]) for p in var(c, v["dosya"])], "eski kalan:", len(var(c, v["eski"])))
+            continue
+        kayan = [p for p in var(c, v["dosya"]) if p["status"] == "scheduled" and datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")) != zaman]
+        if kayan:  # planlı gönderinin saatini plan.json'daki saate çek (yeni gönderi açmaz)
+            print("SONUC SAAT DEĞİŞECEK", svc, v["dosya"], kayan[0]["dueAt"], "->", v[svc])
+            if CANLI: gonder("editPost", "EditPostInput", {"id": kayan[0]["id"]}, svc, v, zaman); TASINAN.add(c)
             continue
         if var(c, v["dosya"]): print("SONUC zaten var", svc, v["dosya"], [(p["status"], p["dueAt"], p["externalLink"]) for p in var(c, v["dosya"])]); continue
         if zaman < datetime.now(timezone.utc) + timedelta(minutes=10): print("SONUC saat geçmiş, atlandı", svc, v["dosya"]); continue
         print("SONUC", "PLANLANIYOR" if CANLI else "DENEME", svc, v["dosya"], zaman)
         if not CANLI: continue
-        gonder("createPost", "CreatePostInput", {"channelId": c, "needsApproval": False}, svc, v, zaman)
+        gonder("createPost", "CreatePostInput", {"channelId": c, "needsApproval": False}, svc, v, zaman); ONBELLEK.pop(c)
         print("SONUC Buffer'da", svc, [(p["status"], p["dueAt"], p["text"][:40]) for p in var(c, v["dosya"])])
+
+for svc, c in kanal.items():  # saati değişen kanalları tek istekle geri oku
+    if c in TASINAN: print("SONUC son hali", svc, sorted((p["dueAt"], p["status"], p["assets"][0]["source"].split("/")[-1]) for p in cek(c) if p["status"] == "scheduled" and p["assets"]))

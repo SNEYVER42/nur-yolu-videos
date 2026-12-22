@@ -34,7 +34,7 @@ Sizce Mekkeliler bu ordu karşısında ne yaptı? Cevabı sıradaki videoda. �
 
 ## 3. Ebrehe, Abdülmuttalib'e Neden Şaşırdı?
 
-**Gün:** 25 Aralık 2026 Cuma, 20:00
+**Gün:** 24 Aralık 2026 Perşembe, 20:00
 
 Başlık
 ```
@@ -63,7 +63,7 @@ Bu cevabı daha önce duymuş muydunuz? 🤍
 
 ## 4. Ebrehe'nin Fili Mekke'ye Neden Yürümedi?
 
-**Gün:** 27 Aralık 2026 Pazar, 20:00
+**Gün:** 25 Aralık 2026 Cuma, 20:00
 
 Başlık
 ```
@@ -92,7 +92,7 @@ Fîl Sûresi'ni ezbere bilenler yoruma "biliyorum" yazsın. 🤍
 
 ## 5. Peygamberimizin Dedesi Neden 100 Deve Kurban Etti?
 
-**Gün:** 29 Aralık 2026 Salı, 20:00
+**Gün:** 26 Aralık 2026 Cumartesi, 20:00
 
 Başlık
 ```
@@ -121,7 +121,7 @@ Kuranın yüzüncü devede döneceğini tahmin etmiş miydiniz? 🤍
 
 ## 6. Zemzem Kuyusu Yüzyıllarca Neden Kayıptı?
 
-**Gün:** 1 Ocak 2027 Cuma, 20:00
+**Gün:** 27 Aralık 2026 Pazar, 20:00
 
 Başlık
 ```
@@ -150,7 +150,7 @@ Zemzem içmek nasip oldu mu? 🤍
 
 ## 7. 360 Put Vardı: Kâbe Kimin İçin Yapıldı?
 
-**Gün:** 3 Ocak 2027 Pazar, 20:00
+**Gün:** 28 Aralık 2026 Pazartesi, 20:00
 
 Başlık
 ```
@@ -179,7 +179,7 @@ Bu duayı bugün kimin için edersiniz? 🤍
 
 ## 8. Hz. Hacer Safa ile Merve Arasında Neden Koştu?
 
-**Gün:** 5 Ocak 2027 Salı, 20:00
+**Gün:** 29 Aralık 2026 Salı, 20:00
 
 Başlık
 ```
