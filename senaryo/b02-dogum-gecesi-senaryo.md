@@ -1,4 +1,4 @@
-# Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v3, zayıf rivayetler çıkarıldı; internet kontrolünden geçti 22.12.2026)
+# Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v4, zayıf rivayetlerin tamamı çıkarıldı; internet kontrolünden geçti 22.12.2026)
 
 Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verildi. "başla" gelmeden ses ve render yok.
 İki ses: **ANLATICI** ve yalnız ayet/hadis mealleri için **ALINTI**.
@@ -11,9 +11,9 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Abdullah, bir ticaret yolculuğundan dönerken hastalanmış, bugün Medine dediğimiz Yesrib'de vefat etmişti. Geride genç eşi Âmine kaldı. Bir de henüz doğmamış bir çocuk.
 
-**ANLATICI:** O çocuğun doğumu hakkında asırlardır çok şey anlatılır. Uzak ülkelere ulaşan bir ışık. Sarsılan bir saray. Bin yıldır yanarken bir gecede sönen bir ateş.
+**ANLATICI:** O çocuğun doğumu hakkında asırlardır çok şey anlatılır. Biz bu bölümde yalnız sağlam kaynaklara bakacağız.
 
-**ANLATICI:** Peki bunların hangisi sağlam kaynaklara dayanıyor? Annesi gerçekten ne gördü? Ve bu çocuk, babasından sonra neden annesinden de ayrılacaktı?
+**ANLATICI:** Annesi gerçekten ne gördü? Gördüğü ışık, neden çok uzak bir ülkeye uzanıyordu? Ve bu çocuk, babasından sonra neden annesinden de ayrılacaktı?
 
 ### 2. Fil Yılı'nda Mekke
 
@@ -63,7 +63,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Şam, o çağda bugünkü Suriye ve çevresinin adıydı. Mekke'den kervanla haftalar süren bir yol. Hadis âlimleri arasında, bu rivayeti hasen kabul edenler de sahih kabul edenler de vardır. Bazı rivayetler bu nuru hamilelik dönemiyle, bazıları doğum anıyla ilişkilendirir.
 
-**ANLATICI:** Bazı rivayetlerde bir şehrin adı da geçer: Busrâ. Şam yolunda, kervanların uğradığı, taş yapılarıyla bilinen eski bir şehir. Işık, bir gün bu çocuğun da yürüyeceği yolun üzerine düşmüştü.
+**ANLATICI:** Bazı rivayetlerde bir şehrin adı da geçer: Busrâ. Şam yolunda, kervanların uğradığı, taş yapılarıyla bilinen eski bir şehir. Bu ismi aklınızda tutun. Çünkü ona yeniden döneceğiz.
 
 **ANLATICI:** Fakat bu cümlede bir ışıktan fazlası var. İki peygamberin adı geçiyor. Biri dua etmişti. Diğeri müjde vermişti. Onlar ne söylemişti?
 
@@ -79,37 +79,47 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Bir dua, Kâbe'nin yanında yapılmıştı. Bir müjde, asırlar sonra verilmişti. Şimdi, duanın yapıldığı aynı şehirde, bir çocuk doğmuştu.
 
-**ANLATICI:** Ama o geceye dair en çok anlatılanlar bunlar değildir. Çoğu insan önce bir sarayı duyar.
+**ANLATICI:** Peki ya o ışık? Neden Mekke'de kalmamış, ta Şam'a uzanmıştı?
 
-### 6. Saray gerçekten sarsıldı mı?
+### 6. Işığın uzandığı şehir
 
-**ANLATICI:** Anlatılan şudur: O gece, Sâsânî hükümdarı Kisrâ'nın sarayı sarsıldı. On dört burcu yıkıldı. İran'da bin yıldır yanan ateş söndü. Sâve Gölü'nün suyu çekildi.
+**ANLATICI:** Bu sorunun cevabını kesin olarak bilemeyiz. Ama yıllar sonra yaşanan bir olay, o şehrin adını yeniden karşımıza çıkarır.
 
-**ANLATICI:** Bu haberi belki siz de defalarca duydunuz. Peki kaynağı nedir?
+**ANLATICI:** Aradan elli yılı aşkın bir zaman geçti. O çocuk büyüdü. Allah'ın elçisi oldu. Ve Şam topraklarına bir mektup gönderdi.
 
-**ANLATICI:** Haber, Taberî'nin tarihinde ve Beyhakî'nin eserinde yer alır. Ama bir haberin eski bir kitapta bulunması, onun sağlam olduğunu göstermeye yetmez. Âlimler bir soru daha sorar: Bunu kim, kimden duydu?
+**ANLATICI:** Sahih Buhârî'de anlatıldığına göre mektup, önce bir şehrin yöneticisine verildi. O şehir, Busrâ'ydı. Mektup oradan, Bizans imparatoru Herakleios'a ulaştırıldı.
 
-**ANLATICI:** Bu haberin yolunu takip ettiğimizde, bir adama ulaşırız. O, haberi babasından aktarır. Babasının ise yüz elli yaşına ulaştığı söylenir.
+**ANLATICI:** Herakleios, bu peygamberi tanıyan birini aradı. O günlerde ticaret için Şam'da bulunan Ebû Süfyân'ı huzuruna çağırttı. Ebû Süfyân o sırada Müslüman değildi. Peygamber Efendimiz'in karşısında yer alıyordu.
 
-**ANLATICI:** Günümüze ulaşan en eski siyer metinlerinden İbn Hişâm'ın kitabı, doğumu anlatırken bu olaylardan söz etmez. Haberi eserlerine alan ve doğumun bir işareti sayan âlimler olmuştur. Fakat senedini inceleyen birçok araştırmacı, onu zayıf bulur.
+**ANLATICI:** İmparator ona ilk olarak şunu sordu: Onun soyu, sizin aranızda nasıldır?
 
-**ANLATICI:** Bu yüzden biz, "saray yıkıldı" demiyoruz. "Böyle bir rivayet anlatılır, ama sağlamlığı kesin değildir" diyoruz.
+**ANLATICI:** Ebû Süfyân doğruyu söyledi: O, aramızda soylu bir ailedendir.
 
-**ANLATICI:** Şimdi baştaki soruya dönelim. Hangisi sağlam? Pazartesi günü doğduğu, sahih hadisle bilinir. Annesinin gördüğü nur, hadis kaynaklarında yer alan ve birçok âlimin kabul ettiği bir rivayettir. Saray, ateş ve göl ise çok anlatılan, ama zayıf bulunan haberlerdir.
+**ANLATICI:** Bir soru daha geldi: Peygamber olduğunu söylemeden önce, onu hiç yalancılıkla suçladınız mı? Cevap tek kelimeydi. Hayır.
 
-**ANLATICI:** Peygamber Efendimiz'in değeri, bir sarayın yıkılmasına bağlı değildir. O gece Mekke'de asıl haber, bir evden diğerine gidiyordu.
+**ANLATICI:** Annesinin gördüğü ışık, Şam'a uzanmıştı. Yıllar sonra, oğlunun sözü de Şam'a ulaşmıştı.
+
+**ANLATICI:** İmparatorun merak ettiği o soy, nasıl bir soydu? Peygamber Efendimiz,
+
+**ALINTI:** Allah, İsmail'in oğullarından Kinâne'yi seçti. Kinâne'den Kureyş'i seçti. Kureyş'ten Hâşimoğullarını seçti. Hâşimoğullarından da beni seçti.
+
+**ANLATICI:** diye buyurmuştur.
+
+**ANLATICI:** Demek ki Kâbe'nin yanında yapılan o dua, nesilden nesile yol almış ve bu eve ulaşmıştı. Şimdi, o ailenin büyüğüne haber gidiyordu.
 
 ### 7. Dedeye giden haber
 
-**ANLATICI:** Âmine, çocuğun dedesine haber gönderdi. Siyer kaynakları bu haberi kısacık aktarır: Bir oğlun oldu. Gel, onu gör.
+**ANLATICI:** Âmine, kayınpederi Abdülmuttalib'e haber gönderdi. Bir torunu olmuştu.
 
 **ANLATICI:** Abdülmuttalib'i hatırlayalım. Zemzem'i yeniden bulan adam. Oğlu Abdullah'ı kurban etmemek için yüz deve veren baba. Sonra o oğlunu, gurbette kaybeden baba.
 
 **ANLATICI:** Şimdi Abdullah'ın çocuğu dünyaya gelmişti.
 
-**ANLATICI:** Abdülmuttalib geldi. İbn Hişâm'ın aktardığı rivayete göre torununu aldı ve Kâbe'ye girdi. Orada ayakta durdu, dua etti. Kendisine verilen bu emanet için Allah'a şükretti. Sonra çocuğu annesine geri getirdi.
+**ANLATICI:** Abdülmuttalib geldi. Torununu gördü. Kaynaklar, o an neler hissettiğini bize yazmaz. Ama ona yıllar boyunca nasıl sahip çıktığını anlatır.
 
-**ANLATICI:** Fakat çocuğun bir adı olmalıydı. Ve seçilen isim, Mekke'de herkesin alışık olduğu bir isim değildi.
+**ANLATICI:** Annesi vefat ettiğinde, onu yanına alan dedesi olacaktı. Kureyş'in büyükleriyle toplantı yaparken bile, torununu yanında oturtacaktı.
+
+**ANLATICI:** Fakat önce, bu çocuğun bir adı olmalıydı. Ve seçilen isim, Mekke'de herkesin alışık olduğu bir isim değildi.
 
 ### 8. Muhammed
 
@@ -126,6 +136,10 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 **ANLATICI:** diye başlayan bir hadisinde, diğer isimlerini de tek tek sayar.
 
 **ANLATICI:** Muhammed ismi, Kur'an-ı Kerim'de dört kez geçer. Bugün ise dünyanın her yerinde, günün her saatinde anılır. Her ezanda. Her namazda. Babasını hiç görmemiş bir çocuğun ismi.
+
+**ANLATICI:** Çünkü o, yalnız bir aileye gelmemişti. Kur'an-ı Kerim ona şöyle seslenir:
+
+**ALINTI:** Ve seni ancak âlemlere rahmet olarak gönderdik.
 
 **ANLATICI:** Bu hayatı kaynaklarıyla, adım adım birlikte izlemek isterseniz, Nur Yolu'na abone olabilirsiniz.
 
@@ -151,7 +165,13 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ALINTI:** O seni yetim bulup barındırmadı mı?
 
-**ANLATICI:** Bir yetim, sahipsiz bırakılmamıştı. Peki öyleyse, neden bu evden ayrılacaktı?
+**ANLATICI:** Yetimliği küçük yaşta tanıyan o çocuk, büyüdüğünde bütün yetimleri düşünecekti. Peygamber Efendimiz,
+
+**ALINTI:** Ben ve yetimi himâye eden kimse, cennette şöylece beraber bulunacağız.
+
+**ANLATICI:** diye buyurmuş ve yan yana duran iki parmağını göstermiştir.
+
+**ANLATICI:** O evde bir yetim, sahipsiz bırakılmamıştı. Peki öyleyse, neden oradan ayrılacaktı?
 
 ### 10. Çölün çağrısı
 
@@ -191,9 +211,11 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 | Dua, müjde, annesinin rüyası, nur | Ahmed, Müsned 17150, 17151, 17163; İbn Hibbân 6404; Hâkim | Zehebî: isnadı hasen; Hâkim: sahih | Bakıldı |
 | Bakara 129 | Diyanet meali | Kur'an | Bakıldı (âyetin son cümlesi seslendirmede yok) |
 | Saff 6 | Diyanet, Kur'an Yolu meali | Kur'an | Kelimesi kelimesine |
-| Kisrâ, ateş, göl; "yüz elli yaş" | Taberî; Beyhakî, Delâil; Ebû Nuaym | Zayıf; işaret sayan âlimler de var | Bakıldı |
-| İbn Hişâm'da bu olayların olmayışı | İbn Hişâm, doğum bahsi | Metin tespiti | B. Özkan, Şırnak Ü. İlahiyat Dergisi 2016/2: İbn İshak, İbn Hişâm ve İbn Sa'd'da yok |
-| Dedeye haber, Kâbe'de dua, anneye geri getirme | İbn Hişâm (İbn İshak: "iddia ederler ki" kaydıyla) | Siyer rivayeti | Metinden bakıldı |
+| Dedeye haber verilmesi, torununu himaye etmesi, toplantıda yanına alması | TDV "Muhammed" | Siyer (yaygın kabul) | Bakıldı |
+| Mektubun Busrâ yöneticisine verilmesi, Herakleios ile Ebû Süfyân | Buhârî, Bed'ü'l-vahy 6 (7) | Sahih hadis | Bakıldı |
+| Allah, İsmail'in oğullarından… | Müslim, Fezâil 1 (2276) | Sahih hadis | Bakıldı |
+| Enbiyâ 107 | Diyanet, Kur'an Yolu meali | Kur'an | Kelimesi kelimesine |
+| Ben ve yetimi himâye eden… | Buhârî, Talâk 25 (5304), Edeb 24 (6005) | Sahih hadis | Bakıldı |
 | İsmi dedesinin vermesi | TDV "Muhammed" | Siyer rivayeti | Bakıldı |
 | Benim beş ismim vardır… | Buhârî, Menâkıb 17 (3532); Müslim 2354 | Sahih hadis | Bakıldı (hadisin baş kısmı) |
 | İsmin az kullanılması | Siyer kaynakları (Süheylî geleneği: üç kişi) | Tarihî bilgi | Bakıldı |
@@ -211,8 +233,8 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 ## GÖRSEL PLAN
 
-- 95 Gemini görseli + 4 yeni (h103–h106); h073–h078 ve h081 ziyafet görselleri KULLANILMAZ. İlk üretim: 102 Gemini görseli (10'u Flow başlangıç karesi), 9 Flow klibi (klip 8 iptal), en fazla 9 grafik. Promptlar: yatay/b02/. Aynı görsel iki kez kullanılmaz.
-- Grafikler: tarih kartı, pazartesi hadisi kartı, Mekke–Şam haritası, Bakara 129 kartı, Saff 6 kartı, "kim, kimden duydu?" zinciri, Muhammed isim kartı, sütkardeşlik şeması, Mekke–çöl haritası. (Duhâ 6, görsel üstüne sade yazı.)
+- KULLANILMAYACAK: h007 h008 h048–h052 h057 h060 h069–h071 h073–h078 h081; Flow klip 7 ve 8. Yeni: h103–h122 (gemini-12, gemini-13). Aynı görsel iki kez kullanılmaz.
+- Grafikler: tarih kartı, pazartesi hadisi kartı, Mekke–Şam (Busrâ) haritası, Bakara 129 kartı, Saff 6 kartı, soy şeması (İsmail → Kinâne → Kureyş → Hâşimoğulları), Muhammed isim kartı, Enbiyâ 107 kartı, Mekke–çöl haritası. (Duhâ 6 ve yetim hadisi, görsel üstüne sade yazı.)
 - Efendimiz bebekken de çizilmez (kundak, beşik, el dahil); yalnız ışık. Aile büyüklerinin yüzü görünmez.
 
 ### Flow klipleri (en fazla 10; 8–10 sn)
@@ -223,7 +245,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 4. "Şam saraylarını aydınlattığını görmüştü." — ışığın çöl ufkuna yayılması
 5. "Kâbe'nin duvarlarını yükseltiyordu." — yükselen taş duvar, yalnız iki nur
 6. "Abdülmuttalib geldi." — taş sokakta yürüyüş, arkadan
-7. "Orada ayakta durdu, dua etti." — Kâbe içinde arkadan, yalnız ışık; put yok
+7. İPTAL (Kâbe'de dua rivayetinin senedi yok, metinden çıkarıldı)
 8. İPTAL (ziyafet zayıf rivayet olduğu için metinden çıkarıldı)
 9. "Şimdi oğlu da bir yolculuğa çıkacaktı." — Âmine arkadan, kapıdan çöl yoluna bakar
 10. "Kafile, Mekke'nin taş sokaklarına girdi." — deve kafilesi, tozlu ışık
@@ -231,6 +253,6 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 ## BAŞLIK VE KAPAK ADAYLARI
 
 - Doğum Gecesi: Gerçekte Ne Oldu?
-- O Gece Kisrâ'nın Sarayı Yıkıldı mı?
+- Annesi O Gece Ne Gördü? | Nur Yolu 2. Bölüm
 - Babasız Evde Doğan Nur | Nur Yolu 2. Bölüm
 - Kapak: karanlık taş sokakta kapısından güçlü altın ışık taşan ev; yazı: O GECE

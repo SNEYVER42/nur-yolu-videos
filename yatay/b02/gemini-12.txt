@@ -1,4 +1,4 @@
-Bir YouTube belgeseli için 4 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
 
 ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri, zengin ayrıntı. Yatay 16:9. Sıcak altın-amber ışık ile gece mavisi, tozlu çöl havası, derin gölgeler. Altıncı yüzyıl Arabistan'ı, Mekke: kayalık kahverengi dağlar, taş ağırlıklı alçak, düz damlı sade evler. Ana öğe net ve büyük, kadrajın ortasına yakın dursun; sahne çok karanlık olmasın. Görselde hiçbir yazı, harf, rakam, logo veya filigran olmasın. Kan, yara, ceset yok.
 
@@ -16,12 +16,24 @@ YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, kemerli reva
 
 GÖRSELLER:
 
-h103) Sabahın ilk ışığı. Abdülmuttalib tam arkadan, sade taş evin avlusunda tek başına ayakta duruyor; önündeki açık kapıdan yumuşak altın-beyaz ışık yayılıyor ve kıyafetinin kenarlarını aydınlatıyor. Başka kimse yok. Saygı ve şükür duygusu.
+h103) Sabahın ilk ışığı. Abdülmuttalib tam arkadan, sade taş evin avlusunda tek başına ayakta duruyor; önündeki açık kapıdan yumuşak altın-beyaz ışık yayılıyor ve kıyafetinin kenarlarını aydınlatıyor. Başka kimse yok. Şefkat ve emanet duygusu.
 
 h104) Mekke'nin dar taş sokağında, sabah: alçak evlerin önünde durup birbiriyle konuşan üç erkek, arkadan ve yüzleri gölgede; yeni bir haberi paylaşıyorlar. Uzakta sade Kâbe (Kâbe kuralına uy).
 
 h105) Medine, sonraki yıllar, gündüz: hurma bahçesinde ağaçların gölgesinde yere oturmuş dinleyen sahabeler, tam arkadan. Baktıkları yerde kimse yok; oradan yalnız yumuşak altın-beyaz bir nur yayılıyor.
 
 h106) Günümüz: karlı yüksek dağların eteğinde, gün doğarken, sade bir seccadenin üzerinde tek başına namazda ayakta duran sıcak giyimli bir adam, tam arkadan. Geniş, huzurlu manzara; bina yok. Aynı yağlı boya tarzı. (Bu sahnede dönem günümüzdür.)
+
+h107) Yedinci yüzyıl, gün batımı: atının üzerinde tek bir elçi, tam arkadan, sade Arap kıyafetiyle; koyu bazalt taştan surları olan Suriye bozkırındaki Busrâ şehrine yaklaşıyor. (Bu sahnede surlar ve sütunlar serbest.)
+
+h108) Yakın plan: sade ahşap masada, deri bir kılıfın içinden çıkmış, bağlanmış ve mühürlenmiş küçük bir parşömen rulo; kil kandil ışığı. Rulo kapalı, yazı görünmüyor.
+
+h109) Busrâ'da koyu taştan yönetim salonu: Bizans kıyafetli yönetici, tam arkadan, sade giyimli elçiden mühürlü küçük ruloyu teslim alıyor; elçinin yüzü gölgede. Pencere boşluğundan giren ışık. (Bu sahnede kemer ve sütun serbest.)
+
+h110) Gece, çöl ile bozkır arasındaki eski taş yolda dörtnala uzaklaşan tek atlı ulak, tam arkadan; ufukta gün doğumunun ilk altın çizgisi.
+
+h111) Yedinci yüzyıl başı, Kudüs (Îliya) şehri uzaktan, sabah: açık renk taş surlar, düz ve kırma damlı taş evler, zeytinlikler. Kubbe, minare ve modern yapı yok. (Surlar serbest.)
+
+h112) Bizans imparatoru Herakleios'un görkemli kabul salonu, geniş açı: uzakta tahtta oturan imparator, iki yanda Bizans saray ileri gelenleri; mor ve altın kumaşlar, ateş çanakları. Yüzler uzak ve ayrıntısız. Haç veya dinî sembol yok. (Bu sahnede sütun ve mermer serbest.)
 
 Görselleri yukarıdaki numara sırasıyla, tek tek ver.

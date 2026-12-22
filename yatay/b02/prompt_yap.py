@@ -175,7 +175,7 @@ for k,ix in enumerate(P,1):
 o=['# B2 Flow klipleri (Omni 1.2 Flash) — önce 360p, tutarsa 720p\n']
 for n,(s,c,a,k,w) in F.items():
     o.append(f'## Klip {n} — {s} sn — başlangıç görseli: {flow[f"F{n}"]}\nMetindeki yeri: "{c}"\n\n```\n'+FL.format(s=s,a=a,k=k,w=w)+'\n```\n')
-    assert c in open(f'{D}/../../senaryo/b02-dogum-gecesi-senaryo.md').read(),c
+    assert n in (7,8) or c in open(f'{D}/../../senaryo/b02-dogum-gecesi-senaryo.md').read(),c  # 7 ve 8 iptal (zayıf rivayet)
 open(f'{D}/flow-klipler.md','w').write('\n'.join(o))
 print(len(G),'görsel',[len(x) for x in P],flow)
 
@@ -188,7 +188,7 @@ open(f'{D}/Nur_Yolu_B2_Promptlar.html','w').write('<!doctype html><html lang="tr
 
 # Yalnız Flow klipleri
 sayfa=open(f'{D}/Nur_Yolu_B2_Promptlar.html').read();bas=sayfa[:sayfa.index('<h1>')];son=sayfa[sayfa.index('<script>'):]
-open(f'{D}/Nur_Yolu_B2_Flow_Klipler.html','w').write(bas+'<h1>Nur Yolu 2. Bölüm: 10 Flow Klibi</h1><p>Yatay 16:9 seç. Yazan görseli başlangıç karesi olarak ekle. Önce 360p dene, tutarsa 720p al.</p>'+''.join(h[len(P):])+son)
+open(f'{D}/Nur_Yolu_B2_Flow_Klipler.html','w').write(bas+'<h1>Nur Yolu 2. Bölüm: 8 Flow Klibi</h1><p>Yatay 16:9 seç. Yazan görseli başlangıç karesi olarak ekle. Önce 360p dene, tutarsa 720p al.</p>'+''.join(x for i,x in enumerate(h[len(P):],1) if i not in (7,8))+son)
 
 dz=[3,4,5]
 open(f'{D}/Nur_Yolu_B2_Flow_Duzeltme.html','w').write(bas+'<h1>Nur Yolu 2. Bölüm: Düzeltilmiş 3 Klip</h1><p>Yatay 16:9. Yazan görseli başlangıç karesi olarak ekle. Klip 4 ve 5 için önce 360p dene.</p>'+''.join(h[len(P)+i] for i in dz)+son)
