@@ -165,7 +165,7 @@ def main():
             for ad in s["noktalar"]:
                 x, y = hr.pj(*hr.YER[ad]); hr.nokta(im, x, y)
                 r = cache.setdefault("y" + ad, yazi_rgba(ad, os.path.join(FONT, "Cardo-Bold.ttf"), 150 if ad == "YEMEN" else 104, (255, 242, 210, 255), 900, kontur=9))
-                ust_uste(im, r, x, y + 58 if y > 1400 else y - 62 - r.shape[0])  # güneydeki ad noktanın altında: altyazıya binmez
+                ust_uste(im, r, x, y + 58 if y > 1200 else y - 62 - r.shape[0])  # güneydeki ad noktanın altında: altyazıya binmez
             return im
         if id(s) not in cache:
             cache[id(s)] = ayet_kart(s)
@@ -218,7 +218,7 @@ def main():
             for gi, g in enumerate(gruplar):
                 if g[0]["start"] - 0.05 <= t < g[-1]["end"] + 0.25:
                     j = max([k for k, w in enumerate(g) if w["start"] <= t] or [0])
-                    ust_uste(im, altyazi(gi, j), W / 2, 1520)  # Shorts arayüzünün üstünde kalır
+                    ust_uste(im, altyazi(gi, j), W / 2, 1800)  # Shorts/Reels/TikTok alt arayüzünün (~%25) hemen üstü
                     break
         if t < 0.3:
             im = (im * (0.4 + 0.6 * t / 0.3)).astype(np.uint8)
