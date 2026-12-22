@@ -1,6 +1,6 @@
 # B2 — YouTube yükleme paketi (Doğum Gecesi)
 
-Video: https://github.com/SNEYVER42/nur-yolu-videos/releases/tag/b02 → `nur_yolu_b02.mp4` (2560x1440, 12:25)
+Video: https://github.com/SNEYVER42/nur-yolu-videos/releases/tag/b02 → `nur_yolu_b02.mp4` (2560x1440, 12:39)
 Türkçe altyazı: `yatay/b02/cikti/nur_yolu_b02.tr.srt` · Diğer diller: `tanitim/b02-srt/` (en, ar, id, ur)
 Kapaklar: `tanitim/b02-thumb/` m1_1280 (O GECE), m2_1280 (ANNESİ NE GÖRDÜ?), m3_1280 (DOĞUM GECESİ) → Studio'da "Test ve karşılaştır"
 
@@ -17,22 +17,22 @@ Yedek başlıklar: "Doğum Gecesi: Gerçekte Ne Oldu? | Nur Yolu 2. Bölüm" · 
 **Açıklama:**
 
 ```
-Peygamber Efendimiz'in doğumu hakkında sağlam kaynaklar bize ne söylüyor? Hangi gün doğdu? Annesi Hz. Âmine'nin gördüğü nur neden Şam'a uzanıyordu? İsmini kim verdi ve küçük yaşta neden annesinden ayrıldı?
+Peygamber Efendimiz'in doğumu hakkında sağlam kaynaklar bize ne söylüyor? Hangi gün doğdu? Annesi Hz. Âmine'nin gördüğü nur neden Şam'a uzanıyordu? İsmini kim verdi ve küçük yaşta neden annesinden ayrı kaldı?
 
 Bu bölümde yalnız Kur'an-ı Kerim'e, hadis kaynaklarına ve temel siyer kitaplarına baktık. Nur Yolu'nda Peygamber Efendimiz'in hayatını bölüm bölüm anlatıyoruz. Yeni bölümler için abone olun.
 
 📖 Bölümler
 0:00 Babasız ev
-0:34 Fil Yılı'nda Mekke
-1:30 Hangi gün doğdu?
-2:55 Annesinin gördüğü nur
-4:15 Hz. İbrahim'in duası, Hz. İsa'nın müjdesi
-5:17 Işığın uzandığı şehir: Busrâ
-6:58 Dedeye giden haber
-7:46 Muhammed ismi
-8:54 Onu kucaklayan eller
-10:49 Çölün çağrısı
-11:40 Çölden gelen kadınlar
+0:35 Fil Yılı'nda Mekke
+1:33 Hangi gün doğdu?
+2:58 Annesinin gördüğü nur
+4:18 Hz. İbrahim'in duası, Hz. İsa'nın müjdesi
+5:23 Işığın uzandığı şehir: Busrâ
+7:05 Dedeye giden haber
+7:55 Muhammed ismi
+9:04 Onu kucaklayan eller
+11:01 Çölün çağrısı
+11:53 Çölden gelen kadınlar
 
 📚 Kaynaklar: Kur'an-ı Kerim (Bakara 129, Saff 6, Enbiyâ 107, Duhâ 6); Buhârî (Bed'ü'l-vahy 6, Menâkıb 17, Nikâh 20, Talâk 25); Müslim (Sıyâm 197-198, Fezâil 1, 1771); Ahmed b. Hanbel, Müsned; İbn Hişâm, es-Sîre; TDV İslâm Ansiklopedisi.
 ℹ️ Görseller ve seslendirme yapay zekâ yardımıyla üretilmiştir. Peygamberler tasvir edilmez; nur ile temsil edilir.
