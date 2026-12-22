@@ -97,6 +97,18 @@
    "metin": "Loud powerful thunder crack followed by long deep rolling thunder rumble across a wide desert valley, storm approaching",
    "sure": 7,
    "etki": 0.7
+  },
+  {
+   "ad": "tas_yerlestirme_uzun",
+   "metin": "Close recording of a heavy stone block slowly scraping across rock, then set down on a stone wall with a deep solid thud, a second block placed after it, small pebbles and dust falling, no voices, no music, clean recording",
+   "sure": 6,
+   "etki": 0.7
+  },
+  {
+   "ad": "vurgu_darbe_uzun",
+   "metin": "Single deep soft cinematic low boom hit with a long smooth reverb tail fading to silence, solemn, no music, clean recording",
+   "sure": 4,
+   "etki": 0.7
   }
  ]
 }
