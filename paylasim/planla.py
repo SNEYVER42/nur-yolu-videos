@@ -25,16 +25,26 @@ def gonderiler(c):  # shortcut: ilk 100 gönderi, kanal 100'ü geçince sayfalam
 
 def var(c, ad): return [p for p in gonderiler(c) if any((a.get("source") or "").endswith("/" + ad) for a in p["assets"] or [])]
 
+def gonder(is_, tip, ek, svc, v, zaman):
+    r = gql("mutation($i:%s!){%s(input:$i){__typename ... on MutationError{message}}}" % (tip, is_), {"i": {**ek,
+        "schedulingType": "automatic", "mode": "customScheduled", "dueAt": zaman.isoformat(), "text": v["metin"],
+        "assets": [{"video": {"url": RAW + v["dosya"], "metadata": {"thumbnailOffset": v["kapak_ms"]}}}], "metadata": META[svc]}})
+    print("SONUC yanıt", svc, r)
+
 for v in json.load(open("paylasim/plan.json", encoding="utf-8")):
     for svc in META:
         if svc not in v: continue
         c, zaman = kanal[svc], datetime.fromisoformat(v[svc])
+        eski = [p for p in var(c, v["eski"]) if p["status"] == "scheduled"] if v.get("eski") else []
+        if eski and not var(c, v["dosya"]):  # planlı gönderinin videosunu/metnini değiştir
+            print("SONUC DEĞİŞECEK", svc, v["eski"], "->", v["dosya"])
+            if CANLI:
+                gonder("editPost", "EditPostInput", {"id": eski[0]["id"]}, svc, v, zaman)
+                print("SONUC Buffer'da", svc, [(p["status"], p["dueAt"], p["text"][:40]) for p in var(c, v["dosya"])], "eski kalan:", len(var(c, v["eski"])))
+            continue
         if var(c, v["dosya"]): print("SONUC zaten var", svc, v["dosya"], [(p["status"], p["dueAt"]) for p in var(c, v["dosya"])]); continue
         if zaman < datetime.now(timezone.utc) + timedelta(minutes=10): print("SONUC saat geçmiş, atlandı", svc, v["dosya"]); continue
         print("SONUC", "PLANLANIYOR" if CANLI else "DENEME", svc, v["dosya"], zaman)
         if not CANLI: continue
-        r = gql("mutation($i:CreatePostInput!){createPost(input:$i){__typename ... on MutationError{message}}}", {"i": {
-            "channelId": c, "schedulingType": "automatic", "mode": "customScheduled", "dueAt": zaman.isoformat(), "text": v["metin"], "needsApproval": False,
-            "assets": [{"video": {"url": RAW + v["dosya"], "metadata": {"thumbnailOffset": v["kapak_ms"]}}}], "metadata": META[svc]}})
-        print("SONUC yanıt", svc, r)
+        gonder("createPost", "CreatePostInput", {"channelId": c, "needsApproval": False}, svc, v, zaman)
         print("SONUC Buffer'da", svc, [(p["status"], p["dueAt"], p["text"][:40]) for p in var(c, v["dosya"])])
