@@ -20,3 +20,6 @@ EN: The Qur'an Foretold This Victory Years Before
 AR: القرآن أخبر بهذا النصر قبل وقوعه بسنين
 ID: Al-Qur'an Mengabarkan Kemenangan Ini Bertahun-tahun Sebelumnya
 UR: قرآن نے اس فتح کی خبر برسوں پہلے دے دی تھی
+
+## Dublaj sesleri (Studio → Diller → Ses)
+AR: shorts/s01-rum/dil-ar/s01-rum.ar.mp3 (ayet okunmaz, anlamı söylenir) · ID: shorts/s01-rum/dil-id/s01-rum.id.mp3. Araç: tools/dil_ses.py
