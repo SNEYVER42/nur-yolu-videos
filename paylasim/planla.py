@@ -23,8 +23,14 @@ kanallar = gql("query($o:OrganizationId!){channels(input:{organizationId:$o}){id
 kanal = {c["service"]: c["id"] for c in kanallar}
 print("SONUC hesaplar", [(c["service"], c["name"], c["displayName"]) for c in kanallar])
 
-def gonderiler(c):  # shortcut: ilk 100 gönderi, kanal 100'ü geçince sayfalama ekle
-    d = gql("query($o:OrganizationId!,$c:[ChannelId!]){posts(input:{organizationId:$o,filter:{channelIds:$c,status:[scheduled,sending,sent,draft,error]},sort:[{field:dueAt,direction:desc}]},first:100){edges{node{id status dueAt text assets{source}}}}}", {"o": org, "c": [c]})
+ONBELLEK = {}
+
+def gonderiler(c):  # deneme kipinde kanal başına tek istek (Buffer istek sınırı)
+    if CANLI or c not in ONBELLEK: ONBELLEK[c] = cek(c)
+    return ONBELLEK[c]
+
+def cek(c):  # shortcut: ilk 100 gönderi, kanal 100'ü geçince sayfalama ekle
+    d = gql("query($o:OrganizationId!,$c:[ChannelId!]){posts(input:{organizationId:$o,filter:{channelIds:$c,status:[scheduled,sending,sent,draft,error]},sort:[{field:dueAt,direction:desc}]},first:100){edges{node{id status dueAt text externalLink assets{source}}}}}", {"o": org, "c": [c]})
     return [e["node"] for e in d["posts"]["edges"]]
 
 def var(c, ad): return [p for p in gonderiler(c) if any((a.get("source") or "").endswith("/" + ad) for a in p["assets"] or [])]
@@ -48,7 +54,7 @@ for v in json.load(open("paylasim/plan.json", encoding="utf-8")):
                 gonder("editPost", "EditPostInput", {"id": eski[0]["id"]}, svc, v, zaman)
                 print("SONUC Buffer'da", svc, [(p["status"], p["dueAt"], p["text"][:40]) for p in var(c, v["dosya"])], "eski kalan:", len(var(c, v["eski"])))
             continue
-        if var(c, v["dosya"]): print("SONUC zaten var", svc, v["dosya"], [(p["status"], p["dueAt"]) for p in var(c, v["dosya"])]); continue
+        if var(c, v["dosya"]): print("SONUC zaten var", svc, v["dosya"], [(p["status"], p["dueAt"], p["externalLink"]) for p in var(c, v["dosya"])]); continue
         if zaman < datetime.now(timezone.utc) + timedelta(minutes=10): print("SONUC saat geçmiş, atlandı", svc, v["dosya"]); continue
         print("SONUC", "PLANLANIYOR" if CANLI else "DENEME", svc, v["dosya"], zaman)
         if not CANLI: continue

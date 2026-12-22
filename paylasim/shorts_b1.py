@@ -44,18 +44,19 @@ def kare(ad):
     return int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=nb_frames", "-of", "csv=p=0", K + f"final/{ad}.mp4"], capture_output=True, text=True, check=True).stdout.strip().strip(","))
 
 
-f = K + "paylasim/plan.json"
-plan = [p for p in json.load(open(f, encoding="utf-8")) if p["dosya"] not in {v[0] + ".mp4" for v in V}]
-md = ["# Nur Yolu — 1. bölüm Shorts'ları: YouTube yükleme paketi", "", "Üç hesap da Buffer'dan otomatik: YouTube 20:00, Instagram 20:30, TikTok 21:15.",
-      "Her videoda aynı: İlgili video = 1. bölüm · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet", ""]
-for i, (ad, gun, baslik, metin, kaynak, et, yet, yorum) in enumerate(V, 2):
-    assert len(baslik) <= 60 and len(yet) <= 500, (ad, len(baslik))
-    d = date.fromisoformat(gun)
-    plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "tiktok": gun + "T21:15:00+03:00", "youtube": gun + "T20:00:00+03:00", "baslik": baslik, "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
-                 "metin": f"{metin}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}",
-                 "metin_yt": f"{metin}\n\n{BAG}\nKaynak: {kaynak}\n{ORTAK}\n\n{et} #shorts"})
-    md += [f"## {i}. {baslik}", "", f"**Gün:** {d.day} {AY[d.month]} {d.year} {GUN[d.weekday()]}, 20:00", "", "Başlık", "```", baslik, "```", "Açıklama", "```", metin, "",
-           BAG, f"Kaynak: {kaynak}", ORTAK, "", et + " #shorts", "```", "Etiketler", "```", yet, "```", "Sabit yorum", "```", yorum, "```", ""]
-json.dump(plan, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
-open(K + "tanitim/shorts-b1-yukleme.md", "w", encoding="utf-8").write("\n".join(md))
-print(*[(p["dosya"], p["instagram"], p["kapak_ms"], len(p["metin"])) for p in plan], sep="\n")
+if __name__ == "__main__":
+    f = K + "paylasim/plan.json"
+    plan = [p for p in json.load(open(f, encoding="utf-8")) if p["dosya"] not in {v[0] + ".mp4" for v in V}]
+    md = ["# Nur Yolu — 1. bölüm Shorts'ları: YouTube yükleme paketi", "", "Üç hesap da Buffer'dan otomatik: YouTube 20:00, Instagram 20:30, TikTok 21:15.",
+          "Her videoda aynı: İlgili video = 1. bölüm · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet", ""]
+    for i, (ad, gun, baslik, metin, kaynak, et, yet, yorum) in enumerate(V, 2):
+        assert len(baslik) <= 60 and len(yet) <= 500, (ad, len(baslik))
+        d = date.fromisoformat(gun)
+        plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "tiktok": gun + "T21:15:00+03:00", "youtube": gun + "T20:00:00+03:00", "baslik": baslik, "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
+                     "metin": f"{metin}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}",
+                     "metin_yt": f"{metin}\n\n{BAG}\nKaynak: {kaynak}\n{ORTAK}\n\n{et} #shorts"})
+        md += [f"## {i}. {baslik}", "", f"**Gün:** {d.day} {AY[d.month]} {d.year} {GUN[d.weekday()]}, 20:00", "", "Başlık", "```", baslik, "```", "Açıklama", "```", metin, "",
+               BAG, f"Kaynak: {kaynak}", ORTAK, "", et + " #shorts", "```", "Etiketler", "```", yet, "```", "Sabit yorum", "```", yorum, "```", ""]
+    json.dump(plan, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    open(K + "tanitim/shorts-b1-yukleme.md", "w", encoding="utf-8").write("\n".join(md))
+    print(*[(p["dosya"], p["instagram"], p["kapak_ms"], len(p["metin"])) for p in plan], sep="\n")
