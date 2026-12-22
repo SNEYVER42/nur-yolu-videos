@@ -54,7 +54,7 @@ for v in json.load(open("paylasim/plan.json", encoding="utf-8")):
                 gonder("editPost", "EditPostInput", {"id": eski[0]["id"]}, svc, v, zaman); ONBELLEK.pop(c)
                 print("SONUC Buffer'da", svc, [(p["status"], p["dueAt"], p["text"][:40]) for p in var(c, v["dosya"])], "eski kalan:", len(var(c, v["eski"])))
             continue
-        kayan = [p for p in var(c, v["dosya"]) if p["status"] == "scheduled" and datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")) != zaman]
+        kayan = [p for p in var(c, v["dosya"]) if p["status"] == "scheduled" and (svc in v.get("yenile", []) or datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00")) != zaman)]  # "yenile": ["youtube"] = yalnız başlık/metin değiştiyse zorla güncelle, sonra satırdan sil
         if kayan:  # planlı gönderinin saatini plan.json'daki saate çek (yeni gönderi açmaz)
             print("SONUC SAAT DEĞİŞECEK", svc, v["dosya"], kayan[0]["dueAt"], "->", v[svc])
             if CANLI: gonder("editPost", "EditPostInput", {"id": kayan[0]["id"]}, svc, v, zaman); TASINAN.add(c)

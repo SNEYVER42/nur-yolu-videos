@@ -61,13 +61,13 @@ Sabit yorum
 Bu cevabı daha önce duymuş muydunuz? 🤍
 ```
 
-## 4. Ebrehe'nin Fili Mekke'ye Neden Yürümedi?
+## 4. Dev Fil Kâbe'ye Neden Yürümedi?
 
 **Gün:** 25 Aralık 2026 Cuma, 20:00
 
 Başlık
 ```
-Ebrehe'nin Fili Mekke'ye Neden Yürümedi?
+Dev Fil Kâbe'ye Neden Yürümedi?
 ```
 Açıklama
 ```

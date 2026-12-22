@@ -17,7 +17,7 @@ V = [
   "Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyordu. O ise yalnızca develerini istedi.\n\nVe yüzyıllardır anlatılan cevabı verdi: \"Ben develerin sahibiyim. O evin de bir sahibi var; onu O koruyacaktır.\"",
   "İbn Hişâm, es-Sîre", "#nuryolu #abdülmuttalib #kabe #siyer #islamtarihi",
   "abdülmuttalib, ebrehe, fil vakası, kabe, o evin bir sahibi var, siyer, islam tarihi, nur yolu", "Bu cevabı daha önce duymuş muydunuz? 🤍"),
- ("s04-fil", "2026-12-25", "Ebrehe'nin Fili Mekke'ye Neden Yürümedi?",
+ ("s04-fil", "2026-12-25", "Dev Fil Kâbe'ye Neden Yürümedi?",
   "Yemen'e çevirdiler, kalkıp yürüdü. Mekke'ye çevirdiler, yere çöktü.\n\nOrdunun en büyük gücü tek bir adım atamazken gökyüzünde kuşlar belirdi. Kur'an-ı Kerim bu olayı Fîl Sûresi'nde anlatır.",
   "Fîl Sûresi, 1–5; İbn Hişâm, es-Sîre", "#nuryolu #filsuresi #kuran #kabe #islamtarihi",
   "fil suresi, ebabil kuşları, fil vakası, ebrehe, kabe, kuran, ayet, islam tarihi, nur yolu", "Fîl Sûresi'ni ezbere bilenler yoruma \"biliyorum\" yazsın. 🤍"),
