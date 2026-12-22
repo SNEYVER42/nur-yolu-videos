@@ -72,6 +72,30 @@ Kanca, başlık, süre ve takvim için: arastirma-2026-12-22.md ve ajans-plani-2
 ## 9. Miraç videosuna uygulanacaklar (onay bekler, senaryo dosyasının sonunda)
 Bak: senaryo/ozel-mirac-senaryo.md → "v2 NOTLARI".
 
+## 10. Örnek kanal: Deen Stories TV (İngilizce, @DeenStoriesTV) [ÖLÇÜM, 22.12.2026]
+277 bin abone, yalnız 20 video. Listede görülen 19 videonun ortancası 435 bin izlenme; toplam yaklaşık 34,5 mn, bunun 22,6 mn'u tek video (Hz. Ali filmi, 1:31:06, 23 Ekim 2026). İngilizce ve dünya izleyicisi; rakamlar bizim için hedef değil, yöntem örneği.
+
+| Video | Süre | İzlenme |
+|---|---|---|
+| ALI – The Movie, 1. / 2. / 3. bölüm | 1:31 / 1:43 / 2:15 | 22,6 mn / 2,6 mn / 374 bin (2 günde) |
+| Hz. İbrahim'in hayatı | 53:38 | 1,4 mn (kurban döneminde) |
+| Semûd kavmi neden helak edildi? | 17:22 | 1,3 mn |
+| Firavun'un sonu | 34:39 | 1,1 mn |
+| Alak Sûresi neden indirildi? | 16:41 | 722 bin |
+| Nâs Sûresi'nin hikâyesi | 8:17 | 608 bin |
+| Ebû Cehil'in sonu, Bedir | 34:12 | 516 bin |
+| **Filler ordusu ve kuşlar, Fil Sûresi (bizim 1. bölümün konusu)** | 12:42 | 254 bin |
+
+- **Kısa başladı, sonra uzattı.** İlk videoları 8–20 dk; bir saatlik filmlere aylar sonra geçti. Bizim kısa bölüm kararımızla çelişmez.
+- **Kapı = sûre adı ya da kötü karakter.** "Fil Sûresi", "Alak Sûresi neden indi", Firavun, Ebû Cehil, Ebû Leheb, münafıkların lideri.
+- **Kapak = kötü karakterin yakın plan yüzü.** Fil videosunda solda öfkeli Ebrehe yüzü, sağda ordu ve Kâbe, 3–4 kelime. Yüz sorunu yok, çünkü saygı gereken biri değil. Bizde 1. bölüm için denenmedi.
+- **Oyunculuk:** konuşan karakterler, yakın plan yüz ifadeleri. Bizde yüz ifadesi yalnız Ebrehe, Kureyş ileri gelenleri gibi kişilerde kullanılabilir.
+- **Açıklama düzeni:** yapay zekâ beyanı, Efendimiz'in hiçbir şekilde (siluet dahil) gösterilmediği, kaynak listesi, hata bildirme e-postası. Örnek alınır.
+- **Alınmayacaklar:** kurgu diyalog ve uydurma sahne (kendileri açıklamada yazıyor); Hz. Ali'nin figür olarak gösterilmesi. "Hiç gösterilmez" deseler de bir kapak sürümünde yüz açık.
+- Bilinmeyen: 22,6 mn'un nedeni (reklam, dublaj, öneri) dışarıdan görülmüyor. Beğeni oranı %0,46. Video oynatılamadı, kurgu izlenmedi.
+
+**Bize öneri (onay bekler):** Miraç açılışında el çırpan Kureyşlinin yakın plan yüzü · 1. bölüme Ebrehe yüzlü bir kapak seçeneği (mevcut test bitince) · Hira bölümü başlığı "Alak Sûresi Neden İndi?" · ileride "Tebbet Sûresi'nin Hikâyesi" (Ebû Leheb).
+
 ## Kaynaklar
 a overseeros.com/blog/how-to-edit-faceless-youtube-videos · b opus.pro/blog/does-b-roll-increase-watch-time · c air.io "advanced retention editing" · d overseeros.com/blog/background-music-volume-under-voiceover (yalnız arama özeti) · e overseeros.com/blog/youtube-sound-design · f elevenlabs.io/blog/how-to-add-pauses-in-ai-voiceover · g deepmind.google/models/gemini-image/prompt-guide · h dreamina.capcut.com (satıcı yazısı) · i docs.cloud.google.com video best-practice (arama özeti), flowith.io · j support.google.com/flow/answer/16353334 · k outlierkit.com/resources/youtube-tv-viewers-creator-strategy · l socialmediaexaminer.com, blog.youtube · m dev.to/softhubtools (Chloe VS History)
 
