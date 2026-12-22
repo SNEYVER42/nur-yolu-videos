@@ -40,7 +40,7 @@ Kanal ayarları (yalnız bakıldı):
    | Âlimler | 3 | 1.000 | 3.100 |
    Karşı örnek: Siyer Kadrajı siyer serisiyle 8–85 bin alıyor, ama onun başlıkları da olay adı ("Kâbe'ye getirilen ilk put"). Yani seri bırakılmaz; **her bölüm bir olayın adıyla satılır.**
 3. **Kısa bölüm engel değil.** 10 binden az aboneli kanalların son 1 yıldaki 270 dinî videosunda [TALEP]: 8–15 dk ortanca 26 bin, 15–25 dk 33 bin, 25–40 dk 31 bin. Aynı kanalda 7 dakikalık Zülkarneyn 59 bin aldı. İlk rapordaki "kısa video tutmuyor" sonucu tek kanala dayanıyordu; bu daha geniş ölçüm **kısa bölüm kararını destekliyor.** (Araç çok izlenenleri öne çıkarır; sayılar gerçek ortalamadan yüksektir.)
-4. **Fil Vakası Shorts'ta şu an çok aranıyor.** 2.900 aboneli İslamın Peşinde: "fil diz çöktü ve tek bir adım bile atmadı" 1 milyon (2 ay). 2.000 aboneli Tarih-i Kıssa: "Dev Fil Neden Kâbe'ye Yürümedi?" 844 bin (2 hafta). Bizim s04-fil hazır ve 27 Aralık'a planlı.
+4. **Fil Vakası Shorts'ta şu an çok aranıyor.** 2.900 aboneli İslamın Peşinde: "fil diz çöktü ve tek bir adım bile atmadı" 1 milyon (2 ay). 2.000 aboneli Tarih-i Kıssa: "Dev Fil Neden Kâbe'ye Yürümedi?" 844 bin (2 hafta). Bizim s04-fil hazır ve 25 Aralık'a planlı.
 5. **Hz. Hamza ve Hz. Ömer kapı açıyor.** Siyer Kareleri (8.300 abone, 2 haftalık): "O Ömer'se, ben de Hamza'yım" 1,1 milyon; "Allah'ın Aslanı Nasıl İman Etti?" 314 bin. İkisi de yol haritamızda var (16. ve 17. bölüm); öne çekilebilir.
 6. **Miraç'ta küçük kanal şansı var.** Geçen kandilde 1.900 aboneli Pozitif Nefes'in "Miraç Gecesi Neler Yaşandı?" videosu 107 bin; 8.100 aboneli kanalın 2:36'lık videosu 82 bin. Kandil 4 Ocak Pazartesi.
 7. **Test biçimi hâlâ en verimlisi.** Dahi Quiz (8.940 abone) "50 Soruda Siyer Testi" 1,5 milyon, 31 kat. Gemini görseli istemez, kodla yapılır.
@@ -58,7 +58,7 @@ Kanal ayarları (yalnız bakıldı):
 Perşembe 20:00 sabit. "Kapı" = numarasız, öne çekilen video.
 | Tarih | Uzun video | Tür | Not |
 |---|---|---|---|
-| 23 Ara – 5 Oca | 7 Shorts (Buffer'da planlı) | Shorts | s04-fil öne alınabilir (karar 1) |
+| 23 – 29 Ara | 7 Shorts, her gün bir tane (Buffer'da planlı) | Shorts | 25 Aralık'taki fil videosunun başlığı (karar 1). Sonra haftada 2–3'e inilir |
 | 31 Ara Per | 2. bölüm: Peygamberimizin Doğduğu Gece | Ev | Hazır, planlı |
 | 2 Oca Cmt | **Miraç Gecesi Ne Oldu?** (6–8 dk) | Kapı | Karar 2. Kandilden 2 gün önce. Senaryo 24 Aralık, görseller 27–28 Aralık |
 | 14 Oca Per | 3. bölüm: Çöldeki Yıllar | Ev | Miraç yapılmazsa 7 Ocak |
@@ -144,7 +144,7 @@ Eşikler bizim çalışma hedefimiz [YORUM]; ilk 5 videodan sonra kendi ortalama
 4. **Vergi:** 2026'da sosyal içerik geliri 5,3 milyon TL'ye kadar istisna belgesi + özel banka hesabı ile %15 kesintiyle kapanıyor (14). İlk gelirden önce mali müşavire sorulur; hesap bilgilerini kullanıcı kendisi girer.
 
 ## 11. Kullanıcıdan beklenen kararlar
-1. **Fil Shorts'u öne alınsın mı?** s04-fil 23 veya 25 Aralık'a, başlığı "Dev Fil Kâbe'ye Neden Yürümedi?" olsun. (Buffer planı Shorts sohbetinde.)
+1. **25 Aralık'taki fil Shorts'unun başlığı değişsin mi?** Şimdiki "Ebrehe'nin Fili Mekke'ye Neden Yürümedi?" → öneri "Dev Fil Kâbe'ye Neden Yürümedi?" (Buffer planı Shorts sohbetinde.)
 2. **Miraç özel videosu yapılsın mı?** Evetse senaryo hemen başlar; görseller 27–28 Aralık'ta gerekir.
 3. **"Üç videodan biri kapı" düzeni kabul mü?**
 4. **Studio eksikleri tamamlansın mı?** Bağlantılar (Instagram, TikTok), ana sayfa bölümleri, geçici fragman olarak 1. bölüm.
