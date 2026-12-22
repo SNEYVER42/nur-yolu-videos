@@ -17,6 +17,28 @@ def yukle(yol):
     return img[y0:y0 + th, x0:x0 + tw].copy()
 
 
+def yukle2(yol):
+    """Kamera 2: tam kadraj, çıktının 2 katı boyda kaynak. Küçülterek örneklendiği için keskinlik kareden kareye oynamaz (B2 titreme düzeltmesi)."""
+    from PIL import Image
+    img = cv2.imread(yol, cv2.IMREAD_COLOR)
+    if img is None:
+        raise FileNotFoundError(yol)
+    h, w = img.shape[:2]
+    gh, gw = min(h, round(w * H / W)), min(w, round(h * W / H))
+    img = img[(h - gh) // 2:(h - gh) // 2 + gh, (w - gw) // 2:(w - gw) // 2 + gw]
+    return Image.fromarray(cv2.resize(img, (round(W * k.OLCEK) * 2, round(H * k.OLCEK) * 2), interpolation=cv2.INTER_LANCZOS4))
+
+
+def kb2(src, u, z0=1.0, z1=1.05):
+    """Yalnız merkeze doğru sabit hızlı yakınlaşma/uzaklaşma; kaydırma yok."""
+    from PIL import Image
+    z = lerp(z0, z1, min(max(u, 0.0), 1.0))
+    w, h = src.size
+    sw, sh = w / z, h / z
+    x, y = (w - sw) / 2, (h - sh) / 2
+    return np.asarray(src.resize((round(W * k.OLCEK), round(H * k.OLCEK)), Image.LANCZOS, box=(x, y, x + sw, y + sh)))
+
+
 def kb(src, u, z0=1.0, z1=1.12, f0=(0.5, 0.5), f1=(0.5, 0.5)):
     """u: 0..1 sahne ilerlemesi. Alt-piksel warpAffine: titreme yok."""
     u = ease(u)

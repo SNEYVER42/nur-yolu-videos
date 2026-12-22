@@ -348,6 +348,28 @@ koy("deve_suru", T["Benî Sa'd kabilesinden"])
 koy("deve_suru", T["Kafile, Mekke'nin"])
 koy("vurgu_gizem", T["Bir evde ise"] + 2)
 koy("vurgu_yukselen_darbe", T["Bir sonraki"] - 2.6, "olay")
+
+
+def duzey(x, sn=0.05):
+    """kayan RMS (dB)"""
+    n = int(sn * SR)
+    c = np.cumsum(np.concatenate([[0.0], x.astype(np.float64) ** 2]))
+    o = np.sqrt(np.maximum(c[n:] - c[:-n], 0) / n)
+    return 20 * np.log10(np.pad(o, (n // 2, len(x) - len(o) - n // 2), "edge") + 1e-6)
+
+
+# anlatım her zaman baskın: konuşma varken fon + efekt en az 20 dB altında; konuşma arasında efekt duyulur
+from scipy.ndimage import maximum_filter1d, uniform_filter1d
+raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(K, "ses.mp3"), "-ac", "1", "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout
+ses = np.zeros(N); x = np.frombuffer(raw, "<i2") / 32768; ses[:min(N, len(x))] = x[:N]
+adim = SR // 100
+sv = maximum_filter1d(duzey(ses)[::adim], 45)  # ±0,22 sn
+konusma = sv > -40
+kaz = np.where(konusma, np.minimum(0, (sv - 20) - maximum_filter1d(duzey(fon)[::adim], 9)), 0)
+kaz = uniform_filter1d(np.minimum(kaz, uniform_filter1d(kaz, 25)), 13)
+fon *= np.interp(np.arange(N), np.arange(len(kaz)) * adim, 10 ** (kaz / 20))
+fark = (sv - duzey(fon)[::adim])[konusma]
+print("konuşma-fon farkı dB: en az", round(float(np.percentile(fark, 0.5)), 1), "medyan", round(float(np.median(fark)), 1))
 fon = np.clip(fon, -1, 1)
 wav = os.path.join(K, "fon.wav")
 with wave.open(wav, "wb") as f:
@@ -355,6 +377,6 @@ with wave.open(wav, "wb") as f:
     f.writeframes((fon * 32767).astype("<i2").tobytes())
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-b:a", "160k", os.path.join(K, "fon.mp3")], check=True)
 os.remove(wav)
-json.dump({"ad": "nur_yolu_b02", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "fon_db": 2, "olcek": 4 / 3,
+json.dump({"ad": "nur_yolu_b02", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "fon_db": 0, "olcek": 4 / 3, "kamera": 2,
            "altyazi": {"acik": False}, "sure": SURE, "sahneler": sahneler}, open(os.path.join(K, "plan.json"), "w"), ensure_ascii=False, indent=1)
 print(len(sahneler), "sahne;", len(no), "görsel;", sum(s["tip"] == "klip" for s in sahneler), "klip")

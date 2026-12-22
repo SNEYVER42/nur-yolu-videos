@@ -1,0 +1,446 @@
+{
+ "ad": "b02",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Bu evin kapısında bekleyen bir baba yoktu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Abdullah, bir ticaret yolculuğundan dönerken hastalanmış, bugün Medine dediğimiz Yesrib'de vefat etmişti. Geride genç eşi Hz. Âmine kaldı. Peygamber Efendimiz henüz dünyaya gelmemişti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz'in doğumu hakkında asırlardır çok şey anlatılır. Biz bu bölümde yalnız sağlam kaynaklara bakacağız.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Annesi gerçekten ne gördü? Gördüğü ışık, neden çok uzak bir ülkeye uzanıyordu? Ve Peygamber Efendimiz, küçük yaşta neden annesinden ayrı kalacaktı?",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekke, büyük bir tehlikeden yeni çıkmıştı. Kâbe'yi yıkmaya gelen fil ordusu bozguna uğramış, dağlara sığınan halk evlerine dönmüştü.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Vadide hayat yeniden başladı. Kuyulardan su çekildi. Kervanlar yola hazırlandı. Kâbe, sade taş duvarlarıyla yerinde duruyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kureyş, o günlerden sonra yılları bile bu olaya göre saymaya başladı. Birinin yaşı sorulduğunda, Fil Yılı'ndan önce mi, sonra mı doğduğu söylenirdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Şehir, kurtuluşunu konuşuyordu. Alçak taş evlerin birinde ise bir doğum bekleniyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kaynaklar, Hz. Âmine'nin o günlerde ne düşündüğünü bize anlatmaz. Biz de onun adına konuşmayacağız. Bildiğimiz şu: Eşini kaybetmişti. Ve Peygamber Efendimiz'e hamileydi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyer kaynaklarında yaygın olan görüşe göre, Fil Vakası'nın üzerinden elli gün kadar geçmişti. Beklenen an geldi.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bugün bir çocuğun doğduğu dakika bile yazılır. O günün Mekke'sinde ise doğum kaydı tutulmazdı. İnsanlar yılları, büyük olaylarla hatırlardı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu yüzden doğum tarihi hakkında farklı görüşler vardır. Yıl için en yaygın görüş, Fil Yılı'dır. Miladi karşılığı çoğunlukla beş yüz yetmiş ya da beş yüz yetmiş bir olarak verilir. Beş yüz altmış dokuz diyen araştırmacılar da vardır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ay için yaygın kabul, Rebîülevvel'dir. En meşhur gün, on ikisidir. Ama sekizi, dokuzu ve onu diyenler de olmuştur. Doğumun saati bile farklı aktarılır: Gece diyen de vardır, gündüz diyen de.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Fakat bütün bu görüşlerin arasında, sağlam bir bilgi durur. Onu bize bir tarihçi değil, Peygamber Efendimiz'in kendisi bildirir. Bir gün ona, pazartesi günü tutulan oruç soruldu. Peygamber Efendimiz,",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "O gün, benim doğduğum ve bana vahyin indirildiği gündür.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "diye buyurmuştur.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yani ayın kaçı olduğu tartışılır. Ama gün bellidir. Bir pazartesi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hadiste bir ayrıntı daha var. Doğduğu gün ile ilk vahyin geldiği gün aynıydı. Aradan yaklaşık kırk yıl geçecek, yine bir pazartesi, bu kez bütün insanlığa ulaşacak bir söz gelecekti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ama henüz o güne çok vardı. Şimdi, ilk pazartesideyiz.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O pazartesi, Mekke'de Peygamber Efendimiz dünyaya geldi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu anı anlatmaya çalışmayacağız. Bazı anların önünde, susmak daha doğrudur.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki, annesi ne gördü? Bu sorunun cevabı da Peygamber Efendimiz'in bir sözünde aktarılır. Yıllar sonra, kendisinden söz ederken,",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ben, atam İbrahim'in duası, İsa'nın müjdesi ve annemin gördüğü rüyayım. Annem, kendisinden bir nurun çıktığını ve o nurun Şam saraylarını aydınlattığını görmüştü.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "diye buyurduğu rivayet edilir.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Şam, o çağda bugünkü Suriye ve çevresinin adıydı. Mekke'den kervanla haftalar süren bir yol. Hadis âlimleri arasında, bu rivayeti hasen kabul edenler de sahih kabul edenler de vardır. Bazı rivayetler bu nuru hamilelik dönemiyle, bazıları doğum anıyla ilişkilendirir.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bazı rivayetlerde bir şehrin adı da geçer: Busrâ. Şam yolunda, kervanların uğradığı, taş yapılarıyla bilinen eski bir şehir. Bu ismi aklınızda tutun. Çünkü ona yeniden döneceğiz.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Fakat bu cümlede bir ışıktan fazlası var. İki peygamberin adı geçiyor. Biri dua etmişti. Diğeri müjde vermişti. Onlar ne söylemişti?",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Çok eski bir zamana gidelim. Aynı vadide, Hz. İbrahim ile oğlu Hz. İsmail, Kâbe'nin duvarlarını yükseltiyordu.",
+   "bosluk": 1.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kur'an-ı Kerim, o sırada yaptıkları duayı şöyle bildirir:",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Rabbimiz! İçlerinden onlara bir peygamber gönder; onlara âyetlerini okusun, kitabı ve hikmeti öğretsin ve onları her kötülükten arındırsın.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sonra asırlar geçti. Bu kez Hz. İsa, kendi kavmine seslendi. Kur'an-ı Kerim onun şu sözünü aktarır:",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ey İsrâiloğulları! Bilin ki benden önceki Tevrat'ı doğrulamak ve benden sonra gelecek Ahmed isimli elçiyi müjdelemek üzere size Allah tarafından gönderilmiş elçiyim.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir dua, Kâbe'nin yanında yapılmıştı. Bir müjde, asırlar sonra verilmişti. Şimdi, duanın yapıldığı aynı şehirde, Peygamber Efendimiz dünyaya gelmişti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki ya o ışık? Neden Mekke'de kalmamış, ta Şam'a uzanmıştı?",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu sorunun cevabını kesin olarak bilemeyiz. Ama yıllar sonra yaşanan bir olay, o şehrin adını yeniden karşımıza çıkarır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Aradan elli yılı aşkın bir zaman geçti. Peygamber Efendimiz, Allah'ın elçisi olarak görevlendirilmişti. Ve Şam topraklarına bir mektup gönderdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sahih Buhârî'de anlatıldığına göre mektup, önce bir şehrin yöneticisine verildi. O şehir, Busrâ'ydı. Mektup oradan, Bizans imparatoru Herakleios'a ulaştırıldı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Herakleios, bu peygamberi tanıyan birini aradı. O günlerde ticaret için Şam'da bulunan Ebû Süfyân'ı huzuruna çağırttı. Ebû Süfyân o sırada Müslüman değildi. Peygamber Efendimiz'in karşısında yer alıyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İmparator ona ilk olarak şunu sordu: Onun soyu, sizin aranızda nasıldır?",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ebû Süfyân doğruyu söyledi: O, aramızda soylu bir ailedendir.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir soru daha geldi: Peygamber olduğunu söylemeden önce, onu hiç yalancılıkla suçladınız mı? Cevap tek kelimeydi. Hayır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Annesinin gördüğü ışık, Şam'a uzanmıştı. Yıllar sonra, Peygamber Efendimiz'in sözü de Şam'a ulaşmıştı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İmparatorun merak ettiği o soy, nasıl bir soydu? Peygamber Efendimiz,",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Allah, İsmail'in oğullarından Kinâne'yi seçti. Kinâne'den Kureyş'i seçti. Kureyş'ten Hâşimoğullarını seçti. Hâşimoğullarından da beni seçti.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "diye buyurmuştur.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Demek ki Kâbe'nin yanında yapılan o dua, nesilden nesile yol almış ve bu eve ulaşmıştı. Şimdi, o ailenin büyüğüne haber gidiyordu.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. Âmine, kayınpederi Abdülmuttalib'e haber gönderdi. Bir torunu olmuştu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Abdülmuttalib'i hatırlayalım. Zemzem'i yeniden bulan adam. Oğlu Abdullah'ı kurban etmemek için yüz deve veren baba. Sonra o oğlunu, gurbette kaybeden baba.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Şimdi Abdullah'ın emaneti dünyaya gelmişti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Abdülmuttalib geldi. Torununu gördü. Kaynaklar, o an neler hissettiğini bize yazmaz. Ama ona yıllar boyunca nasıl sahip çıktığını anlatır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Annesi vefat ettiğinde, onu yanına alan dedesi olacaktı. Kureyş'in büyükleriyle toplantı yaparken bile, torununu yanında oturtacaktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Fakat önce, Peygamber Efendimiz'e bir isim verilmeliydi. Ve seçilen isim, Mekke'de herkesin alışık olduğu bir isim değildi.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyer kaynaklarına göre torununa ismini, dedesi Abdülmuttalib verdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Muhammed.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu isim, çokça övülen demektir. Araplar arasında bütünüyle bilinmeyen bir isim değildi; ama çok az kişiye verilmişti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. İsa'nın müjdesindeki Ahmed ismi de aynı kökten gelir: hamd, yani övgü. İki isim, yıllar sonra aynı cümlede buluşacaktı. Peygamber Efendimiz,",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Benim beş ismim vardır: Ben Muhammed'im, ben Ahmed'im.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "diye başlayan bir hadisinde, diğer isimlerini de tek tek sayar.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Muhammed ismi, Kur'an-ı Kerim'de dört kez geçer. Bugün ise dünyanın her yerinde, günün her saatinde anılır. Her ezanda. Her namazda. Babasını hiç görmeden dünyaya gelen Peygamber Efendimiz'in ismi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Çünkü o, yalnız bir aileye gelmemişti. Kur'an-ı Kerim ona şöyle seslenir:",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ve seni ancak âlemlere rahmet olarak gönderdik.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu hayatı kaynaklarıyla, adım adım birlikte izlemek isterseniz, Nur Yolu'na abone olabilirsiniz.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Artık bir adı vardı. Şimdi ise onu büyütecek ellere ihtiyacı vardı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İlk günlerde Peygamber Efendimiz'i annesi emzirdi. Kısa bir süre de Süveybe adında bir kadın emzirdi. Süveybe, amcası Ebû Leheb'in cariyesiydi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bunu nereden biliyoruz? Yine Peygamber Efendimiz'in kendi sözünden. Yıllar sonra, sütkardeşlikten söz ederken,",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Beni ve Ebû Seleme'yi Süveybe emzirdi.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "diye buyurmuştur. Aradan onca yıl geçmişti. Ama onu emziren kadının adını anıyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Süveybe, amcası Hamza'yı da emzirmişti. Böylece Hamza, onun hem amcası hem sütkardeşi oldu. Peygamber Efendimiz zor günler yaşadığında, yanında duracak en cesur insanlardan biri, işte o Hamza olacaktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Evde bir kişi daha vardı. Babası Abdullah'ın hizmetinde bulunmuş, Habeşistanlı bir kadın: Bereke. Tarih onu, Hz. Ümmü Eymen adıyla tanıyacaktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sahih Müslim'de aktarılan bilgiye göre, Peygamber Efendimiz babasının vefatından sonra dünyaya gelince ona Hz. Ümmü Eymen baktı. O büyüyene kadar yanında oldu. Efendimiz büyüdüğünde onu hürriyetine kavuşturacak, ömrü boyunca da ziyaret edecekti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Babası yoktu. Ama annesi, dedesi ve ona bakan şefkatli eller vardı. Yıllar sonra inen Duhâ Sûresi, ona bu günleri şöyle hatırlatacaktı:",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "O seni yetim bulup barındırmadı mı?",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yetimliği küçük yaşta tanıyan Peygamber Efendimiz, bütün yetimleri düşünürdü. Bir hadisinde,",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ben ve yetimi himâye eden kimse, cennette şöylece beraber bulunacağız.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "diye buyurmuş ve yan yana duran iki parmağını göstermiştir.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz, o evde sevgi ve himaye içindeydi. Peki öyleyse, neden oradan ayrılacaktı?",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Cevap, Mekke'nin eski bir geleneğindeydi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekke'nin ileri gelen aileleri, bebeklerini bir süreliğine çölde yaşayan sütannelere emanet ederdi. Çocuk orada açık havada büyürdü. Şehir ise sıcak ve kalabalıktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir sebep daha vardı: dil. Mekke'ye her yerden kervanlar ve hacılar gelirdi. Çöldeki kabilelerin ise Arapçayı daha duru konuştuğu kabul edilirdi. Bir çocuk için güzel konuşmak, büyük bir değerdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yani bu, bir terk ediş değildi. Bir annenin, çocuğunun iyiliği için kabul ettiği bir ayrılıktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Üstelik kısa bir ayrılık da değildi. Siyer kaynaklarına göre Peygamber Efendimiz, dört beş yaşına kadar çölde kalacaktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. Âmine, eşini bir yolculukta kaybetmişti. Şimdi Peygamber Efendimiz de bir yolculuğa çıkacaktı.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kıtlık yılıydı. Çölde ot azalmış, hayvanların sütü çekilmişti. Benî Sa'd kabilesinden bir grup kadın, Mekke'ye doğru yola çıktı. Emzirecek çocuk arıyorlardı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu iş, onların geçim kapısıydı. Karşılığını da çoğunlukla çocuğun babasından beklerlerdi. Bu yüzden her kapıda aynı şeyi öğrenmek istiyorlardı: Çocuğun babası kim?",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kafile, Mekke'nin taş sokaklarına girdi. Kapılar birer birer açıldı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir evde ise, babasını hiç görmemiş olan Peygamber Efendimiz vardı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O kapıyı kim çalacaktı? Bir sonraki bölümde, çölden gelen o kadınların peşinden gideceğiz.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Nur Yolu'nda buluşmak üzere.",
+   "bosluk": 1.5
+  }
+ ]
+}

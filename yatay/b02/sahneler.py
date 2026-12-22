@@ -29,9 +29,9 @@ def soy(c, t, d, p):
 def alinti(c, t, d, p):
     """p: dosya, kb, satirlar, kaynak, an (yazının çıkış sn): görsel üstüne sabit, sade alıntı"""
     if p["dosya"] not in _G:
-        _G[p["dosya"]] = gorsel.yukle(os.path.join(_K, p["dosya"]))
+        _G[p["dosya"]] = gorsel.yukle2(os.path.join(_K, p["dosya"]))
     import cv2
-    im = gorsel.kb(_G[p["dosya"]], min(max(t / d, 0), 1), *p["kb"])
+    im = gorsel.kb2(_G[p["dosya"]], t / d, *p["kb"][:2])
     paint_img(c, im)
     a = ease(seg(t, p["an"], p["an"] + 0.7))
     h = 110 + 74 * len(p["satirlar"])

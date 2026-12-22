@@ -1,4 +1,4 @@
-# Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v4, zayıf rivayetlerin tamamı çıkarıldı; internet kontrolünden geçti 22.12.2026)
+# Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v5; 22.12 geri bildirimi: hep "Hz. Âmine" denir, Efendimiz'den "bu çocuk" diye söz edilmez; önceki sürüm v4, zayıf rivayetlerin tamamı çıkarıldı; internet kontrolünden geçti 22.12.2026)
 
 Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verildi. "başla" gelmeden ses ve render yok.
 İki ses: **ANLATICI** ve yalnız ayet/hadis mealleri için **ALINTI**.
@@ -9,11 +9,11 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Bu evin kapısında bekleyen bir baba yoktu.
 
-**ANLATICI:** Abdullah, bir ticaret yolculuğundan dönerken hastalanmış, bugün Medine dediğimiz Yesrib'de vefat etmişti. Geride genç eşi Âmine kaldı. Bir de henüz doğmamış bir çocuk.
+**ANLATICI:** Abdullah, bir ticaret yolculuğundan dönerken hastalanmış, bugün Medine dediğimiz Yesrib'de vefat etmişti. Geride genç eşi Hz. Âmine kaldı. Peygamber Efendimiz henüz dünyaya gelmemişti.
 
-**ANLATICI:** O çocuğun doğumu hakkında asırlardır çok şey anlatılır. Biz bu bölümde yalnız sağlam kaynaklara bakacağız.
+**ANLATICI:** Peygamber Efendimiz'in doğumu hakkında asırlardır çok şey anlatılır. Biz bu bölümde yalnız sağlam kaynaklara bakacağız.
 
-**ANLATICI:** Annesi gerçekten ne gördü? Gördüğü ışık, neden çok uzak bir ülkeye uzanıyordu? Ve bu çocuk, babasından sonra neden annesinden de ayrılacaktı?
+**ANLATICI:** Annesi gerçekten ne gördü? Gördüğü ışık, neden çok uzak bir ülkeye uzanıyordu? Ve Peygamber Efendimiz, küçük yaşta neden annesinden ayrı kalacaktı?
 
 ### 2. Fil Yılı'nda Mekke
 
@@ -25,7 +25,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Şehir, kurtuluşunu konuşuyordu. Alçak taş evlerin birinde ise bir doğum bekleniyordu.
 
-**ANLATICI:** Kaynaklar, Âmine'nin o günlerde ne düşündüğünü bize anlatmaz. Biz de onun adına konuşmayacağız. Bildiğimiz şu: Eşini kaybetmişti. Ve onun çocuğunu taşıyordu.
+**ANLATICI:** Kaynaklar, Hz. Âmine'nin o günlerde ne düşündüğünü bize anlatmaz. Biz de onun adına konuşmayacağız. Bildiğimiz şu: Eşini kaybetmişti. Ve Peygamber Efendimiz'e hamileydi.
 
 **ANLATICI:** Siyer kaynaklarında yaygın olan görüşe göre, Fil Vakası'nın üzerinden elli gün kadar geçmişti. Beklenen an geldi.
 
@@ -51,7 +51,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 ### 4. Annesinin gördüğü nur
 
-**ANLATICI:** O pazartesi, Mekke'de bir çocuk dünyaya geldi.
+**ANLATICI:** O pazartesi, Mekke'de Peygamber Efendimiz dünyaya geldi.
 
 **ANLATICI:** Bu anı anlatmaya çalışmayacağız. Bazı anların önünde, susmak daha doğrudur.
 
@@ -77,7 +77,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ALINTI:** Ey İsrâiloğulları! Bilin ki benden önceki Tevrat'ı doğrulamak ve benden sonra gelecek Ahmed isimli elçiyi müjdelemek üzere size Allah tarafından gönderilmiş elçiyim.
 
-**ANLATICI:** Bir dua, Kâbe'nin yanında yapılmıştı. Bir müjde, asırlar sonra verilmişti. Şimdi, duanın yapıldığı aynı şehirde, bir çocuk doğmuştu.
+**ANLATICI:** Bir dua, Kâbe'nin yanında yapılmıştı. Bir müjde, asırlar sonra verilmişti. Şimdi, duanın yapıldığı aynı şehirde, Peygamber Efendimiz dünyaya gelmişti.
 
 **ANLATICI:** Peki ya o ışık? Neden Mekke'de kalmamış, ta Şam'a uzanmıştı?
 
@@ -85,7 +85,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Bu sorunun cevabını kesin olarak bilemeyiz. Ama yıllar sonra yaşanan bir olay, o şehrin adını yeniden karşımıza çıkarır.
 
-**ANLATICI:** Aradan elli yılı aşkın bir zaman geçti. O çocuk büyüdü. Allah'ın elçisi oldu. Ve Şam topraklarına bir mektup gönderdi.
+**ANLATICI:** Aradan elli yılı aşkın bir zaman geçti. Peygamber Efendimiz, Allah'ın elçisi olarak görevlendirilmişti. Ve Şam topraklarına bir mektup gönderdi.
 
 **ANLATICI:** Sahih Buhârî'de anlatıldığına göre mektup, önce bir şehrin yöneticisine verildi. O şehir, Busrâ'ydı. Mektup oradan, Bizans imparatoru Herakleios'a ulaştırıldı.
 
@@ -97,7 +97,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Bir soru daha geldi: Peygamber olduğunu söylemeden önce, onu hiç yalancılıkla suçladınız mı? Cevap tek kelimeydi. Hayır.
 
-**ANLATICI:** Annesinin gördüğü ışık, Şam'a uzanmıştı. Yıllar sonra, oğlunun sözü de Şam'a ulaşmıştı.
+**ANLATICI:** Annesinin gördüğü ışık, Şam'a uzanmıştı. Yıllar sonra, Peygamber Efendimiz'in sözü de Şam'a ulaşmıştı.
 
 **ANLATICI:** İmparatorun merak ettiği o soy, nasıl bir soydu? Peygamber Efendimiz,
 
@@ -109,17 +109,17 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 ### 7. Dedeye giden haber
 
-**ANLATICI:** Âmine, kayınpederi Abdülmuttalib'e haber gönderdi. Bir torunu olmuştu.
+**ANLATICI:** Hz. Âmine, kayınpederi Abdülmuttalib'e haber gönderdi. Bir torunu olmuştu.
 
 **ANLATICI:** Abdülmuttalib'i hatırlayalım. Zemzem'i yeniden bulan adam. Oğlu Abdullah'ı kurban etmemek için yüz deve veren baba. Sonra o oğlunu, gurbette kaybeden baba.
 
-**ANLATICI:** Şimdi Abdullah'ın çocuğu dünyaya gelmişti.
+**ANLATICI:** Şimdi Abdullah'ın emaneti dünyaya gelmişti.
 
 **ANLATICI:** Abdülmuttalib geldi. Torununu gördü. Kaynaklar, o an neler hissettiğini bize yazmaz. Ama ona yıllar boyunca nasıl sahip çıktığını anlatır.
 
 **ANLATICI:** Annesi vefat ettiğinde, onu yanına alan dedesi olacaktı. Kureyş'in büyükleriyle toplantı yaparken bile, torununu yanında oturtacaktı.
 
-**ANLATICI:** Fakat önce, bu çocuğun bir adı olmalıydı. Ve seçilen isim, Mekke'de herkesin alışık olduğu bir isim değildi.
+**ANLATICI:** Fakat önce, Peygamber Efendimiz'e bir isim verilmeliydi. Ve seçilen isim, Mekke'de herkesin alışık olduğu bir isim değildi.
 
 ### 8. Muhammed
 
@@ -135,7 +135,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** diye başlayan bir hadisinde, diğer isimlerini de tek tek sayar.
 
-**ANLATICI:** Muhammed ismi, Kur'an-ı Kerim'de dört kez geçer. Bugün ise dünyanın her yerinde, günün her saatinde anılır. Her ezanda. Her namazda. Babasını hiç görmemiş bir çocuğun ismi.
+**ANLATICI:** Muhammed ismi, Kur'an-ı Kerim'de dört kez geçer. Bugün ise dünyanın her yerinde, günün her saatinde anılır. Her ezanda. Her namazda. Babasını hiç görmeden dünyaya gelen Peygamber Efendimiz'in ismi.
 
 **ANLATICI:** Çünkü o, yalnız bir aileye gelmemişti. Kur'an-ı Kerim ona şöyle seslenir:
 
@@ -147,7 +147,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Artık bir adı vardı. Şimdi ise onu büyütecek ellere ihtiyacı vardı.
 
-**ANLATICI:** İlk günlerde onu annesi emzirdi. Kısa bir süre de Süveybe adında bir kadın emzirdi. Süveybe, çocuğun amcası Ebû Leheb'in cariyesiydi.
+**ANLATICI:** İlk günlerde Peygamber Efendimiz'i annesi emzirdi. Kısa bir süre de Süveybe adında bir kadın emzirdi. Süveybe, amcası Ebû Leheb'in cariyesiydi.
 
 **ANLATICI:** Bunu nereden biliyoruz? Yine Peygamber Efendimiz'in kendi sözünden. Yıllar sonra, sütkardeşlikten söz ederken,
 
@@ -155,23 +155,23 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** diye buyurmuştur. Aradan onca yıl geçmişti. Ama onu emziren kadının adını anıyordu.
 
-**ANLATICI:** Süveybe, amcası Hamza'yı da emzirmişti. Böylece Hamza, onun hem amcası hem sütkardeşi oldu. Bu çocuk büyüyüp zor günler yaşadığında, yanında duracak en cesur insanlardan biri, işte o Hamza olacaktı.
+**ANLATICI:** Süveybe, amcası Hamza'yı da emzirmişti. Böylece Hamza, onun hem amcası hem sütkardeşi oldu. Peygamber Efendimiz zor günler yaşadığında, yanında duracak en cesur insanlardan biri, işte o Hamza olacaktı.
 
 **ANLATICI:** Evde bir kişi daha vardı. Babası Abdullah'ın hizmetinde bulunmuş, Habeşistanlı bir kadın: Bereke. Tarih onu, Hz. Ümmü Eymen adıyla tanıyacaktı.
 
-**ANLATICI:** Sahih Müslim'de aktarılan bilgiye göre, çocuk babasının vefatından sonra dünyaya gelince ona Ümmü Eymen baktı. O büyüyene kadar yanında oldu. Peygamber Efendimiz büyüdüğünde onu hürriyetine kavuşturacak, ömrü boyunca da ziyaret edecekti.
+**ANLATICI:** Sahih Müslim'de aktarılan bilgiye göre, Peygamber Efendimiz babasının vefatından sonra dünyaya gelince ona Hz. Ümmü Eymen baktı. O büyüyene kadar yanında oldu. Efendimiz büyüdüğünde onu hürriyetine kavuşturacak, ömrü boyunca da ziyaret edecekti.
 
 **ANLATICI:** Babası yoktu. Ama annesi, dedesi ve ona bakan şefkatli eller vardı. Yıllar sonra inen Duhâ Sûresi, ona bu günleri şöyle hatırlatacaktı:
 
 **ALINTI:** O seni yetim bulup barındırmadı mı?
 
-**ANLATICI:** Yetimliği küçük yaşta tanıyan o çocuk, büyüdüğünde bütün yetimleri düşünecekti. Peygamber Efendimiz,
+**ANLATICI:** Yetimliği küçük yaşta tanıyan Peygamber Efendimiz, bütün yetimleri düşünürdü. Bir hadisinde,
 
 **ALINTI:** Ben ve yetimi himâye eden kimse, cennette şöylece beraber bulunacağız.
 
 **ANLATICI:** diye buyurmuş ve yan yana duran iki parmağını göstermiştir.
 
-**ANLATICI:** O evde bir yetim, sahipsiz bırakılmamıştı. Peki öyleyse, neden oradan ayrılacaktı?
+**ANLATICI:** Peygamber Efendimiz, o evde sevgi ve himaye içindeydi. Peki öyleyse, neden oradan ayrılacaktı?
 
 ### 10. Çölün çağrısı
 
@@ -183,19 +183,19 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Yani bu, bir terk ediş değildi. Bir annenin, çocuğunun iyiliği için kabul ettiği bir ayrılıktı.
 
-**ANLATICI:** Üstelik kısa bir ayrılık da değildi. Siyer kaynaklarına göre bu çocuk, dört beş yaşına kadar çölde kalacaktı.
+**ANLATICI:** Üstelik kısa bir ayrılık da değildi. Siyer kaynaklarına göre Peygamber Efendimiz, dört beş yaşına kadar çölde kalacaktı.
 
-**ANLATICI:** Âmine, eşini bir yolculukta kaybetmişti. Şimdi oğlu da bir yolculuğa çıkacaktı.
+**ANLATICI:** Hz. Âmine, eşini bir yolculukta kaybetmişti. Şimdi Peygamber Efendimiz de bir yolculuğa çıkacaktı.
 
 ### 11. Çölden gelen kadınlar
 
 **ANLATICI:** Kıtlık yılıydı. Çölde ot azalmış, hayvanların sütü çekilmişti. Benî Sa'd kabilesinden bir grup kadın, Mekke'ye doğru yola çıktı. Emzirecek çocuk arıyorlardı.
 
-**ANLATICI:** Bu iş, onların geçim kapısıydı. Karşılığını da çoğunlukla çocuğun babasından beklerlerdi. Bu yüzden her kapıda aynı şeyi öğrenmek istiyorlardı: Bu çocuğun babası kim?
+**ANLATICI:** Bu iş, onların geçim kapısıydı. Karşılığını da çoğunlukla çocuğun babasından beklerlerdi. Bu yüzden her kapıda aynı şeyi öğrenmek istiyorlardı: Çocuğun babası kim?
 
 **ANLATICI:** Kafile, Mekke'nin taş sokaklarına girdi. Kapılar birer birer açıldı.
 
-**ANLATICI:** Bir evde ise, babasını hiç görmemiş bir çocuk vardı.
+**ANLATICI:** Bir evde ise, babasını hiç görmemiş olan Peygamber Efendimiz vardı.
 
 **ANLATICI:** O kapıyı kim çalacaktı? Bir sonraki bölümde, çölden gelen o kadınların peşinden gideceğiz.
 

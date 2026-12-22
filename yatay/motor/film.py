@@ -97,8 +97,10 @@ def sahne_kare(i, t):
     if tip == "gorsel":
         key = ("g", i)
         if key not in _CACHE:
-            _CACHE[key] = gorsel.yukle(os.path.join(KLASOR, s["dosya"]))
+            _CACHE[key] = (gorsel.yukle2 if PLAN.get("kamera") == 2 else gorsel.yukle)(os.path.join(KLASOR, s["dosya"]))
         kb = s.get("kb", [1.0, 1.12])
+        if PLAN.get("kamera") == 2:
+            return gorsel.kb2(_CACHE[key], tr / d, kb[0], kb[1])
         img = gorsel.kb(_CACHE[key], cl(tr / d), kb[0], kb[1], tuple(s.get("f0", [0.5, 0.5])), tuple(s.get("f1", [0.5, 0.5])))
         return img
     if tip == "klip":  # önceden render edilmiş video (minyatür motoru vb.)
@@ -198,7 +200,7 @@ def render(klasor, plan, caps, parca=None, girdi=None):
         cmd += ["-i", os.path.join(klasor, ses)]
     if fon:
         cmd += ["-stream_loop", "-1", "-i", os.path.join(klasor, fon)]
-    vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:{0.45 if motor_k.OLCEK == 1 else 0.25}"
+    vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:{0.45 if motor_k.OLCEK == 1 else 0.25 if plan.get('kamera') != 2 else 0}"
     if ses and fon:
         db = plan.get("fon_db", -24)
         cmd += ["-filter_complex", f"[2:a]volume={db}dB[f];[f][1:a]sidechaincompress=threshold=0.03:ratio=3:release=400[d];[1:a][d]amix=inputs=2:duration=first:normalize=0,apad[a]" + ("" if girdi else f";[0:v]{vf}[v]"),
