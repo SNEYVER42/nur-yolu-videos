@@ -106,7 +106,7 @@ P = [
     ("Yıllar sonra, kendisinden", g(33), None),
     ("Ben, atam", g(41), None),
     ("Annem, kendisinden", k(4), None),
-    ("Şam, o çağda", {"tip": "kod", "fonk": "harita", "p": {"rota": ["Mekke", "Busrâ"], "noktalar": ["Mekke", "Medine", "Busrâ"], "odak": "Medine", "etiket": "Mekke → Busrâ · Şam bölgesi"}}, "karar"),
+    ("Şam, o çağda", {"tip": "kod", "fonk": "yol_haritasi", "p": {}}, "karar"),
     ("Hadis âlimleri", g(59), None),
     ("Bazı rivayetler bu", g(55), None),
     ("Bazı rivayetlerde bir", g(35), None),
