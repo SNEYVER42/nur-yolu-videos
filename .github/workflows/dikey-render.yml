@@ -25,6 +25,10 @@ jobs:
           K="${{ github.event.inputs.klasor }}"
           [ -z "$K" ] && K=$(git diff --name-only HEAD~1 HEAD -- 'shorts/*/sahneler.json' | head -1 | xargs dirname)
           echo "K=$K" >> $GITHUB_ENV; echo "klasör: $K"
+      - name: Netleştirilmiş görseller (varsa)
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          if gh release download "shorts-$(basename "$K")" -p gorsel_x4.zip -D /tmp 2>/dev/null; then unzip -oq /tmp/gorsel_x4.zip -d "$K/gorsel/x4"; ls "$K/gorsel/x4" | wc -l; fi
       - name: Render
         run: python3 tools/dikey.py "$K"
       - name: Release

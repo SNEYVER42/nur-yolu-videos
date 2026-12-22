@@ -5,12 +5,16 @@ Kullanım: python3 tools/dikey.py shorts/<ad>            -> shorts/<ad>/cikti/<a
 Girdi: shorts/<ad>/sahneler.json + ses.json (tts.py) + ses.mp3
 sahneler.json: {"tts": "tts/<ad>.json", "sahneler": [{"parca": 0, "tip": "gorsel", "dosya": "gorsel/s01.png",
                "f0": [.5,.5], "f1": [.5,.45], "z": [1.0, 1.05]}, {"parca": 6, "tip": "ayet", "arapca": [...],
-               "meal": "...", "kaynak": "..."}], "efekt": [["vurgu_darbe", parca, kayma_sn, "vurgu"], ...]}
+               "meal": "...", "kaynak": "..."}, {"parca": 7, "tip": "harita", "noktalar": ["SAN'A"], "baslik": "YEMEN", "yol": false}],
+               "efekt": [["vurgu_darbe", parca, kayma_sn, "vurgu"], ...], "kapak": "kapak.jpg"}
+İsteğe bağlı: sahnede "gecis": 0 (sert kesme; varsayılan 0,5 sn erime), "kapak": son 1 saniyede gösterilen kapak görseli.
+Ses var olan bölümden kesilecekse önce tools/kes.py (tts alanı shorts/<ad>/parcalar.json olur).
 Her sahne tts parçasının ilk kelimesinde başlar; bir sonraki sahneye kadar sürer. Geçiş 0,5 sn erime.
 Yazılar sabit durur (ölçek/kayma yok), yalnız belirir: B1 geri bildirimi."""
 import json, os, re, subprocess, sys, wave
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
+import dikey_harita as hr
 
 W, H, FPS, GECIS = 1440, 2560, 30, 0.5
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -39,25 +43,25 @@ def zamanla(kl, plan):
 
 
 def kapla(path):
-    im = cv2.imread(path)
-    s = max(W / im.shape[1], H / im.shape[0])
-    return cv2.resize(im, (round(im.shape[1] * s) + 2, round(im.shape[0] * s) + 2), interpolation=cv2.INTER_AREA)
+    """çıktının 2 katı boyda, 9:16 kırpılmış kaynak: küçülterek örneklenir, keskinlik kareden kareye oynamaz (B2 titreme düzeltmesi)"""
+    im = cv2.imread(path); h, w = im.shape[:2]
+    gh, gw = min(h, round(w * H / W)), min(w, round(h * W / H))
+    im = im[(h - gh) // 2:(h - gh) // 2 + gh, (w - gw) // 2:(w - gw) // 2 + gw]
+    return Image.fromarray(cv2.resize(im, (W * 2, H * 2), interpolation=cv2.INTER_LANCZOS4))
 
 
 def kb_kare(im, sh, u):
-    """yumuşak, yavaş yakınlaşma/kaydırma (u: 0..1)"""
-    e = u * u * (3 - 2 * u)
-    z = sh.get("z", [1.0, 1.05]); z = z[0] + (z[1] - z[0]) * e
+    """sabit hızlı, yavaş yakınlaşma/uzaklaşma (u: 0..1)"""
+    z = sh.get("z", [1.0, 1.05]); z = z[0] + (z[1] - z[0]) * u
     f0, f1 = sh.get("f0", [.5, .5]), sh.get("f1", [.5, .5])
-    fx, fy = f0[0] + (f1[0] - f0[0]) * e, f0[1] + (f1[1] - f0[1]) * e
-    h, w = im.shape[:2]
-    cw, ch = W / z, H / z
+    fx, fy = f0[0] + (f1[0] - f0[0]) * u, f0[1] + (f1[1] - f0[1]) * u
+    w, h = im.size
+    cw, ch = w / z, h / z
     x0 = min(max(fx * w - cw / 2, 0), w - cw); y0 = min(max(fy * h - ch / 2, 0), h - ch)
-    M = np.float32([[z, 0, -x0 * z], [0, z, -y0 * z]])
-    return cv2.warpAffine(im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
+    return np.array(im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch)))
 
 
-def yazi_rgba(metin, font, boy, renk, maxw, satir_ara=1.25, rtl=False):
+def yazi_rgba(metin, font, boy, renk, maxw, satir_ara=1.25, rtl=False, kontur=0):
     f = ImageFont.truetype(font, boy, layout_engine=ImageFont.Layout.RAQM)
     yon = "rtl" if rtl else None
     satirlar, cur = [], ""
@@ -73,7 +77,7 @@ def yazi_rgba(metin, font, boy, renk, maxw, satir_ara=1.25, rtl=False):
     d = ImageDraw.Draw(im)
     for k, s in enumerate(satirlar):
         tw = f.getlength(s, direction=yon)
-        d.text(((im.width - tw) / 2, k * lh + boy * 0.1), s, font=f, fill=renk, direction=yon)
+        d.text(((im.width - tw) / 2, k * lh + boy * 0.1), s, font=f, fill=renk, direction=yon, stroke_width=kontur, stroke_fill=(30, 19, 11, 255))
     a = np.array(im)
     ys = np.where(a[:, :, 3].max(1) > 0)[0]
     return a[ys[0]:ys[-1] + 1] if len(ys) else a
@@ -106,8 +110,8 @@ def oran(t, a, b):
     return float(np.clip((t - a) / max(b - a, 1e-6), 0, 1))
 
 
-def fon_yap(plan, pbas, sure, fw):
-    """fon: kütüphane efektleri; anlatım baskın"""
+def fon_yap(plan, pbas, sure, fw, ws):
+    """fon: kütüphane efektleri; konuşma varken kısılır, anlatım baskın"""
     N = int(sure * SR); fon = np.zeros(N, np.float32)
     for adi, p, kay, sev in plan.get("efekt", []):
         raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(KOK, "ses-kutuphanesi", adi + ".mp3"), "-ac", "1",
@@ -116,6 +120,11 @@ def fon_yap(plan, pbas, sure, fw):
         x = x * {"vurgu": 0.28, "olay": 0.18, "hafif": 0.10, "ortam": 0.045}[sev]
         f = int(0.4 * SR); x[-f:] *= np.linspace(1, 0, f)
         i0 = int(max(pbas[p] + kay, 0) * SR); n = max(min(len(x), N - i0), 0); fon[i0:i0 + n] += x[:n]
+    if plan.get("fon_kis"):  # konuşma sırasında fonun çarpanı (ör. 0.4)
+        g = np.ones(N, np.float32)
+        for w in ws:
+            g[int(max(w["start"] - 0.15, 0) * SR):int((w["end"] + 0.2) * SR)] = plan["fon_kis"]
+        kr = int(0.12 * SR); c = np.cumsum(np.r_[np.full(kr, g[0]), g, np.full(kr, g[-1])]); fon *= ((c[2 * kr:] - c[:-2 * kr]) / (2 * kr))[:N]
     with wave.open(fw, "wb") as wf:
         wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
         wf.writeframes((np.clip(fon, -1, 1) * 32767).astype("<i2").tobytes())
@@ -128,14 +137,18 @@ def main():
     ws, pbas = zamanla(kl, plan)
     sure = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                  os.path.join(kl, "ses.mp3")], capture_output=True, text=True).stdout) + 0.8
+    ks = 1.0 if plan.get("kapak") else 0.0; sure += ks
     sh = plan["sahneler"]
     for i, s in enumerate(sh):
         s["bas"] = 0.0 if i == 0 else pbas[s["parca"]] - 0.1
+        s.setdefault("gecis", GECIS)
+    if ks:
+        sh.append({"tip": "gorsel", "dosya": plan["kapak"], "z": [1.0, 1.0], "bas": sure - ks, "gecis": 0.25})
     for a, b in zip(sh, sh[1:]):
         a["son"] = b["bas"]
     sh[-1]["son"] = sure
     for s in sh:
-        assert s["son"] - s["bas"] > 1.0, s
+        assert s["son"] - s["bas"] > 0.9, s
     cache = {}
 
     def sahne_kare(s, t):
@@ -143,6 +156,20 @@ def main():
             if s["dosya"] not in cache:
                 cache[s["dosya"]] = kapla(os.path.join(kl, s["dosya"]))
             return kb_kare(cache[s["dosya"]], s, oran(t, s["bas"], s["son"] + GECIS))
+        if s["tip"] == "harita":
+            if "hr" not in cache:
+                cache["hr"] = (hr.zemin(), hr.yol_noktalari())
+            im = cache["hr"][0].copy(); tt = t - s["bas"]
+            if s.get("yol"):
+                hr.yol_ciz(im, cache["hr"][1], oran(tt, 0.1, s["son"] - s["bas"] - 0.5))
+            for ad in s["noktalar"]:
+                x, y = hr.pj(*hr.YER[ad]); hr.nokta(im, x, y)
+                r = cache.setdefault("y" + ad, yazi_rgba(ad, os.path.join(FONT, "Cardo-Bold.ttf"), 104, (255, 242, 210, 255), 700, kontur=9))
+                ust_uste(im, r, x + (0 if ad == "MEKKE" else -20), y - 62 - r.shape[0])
+            if s.get("baslik"):
+                r = cache.setdefault("b" + s["baslik"], yazi_rgba(s["baslik"], os.path.join(FONT, "Cardo-Bold.ttf"), 190, (246, 206, 120, 255), 1300, kontur=12))
+                ust_uste(im, r, W / 2, 330, oran(tt, 0.1, 0.5))
+            return im
         if id(s) not in cache:
             cache[id(s)] = ayet_kart(s)
         zem, ar, meal, kay = cache[id(s)]
@@ -186,8 +213,9 @@ def main():
         t = n / FPS
         i = max(k for k, s in enumerate(sh) if s["bas"] <= t)
         im = sahne_kare(sh[i], t)
-        if i + 1 < len(sh) and t > sh[i + 1]["bas"] - GECIS:  # erime geçişi
-            a = oran(t, sh[i + 1]["bas"] - GECIS, sh[i + 1]["bas"])
+        g = sh[i + 1]["gecis"] if i + 1 < len(sh) else 0
+        if g and t > sh[i + 1]["bas"] - g:  # erime geçişi
+            a = oran(t, sh[i + 1]["bas"] - g, sh[i + 1]["bas"])
             im = cv2.addWeighted(im, 1 - a, sahne_kare(sh[i + 1], sh[i + 1]["bas"]), a, 0)
         if not any(a <= t < b for a, b in ayet_ar):
             for gi, g in enumerate(gruplar):
@@ -207,7 +235,7 @@ def main():
         return
 
     od = os.path.join(kl, "cikti"); os.makedirs(od, exist_ok=True)
-    fw = os.path.join(od, "fon.wav"); fon_yap(plan, pbas, sure, fw)
+    fw = os.path.join(od, "fon.wav"); fon_yap(plan, pbas, sure, fw, ws)
 
     out = os.path.join(od, ad + ".mp4")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
