@@ -1,4 +1,4 @@
-# Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v2, internet kontrolünden geçti 22.12.2026)
+# Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v3, zayıf rivayetler çıkarıldı; internet kontrolünden geçti 22.12.2026)
 
 Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verildi. "başla" gelmeden ses ve render yok.
 İki ses: **ANLATICI** ve yalnız ayet/hadis mealleri için **ALINTI**.
@@ -113,23 +113,25 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 ### 8. Muhammed
 
-**ANLATICI:** Rivayete göre doğumun yedinci gününde, Abdülmuttalib bir ziyafet verdi. Kureyşliler sofraya oturdu. Yemekten sonra sordular: Bu çocuğa ne ad verdin?
+**ANLATICI:** Siyer kaynaklarına göre torununa ismini, dedesi Abdülmuttalib verdi.
 
 **ANLATICI:** Muhammed.
 
 **ANLATICI:** Bu isim, çokça övülen demektir. Araplar arasında bütünüyle bilinmeyen bir isim değildi; ama çok az kişiye verilmişti.
 
-**ANLATICI:** Hz. İsa'nın müjdesindeki Ahmed ismi de aynı kökten gelir: hamd, yani övgü. Muhammed ismi, yıllar sonra inecek Kur'an-ı Kerim'de dört kez geçecekti. Bazı rivayetlerde, bu ismin Âmine'ye daha hamileyken rüyasında bildirildiği de aktarılır.
+**ANLATICI:** Hz. İsa'nın müjdesindeki Ahmed ismi de aynı kökten gelir: hamd, yani övgü. İki isim, yıllar sonra aynı cümlede buluşacaktı. Peygamber Efendimiz,
 
-**ANLATICI:** Misafirler, neden aile büyüklerinden birinin adını seçmediğini merak etti. Senedi güçlü olmayan bir rivayet, dedenin cevabını şöyle aktarır: Gökte Allah'ın, yeryüzünde insanların onu övmesini istedim.
+**ALINTI:** Benim beş ismim vardır: Ben Muhammed'im, ben Ahmed'im.
 
-**ANLATICI:** Bu sözün senedi zayıf olabilir. Ama bugün, dünyanın her yerinde, günün her saatinde o isim anılıyor. Babasını hiç görmemiş bir çocuğun ismi.
+**ANLATICI:** diye başlayan bir hadisinde, diğer isimlerini de tek tek sayar.
+
+**ANLATICI:** Muhammed ismi, Kur'an-ı Kerim'de dört kez geçer. Bugün ise dünyanın her yerinde, günün her saatinde anılır. Her ezanda. Her namazda. Babasını hiç görmemiş bir çocuğun ismi.
 
 **ANLATICI:** Bu hayatı kaynaklarıyla, adım adım birlikte izlemek isterseniz, Nur Yolu'na abone olabilirsiniz.
 
 ### 9. Onu kucaklayan eller
 
-**ANLATICI:** Ziyafet bitti. Misafirler evlerine döndü. Şimdi bu çocuğun bakıma ihtiyacı vardı.
+**ANLATICI:** Artık bir adı vardı. Şimdi ise onu büyütecek ellere ihtiyacı vardı.
 
 **ANLATICI:** İlk günlerde onu annesi emzirdi. Kısa bir süre de Süveybe adında bir kadın emzirdi. Süveybe, çocuğun amcası Ebû Leheb'in cariyesiydi.
 
@@ -192,9 +194,9 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 | Kisrâ, ateş, göl; "yüz elli yaş" | Taberî; Beyhakî, Delâil; Ebû Nuaym | Zayıf; işaret sayan âlimler de var | Bakıldı |
 | İbn Hişâm'da bu olayların olmayışı | İbn Hişâm, doğum bahsi | Metin tespiti | B. Özkan, Şırnak Ü. İlahiyat Dergisi 2016/2: İbn İshak, İbn Hişâm ve İbn Sa'd'da yok |
 | Dedeye haber, Kâbe'de dua, anneye geri getirme | İbn Hişâm (İbn İshak: "iddia ederler ki" kaydıyla) | Siyer rivayeti | Metinden bakıldı |
-| Yedinci gün ziyafeti ve dedenin cevabı | Beyhakî, Delâil | Zayıf senet (metinde söyleniyor) | Bakıldı |
+| İsmi dedesinin vermesi | TDV "Muhammed" | Siyer rivayeti | Bakıldı |
+| Benim beş ismim vardır… | Buhârî, Menâkıb 17 (3532); Müslim 2354 | Sahih hadis | Bakıldı (hadisin baş kısmı) |
 | İsmin az kullanılması | Siyer kaynakları (Süheylî geleneği: üç kişi) | Tarihî bilgi | Bakıldı |
-| İsmin Âmine'ye bildirilmesi | TDV "Muhammed"; İbn Hişâm | Siyer rivayeti | Bakıldı |
 | Çölde dört beş yaşına kadar kalması | TDV "Muhammed" | Siyer | Bakıldı |
 | Süveybe, Ebû Seleme | Buhârî 5101 | Sahih hadis | Bakıldı |
 | Hamza ile sütkardeşlik | Buhârî 5100, 2645 | Sahih hadis | Bakıldı |
@@ -209,7 +211,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 ## GÖRSEL PLAN
 
-- 102 Gemini görseli (10'u Flow başlangıç karesi), 10 Flow klibi, en fazla 9 grafik. Promptlar: yatay/b02/. Aynı görsel iki kez kullanılmaz.
+- 95 Gemini görseli + 4 yeni (h103–h106); h073–h078 ve h081 ziyafet görselleri KULLANILMAZ. İlk üretim: 102 Gemini görseli (10'u Flow başlangıç karesi), 9 Flow klibi (klip 8 iptal), en fazla 9 grafik. Promptlar: yatay/b02/. Aynı görsel iki kez kullanılmaz.
 - Grafikler: tarih kartı, pazartesi hadisi kartı, Mekke–Şam haritası, Bakara 129 kartı, Saff 6 kartı, "kim, kimden duydu?" zinciri, Muhammed isim kartı, sütkardeşlik şeması, Mekke–çöl haritası. (Duhâ 6, görsel üstüne sade yazı.)
 - Efendimiz bebekken de çizilmez (kundak, beşik, el dahil); yalnız ışık. Aile büyüklerinin yüzü görünmez.
 
@@ -222,7 +224,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 5. "Kâbe'nin duvarlarını yükseltiyordu." — yükselen taş duvar, yalnız iki nur
 6. "Abdülmuttalib geldi." — taş sokakta yürüyüş, arkadan
 7. "Orada ayakta durdu, dua etti." — Kâbe içinde arkadan, yalnız ışık; put yok
-8. "Misafirler evlerine döndü." — boşalan avlu, sönen ateş
+8. İPTAL (ziyafet zayıf rivayet olduğu için metinden çıkarıldı)
 9. "Şimdi oğlu da bir yolculuğa çıkacaktı." — Âmine arkadan, kapıdan çöl yoluna bakar
 10. "Kafile, Mekke'nin taş sokaklarına girdi." — deve kafilesi, tozlu ışık
 
