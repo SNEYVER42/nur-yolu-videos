@@ -1,0 +1,184 @@
+{
+ "tts": "shorts/s10-herakleios/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h112.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "İMPARATOR",
+     "y": 320,
+     "boy": 180,
+     "an": -0.3
+    },
+    {
+     "metin": "NE SORDU?",
+     "y": 545,
+     "boy": 180,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h108.jpg",
+   "z": [
+    1.053,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h111.jpg",
+   "z": [
+    1.0,
+    1.039
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h114.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h110.jpg",
+   "z": [
+    1.03,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h115.jpg",
+   "z": [
+    1.0,
+    1.023
+   ],
+   "gecis": 0.2
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h113.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "gecis": 0.3
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h109.jpg",
+   "z": [
+    1.035,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "HAYIR",
+     "y": 330,
+     "boy": 300,
+     "an": 1.92,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h112-taht.jpg",
+   "z": [
+    1.0,
+    1.035
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h079.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Buhârî, Bed'ü'l-vahy 6",
+     "y": 250,
+     "boy": 66,
+     "renk": "krem",
+     "font": "Cardo",
+     "an": 0.4
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_yukselen_darbe",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "mesale",
+   0,
+   0,
+   "ortam"
+  ],
+  [
+   "kalabalik",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   4,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   5,
+   0,
+   "hafif"
+  ],
+  [
+   "mesale",
+   6,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_darbe_uzun",
+   7,
+   1.92,
+   "olay"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   9,
+   0,
+   "hafif"
+  ]
+ ]
+}

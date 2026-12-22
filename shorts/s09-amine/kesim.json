@@ -1,0 +1,33 @@
+{
+ "kaynak": "yatay/b02",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Hz. Âmine'nin gördüğünü, Peygamber Efendimiz yıllar sonra anlattı."
+  },
+  [
+   195.46,
+   214.72
+  ],
+  [
+   215.14,
+   222.02
+  ],
+  [
+   318.3,
+   322.78
+  ]
+ ],
+ "parcalar": [
+  "Hz. Âmine'nin gördüğünü, Peygamber Efendimiz yıllar sonra anlattı.",
+  "Yıllar sonra, kendisinden söz ederken,",
+  "Ben, atam İbrahim'in duası, İsa'nın müjdesi",
+  "ve annemin gördüğü rüyayım.",
+  "Annem, kendisinden bir nurun çıktığını",
+  "ve o nurun Şam saraylarını aydınlattığını görmüştü. diye buyurduğu rivayet edilir.",
+  "Şam, o çağda bugünkü Suriye ve çevresinin adıydı.",
+  "Mekke'den kervanla haftalar süren bir yol.",
+  "Peki ya o ışık? Neden Mekke'de kalmamış, ta Şam'a uzanmıştı?"
+ ]
+}

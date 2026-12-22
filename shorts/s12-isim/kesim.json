@@ -1,0 +1,36 @@
+{
+ "kaynak": "yatay/b02",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Abdülmuttalib, torununa Mekke'de çok az duyulan bir isim verdi."
+  },
+  [
+   481.02,
+   485.0
+  ],
+  [
+   491.3,
+   497.5
+  ],
+  [
+   513.22,
+   523.34
+  ],
+  [
+   531.08,
+   537.43
+  ]
+ ],
+ "parcalar": [
+  "Abdülmuttalib, torununa Mekke'de çok az duyulan bir isim verdi.",
+  "Muhammed. Bu isim, çokça övülen demektir.",
+  "Hz. İsa'nın müjdesindeki Ahmed ismi de aynı kökten gelir: hamd, yani övgü.",
+  "Muhammed ismi, Kur'an-ı Kerim'de dört kez geçer.",
+  "Bugün ise dünyanın her yerinde, günün her saatinde anılır.",
+  "Her ezanda. Her namazda.",
+  "Kur'an-ı Kerim ona şöyle seslenir:",
+  "Ve seni ancak âlemlere rahmet olarak gönderdik."
+ ]
+}

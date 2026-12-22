@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Düşük çözünürlüklü Gemini görsellerini Real-ESRGAN ile netleştirir (CPU). Büyütme oranı modelden gelir: yatay için x2, dikeye kırpılmış Shorts görselleri için x4.
 Kullanım: python3 tools/netlestir.py <klasör/gorsel/gemini> <çıktı klasörü> <model.pth> [parça i/m]
-Genişliği 2000 pikselden küçük g*.png ve h*.png dosyaları işlenir; çıktı JPEG q95, aynı adla (.jpg).
+Genişliği 2000 pikselden küçük g*.png, h*.png ve k*.png (klip karesi) dosyaları işlenir; çıktı JPEG q95, aynı adla (.jpg).
 Çıktı git'e konmaz: Release'e zip olarak yüklenir, render sırasında görsellerin üstüne açılır."""
 import glob, os, sys, time
 import numpy as np, cv2, torch
@@ -31,7 +31,7 @@ def buyut(img):
     return (res[0].clamp(0, 1).permute(1, 2, 0).numpy()[:, :, ::-1] * 255).round().astype(np.uint8)
 
 
-fs = [f for f in sorted(glob.glob(os.path.join(src, "[gh]*.png"))) if cv2.imread(f).shape[1] < 2000]
+fs = [f for f in sorted(glob.glob(os.path.join(src, "[ghk]*.png"))) if cv2.imread(f).shape[1] < 2000]
 fs = fs[i_::m_]
 print(len(fs), "görsel", flush=True)
 for f in fs:
@@ -39,5 +39,7 @@ for f in fs:
     img = cv2.imread(f)
     o = buyut(img)
     assert o.shape[:2] == (img.shape[0] * S, img.shape[1] * S)
+    if os.path.basename(f)[0] == "k":  # klip karesi: çıktı boyu yeter (zip küçülür)
+        o = cv2.resize(o, (1440, 2560), interpolation=cv2.INTER_AREA)
     cv2.imwrite(os.path.join(out, os.path.basename(f)[:-4] + ".jpg"), o, [cv2.IMWRITE_JPEG_QUALITY, 95])
     print("tamam", os.path.basename(f), o.shape[1], "x", o.shape[0], f"{time.time() - t0:.0f} sn", flush=True)

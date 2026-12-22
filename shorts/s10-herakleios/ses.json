@@ -1,0 +1,406 @@
+{
+"words": [
+{
+"text": "Bizans",
+"start": 0.04,
+"end": 0.44,
+"type": "word"
+},
+{
+"text": "imparatoru,",
+"start": 0.52,
+"end": 1.32,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 1.48,
+"end": 1.88,
+"type": "word"
+},
+{
+"text": "Efendimiz'i",
+"start": 1.96,
+"end": 2.68,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 2.8,
+"end": 2.92,
+"type": "word"
+},
+{
+"text": "karşı",
+"start": 3.0,
+"end": 3.24,
+"type": "word"
+},
+{
+"text": "savaşan",
+"start": 3.32,
+"end": 3.72,
+"type": "word"
+},
+{
+"text": "adama",
+"start": 3.76,
+"end": 4.04,
+"type": "word"
+},
+{
+"text": "sordu.",
+"start": 4.12,
+"end": 4.76,
+"type": "word"
+},
+{
+"text": "İmparator",
+"start": 5.11,
+"end": 5.67,
+"type": "word"
+},
+{
+"text": "Herakleios'a,",
+"start": 5.75,
+"end": 6.71,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 6.75,
+"end": 7.19,
+"type": "word"
+},
+{
+"text": "Efendimiz'in",
+"start": 7.27,
+"end": 7.83,
+"type": "word"
+},
+{
+"text": "mektubu",
+"start": 7.87,
+"end": 8.23,
+"type": "word"
+},
+{
+"text": "ulaşmıştı.",
+"start": 8.35,
+"end": 9.19,
+"type": "word"
+},
+{
+"text": "Herakleios,",
+"start": 9.54,
+"end": 10.42,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 10.5,
+"end": 10.58,
+"type": "word"
+},
+{
+"text": "peygamberi",
+"start": 10.66,
+"end": 11.14,
+"type": "word"
+},
+{
+"text": "tanıyan",
+"start": 11.22,
+"end": 11.54,
+"type": "word"
+},
+{
+"text": "birini",
+"start": 11.62,
+"end": 11.86,
+"type": "word"
+},
+{
+"text": "aradı.",
+"start": 11.94,
+"end": 12.54,
+"type": "word"
+},
+{
+"text": "O",
+"start": 12.82,
+"end": 12.9,
+"type": "word"
+},
+{
+"text": "günlerde",
+"start": 12.98,
+"end": 13.46,
+"type": "word"
+},
+{
+"text": "ticaret",
+"start": 13.62,
+"end": 14.02,
+"type": "word"
+},
+{
+"text": "için",
+"start": 14.1,
+"end": 14.34,
+"type": "word"
+},
+{
+"text": "Şam'da",
+"start": 14.42,
+"end": 14.78,
+"type": "word"
+},
+{
+"text": "bulunan",
+"start": 14.82,
+"end": 15.22,
+"type": "word"
+},
+{
+"text": "Ebû",
+"start": 15.3,
+"end": 15.54,
+"type": "word"
+},
+{
+"text": "Süfyân'ı",
+"start": 15.62,
+"end": 16.06,
+"type": "word"
+},
+{
+"text": "huzuruna",
+"start": 16.1,
+"end": 16.5,
+"type": "word"
+},
+{
+"text": "çağırttı.",
+"start": 16.58,
+"end": 17.62,
+"type": "word"
+},
+{
+"text": "Ebû",
+"start": 17.7,
+"end": 17.86,
+"type": "word"
+},
+{
+"text": "Süfyân",
+"start": 17.94,
+"end": 18.34,
+"type": "word"
+},
+{
+"text": "o",
+"start": 18.42,
+"end": 18.5,
+"type": "word"
+},
+{
+"text": "sırada",
+"start": 18.58,
+"end": 18.9,
+"type": "word"
+},
+{
+"text": "Müslüman",
+"start": 18.927,
+"end": 19.3,
+"type": "word"
+},
+{
+"text": "değildi.",
+"start": 19.38,
+"end": 19.86,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 20.21,
+"end": 20.37,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 20.45,
+"end": 20.69,
+"type": "word"
+},
+{
+"text": "şunu",
+"start": 20.85,
+"end": 21.09,
+"type": "word"
+},
+{
+"text": "sordu:",
+"start": 21.13,
+"end": 21.81,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 22.16,
+"end": 22.6,
+"type": "word"
+},
+{
+"text": "olduğunu",
+"start": 22.68,
+"end": 23.0,
+"type": "word"
+},
+{
+"text": "söylemeden",
+"start": 23.08,
+"end": 23.64,
+"type": "word"
+},
+{
+"text": "önce,",
+"start": 23.68,
+"end": 24.04,
+"type": "word"
+},
+{
+"text": "onu",
+"start": 24.36,
+"end": 24.52,
+"type": "word"
+},
+{
+"text": "hiç",
+"start": 24.6,
+"end": 24.76,
+"type": "word"
+},
+{
+"text": "yalancılıkla",
+"start": 24.84,
+"end": 25.48,
+"type": "word"
+},
+{
+"text": "suçladınız",
+"start": 25.56,
+"end": 26.04,
+"type": "word"
+},
+{
+"text": "mı?",
+"start": 26.12,
+"end": 26.28,
+"type": "word"
+},
+{
+"text": "Cevap",
+"start": 26.84,
+"end": 27.24,
+"type": "word"
+},
+{
+"text": "tek",
+"start": 27.48,
+"end": 27.72,
+"type": "word"
+},
+{
+"text": "kelimeydi.",
+"start": 27.8,
+"end": 28.52,
+"type": "word"
+},
+{
+"text": "Hayır.",
+"start": 28.76,
+"end": 29.4,
+"type": "word"
+},
+{
+"text": "Bunun",
+"start": 29.75,
+"end": 29.99,
+"type": "word"
+},
+{
+"text": "üzerine",
+"start": 30.07,
+"end": 30.55,
+"type": "word"
+},
+{
+"text": "Herakleios",
+"start": 30.63,
+"end": 31.35,
+"type": "word"
+},
+{
+"text": "şöyle",
+"start": 31.43,
+"end": 31.67,
+"type": "word"
+},
+{
+"text": "dedi:",
+"start": 31.75,
+"end": 32.31,
+"type": "word"
+},
+{
+"text": "İnsanlara",
+"start": 32.63,
+"end": 33.19,
+"type": "word"
+},
+{
+"text": "yalan",
+"start": 33.27,
+"end": 33.51,
+"type": "word"
+},
+{
+"text": "söylemeyen,",
+"start": 33.59,
+"end": 34.55,
+"type": "word"
+},
+{
+"text": "Allah",
+"start": 34.63,
+"end": 34.87,
+"type": "word"
+},
+{
+"text": "adına",
+"start": 34.95,
+"end": 35.27,
+"type": "word"
+},
+{
+"text": "da",
+"start": 35.31,
+"end": 35.35,
+"type": "word"
+},
+{
+"text": "yalan",
+"start": 35.43,
+"end": 35.67,
+"type": "word"
+},
+{
+"text": "söylemez.",
+"start": 35.71,
+"end": 36.55,
+"type": "word"
+}
+]
+}

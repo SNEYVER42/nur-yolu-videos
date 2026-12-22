@@ -7,6 +7,7 @@ sahneler.json: {"tts": "tts/<ad>.json", "sahneler": [{"parca": 0, "tip": "gorsel
                "f0": [.5,.5], "f1": [.5,.45], "z": [1.0, 1.05]}, {"parca": 6, "tip": "ayet", "arapca": [...],
                "meal": "...", "kaynak": "..."}, {"parca": 7, "tip": "harita", "noktalar": ["MEKKE", "YEMEN"], "yol": false}],
                "efekt": [["vurgu_darbe", parca, kayma_sn, "vurgu"], ...], "kapak": "kapak.jpg"}
+"klip": Flow klibi, büyütülmüş kareler ("dosya": "gorsel/x4/k1-%04d.jpg", "kare": kare sayısı). "acilis": 0 → ilk karede kararma yok.
 Diğer tipler: "sayac" (deve ızgarası; "adimlar": [[parca, kayma_sn, sayı, "alt yazı"], ...]), "sa'y" (Safa–Merve arası yedi gidiş geliş).
 "yazi": [{"metin": "360", "y": 330, "boy": 300, "say": 1.2, "an": 0.2, "renk": "sari"}]: görselin üstünde sabit yazı ("say": 0'dan sayma süresi).
 İsteğe bağlı: sahnede "gecis": 0 (sert kesme; varsayılan 0,5 sn erime), "kapak": son 1 saniyede gösterilen kapak görseli.
@@ -198,6 +199,11 @@ def main():
             if s["dosya"] not in cache:
                 cache[s["dosya"]] = kapla(os.path.join(kl, s["dosya"]))
             return kb_kare(cache[s["dosya"]], s, oran(t, s["bas"], s["son"] + GECIS))
+        if s["tip"] == "klip":
+            n = min(int((t - s["bas"]) * FPS + 1e-6), s["kare"] - 1) + 1
+            if cache.get("klip", (0,))[0] != (s["dosya"], n):
+                cache["klip"] = ((s["dosya"], n), cv2.resize(cv2.imread(os.path.join(kl, s["dosya"] % n)), (W, H), interpolation=cv2.INTER_LANCZOS4))
+            return cache["klip"][1].copy()
         if s["tip"] == "sayac":
             n, alt = next(((n, a) for p, k, n, a in reversed(s["adimlar"]) if pbas[p] + k <= t), s["adimlar"][0][2:])
             im = deve_izgara(n).copy()
@@ -286,7 +292,7 @@ def main():
                     j = max([k for k, w in enumerate(g) if w["start"] <= t] or [0])
                     ust_uste(im, altyazi(gi, j), W / 2, 1800)  # Shorts/Reels/TikTok alt arayüzünün (~%25) hemen üstü
                     break
-        if t < 0.3:
+        if t < plan.get("acilis", 0.3):
             im = (im * (0.4 + 0.6 * t / 0.3)).astype(np.uint8)
         return im
 

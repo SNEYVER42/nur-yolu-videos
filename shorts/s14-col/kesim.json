@@ -1,0 +1,39 @@
+{
+ "kaynak": "yatay/b02",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Peygamber Efendimiz neden annesinin yanında değil, çölde büyüdü?"
+  },
+  [
+   661.16,
+   673.58
+  ],
+  [
+   676.64,
+   687.36
+  ],
+  [
+   691.06,
+   697.78
+  ],
+  [
+   700.76,
+   705.8
+  ]
+ ],
+ "parcalar": [
+  "Peygamber Efendimiz neden annesinin yanında değil, çölde büyüdü?",
+  "Cevap, Mekke'nin eski bir geleneğindeydi.",
+  "Mekke'nin ileri gelen aileleri,",
+  "bebeklerini bir süreliğine çölde yaşayan sütannelere emanet ederdi.",
+  "Çocuk orada açık havada büyürdü.",
+  "Bir sebep daha vardı: dil.",
+  "Mekke'ye her yerden kervanlar ve hacılar gelirdi.",
+  "Çöldeki kabilelerin ise Arapçayı daha duru konuştuğu kabul edilirdi.",
+  "Yani bu, bir terk ediş değildi.",
+  "Bir annenin, çocuğunun iyiliği için kabul ettiği bir ayrılıktı.",
+  "Siyer kaynaklarına göre Peygamber Efendimiz, dört beş yaşına kadar çölde kalacaktı."
+ ]
+}

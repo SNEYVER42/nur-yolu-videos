@@ -1,0 +1,358 @@
+{
+"words": [
+{
+"text": "Abdülmuttalib,",
+"start": 0.04,
+"end": 1.08,
+"type": "word"
+},
+{
+"text": "torununa",
+"start": 1.2,
+"end": 1.64,
+"type": "word"
+},
+{
+"text": "Mekke'de",
+"start": 1.8,
+"end": 2.28,
+"type": "word"
+},
+{
+"text": "çok",
+"start": 2.36,
+"end": 2.52,
+"type": "word"
+},
+{
+"text": "az",
+"start": 2.6,
+"end": 2.68,
+"type": "word"
+},
+{
+"text": "duyulan",
+"start": 2.76,
+"end": 3.08,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 3.16,
+"end": 3.24,
+"type": "word"
+},
+{
+"text": "isim",
+"start": 3.32,
+"end": 3.56,
+"type": "word"
+},
+{
+"text": "verdi.",
+"start": 3.68,
+"end": 4.2,
+"type": "word"
+},
+{
+"text": "Muhammed.",
+"start": 4.55,
+"end": 5.51,
+"type": "word"
+},
+{
+"text": "Bu",
+"start": 5.93,
+"end": 6.09,
+"type": "word"
+},
+{
+"text": "isim,",
+"start": 6.17,
+"end": 6.57,
+"type": "word"
+},
+{
+"text": "çokça",
+"start": 6.81,
+"end": 7.21,
+"type": "word"
+},
+{
+"text": "övülen",
+"start": 7.29,
+"end": 7.61,
+"type": "word"
+},
+{
+"text": "demektir.",
+"start": 7.69,
+"end": 8.53,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 8.88,
+"end": 9.32,
+"type": "word"
+},
+{
+"text": "İsa'nın",
+"start": 9.36,
+"end": 9.84,
+"type": "word"
+},
+{
+"text": "müjdesindeki",
+"start": 9.92,
+"end": 10.64,
+"type": "word"
+},
+{
+"text": "Ahmed",
+"start": 10.8,
+"end": 11.12,
+"type": "word"
+},
+{
+"text": "ismi",
+"start": 11.2,
+"end": 11.44,
+"type": "word"
+},
+{
+"text": "de",
+"start": 11.52,
+"end": 11.6,
+"type": "word"
+},
+{
+"text": "aynı",
+"start": 11.76,
+"end": 12.0,
+"type": "word"
+},
+{
+"text": "kökten",
+"start": 12.08,
+"end": 12.4,
+"type": "word"
+},
+{
+"text": "gelir:",
+"start": 12.48,
+"end": 13.12,
+"type": "word"
+},
+{
+"text": "hamd,",
+"start": 13.2,
+"end": 13.76,
+"type": "word"
+},
+{
+"text": "yani",
+"start": 13.92,
+"end": 14.24,
+"type": "word"
+},
+{
+"text": "övgü.",
+"start": 14.4,
+"end": 15.08,
+"type": "word"
+},
+{
+"text": "Muhammed",
+"start": 15.43,
+"end": 15.91,
+"type": "word"
+},
+{
+"text": "ismi,",
+"start": 15.99,
+"end": 16.55,
+"type": "word"
+},
+{
+"text": "Kur'an-ı",
+"start": 16.59,
+"end": 16.95,
+"type": "word"
+},
+{
+"text": "Kerim'de",
+"start": 17.03,
+"end": 17.43,
+"type": "word"
+},
+{
+"text": "dört",
+"start": 17.59,
+"end": 17.75,
+"type": "word"
+},
+{
+"text": "kez",
+"start": 17.83,
+"end": 17.99,
+"type": "word"
+},
+{
+"text": "geçer.",
+"start": 18.07,
+"end": 18.47,
+"type": "word"
+},
+{
+"text": "Bugün",
+"start": 18.95,
+"end": 19.27,
+"type": "word"
+},
+{
+"text": "ise",
+"start": 19.43,
+"end": 19.59,
+"type": "word"
+},
+{
+"text": "dünyanın",
+"start": 19.75,
+"end": 20.23,
+"type": "word"
+},
+{
+"text": "her",
+"start": 20.31,
+"end": 20.47,
+"type": "word"
+},
+{
+"text": "yerinde,",
+"start": 20.55,
+"end": 21.03,
+"type": "word"
+},
+{
+"text": "günün",
+"start": 21.35,
+"end": 21.59,
+"type": "word"
+},
+{
+"text": "her",
+"start": 21.75,
+"end": 21.91,
+"type": "word"
+},
+{
+"text": "saatinde",
+"start": 21.99,
+"end": 22.47,
+"type": "word"
+},
+{
+"text": "anılır.",
+"start": 22.55,
+"end": 23.11,
+"type": "word"
+},
+{
+"text": "Her",
+"start": 23.35,
+"end": 23.51,
+"type": "word"
+},
+{
+"text": "ezanda.",
+"start": 23.59,
+"end": 24.31,
+"type": "word"
+},
+{
+"text": "Her",
+"start": 24.47,
+"end": 24.63,
+"type": "word"
+},
+{
+"text": "namazda.",
+"start": 24.71,
+"end": 25.55,
+"type": "word"
+},
+{
+"text": "Kur'an-ı",
+"start": 25.9,
+"end": 26.26,
+"type": "word"
+},
+{
+"text": "Kerim",
+"start": 26.3,
+"end": 26.62,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 26.78,
+"end": 27.02,
+"type": "word"
+},
+{
+"text": "şöyle",
+"start": 27.1,
+"end": 27.34,
+"type": "word"
+},
+{
+"text": "seslenir:",
+"start": 27.42,
+"end": 28.22,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 28.49,
+"end": 28.65,
+"type": "word"
+},
+{
+"text": "seni",
+"start": 28.73,
+"end": 28.97,
+"type": "word"
+},
+{
+"text": "ancak",
+"start": 29.13,
+"end": 29.61,
+"type": "word"
+},
+{
+"text": "âlemlere",
+"start": 29.85,
+"end": 30.49,
+"type": "word"
+},
+{
+"text": "rahmet",
+"start": 30.57,
+"end": 30.97,
+"type": "word"
+},
+{
+"text": "olarak",
+"start": 31.09,
+"end": 31.29,
+"type": "word"
+},
+{
+"text": "gönderdik.",
+"start": 31.37,
+"end": 32.25,
+"type": "word"
+}
+]
+}

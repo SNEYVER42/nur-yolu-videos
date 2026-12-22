@@ -1,0 +1,466 @@
+{
+"words": [
+{
+"text": "Peygamber",
+"start": 0.04,
+"end": 0.52,
+"type": "word"
+},
+{
+"text": "Efendimiz",
+"start": 0.6,
+"end": 1.16,
+"type": "word"
+},
+{
+"text": "neden",
+"start": 1.32,
+"end": 1.56,
+"type": "word"
+},
+{
+"text": "annesinin",
+"start": 1.64,
+"end": 2.12,
+"type": "word"
+},
+{
+"text": "yanında",
+"start": 2.2,
+"end": 2.52,
+"type": "word"
+},
+{
+"text": "değil,",
+"start": 2.6,
+"end": 3.0,
+"type": "word"
+},
+{
+"text": "çölde",
+"start": 3.04,
+"end": 3.4,
+"type": "word"
+},
+{
+"text": "büyüdü?",
+"start": 3.44,
+"end": 4.12,
+"type": "word"
+},
+{
+"text": "Cevap,",
+"start": 4.47,
+"end": 5.35,
+"type": "word"
+},
+{
+"text": "Mekke'nin",
+"start": 5.43,
+"end": 5.91,
+"type": "word"
+},
+{
+"text": "eski",
+"start": 6.07,
+"end": 6.31,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 6.39,
+"end": 6.47,
+"type": "word"
+},
+{
+"text": "geleneğindeydi.",
+"start": 6.55,
+"end": 7.67,
+"type": "word"
+},
+{
+"text": "Mekke'nin",
+"start": 8.09,
+"end": 8.65,
+"type": "word"
+},
+{
+"text": "ileri",
+"start": 8.73,
+"end": 8.97,
+"type": "word"
+},
+{
+"text": "gelen",
+"start": 9.01,
+"end": 9.29,
+"type": "word"
+},
+{
+"text": "aileleri,",
+"start": 9.37,
+"end": 10.17,
+"type": "word"
+},
+{
+"text": "bebeklerini",
+"start": 10.21,
+"end": 10.81,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 10.89,
+"end": 10.97,
+"type": "word"
+},
+{
+"text": "süreliğine",
+"start": 11.05,
+"end": 11.61,
+"type": "word"
+},
+{
+"text": "çölde",
+"start": 11.77,
+"end": 12.01,
+"type": "word"
+},
+{
+"text": "yaşayan",
+"start": 12.09,
+"end": 12.41,
+"type": "word"
+},
+{
+"text": "sütannelere",
+"start": 12.49,
+"end": 13.13,
+"type": "word"
+},
+{
+"text": "emanet",
+"start": 13.29,
+"end": 13.53,
+"type": "word"
+},
+{
+"text": "ederdi.",
+"start": 13.61,
+"end": 14.29,
+"type": "word"
+},
+{
+"text": "Çocuk",
+"start": 14.57,
+"end": 14.89,
+"type": "word"
+},
+{
+"text": "orada",
+"start": 15.05,
+"end": 15.45,
+"type": "word"
+},
+{
+"text": "açık",
+"start": 15.61,
+"end": 15.85,
+"type": "word"
+},
+{
+"text": "havada",
+"start": 15.89,
+"end": 16.17,
+"type": "word"
+},
+{
+"text": "büyürdü.",
+"start": 16.21,
+"end": 16.89,
+"type": "word"
+},
+{
+"text": "Bir",
+"start": 17.24,
+"end": 17.4,
+"type": "word"
+},
+{
+"text": "sebep",
+"start": 17.48,
+"end": 17.8,
+"type": "word"
+},
+{
+"text": "daha",
+"start": 17.84,
+"end": 18.04,
+"type": "word"
+},
+{
+"text": "vardı:",
+"start": 18.2,
+"end": 18.92,
+"type": "word"
+},
+{
+"text": "dil.",
+"start": 19.0,
+"end": 19.64,
+"type": "word"
+},
+{
+"text": "Mekke'ye",
+"start": 19.96,
+"end": 20.44,
+"type": "word"
+},
+{
+"text": "her",
+"start": 20.6,
+"end": 20.76,
+"type": "word"
+},
+{
+"text": "yerden",
+"start": 20.84,
+"end": 21.16,
+"type": "word"
+},
+{
+"text": "kervanlar",
+"start": 21.24,
+"end": 21.8,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 21.88,
+"end": 21.96,
+"type": "word"
+},
+{
+"text": "hacılar",
+"start": 22.04,
+"end": 22.36,
+"type": "word"
+},
+{
+"text": "gelirdi.",
+"start": 22.44,
+"end": 23.32,
+"type": "word"
+},
+{
+"text": "Çöldeki",
+"start": 23.4,
+"end": 23.8,
+"type": "word"
+},
+{
+"text": "kabilelerin",
+"start": 23.84,
+"end": 24.44,
+"type": "word"
+},
+{
+"text": "ise",
+"start": 24.6,
+"end": 24.76,
+"type": "word"
+},
+{
+"text": "Arapçayı",
+"start": 25.08,
+"end": 25.64,
+"type": "word"
+},
+{
+"text": "daha",
+"start": 25.68,
+"end": 25.88,
+"type": "word"
+},
+{
+"text": "duru",
+"start": 25.96,
+"end": 26.12,
+"type": "word"
+},
+{
+"text": "konuştuğu",
+"start": 26.2,
+"end": 26.6,
+"type": "word"
+},
+{
+"text": "kabul",
+"start": 26.68,
+"end": 26.92,
+"type": "word"
+},
+{
+"text": "edilirdi.",
+"start": 27.0,
+"end": 27.96,
+"type": "word"
+},
+{
+"text": "Yani",
+"start": 28.31,
+"end": 28.71,
+"type": "word"
+},
+{
+"text": "bu,",
+"start": 28.83,
+"end": 29.11,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 29.27,
+"end": 29.43,
+"type": "word"
+},
+{
+"text": "terk",
+"start": 29.51,
+"end": 29.75,
+"type": "word"
+},
+{
+"text": "ediş",
+"start": 29.83,
+"end": 29.99,
+"type": "word"
+},
+{
+"text": "değildi.",
+"start": 30.07,
+"end": 30.79,
+"type": "word"
+},
+{
+"text": "Bir",
+"start": 31.03,
+"end": 31.19,
+"type": "word"
+},
+{
+"text": "annenin,",
+"start": 31.27,
+"end": 31.91,
+"type": "word"
+},
+{
+"text": "çocuğunun",
+"start": 32.07,
+"end": 32.63,
+"type": "word"
+},
+{
+"text": "iyiliği",
+"start": 32.71,
+"end": 33.03,
+"type": "word"
+},
+{
+"text": "için",
+"start": 33.07,
+"end": 33.27,
+"type": "word"
+},
+{
+"text": "kabul",
+"start": 33.35,
+"end": 33.67,
+"type": "word"
+},
+{
+"text": "ettiği",
+"start": 33.79,
+"end": 33.99,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 34.07,
+"end": 34.15,
+"type": "word"
+},
+{
+"text": "ayrılıktı.",
+"start": 34.23,
+"end": 35.03,
+"type": "word"
+},
+{
+"text": "Siyer",
+"start": 35.38,
+"end": 35.62,
+"type": "word"
+},
+{
+"text": "kaynaklarına",
+"start": 35.7,
+"end": 36.26,
+"type": "word"
+},
+{
+"text": "göre",
+"start": 36.34,
+"end": 36.58,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 36.74,
+"end": 37.22,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 37.3,
+"end": 38.1,
+"type": "word"
+},
+{
+"text": "dört",
+"start": 38.14,
+"end": 38.26,
+"type": "word"
+},
+{
+"text": "beş",
+"start": 38.42,
+"end": 38.54,
+"type": "word"
+},
+{
+"text": "yaşına",
+"start": 38.58,
+"end": 38.9,
+"type": "word"
+},
+{
+"text": "kadar",
+"start": 38.98,
+"end": 39.22,
+"type": "word"
+},
+{
+"text": "çölde",
+"start": 39.3,
+"end": 39.54,
+"type": "word"
+},
+{
+"text": "kalacaktı.",
+"start": 39.62,
+"end": 40.42,
+"type": "word"
+}
+]
+}

@@ -1,0 +1,34 @@
+{
+ "kaynak": "yatay/b02",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Hamza, Peygamber Efendimiz'in hem amcası, hem kardeşiydi. Peki nasıl?"
+  },
+  [
+   550.33,
+   560.73
+  ],
+  [
+   565.55,
+   573.77
+  ],
+  [
+   579.31,
+   594.19
+  ]
+ ],
+ "parcalar": [
+  "Hamza, Peygamber Efendimiz'in hem amcası, hem kardeşiydi. Peki nasıl?",
+  "İlk günlerde Peygamber Efendimiz'i annesi emzirdi.",
+  "Kısa bir süre de Süveybe adında bir kadın emzirdi.",
+  "Süveybe, amcası Ebû Leheb'in cariyesiydi.",
+  "Yıllar sonra, sütkardeşlikten söz ederken,",
+  "Beni ve Ebû Seleme'yi Süveybe emzirdi. diye buyurmuştur.",
+  "Süveybe, amcası Hamza'yı da emzirmişti.",
+  "Böylece Hamza, onun hem amcası hem sütkardeşi oldu.",
+  "Peygamber Efendimiz zor günler yaşadığında,",
+  "yanında duracak en cesur insanlardan biri, işte o Hamza olacaktı."
+ ]
+}

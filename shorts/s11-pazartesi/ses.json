@@ -1,0 +1,448 @@
+{
+"words": [
+{
+"text": "Peygamber",
+"start": 0.04,
+"end": 0.52,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 0.6,
+"end": 1.4,
+"type": "word"
+},
+{
+"text": "pazartesi",
+"start": 1.44,
+"end": 1.96,
+"type": "word"
+},
+{
+"text": "orucuna",
+"start": 2.04,
+"end": 2.52,
+"type": "word"
+},
+{
+"text": "neden",
+"start": 2.56,
+"end": 2.84,
+"type": "word"
+},
+{
+"text": "önem",
+"start": 2.92,
+"end": 3.08,
+"type": "word"
+},
+{
+"text": "verirdi?",
+"start": 3.16,
+"end": 3.88,
+"type": "word"
+},
+{
+"text": "Bir",
+"start": 4.23,
+"end": 4.39,
+"type": "word"
+},
+{
+"text": "gün",
+"start": 4.47,
+"end": 4.55,
+"type": "word"
+},
+{
+"text": "ona,",
+"start": 4.67,
+"end": 4.87,
+"type": "word"
+},
+{
+"text": "pazartesi",
+"start": 5.19,
+"end": 5.67,
+"type": "word"
+},
+{
+"text": "günü",
+"start": 5.75,
+"end": 5.91,
+"type": "word"
+},
+{
+"text": "tutulan",
+"start": 5.95,
+"end": 6.31,
+"type": "word"
+},
+{
+"text": "oruç",
+"start": 6.39,
+"end": 6.67,
+"type": "word"
+},
+{
+"text": "soruldu.",
+"start": 6.71,
+"end": 7.19,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 7.67,
+"end": 8.07,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 8.15,
+"end": 8.95,
+"type": "word"
+},
+{
+"text": "O",
+"start": 9.22,
+"end": 9.3,
+"type": "word"
+},
+{
+"text": "gün,",
+"start": 9.38,
+"end": 9.82,
+"type": "word"
+},
+{
+"text": "benim",
+"start": 10.02,
+"end": 10.26,
+"type": "word"
+},
+{
+"text": "doğduğum",
+"start": 10.42,
+"end": 10.9,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 11.06,
+"end": 11.22,
+"type": "word"
+},
+{
+"text": "bana",
+"start": 11.46,
+"end": 11.62,
+"type": "word"
+},
+{
+"text": "vahyin",
+"start": 11.7,
+"end": 12.1,
+"type": "word"
+},
+{
+"text": "indirildiği",
+"start": 12.18,
+"end": 12.82,
+"type": "word"
+},
+{
+"text": "gündür.",
+"start": 12.86,
+"end": 13.54,
+"type": "word"
+},
+{
+"text": "diye",
+"start": 13.81,
+"end": 14.13,
+"type": "word"
+},
+{
+"text": "buyurmuştur.",
+"start": 14.25,
+"end": 15.17,
+"type": "word"
+},
+{
+"text": "Doğduğu",
+"start": 15.52,
+"end": 15.84,
+"type": "word"
+},
+{
+"text": "gün",
+"start": 15.92,
+"end": 16.08,
+"type": "word"
+},
+{
+"text": "ile",
+"start": 16.2,
+"end": 16.32,
+"type": "word"
+},
+{
+"text": "ilk",
+"start": 16.56,
+"end": 16.72,
+"type": "word"
+},
+{
+"text": "vahyin",
+"start": 16.8,
+"end": 17.12,
+"type": "word"
+},
+{
+"text": "geldiği",
+"start": 17.2,
+"end": 17.52,
+"type": "word"
+},
+{
+"text": "gün",
+"start": 17.6,
+"end": 17.76,
+"type": "word"
+},
+{
+"text": "aynıydı.",
+"start": 17.92,
+"end": 18.48,
+"type": "word"
+},
+{
+"text": "Aradan",
+"start": 18.96,
+"end": 19.28,
+"type": "word"
+},
+{
+"text": "yaklaşık",
+"start": 19.36,
+"end": 19.84,
+"type": "word"
+},
+{
+"text": "kırk",
+"start": 19.92,
+"end": 20.08,
+"type": "word"
+},
+{
+"text": "yıl",
+"start": 20.16,
+"end": 20.24,
+"type": "word"
+},
+{
+"text": "geçecek,",
+"start": 20.32,
+"end": 21.12,
+"type": "word"
+},
+{
+"text": "yine",
+"start": 21.16,
+"end": 21.36,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 21.44,
+"end": 21.52,
+"type": "word"
+},
+{
+"text": "pazartesi,",
+"start": 21.6,
+"end": 22.56,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 22.64,
+"end": 22.72,
+"type": "word"
+},
+{
+"text": "kez",
+"start": 22.8,
+"end": 22.96,
+"type": "word"
+},
+{
+"text": "bütün",
+"start": 23.12,
+"end": 23.36,
+"type": "word"
+},
+{
+"text": "insanlığa",
+"start": 23.48,
+"end": 23.92,
+"type": "word"
+},
+{
+"text": "ulaşacak",
+"start": 24.04,
+"end": 24.4,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 24.48,
+"end": 24.56,
+"type": "word"
+},
+{
+"text": "söz",
+"start": 24.72,
+"end": 24.88,
+"type": "word"
+},
+{
+"text": "gelecekti.",
+"start": 24.96,
+"end": 25.76,
+"type": "word"
+},
+{
+"text": "Bir",
+"start": 26.11,
+"end": 26.35,
+"type": "word"
+},
+{
+"text": "sebebi",
+"start": 26.43,
+"end": 26.75,
+"type": "word"
+},
+{
+"text": "daha",
+"start": 26.79,
+"end": 26.99,
+"type": "word"
+},
+{
+"text": "vardı.",
+"start": 27.07,
+"end": 27.75,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 28.03,
+"end": 28.43,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 28.51,
+"end": 29.31,
+"type": "word"
+},
+{
+"text": "Ameller,",
+"start": 29.53,
+"end": 30.21,
+"type": "word"
+},
+{
+"text": "pazartesi",
+"start": 30.33,
+"end": 30.89,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 30.97,
+"end": 31.05,
+"type": "word"
+},
+{
+"text": "perşembe",
+"start": 31.21,
+"end": 31.69,
+"type": "word"
+},
+{
+"text": "günleri",
+"start": 31.77,
+"end": 32.17,
+"type": "word"
+},
+{
+"text": "Allah'a",
+"start": 32.33,
+"end": 32.73,
+"type": "word"
+},
+{
+"text": "arz",
+"start": 32.89,
+"end": 33.13,
+"type": "word"
+},
+{
+"text": "olunur.",
+"start": 33.21,
+"end": 33.61,
+"type": "word"
+},
+{
+"text": "Ben,",
+"start": 34.25,
+"end": 34.61,
+"type": "word"
+},
+{
+"text": "oruçluyken",
+"start": 34.73,
+"end": 35.45,
+"type": "word"
+},
+{
+"text": "amellerimin",
+"start": 35.61,
+"end": 36.33,
+"type": "word"
+},
+{
+"text": "arz",
+"start": 36.41,
+"end": 36.57,
+"type": "word"
+},
+{
+"text": "olunmasını",
+"start": 36.65,
+"end": 37.13,
+"type": "word"
+},
+{
+"text": "isterim.",
+"start": 37.29,
+"end": 37.93,
+"type": "word"
+},
+{
+"text": "diye",
+"start": 38.15,
+"end": 38.47,
+"type": "word"
+},
+{
+"text": "buyurmuştur.",
+"start": 38.59,
+"end": 39.51,
+"type": "word"
+}
+]
+}

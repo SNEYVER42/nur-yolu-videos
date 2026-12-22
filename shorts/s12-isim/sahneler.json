@@ -1,0 +1,162 @@
+{
+ "tts": "shorts/s12-isim/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k6",
+   "kaynak": "yatay/b02/klip-30/k6.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k6-%04d.jpg",
+   "kare": 141,
+   "yazi": [
+    {
+     "metin": "MUHAMMED İSMİ",
+     "y": 320,
+     "boy": 127,
+     "an": -0.3
+    },
+    {
+     "metin": "NE DEMEK?",
+     "y": 479,
+     "boy": 127,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "ayet",
+   "boy": 2.0,
+   "arapca": [
+    "مُحَمَّد"
+   ],
+   "meal": "Muhammed: çokça övülen",
+   "kaynak": "hamd (övgü) kökünden"
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h046.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h059.jpg",
+   "z": [
+    1.0,
+    1.042
+   ],
+   "yazi": [
+    {
+     "metin": "4 KEZ",
+     "y": 330,
+     "boy": 260,
+     "an": 1.6,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h106.jpg",
+   "z": [
+    1.053,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h080.jpg",
+   "z": [
+    1.0,
+    1.031
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h122.jpg",
+   "z": [
+    1.0,
+    1.031
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "وَمَا أَرْسَلْنَاكَ",
+    "إِلَّا رَحْمَةً لِلْعَالَمِينَ"
+   ],
+   "meal": "“Ve seni ancak âlemlere rahmet olarak gönderdik.”",
+   "kaynak": "Enbiyâ Sûresi, 107"
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_gizem",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   1,
+   0,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   2,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_darbe",
+   3,
+   1.6,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "kalabalik",
+   5,
+   0,
+   "ortam"
+  ],
+  [
+   "gok_gurultusu",
+   6,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   7,
+   0.5,
+   "hafif"
+  ]
+ ]
+}

@@ -1,0 +1,146 @@
+{
+ "tts": "shorts/s13-yetim/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k1",
+   "kaynak": "yatay/b02/klip-30/k1.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k1-%04d.jpg",
+   "kare": 102,
+   "yazi": [
+    {
+     "metin": "BABASINI",
+     "y": 320,
+     "boy": 160,
+     "an": -0.3
+    },
+    {
+     "metin": "HİÇ GÖRMEDİ",
+     "y": 520,
+     "boy": 160,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h027.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "أَلَمْ يَجِدْكَ يَتِيمًا فَآوَى"
+   ],
+   "meal": "“O seni yetim bulup barındırmadı mı?”",
+   "kaynak": "Duhâ Sûresi, 6"
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h121.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h120.jpg",
+   "z": [
+    1.049,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Buhârî, Talâk 25",
+     "y": 250,
+     "boy": 66,
+     "renk": "krem",
+     "font": "Cardo",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h122.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h025.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_huzun",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   0,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   4,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   5,
+   0,
+   "hafif"
+  ],
+  [
+   "mesale",
+   6,
+   0,
+   "ortam"
+  ]
+ ]
+}

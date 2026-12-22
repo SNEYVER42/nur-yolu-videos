@@ -1,0 +1,382 @@
+{
+"words": [
+{
+"text": "Hz.",
+"start": 0.0,
+"end": 0.48,
+"type": "word"
+},
+{
+"text": "Âmine'nin",
+"start": 0.56,
+"end": 1.04,
+"type": "word"
+},
+{
+"text": "gördüğünü,",
+"start": 1.12,
+"end": 1.84,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 1.92,
+"end": 2.32,
+"type": "word"
+},
+{
+"text": "Efendimiz",
+"start": 2.4,
+"end": 2.96,
+"type": "word"
+},
+{
+"text": "yıllar",
+"start": 3.0,
+"end": 3.28,
+"type": "word"
+},
+{
+"text": "sonra",
+"start": 3.36,
+"end": 3.68,
+"type": "word"
+},
+{
+"text": "anlattı.",
+"start": 3.76,
+"end": 4.48,
+"type": "word"
+},
+{
+"text": "Yıllar",
+"start": 4.83,
+"end": 5.15,
+"type": "word"
+},
+{
+"text": "sonra,",
+"start": 5.23,
+"end": 5.71,
+"type": "word"
+},
+{
+"text": "kendisinden",
+"start": 5.95,
+"end": 6.59,
+"type": "word"
+},
+{
+"text": "söz",
+"start": 6.67,
+"end": 6.83,
+"type": "word"
+},
+{
+"text": "ederken,",
+"start": 6.99,
+"end": 7.63,
+"type": "word"
+},
+{
+"text": "Ben,",
+"start": 7.9,
+"end": 8.38,
+"type": "word"
+},
+{
+"text": "atam",
+"start": 8.54,
+"end": 8.86,
+"type": "word"
+},
+{
+"text": "İbrahim'in",
+"start": 8.94,
+"end": 9.5,
+"type": "word"
+},
+{
+"text": "duası,",
+"start": 9.58,
+"end": 10.46,
+"type": "word"
+},
+{
+"text": "İsa'nın",
+"start": 10.7,
+"end": 11.26,
+"type": "word"
+},
+{
+"text": "müjdesi",
+"start": 11.34,
+"end": 11.9,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 12.3,
+"end": 12.46,
+"type": "word"
+},
+{
+"text": "annemin",
+"start": 12.7,
+"end": 13.1,
+"type": "word"
+},
+{
+"text": "gördüğü",
+"start": 13.18,
+"end": 13.58,
+"type": "word"
+},
+{
+"text": "rüyayım.",
+"start": 13.66,
+"end": 14.62,
+"type": "word"
+},
+{
+"text": "Annem,",
+"start": 15.1,
+"end": 15.62,
+"type": "word"
+},
+{
+"text": "kendisinden",
+"start": 15.74,
+"end": 16.3,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 16.38,
+"end": 16.54,
+"type": "word"
+},
+{
+"text": "nurun",
+"start": 16.62,
+"end": 16.94,
+"type": "word"
+},
+{
+"text": "çıktığını",
+"start": 17.02,
+"end": 17.66,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 18.06,
+"end": 18.22,
+"type": "word"
+},
+{
+"text": "o",
+"start": 18.38,
+"end": 18.46,
+"type": "word"
+},
+{
+"text": "nurun",
+"start": 18.54,
+"end": 18.86,
+"type": "word"
+},
+{
+"text": "Şam",
+"start": 19.18,
+"end": 19.34,
+"type": "word"
+},
+{
+"text": "saraylarını",
+"start": 19.42,
+"end": 20.06,
+"type": "word"
+},
+{
+"text": "aydınlattığını",
+"start": 20.14,
+"end": 20.86,
+"type": "word"
+},
+{
+"text": "görmüştü.",
+"start": 20.94,
+"end": 21.82,
+"type": "word"
+},
+{
+"text": "diye",
+"start": 22.09,
+"end": 22.41,
+"type": "word"
+},
+{
+"text": "buyurduğu",
+"start": 22.49,
+"end": 22.97,
+"type": "word"
+},
+{
+"text": "rivayet",
+"start": 23.05,
+"end": 23.37,
+"type": "word"
+},
+{
+"text": "edilir.",
+"start": 23.45,
+"end": 24.09,
+"type": "word"
+},
+{
+"text": "Şam,",
+"start": 24.44,
+"end": 25.08,
+"type": "word"
+},
+{
+"text": "o",
+"start": 25.12,
+"end": 25.16,
+"type": "word"
+},
+{
+"text": "çağda",
+"start": 25.24,
+"end": 25.64,
+"type": "word"
+},
+{
+"text": "bugünkü",
+"start": 25.8,
+"end": 26.2,
+"type": "word"
+},
+{
+"text": "Suriye",
+"start": 26.28,
+"end": 26.68,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 26.72,
+"end": 26.76,
+"type": "word"
+},
+{
+"text": "çevresinin",
+"start": 26.84,
+"end": 27.4,
+"type": "word"
+},
+{
+"text": "adıydı.",
+"start": 27.48,
+"end": 28.16,
+"type": "word"
+},
+{
+"text": "Mekke'den",
+"start": 28.44,
+"end": 28.92,
+"type": "word"
+},
+{
+"text": "kervanla",
+"start": 29.08,
+"end": 29.64,
+"type": "word"
+},
+{
+"text": "haftalar",
+"start": 29.72,
+"end": 30.2,
+"type": "word"
+},
+{
+"text": "süren",
+"start": 30.28,
+"end": 30.52,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 30.6,
+"end": 30.76,
+"type": "word"
+},
+{
+"text": "yol.",
+"start": 30.8,
+"end": 31.32,
+"type": "word"
+},
+{
+"text": "Peki",
+"start": 31.67,
+"end": 31.99,
+"type": "word"
+},
+{
+"text": "ya",
+"start": 32.07,
+"end": 32.15,
+"type": "word"
+},
+{
+"text": "o",
+"start": 32.23,
+"end": 32.31,
+"type": "word"
+},
+{
+"text": "ışık?",
+"start": 32.39,
+"end": 33.11,
+"type": "word"
+},
+{
+"text": "Neden",
+"start": 33.19,
+"end": 33.43,
+"type": "word"
+},
+{
+"text": "Mekke'de",
+"start": 33.51,
+"end": 33.91,
+"type": "word"
+},
+{
+"text": "kalmamış,",
+"start": 33.95,
+"end": 34.63,
+"type": "word"
+},
+{
+"text": "ta",
+"start": 34.75,
+"end": 34.87,
+"type": "word"
+},
+{
+"text": "Şam'a",
+"start": 34.95,
+"end": 35.19,
+"type": "word"
+},
+{
+"text": "uzanmıştı?",
+"start": 35.27,
+"end": 36.15,
+"type": "word"
+}
+]
+}

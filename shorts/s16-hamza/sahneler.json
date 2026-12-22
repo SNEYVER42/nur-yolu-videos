@@ -1,0 +1,188 @@
+{
+ "tts": "shorts/s16-hamza/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h085.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "HZ. HAMZA",
+     "y": 1300,
+     "boy": 124,
+     "an": -0.3
+    },
+    {
+     "metin": "NEDEN KARDEŞİ?",
+     "y": 1455,
+     "boy": 124,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h082.jpg",
+   "z": [
+    1.044,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h083.jpg",
+   "z": [
+    1.0,
+    1.042
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h104.jpg",
+   "z": [
+    1.0,
+    1.043
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h105.jpg",
+   "z": [
+    1.041,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h025.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Buhârî, Nikâh 20",
+     "y": 250,
+     "boy": 66,
+     "renk": "krem",
+     "font": "Cardo",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h084.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h121.jpg",
+   "z": [
+    1.053,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "SÜTKARDEŞİ",
+     "y": 330,
+     "boy": 165,
+     "an": 2.8,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h090.jpg",
+   "z": [
+    1.0,
+    1.033
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h085-sag.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_yukselen_darbe",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   0,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   2,
+   0,
+   "hafif"
+  ],
+  [
+   "kalabalik",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "mesale",
+   5,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_darbe_uzun",
+   7,
+   2.8,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   8,
+   0,
+   "hafif"
+  ],
+  [
+   "gok_gurultusu",
+   8,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_yukselen_darbe",
+   9,
+   1.5,
+   "hafif"
+  ]
+ ]
+}

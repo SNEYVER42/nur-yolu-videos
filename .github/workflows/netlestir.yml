@@ -11,7 +11,7 @@ permissions:
 jobs:
   parca:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix: {i: [0, 1, 2, 3, 4, 5]}
@@ -26,6 +26,8 @@ jobs:
           pip install -q spandrel opencv-python-headless numpy
           if [ "${{ inputs.olcek }}" = 4 ]; then U=v0.1.0/RealESRGAN_x4plus.pth; else U=v0.2.1/RealESRGAN_x2plus.pth; fi
           curl -sSfL -o model.pth "https://github.com/xinntao/Real-ESRGAN/releases/download/$U"
+      - name: Klip kareleri (dikey Shorts'ta Flow klibi varsa)
+        run: if [ -f "${{ inputs.klasor }}/sahneler.json" ]; then python3 tools/klip_kare.py "${{ inputs.klasor }}"; fi
       - name: Netleştir
         run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" cikan model.pth ${{ matrix.i }}/6
       - uses: actions/upload-artifact@v4

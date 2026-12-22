@@ -1,0 +1,158 @@
+{
+ "tts": "shorts/s11-pazartesi/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h026.jpg",
+   "z": [
+    1.0,
+    1.05
+   ],
+   "yazi": [
+    {
+     "metin": "PAZARTESİ",
+     "y": 320,
+     "boy": 151,
+     "an": -0.3
+    },
+    {
+     "metin": "NEDEN ORUÇ?",
+     "y": 509,
+     "boy": 151,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h025.jpg",
+   "z": [
+    1.041,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "فِيهِ وُلِدْتُ",
+    "وَفِيهِ أُنْزِلَ عَلَيَّ"
+   ],
+   "meal": "“O gün, benim doğduğum ve bana vahyin indirildiği gündür.”",
+   "kaynak": "Müslim, Sıyâm 198"
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h029.jpg",
+   "z": [
+    1.0,
+    1.041
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h024.jpg",
+   "z": [
+    1.044,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "40 YIL SONRA",
+     "y": 1450,
+     "boy": 150,
+     "an": 0.5,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h028.jpg",
+   "z": [
+    1.0,
+    1.042
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h133.jpg",
+   "z": [
+    1.0,
+    1.023
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "تُعْرَضُ الأَعْمَالُ يَوْمَ الاِثْنَيْنِ وَالْخَمِيسِ",
+    "فَأُحِبُّ أَنْ يُعْرَضَ عَمَلِي وَأَنَا صَائِمٌ"
+   ],
+   "meal": "“Ameller, pazartesi ve perşembe günleri Allah'a arz olunur. Ben, oruçluyken amellerimin arz olunmasını isterim.”",
+   "kaynak": "Tirmizî, Savm 44"
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_gizem",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   0,
+   0.5,
+   "ortam"
+  ],
+  [
+   "mesale",
+   1,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   5,
+   0,
+   "olay"
+  ],
+  [
+   "gece_col",
+   6,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   7,
+   3.5,
+   "hafif"
+  ]
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "kaynak": "yatay/b02",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Bizans imparatoru, Peygamber Efendimiz'i ona karşı savaşan adama sordu."
+  },
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "İmparator Herakleios'a, Peygamber Efendimiz'in mektubu ulaşmıştı."
+  },
+  [
+   354.16,
+   364.48
+  ],
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Ve ona şunu sordu:"
+  },
+  [
+   380.74,
+   387.98
+  ],
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Bunun üzerine Herakleios şöyle dedi: İnsanlara yalan söylemeyen, Allah adına da yalan söylemez."
+  }
+ ],
+ "parcalar": [
+  "Bizans imparatoru, Peygamber Efendimiz'i ona karşı savaşan adama sordu.",
+  "İmparator Herakleios'a, Peygamber Efendimiz'in mektubu ulaşmıştı.",
+  "Herakleios, bu peygamberi tanıyan birini aradı.",
+  "O günlerde ticaret için Şam'da bulunan Ebû Süfyân'ı huzuruna çağırttı.",
+  "Ebû Süfyân o sırada Müslüman değildi.",
+  "Ve ona şunu sordu:",
+  "Peygamber olduğunu söylemeden önce, onu hiç yalancılıkla suçladınız mı?",
+  "Cevap tek kelimeydi. Hayır.",
+  "Bunun üzerine Herakleios şöyle dedi:",
+  "İnsanlara yalan söylemeyen, Allah adına da yalan söylemez."
+ ]
+}

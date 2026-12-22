@@ -1,0 +1,32 @@
+{
+ "kaynak": "yatay/b02",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Peygamber Efendimiz, pazartesi orucuna neden önem verirdi?"
+  },
+  [
+   143.18,
+   154.12
+  ],
+  [
+   162.4,
+   172.64
+  ],
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Bir sebebi daha vardı. Peygamber Efendimiz, Ameller, pazartesi ve perşembe günleri Allah'a arz olunur. Ben, oruçluyken amellerimin arz olunmasını isterim. diye buyurmuştur."
+  }
+ ],
+ "parcalar": [
+  "Peygamber Efendimiz, pazartesi orucuna neden önem verirdi?",
+  "Bir gün ona, pazartesi günü tutulan oruç soruldu.",
+  "Peygamber Efendimiz, O gün, benim doğduğum ve bana vahyin indirildiği gündür. diye buyurmuştur.",
+  "Doğduğu gün ile ilk vahyin geldiği gün aynıydı.",
+  "Aradan yaklaşık kırk yıl geçecek, yine bir pazartesi,",
+  "bu kez bütün insanlığa ulaşacak bir söz gelecekti.",
+  "Bir sebebi daha vardı.",
+  "Peygamber Efendimiz, Ameller, pazartesi ve perşembe günleri Allah'a arz olunur. Ben, oruçluyken amellerimin arz olunmasını isterim. diye buyurmuştur."
+ ]
+}

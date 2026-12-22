@@ -1,0 +1,192 @@
+{
+ "tts": "shorts/s14-col/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k9",
+   "kaynak": "yatay/b02/klip-30/k9.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.52,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k9-%04d.jpg",
+   "kare": 138,
+   "yazi": [
+    {
+     "metin": "NEDEN",
+     "y": 1300,
+     "boy": 128,
+     "an": -0.3
+    },
+    {
+     "metin": "ÇÖLDE BÜYÜDÜ?",
+     "y": 1460,
+     "boy": 128,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h091.jpg",
+   "z": [
+    1.043,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h104.jpg",
+   "z": [
+    1.0,
+    1.025
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h139.jpg",
+   "z": [
+    1.0,
+    1.052
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h093.jpg",
+   "z": [
+    1.032,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h116.jpg",
+   "z": [
+    1.0,
+    1.033
+   ],
+   "yazi": [
+    {
+     "metin": "DİL",
+     "y": 330,
+     "boy": 300,
+     "an": 1.76,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h092.jpg",
+   "z": [
+    1.0,
+    1.041
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h094.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h138.jpg",
+   "z": [
+    1.0,
+    1.033
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h072.jpg",
+   "z": [
+    1.0,
+    1.052
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h095.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_huzun",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   0,
+   0,
+   "ortam"
+  ],
+  [
+   "kalabalik",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_darbe",
+   5,
+   1.76,
+   "hafif"
+  ],
+  [
+   "kalabalik",
+   6,
+   0,
+   "ortam"
+  ],
+  [
+   "mesale",
+   7,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_huzun",
+   8,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   10,
+   0,
+   "hafif"
+  ]
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "tts": "shorts/s09-amine/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k3",
+   "kaynak": "yatay/b02/klip-30/k3.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.4,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k3-%04d.jpg",
+   "kare": 150,
+   "yazi": [
+    {
+     "metin": "HZ. ÂMİNE",
+     "y": 320,
+     "boy": 180,
+     "an": -0.3
+    },
+    {
+     "metin": "NE GÖRDÜ?",
+     "y": 545,
+     "boy": 180,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h033.jpg",
+   "z": [
+    1.037,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h136.jpg",
+   "z": [
+    1.0,
+    1.053
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h005.jpg",
+   "z": [
+    1.0,
+    1.034
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h037.jpg",
+   "z": [
+    1.036,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Ahmed b. Hanbel, Müsned",
+     "y": 250,
+     "boy": 66,
+     "renk": "krem",
+     "font": "Cardo",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h035.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h036.jpg",
+   "z": [
+    1.0,
+    1.048
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h002.jpg",
+   "z": [
+    1.039,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "klip",
+   "ad": "k4",
+   "kaynak": "yatay/b02/klip-30/k4.mp4",
+   "ofset": 1,
+   "kadraj": [
+    0.42,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k4-%04d.jpg",
+   "kare": 164,
+   "yazi": [
+    {
+     "metin": "DEVAMI",
+     "y": 330,
+     "boy": 150,
+     "an": 2.2
+    },
+    {
+     "metin": "2. BÖLÜMDE",
+     "y": 518,
+     "boy": 150,
+     "an": 2.2,
+     "renk": "sari"
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_ilahi_isik",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "mesale",
+   1,
+   0,
+   "ortam"
+  ],
+  [
+   "gece_col",
+   3,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   4,
+   1.0,
+   "hafif"
+  ],
+  [
+   "deve_suru",
+   6,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   7,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   8,
+   0,
+   "olay"
+  ]
+ ]
+}

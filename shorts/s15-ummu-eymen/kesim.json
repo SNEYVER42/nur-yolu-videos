@@ -1,0 +1,31 @@
+{
+ "kaynak": "yatay/b02",
+ "ara": 0.35,
+ "kesimler": [
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Peygamber Efendimiz, bu kadını ömrü boyunca ziyaret etti."
+  },
+  [
+   596.61,
+   616.87
+  ],
+  {
+   "kaynak": "shorts/ek-b2",
+   "metin": "Efendimiz'in vefatından sonra, Halife Ebû Bekir ile Ömer onu ziyarete gitti. Onları görünce ağladı. Vahiy artık kesildi, ona ağlıyorum, dedi. Onlar da onunla birlikte ağladılar."
+  }
+ ],
+ "parcalar": [
+  "Peygamber Efendimiz, bu kadını ömrü boyunca ziyaret etti.",
+  "Babası Abdullah'ın hizmetinde bulunmuş, Habeşistanlı bir kadın: Bereke.",
+  "Tarih onu, Hz. Ümmü Eymen adıyla tanıyacaktı.",
+  "Sahih Müslim'de aktarılan bilgiye göre,",
+  "Peygamber Efendimiz babasının vefatından sonra dünyaya gelince",
+  "ona Hz. Ümmü Eymen baktı.",
+  "O büyüyene kadar yanında oldu.",
+  "Efendimiz'in vefatından sonra, Halife Ebû Bekir ile Ömer onu ziyarete gitti.",
+  "Onları görünce ağladı.",
+  "Vahiy artık kesildi, ona ağlıyorum, dedi.",
+  "Onlar da onunla birlikte ağladılar."
+ ]
+}

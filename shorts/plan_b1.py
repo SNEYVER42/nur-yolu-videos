@@ -7,6 +7,7 @@ import cv2
 K = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(K, "tools"))
 B1, B2 = "yatay/b01/gorsel/", "yatay/b02/gorsel/gemini/"
+ANA = "yatay/b01"  # kesimlerin alındığı bölüm (plan_b2.py değiştirir)
 EK = lambda m: {"kaynak": "shorts/ek-b1", "metin": m}
 S = lambda t: round(int(t.split(":")[0]) * 60 + float(t.split(":")[1]), 2)
 ar = lambda a, meal, kay: {"tip": "ayet", "boy": 1.2, "arapca": a, "meal": meal, "kaynak": kay}
@@ -132,7 +133,7 @@ def dosya(n):
 def yap(ad):
     p, kl = P[ad], os.path.join(K, "shorts", ad)
     os.makedirs(os.path.join(kl, "gorsel", "gemini"), exist_ok=True)
-    json.dump({"kaynak": "yatay/b01", "ara": 0.35, "kesimler": p["kesim"], "parcalar": [s[0] for s in p["sahne"]]}, open(os.path.join(kl, "kesim.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"kaynak": ANA, "ara": 0.35, "kesimler": p["kesim"], "parcalar": [s[0] for s in p["sahne"]]}, open(os.path.join(kl, "kesim.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     subprocess.run([sys.executable, os.path.join(K, "tools", "kes.py"), kl], check=True)
     import dikey
     ws, pb = dikey.zamanla(kl, {"tts": f"shorts/{ad}/parcalar.json"})
@@ -147,10 +148,14 @@ def yap(ad):
             s = {"parca": i, "tip": "gorsel", "dosya": f"gorsel/x4/{dosya(g)}.jpg", "z": [1.0, round(1 + z, 3)] if i % 3 != 1 else [round(1 + z, 3), 1.0]}
         else:
             s = {"parca": i, **g}
+            if g["tip"] == "klip":  # Flow klibi: kareleri tools/klip_kare.py çıkarır, netlestir.yml büyütür
+                s.update(dosya=f"gorsel/x4/{g['ad']}-%04d.jpg", kare=int(sure * 30) + 6)
             if "adimlar" in s:
                 s["adimlar"] = [[a, round(kelime(a, k), 2), n, t] for a, k, n, t in s["adimlar"]]
+        if "yazi" in ek:  # "an": "Hayır" gibi kelime verilebilir
+            ek = {**ek, "yazi": [{**y, "an": round(kelime(i, y["an"]), 2)} if "an" in y else y for y in ek["yazi"]]}
         out.append({**s, **ek})
-    json.dump({"tts": f"shorts/{ad}/parcalar.json", "kapak": "kapak.jpg", "fon_kis": 0.35, "sahneler": out, "efekt": [[a, i, round(kelime(i, k), 2), v] for a, i, k, v in p["efekt"]]},
+    json.dump({"tts": f"shorts/{ad}/parcalar.json", "kapak": "kapak.jpg", "fon_kis": 0.35, **p.get("plan", {}), "sahneler": out, "efekt": [[a, i, round(kelime(i, k), 2), v] for a, i, k, v in p["efekt"]]},
               open(os.path.join(kl, "sahneler.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for n, (cx, z, cy) in KADRAJ[ad].items():
         im = cv2.imread(kaynak(n)); h, w = im.shape[:2]; ch = h / z; cw = ch * 9 / 16

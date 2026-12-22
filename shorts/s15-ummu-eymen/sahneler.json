@@ -1,0 +1,197 @@
+{
+ "tts": "shorts/s15-ummu-eymen/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h087.jpg",
+   "z": [
+    1.0,
+    1.049
+   ],
+   "yazi": [
+    {
+     "metin": "BU KADIN",
+     "y": 1300,
+     "boy": 180,
+     "an": -0.3
+    },
+    {
+     "metin": "KİMDİ?",
+     "y": 1525,
+     "boy": 180,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h088.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h090.jpg",
+   "z": [
+    1.0,
+    1.048
+   ],
+   "yazi": [
+    {
+     "metin": "HZ. ÜMMÜ EYMEN",
+     "y": 330,
+     "boy": 130,
+     "an": 0.6,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h020.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h029.jpg",
+   "z": [
+    1.048,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h084.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h089.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h056.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h088-yakin.jpg",
+   "z": [
+    1.0,
+    1.024
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h028.jpg",
+   "z": [
+    1.0,
+    1.044
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Müslim, Fezâilü's-sahâbe 103",
+     "y": 250,
+     "boy": 66,
+     "renk": "krem",
+     "font": "Cardo",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h127.jpg",
+   "z": [
+    1.038,
+    1.0
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_gizem",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   0,
+   0.5,
+   "ortam"
+  ],
+  [
+   "mesale",
+   1,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_darbe",
+   2,
+   0.6,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   6,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   8,
+   0,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   9,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_huzun",
+   10,
+   0,
+   "hafif"
+  ]
+ ]
+}
