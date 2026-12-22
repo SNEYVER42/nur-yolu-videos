@@ -1,0 +1,81 @@
+# Nur Yolu — Video yapım rehberi (22.12.2026, Claude)
+
+Amaç: yeni bölüm yaparken açılıp uygulanacak kısa kurallar. Kanıt etiketi: [ÖLÇÜM] kendi videomuz veya YouTube sayfası, [KAYNAK] okunan yazı, [YORUM] benim çıkarımım.
+Kanca, başlık, süre ve takvim için: arastirma-2026-12-22.md ve ajans-plani-2026-12-22.md.
+
+## 1. Miraç videolarında ne tuttu [ÖLÇÜM, YouTube araması 22.12.2026]
+| Video | Kanal | İzlenme | Süre | Yayın |
+|---|---|---|---|---|
+| 7 Kat Semanın Gizemi | Gizem Avcısı | 5,3 mn | 16:52 | 6 yıl önce |
+| Peygamberimiz Allah ile Nasıl Konuştu? | Aşk-ı Nevâ | 2,3 mn | 13:44 | 6 yıl önce |
+| Resûlullah'ın En Zor Günü (Miraç da içinde) | Sözler Köşkü, 4,85 mn abone | 2,1 mn | 48:37 | 1 yıl önce |
+| Zikrullah Meclisi 65, Miraç Gecesi | Muzaffer Yalçın | 1,4 mn | 7:08 | 11 ay önce |
+| Hz. Muhammed ile Allah'ın Konuşması | Hayalhanem İstanbul | 794 bin | 18:26 | 11 ay önce |
+| **Miraç Gecesi Neler Yaşandı?** | **Pozitif Nefes, 1.850 abone** | **107.787** | 22:51 | **15 Ocak 2026, kandil günü** |
+
+1. **Konu + gün, görselden güçlü.** Pozitif Nefes'in videosunda ilgisiz stok görüntüler var (gün batımında martılar, karlı bir dağ), altta parlayan yeşil yazı. Yine de 107 bin. Aynı kanalın "Kâbe'de Saklanan Gerçek" videosu 4,2 bin. Bizim görsellerimiz daha iyi; asıl risk geç kalmak.
+2. **Yayın günü:** bu tek örnek kandil günü yüklenmiş. 2 Ocak uygun; gecikirse 4 Ocak sabahına kadar yine yayınlanır, iptal edilmez. [YORUM, tek örnek]
+3. **2027'de iki Miraç Kandili var:** 4 Ocak ve 24 Aralık. Video iki kez iş görür; başlıkta ve sesli anlatımda yıl veya tarih söylenmez.
+4. **Kapak dili ortak:** ilk üç videonun kapağında gökyüzü/dünya + ışık + iri yazı. En yakın örnek Sözler Köşkü: gökten şehre inen tek ışık sütunu. Bizde de figürsüz, net ışık sütunu + gece şehri + en çok 3–4 kelime.
+5. **O gece aranan şey dua ve ibadet:** "Miraç Kandili Özel Duası" 147 bin, "yapılacak ibadetler" 123 bin, "12 rekât namaz" 114 bin, dua videoları 77–88 bin. Bizimki anlatı videosu kalır; sonuna bir cümlelik dua eklenir. "Şu namaz sünnettir" gibi hüküm verilmez.
+
+## 2. İzleyici neyi övüyor (Sözler Köşkü 2,1 mn, Pozitif Nefes 107 bin; üstteki yorumlar) [ÖLÇÜM]
+- "Orada gibi hissettim" → sahnede mekân, ses ve ayrıntı.
+- Yumuşak, kulağı tırmalamayan ses.
+- "Görmeden iman edenlerdeniz" → en çok beğenilen yorumlardan biri (491 beğeni). Bölümün sonunda izleyiciyi bu duyguya bağla.
+- Kandil videosunun yorumları neredeyse tamamen "Amin" ve dua. Yorum sorusu bilgi değil, dua sorsun.
+
+## 3. Kurgu ve sahne süresi
+| | 1. bölüm | 2. bölüm | Hedef |
+|---|---|---|---|
+| Ortanca sahne | 4,6 sn | 5,5 sn | 4–6 sn |
+| İlk 60 sn'de sahne | 16 | 16 | 15–20 |
+| 8 sn'den uzun sahne | 13 | 24 | en çok 10 |
+| En uzun sahne | 11,9 sn | 15,4 sn | en çok 10 sn |
+[ÖLÇÜM, plan.json]
+
+- Tempo doğru; sorun birkaç uzun kart. 2. bölümde 401., 498. ve 567. saniyelerdeki kod sahneleri 12–15 sn. **8 sn'yi geçen her karta ortada ikinci bir olay konur** (yeni satır, ışık, yakın plan).
+- Süreye göre değil, **cümlede yeni şey geldiğinde** kes: yeni yer, zaman, kişi, duygu, kanıt. Açıklama görseli 2–5 sn, duygulu görsel 4–8 sn, harita/ayet kartı okunana kadar. [KAYNAK a]
+- Duygulu anda sahneyi kesme: bir denemede kesilen yerde %12 daha az izleyici kaldı. Görsel ancak cümleyi birebir gösterince işe yaradı (+%3–7). [KAYNAK b; tek kişinin 3 videosu, kesin sayma]
+- Kesme düz olsun. Erime/kararma yalnız yer, zaman ya da bölüm değişince, 0,3–0,6 sn. 2. bölümde 39 kararma var; yarısı yeter. [KAYNAK a + YORUM]
+- Aynı kamera hareketi arka arkaya gelmesin: itme, kayma, sabit sırayla. Her görsel hareket etmek zorunda değil. [KAYNAK a]
+- Her 2–3 dakikada ana soruya dön ("Kureyş hâlâ cevap bekliyordu"). [KAYNAK c]
+
+## 4. Ses
+- **Müzik şu an fazla kısık:** 2. bölümde konuşma altında müzik sesten 26,6 LU aşağıda, müzik kısılmamışken 21,6 LU. [ÖLÇÜM] Belgesel için başlangıç önerisi 18–24 dB aşağı. [KAYNAK d] Miraç'ta fon 3–4 dB açılıp önce 30 sn'lik örnek kullanıcıya dinletilir. Ses yine baskın kalır.
+- Açığa çıkarmadan önce sessizlik: ilk gök kapısı, "Onlar beştir" ve "O söylediyse, doğrudur" öncesinde müzik 1–1,5 sn tamamen kesilir. [KAYNAK e + YORUM]
+- Aynı mekânda aynı ortam sesi kesintisiz sürsün; mekân değişince ses de değişsin. Mekke gecesi, çöl rüzgârı, Kudüs, gök (neredeyse sessiz), sabah kalabalığı. Kütüphanede hepsi var (ses-kutuphanesi/).
+- ElevenLabs v4: `<break>` çalışmaz. `[pause]` kısa nefes, `[long pause]` bölüm geçişi ve açığa çıkarma öncesi. Baştan sona aynı düzen kullanılır, ortada başlamaz. [KAYNAK f]
+- Kontrol: bir kez kısık sesle dinle; isimler ve sayılar anlaşılıyor mu. [KAYNAK e]
+
+## 5. Görsel (Gemini)
+- Prompt sırası: tarz → ne/kim → yer → olay → kadraj (geniş, yakın, alttan). [KAYNAK g]
+- Tekrar eden her şeye aynı ad ve aynı cümle: "sade taş Kâbe, işlemesiz siyah örtü". Mekân geri gelince ilk onaylı görsel referans verilir. [KAYNAK g, h]
+- Önce mekân başına 1 geniş görsel onaylanır, sonra kalanı üretilir. [KAYNAK h]
+- **Net ışık kalıbı** [YORUM]: "kadrajın en parlak yeri tek bir dikey ışık sütunu; kenarları seçiliyor, ince siste görünüyor; çevre koyu lacivert; ışığın içinde şekil, yüz, siluet yok". Işık, çevreyle yeterince zıt değilse görsel reddedilir.
+- Reddet: el/yüz bozuk, eriyen mimari, uydurma yazı, 7. yüzyılda olmayan yapı (Kubbetü's-Sahra), aynı kadrajın üçüncü tekrarı.
+
+## 6. Flow klibi
+- Bir klipte tek kamera hareketi. En güvenlisi: sahne sabit, kamera yavaş ilerler. [KAYNAK i]
+- Neyin hareket edeceği ve neyin sabit kalacağı ayrı ayrı yazılır. Prompt başlangıç görseliyle çelişmez. [KAYNAK i, j]
+- Klip yalnız doruk sahneye; süslü ama ilgisiz klip yok.
+
+## 7. Televizyon (izlenmemizin %59'u)
+- Kapakta tek konu, en çok 3 kelime, kalın yazı; küçültüp kol mesafesinden bak. [KAYNAK k] Kapak 3840x2160 hazırlanır (yükleme sınırı 50 MB'a çıktı). [KAYNAK l]
+- Önemli bilgi yalnız ekranda yazmaz, sesle de söylenir. [KAYNAK k]
+- Açılıştan sonra sakin tempo; bölümler açık adlı. [KAYNAK k]
+
+## 8. Güven
+- 429 bin aboneli yapay zekâ tarih kanalı kısa kliplerden değil, 15–20 dakikalık ve elle doğrulanmış videolardan büyüdü. [KAYNAK m]
+- Yapay zekâ canlandırması olduğu açıklamada ve YouTube etiketinde açık yazılır.
+
+## 9. Miraç videosuna uygulanacaklar (onay bekler, senaryo dosyasının sonunda)
+Bak: senaryo/ozel-mirac-senaryo.md → "v2 NOTLARI".
+
+## Kaynaklar
+a overseeros.com/blog/how-to-edit-faceless-youtube-videos · b opus.pro/blog/does-b-roll-increase-watch-time · c air.io "advanced retention editing" · d overseeros.com/blog/background-music-volume-under-voiceover (yalnız arama özeti) · e overseeros.com/blog/youtube-sound-design · f elevenlabs.io/blog/how-to-add-pauses-in-ai-voiceover · g deepmind.google/models/gemini-image/prompt-guide · h dreamina.capcut.com (satıcı yazısı) · i docs.cloud.google.com video best-practice (arama özeti), flowith.io · j support.google.com/flow/answer/16353334 · k outlierkit.com/resources/youtube-tv-viewers-creator-strategy · l socialmediaexaminer.com, blog.youtube · m dev.to/softhubtools (Chloe VS History)
+
+## Sınırlar
+- Rakip videolar oynatılamadı (bulut tarayıcısında "Video unavailable"). Kurguları izlenmedi; başlık, kapak, açıklama, yorum ve YouTube'un seçtiği kareler incelendi.
+- Yayın günü yalnız Pozitif Nefes'te doğrulandı.
+- "Sahne 2–3 saniyede değişirse %82 izlenir" gibi rakamlar kaynağı görünmediği için alınmadı.

@@ -134,3 +134,20 @@ Bilerek KONMAYANLAR: Ümmü Hânî'nin evinden başlama ayrıntısı, cennet–c
 
 ## TAKVİM
 23–24 Aralık metin denetimi ve onay · 25 Aralık promptlar · 27–28 Aralık görseller · 29 Aralık "başla" (ses, render) · 30–31 Aralık kontrol, kapak, diller · 1 Ocak yükleme · 2 Ocak 20:00 yayın
+
+## v2 NOTLARI (22.12.2026; metin henüz değişmedi, kullanıcı ve diğer YZ cevaplarıyla birlikte uygulanacak)
+**Kaynak kontrolü (yapıldı)**
+- Müslim 172 doğru: peygamberlere imam olması. Ama bu hadiste yer adı geçmiyor → "orada peygamberlere imam olduğu" yerine "peygamberlere imam olduğu".
+- Müsned I, 309 = no 2819, isnadı sahih (Dârüsselâm). El çırpma, elleri başa koyma ve "tarif doğru" sözü bu rivayette var.
+- "O bir nurdur" Müslim 178. Şerhlerde anlam "perdesi nurdur, O'nu nasıl göreyim" diye açıklanır → öneri: "Bir nur! O'nu nasıl görebilirim?"
+- İsrâ 1: bizim alıntıda "ona ayetlerimizden gösterelim diye" bölümü atlanmış. Ayet eksik okunmaz → Diyanet mealinin tamamı kullanılacak.
+- Sidre: "bilginin son bulduğu sınır" TDV'de görüşlerden biri → "denilmiştir" ile söylenmeli.
+- Hz. Hatice ile yaklaşık 25 yıl: doğrulandı (TDV Kandemir'e dayanan makale).
+- Miraç Kandili 4 Ocak 2027 Pazartesi; ikinci kez 24 Aralık 2027.
+
+**Yapım araştırmasından (kanal/video-yapim-rehberi.md)**
+- 6. bölüme izleyiciyi bağlayan bir cümle: Hz. Ebû Bekir görmeden inandı; bugün milyonlar da görmeden inanıyor.
+- Kapanışa bir cümlelik dua + "Amin" daveti; yorum sorusu (en çok ne için dua ediyorsunuz) kalır.
+- Üç sessizlik anı: ilk gök kapısı, "Onlar beştir", "O söylediyse, doğrudur".
+- Hiçbir kart 8 sn'yi ikinci bir olay olmadan geçmez; müzik 3–4 dB açık, önce 30 sn örnek.
+- Kapak: gökten şehre tek net ışık sütunu, en çok 3–4 kelime, 3840x2160.
