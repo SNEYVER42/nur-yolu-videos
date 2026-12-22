@@ -1,6 +1,6 @@
 # Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v1)
 
-Durum: ONAY BEKLİYOR. Onay ve "başla" gelmeden ses, görsel ve render yok.
+Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verildi. "başla" gelmeden ses ve render yok.
 İki ses: **ANLATICI** ve yalnız ayet/hadis mealleri için **ALINTI**.
 
 ## SESLENDİRME METNİ
@@ -207,7 +207,7 @@ Durum: ONAY BEKLİYOR. Onay ve "başla" gelmeden ses, görsel ve render yok.
 
 ## GÖRSEL PLAN
 
-- Yaklaşık 120–130 görsel; en fazla 9 grafik, gerisi Gemini. Aynı görsel iki kez kullanılmaz.
+- 102 Gemini görseli (10'u Flow başlangıç karesi), 10 Flow klibi, en fazla 9 grafik. Promptlar: yatay/b02/. Aynı görsel iki kez kullanılmaz.
 - Grafikler: tarih kartı, pazartesi hadisi kartı, Mekke–Şam haritası, Bakara 129 kartı, Saff 6 kartı, "kim, kimden duydu?" zinciri, Muhammed isim kartı, sütkardeşlik şeması, Mekke–çöl haritası. (Duhâ 6, görsel üstüne sade yazı.)
 - Efendimiz bebekken de çizilmez (kundak, beşik, el dahil); yalnız ışık. Aile büyüklerinin yüzü görünmez.
 
