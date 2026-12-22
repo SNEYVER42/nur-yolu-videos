@@ -3,12 +3,13 @@
  "ses": "ses.mp3",
  "kelimeler": "ses.json",
  "fon": "fon.mp3",
- "fon_db": 2,
+ "fon_db": 0,
  "olcek": 1.3333333333333333,
+ "kamera": 2,
  "altyazi": {
   "acik": false
  },
- "sure": 745.5,
+ "sure": 759.5,
  "sahneler": [
   {
    "tip": "klip",
@@ -36,7 +37,7 @@
    ],
    "bas": 2.91,
    "altyazi": false,
-   "son": 6.83
+   "son": 6.75
   },
   {
    "tip": "gorsel",
@@ -53,9 +54,9 @@
     0.5,
     0.48
    ],
-   "bas": 6.83,
+   "bas": 6.75,
    "altyazi": false,
-   "son": 10.35
+   "son": 10.43
   },
   {
    "tip": "gorsel",
@@ -72,9 +73,9 @@
     0.5,
     0.52
    ],
-   "bas": 10.35,
+   "bas": 10.43,
    "altyazi": false,
-   "son": 15.57
+   "son": 16.69
   },
   {
    "tip": "gorsel",
@@ -91,9 +92,9 @@
     0.52,
     0.5
    ],
-   "bas": 15.57,
+   "bas": 16.69,
    "altyazi": false,
-   "son": 19.33
+   "son": 21.01
   },
   {
    "tip": "gorsel",
@@ -110,9 +111,9 @@
     0.48,
     0.5
    ],
-   "bas": 19.33,
+   "bas": 21.01,
    "altyazi": false,
-   "son": 22.87
+   "son": 24.55
   },
   {
    "tip": "gorsel",
@@ -129,9 +130,9 @@
     0.5,
     0.48
    ],
-   "bas": 22.87,
+   "bas": 24.55,
    "altyazi": false,
-   "son": 25.31
+   "son": 26.95
   },
   {
    "tip": "gorsel",
@@ -148,9 +149,9 @@
     0.5,
     0.52
    ],
-   "bas": 25.31,
+   "bas": 26.95,
    "altyazi": false,
-   "son": 28.79
+   "son": 30.47
   },
   {
    "tip": "gorsel",
@@ -167,9 +168,9 @@
     0.52,
     0.5
    ],
-   "bas": 28.79,
+   "bas": 30.47,
    "altyazi": false,
-   "son": 33.79
+   "son": 35.95
   },
   {
    "tip": "kod",
@@ -179,10 +180,10 @@
     "baslik": "Doğum Gecesi",
     "alt": "Fil Yılı, Mekke"
    },
-   "bas": 33.79,
+   "bas": 35.95,
    "altyazi": false,
    "gecis": "karar",
-   "son": 37.03
+   "son": 39.19
   },
   {
    "tip": "gorsel",
@@ -199,10 +200,10 @@
     0.48,
     0.5
    ],
-   "bas": 37.03,
+   "bas": 39.19,
    "altyazi": false,
    "gecis": "karar",
-   "son": 40.19
+   "son": 42.35
   },
   {
    "tip": "gorsel",
@@ -219,9 +220,9 @@
     0.5,
     0.48
    ],
-   "bas": 40.19,
+   "bas": 42.35,
    "altyazi": false,
-   "son": 43.17
+   "son": 45.33
   },
   {
    "tip": "gorsel",
@@ -238,9 +239,9 @@
     0.5,
     0.52
    ],
-   "bas": 43.17,
+   "bas": 45.33,
    "altyazi": false,
-   "son": 47.33
+   "son": 49.49
   },
   {
    "tip": "gorsel",
@@ -257,9 +258,9 @@
     0.52,
     0.5
    ],
-   "bas": 47.33,
+   "bas": 49.49,
    "altyazi": false,
-   "son": 49.33
+   "son": 51.49
   },
   {
    "tip": "gorsel",
@@ -276,9 +277,9 @@
     0.48,
     0.5
    ],
-   "bas": 49.33,
+   "bas": 51.49,
    "altyazi": false,
-   "son": 53.11
+   "son": 55.27
   },
   {
    "tip": "gorsel",
@@ -295,9 +296,9 @@
     0.5,
     0.48
    ],
-   "bas": 53.11,
+   "bas": 55.27,
    "altyazi": false,
-   "son": 58.07
+   "son": 60.23
   },
   {
    "tip": "gorsel",
@@ -314,9 +315,9 @@
     0.5,
     0.52
    ],
-   "bas": 58.07,
+   "bas": 60.23,
    "altyazi": false,
-   "son": 63.53
+   "son": 65.69
   },
   {
    "tip": "gorsel",
@@ -333,9 +334,9 @@
     0.52,
     0.5
    ],
-   "bas": 63.53,
+   "bas": 65.69,
    "altyazi": false,
-   "son": 66.13
+   "son": 68.29
   },
   {
    "tip": "gorsel",
@@ -352,9 +353,9 @@
     0.48,
     0.5
    ],
-   "bas": 66.13,
+   "bas": 68.29,
    "altyazi": false,
-   "son": 69.95
+   "son": 72.11
   },
   {
    "tip": "gorsel",
@@ -371,9 +372,9 @@
     0.5,
     0.48
    ],
-   "bas": 69.95,
+   "bas": 72.11,
    "altyazi": false,
-   "son": 77.95
+   "son": 80.59
   },
   {
    "tip": "gorsel",
@@ -390,9 +391,9 @@
     0.5,
     0.52
    ],
-   "bas": 77.95,
+   "bas": 80.59,
    "altyazi": false,
-   "son": 81.81
+   "son": 84.85
   },
   {
    "tip": "gorsel",
@@ -409,17 +410,17 @@
     0.52,
     0.5
    ],
-   "bas": 81.81,
+   "bas": 84.85,
    "altyazi": false,
-   "son": 84.69
+   "son": 87.73
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k2.mp4",
    "ofset": 0,
-   "bas": 84.69,
+   "bas": 87.73,
    "altyazi": false,
-   "son": 90.41
+   "son": 93.45
   },
   {
    "tip": "gorsel",
@@ -436,14 +437,14 @@
     0.48,
     0.5
    ],
-   "bas": 90.41,
+   "bas": 93.45,
    "altyazi": false,
    "gecis": "karar",
-   "son": 93.61
+   "son": 96.65
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h017.png",
+   "dosya": "gorsel/gemini/h132.png",
    "kb": [
     1.05,
     1.0
@@ -456,9 +457,9 @@
     0.5,
     0.48
    ],
-   "bas": 93.61,
+   "bas": 96.65,
    "altyazi": false,
-   "son": 100.67
+   "son": 103.71
   },
   {
    "tip": "gorsel",
@@ -475,9 +476,9 @@
     0.5,
     0.52
    ],
-   "bas": 100.67,
+   "bas": 103.71,
    "altyazi": false,
-   "son": 107.39
+   "son": 110.43
   },
   {
    "tip": "kod",
@@ -487,10 +488,10 @@
     "alt": "Miladi karşılığı · 569 diyenler de vardır",
     "seed": 3
    },
-   "bas": 107.39,
+   "bas": 110.43,
    "altyazi": false,
    "gecis": "karar",
-   "son": 116.05
+   "son": 119.09
   },
   {
    "tip": "kod",
@@ -501,9 +502,9 @@
     "alt": "en meşhur gün: 12",
     "seed": 3
    },
-   "bas": 116.05,
+   "bas": 119.09,
    "altyazi": false,
-   "son": 121.57
+   "son": 124.61
   },
   {
    "tip": "gorsel",
@@ -520,10 +521,10 @@
     0.52,
     0.5
    ],
-   "bas": 121.57,
+   "bas": 124.61,
    "altyazi": false,
    "gecis": "karar",
-   "son": 125.49
+   "son": 128.53
   },
   {
    "tip": "gorsel",
@@ -540,9 +541,9 @@
     0.48,
     0.5
    ],
-   "bas": 125.49,
+   "bas": 128.53,
    "altyazi": false,
-   "son": 130.79
+   "son": 133.83
   },
   {
    "tip": "gorsel",
@@ -559,9 +560,9 @@
     0.5,
     0.48
    ],
-   "bas": 130.79,
+   "bas": 133.83,
    "altyazi": false,
-   "son": 139.99
+   "son": 143.03
   },
   {
    "tip": "gorsel",
@@ -578,9 +579,9 @@
     0.5,
     0.52
    ],
-   "bas": 139.99,
+   "bas": 143.03,
    "altyazi": false,
-   "son": 144.98
+   "son": 148.02
   },
   {
    "tip": "param",
@@ -590,10 +591,10 @@
     "meal": "“O gün, benim doğduğum ve bana vahyin indirildiği gündür.”",
     "kaynak": "Müslim, Sıyâm 198"
    },
-   "bas": 144.98,
+   "bas": 148.02,
    "altyazi": false,
    "gecis": "karar",
-   "son": 153.91
+   "son": 156.95
   },
   {
    "tip": "kod",
@@ -603,9 +604,9 @@
     "alt": "doğduğu gün · ilk vahyin geldiği gün",
     "seed": 9
    },
-   "bas": 153.91,
+   "bas": 156.95,
    "altyazi": false,
-   "son": 162.65
+   "son": 165.69
   },
   {
    "tip": "gorsel",
@@ -622,10 +623,10 @@
     0.52,
     0.5
    ],
-   "bas": 162.65,
+   "bas": 165.69,
    "altyazi": false,
    "gecis": "karar",
-   "son": 169.87
+   "son": 172.91
   },
   {
    "tip": "gorsel",
@@ -642,18 +643,18 @@
     0.48,
     0.5
    ],
-   "bas": 169.87,
+   "bas": 172.91,
    "altyazi": false,
-   "son": 175.35
+   "son": 179.59
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k3.mp4",
    "ofset": 0,
-   "bas": 175.35,
+   "bas": 179.59,
    "altyazi": false,
    "gecis": "karar",
-   "son": 185.07
+   "son": 188.75
   },
   {
    "tip": "gorsel",
@@ -670,89 +671,99 @@
     0.5,
     0.48
    ],
-   "bas": 185.07,
+   "bas": 188.75,
    "altyazi": false,
    "gecis": "karar",
-   "son": 191.63
+   "son": 195.31
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/h033.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 191.63,
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/h033.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "“Ben, atam İbrahim'in duası, İsa'nın müjdesi",
+     "ve annemin gördüğü rüyayım…”"
+    ],
+    "kaynak": "Ahmed b. Hanbel, Müsned",
+    "ust": false,
+    "an": 3.12
+   },
+   "bas": 195.31,
    "altyazi": false,
-   "son": 194.7
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/h041.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 194.7,
-   "altyazi": false,
-   "son": 201.9
+   "son": 205.58
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k4.mp4",
    "ofset": 0,
-   "bas": 201.9,
+   "bas": 205.58,
    "altyazi": false,
-   "son": 211.31
+   "son": 214.99
   },
   {
    "tip": "kod",
    "fonk": "yol_haritasi",
    "p": {},
-   "bas": 211.31,
+   "bas": 214.99,
    "altyazi": false,
    "gecis": "karar",
-   "son": 218.43
+   "son": 222.11
   },
   {
    "tip": "gorsel",
    "dosya": "gorsel/gemini/h059.png",
    "kb": [
-    1.0,
-    1.05
+    1.05,
+    1.0
    ],
    "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
     0.48,
     0.5
    ],
-   "bas": 218.43,
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 222.11,
    "altyazi": false,
-   "son": 224.59
+   "son": 228.27
   },
   {
    "tip": "gorsel",
    "dosya": "gorsel/gemini/h055.png",
    "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 228.27,
+   "altyazi": false,
+   "son": 234.53
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/h035.png",
+   "kb": [
     1.05,
     1.0
    ],
@@ -764,13 +775,13 @@
     0.5,
     0.48
    ],
-   "bas": 224.59,
+   "bas": 234.53,
    "altyazi": false,
-   "son": 230.85
+   "son": 238.85
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h035.png",
+   "dosya": "gorsel/gemini/h036.png",
    "kb": [
     1.0,
     1.05
@@ -783,28 +794,9 @@
     0.5,
     0.52
    ],
-   "bas": 230.85,
+   "bas": 238.85,
    "altyazi": false,
-   "son": 235.17
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/h036.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 235.17,
-   "altyazi": false,
-   "son": 240.29
+   "son": 243.97
   },
   {
    "tip": "kod",
@@ -815,34 +807,53 @@
     "alt": "Şam yolunda eski bir şehir",
     "seed": 5
    },
-   "bas": 240.29,
+   "bas": 243.97,
    "altyazi": false,
-   "son": 244.47
+   "son": 248.15
   },
   {
    "tip": "gorsel",
    "dosya": "gorsel/gemini/h038.png",
    "kb": [
-    1.0,
-    1.05
+    1.05,
+    1.0
    ],
    "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
     0.48,
     0.5
    ],
-   "bas": 244.47,
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 248.15,
    "altyazi": false,
    "gecis": "karar",
-   "son": 251.03
+   "son": 254.71
   },
   {
    "tip": "gorsel",
    "dosya": "gorsel/gemini/h046.png",
    "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 254.71,
+   "altyazi": false,
+   "son": 258.91
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/h039.png",
+   "kb": [
     1.05,
     1.0
    ],
@@ -854,13 +865,14 @@
     0.5,
     0.48
    ],
-   "bas": 251.03,
+   "bas": 258.91,
    "altyazi": false,
-   "son": 255.23
+   "gecis": "karar",
+   "son": 260.99
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h039.png",
+   "dosya": "gorsel/gemini/h137.png",
    "kb": [
     1.0,
     1.05
@@ -873,22 +885,13 @@
     0.5,
     0.52
    ],
-   "bas": 255.23,
+   "bas": 260.99,
    "altyazi": false,
-   "gecis": "karar",
-   "son": 257.23
-  },
-  {
-   "tip": "klip",
-   "dosya": "klip-30/k5.mp4",
-   "ofset": 0,
-   "bas": 257.23,
-   "altyazi": false,
-   "son": 263.95
+   "son": 269.19
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h042.png",
+   "dosya": "gorsel/gemini/h136.png",
    "kb": [
     1.05,
     1.0
@@ -901,9 +904,9 @@
     0.52,
     0.5
    ],
-   "bas": 263.95,
+   "bas": 269.19,
    "altyazi": false,
-   "son": 267.82
+   "son": 273.22
   },
   {
    "tip": "param",
@@ -917,10 +920,10 @@
     "kaynak": "Bakara Sûresi, 129'dan",
     "kaynak_y": 850
    },
-   "bas": 267.82,
+   "bas": 273.22,
    "altyazi": false,
    "gecis": "karar",
-   "son": 279.62
+   "son": 285.02
   },
   {
    "tip": "gorsel",
@@ -937,10 +940,10 @@
     0.48,
     0.5
    ],
-   "bas": 279.62,
+   "bas": 285.02,
    "altyazi": false,
    "gecis": "karar",
-   "son": 281.78
+   "son": 287.18
   },
   {
    "tip": "gorsel",
@@ -957,9 +960,9 @@
     0.5,
     0.48
    ],
-   "bas": 281.78,
+   "bas": 287.18,
    "altyazi": false,
-   "son": 287.97
+   "son": 293.37
   },
   {
    "tip": "param",
@@ -973,14 +976,14 @@
     "kaynak": "Saff Sûresi, 6'dan",
     "kaynak_y": 905
    },
-   "bas": 287.97,
+   "bas": 293.37,
    "altyazi": false,
    "gecis": "karar",
-   "son": 300.97
+   "son": 306.37
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h040.png",
+   "dosya": "gorsel/gemini/h135.png",
    "kb": [
     1.0,
     1.05
@@ -993,10 +996,10 @@
     0.5,
     0.52
    ],
-   "bas": 300.97,
+   "bas": 306.37,
    "altyazi": false,
    "gecis": "karar",
-   "son": 304.01
+   "son": 309.41
   },
   {
    "tip": "gorsel",
@@ -1013,9 +1016,9 @@
     0.52,
     0.5
    ],
-   "bas": 304.01,
+   "bas": 309.41,
    "altyazi": false,
-   "son": 307.13
+   "son": 312.53
   },
   {
    "tip": "gorsel",
@@ -1032,13 +1035,13 @@
     0.48,
     0.5
    ],
-   "bas": 307.13,
+   "bas": 312.53,
    "altyazi": false,
-   "son": 311.95
+   "son": 318.15
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h034.png",
+   "dosya": "gorsel/gemini/h134.png",
    "kb": [
     1.05,
     1.0
@@ -1051,9 +1054,9 @@
     0.5,
     0.48
    ],
-   "bas": 311.95,
+   "bas": 318.15,
    "altyazi": false,
-   "son": 320.23
+   "son": 326.43
   },
   {
    "tip": "gorsel",
@@ -1070,9 +1073,9 @@
     0.5,
     0.52
    ],
-   "bas": 320.23,
+   "bas": 326.43,
    "altyazi": false,
-   "son": 325.61
+   "son": 331.81
   },
   {
    "tip": "gorsel",
@@ -1089,10 +1092,10 @@
     0.52,
     0.5
    ],
-   "bas": 325.61,
+   "bas": 331.81,
    "altyazi": false,
    "gecis": "karar",
-   "son": 331.69
+   "son": 338.93
   },
   {
    "tip": "gorsel",
@@ -1109,9 +1112,9 @@
     0.48,
     0.5
    ],
-   "bas": 331.69,
+   "bas": 338.93,
    "altyazi": false,
-   "son": 334.75
+   "son": 341.99
   },
   {
    "tip": "gorsel",
@@ -1128,9 +1131,9 @@
     0.5,
     0.48
    ],
-   "bas": 334.75,
+   "bas": 341.99,
    "altyazi": false,
-   "son": 337.79
+   "son": 345.03
   },
   {
    "tip": "gorsel",
@@ -1147,9 +1150,9 @@
     0.5,
     0.52
    ],
-   "bas": 337.79,
+   "bas": 345.03,
    "altyazi": false,
-   "son": 342.35
+   "son": 349.59
   },
   {
    "tip": "gorsel",
@@ -1166,9 +1169,9 @@
     0.52,
     0.5
    ],
-   "bas": 342.35,
+   "bas": 349.59,
    "altyazi": false,
-   "son": 346.77
+   "son": 354.01
   },
   {
    "tip": "gorsel",
@@ -1185,9 +1188,9 @@
     0.48,
     0.5
    ],
-   "bas": 346.77,
+   "bas": 354.01,
    "altyazi": false,
-   "son": 350.05
+   "son": 357.29
   },
   {
    "tip": "gorsel",
@@ -1204,9 +1207,9 @@
     0.5,
     0.48
    ],
-   "bas": 350.05,
+   "bas": 357.29,
    "altyazi": false,
-   "son": 354.93
+   "son": 362.17
   },
   {
    "tip": "gorsel",
@@ -1223,9 +1226,9 @@
     0.5,
     0.52
    ],
-   "bas": 354.93,
+   "bas": 362.17,
    "altyazi": false,
-   "son": 360.55
+   "son": 367.79
   },
   {
    "tip": "gorsel",
@@ -1242,9 +1245,9 @@
     0.52,
     0.5
    ],
-   "bas": 360.55,
+   "bas": 367.79,
    "altyazi": false,
-   "son": 366.41
+   "son": 373.65
   },
   {
    "tip": "kod",
@@ -1255,10 +1258,10 @@
     "boyut": 96,
     "seed": 19
    },
-   "bas": 366.41,
+   "bas": 373.65,
    "altyazi": false,
    "gecis": "karar",
-   "son": 371.63
+   "son": 378.87
   },
   {
    "tip": "gorsel",
@@ -1275,10 +1278,10 @@
     0.48,
     0.5
    ],
-   "bas": 371.63,
+   "bas": 378.87,
    "altyazi": false,
    "gecis": "karar",
-   "son": 378.03
+   "son": 385.27
   },
   {
    "tip": "kod",
@@ -1287,10 +1290,10 @@
     "baslik": "Hayır.",
     "seed": 19
    },
-   "bas": 378.03,
+   "bas": 385.27,
    "altyazi": false,
    "gecis": "kes",
-   "son": 381.01
+   "son": 388.25
   },
   {
    "tip": "gorsel",
@@ -1307,10 +1310,10 @@
     0.5,
     0.48
    ],
-   "bas": 381.01,
+   "bas": 388.25,
    "altyazi": false,
    "gecis": "karar",
-   "son": 388.31
+   "son": 396.03
   },
   {
    "tip": "gorsel",
@@ -1327,9 +1330,9 @@
     0.5,
     0.52
    ],
-   "bas": 388.31,
+   "bas": 396.03,
    "altyazi": false,
-   "son": 393.62
+   "son": 401.34
   },
   {
    "tip": "kod",
@@ -1350,10 +1353,10 @@
      7.41
     ]
    },
-   "bas": 393.62,
+   "bas": 401.34,
    "altyazi": false,
    "gecis": "karar",
-   "son": 407.59
+   "son": 415.31
   },
   {
    "tip": "gorsel",
@@ -1370,10 +1373,10 @@
     0.52,
     0.5
    ],
-   "bas": 407.59,
+   "bas": 415.31,
    "altyazi": false,
    "gecis": "karar",
-   "son": 409.75
+   "son": 417.47
   },
   {
    "tip": "gorsel",
@@ -1390,13 +1393,13 @@
     0.48,
     0.5
    ],
-   "bas": 409.75,
+   "bas": 417.47,
    "altyazi": false,
-   "son": 412.39
+   "son": 420.11
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h001.png",
+   "dosya": "gorsel/gemini/h131.png",
    "kb": [
     1.05,
     1.0
@@ -1409,9 +1412,9 @@
     0.5,
     0.48
    ],
-   "bas": 412.39,
+   "bas": 420.11,
    "altyazi": false,
-   "son": 415.03
+   "son": 422.75
   },
   {
    "tip": "gorsel",
@@ -1428,9 +1431,9 @@
     0.5,
     0.52
    ],
-   "bas": 415.03,
+   "bas": 422.75,
    "altyazi": false,
-   "son": 418.27
+   "son": 425.99
   },
   {
    "tip": "gorsel",
@@ -1447,13 +1450,13 @@
     0.52,
     0.5
    ],
-   "bas": 418.27,
+   "bas": 425.99,
    "altyazi": false,
-   "son": 422.19
+   "son": 430.23
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h063.png",
+   "dosya": "gorsel/gemini/h123.png",
    "kb": [
     1.0,
     1.05
@@ -1466,13 +1469,13 @@
     0.48,
     0.5
    ],
-   "bas": 422.19,
+   "bas": 430.23,
    "altyazi": false,
-   "son": 425.81
+   "son": 433.93
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h064.png",
+   "dosya": "gorsel/gemini/h124.png",
    "kb": [
     1.05,
     1.0
@@ -1485,13 +1488,13 @@
     0.5,
     0.48
    ],
-   "bas": 425.81,
+   "bas": 433.93,
    "altyazi": false,
-   "son": 427.81
+   "son": 435.93
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h065.png",
+   "dosya": "gorsel/gemini/h125.png",
    "kb": [
     1.0,
     1.05
@@ -1504,13 +1507,13 @@
     0.5,
     0.52
    ],
-   "bas": 427.81,
+   "bas": 435.93,
    "altyazi": false,
-   "son": 431.81
+   "son": 439.93
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h066.png",
+   "dosya": "gorsel/gemini/h126.png",
    "kb": [
     1.05,
     1.0
@@ -1523,13 +1526,13 @@
     0.52,
     0.5
    ],
-   "bas": 431.81,
+   "bas": 439.93,
    "altyazi": false,
-   "son": 435.35
+   "son": 443.47
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h067.png",
+   "dosya": "gorsel/gemini/h127.png",
    "kb": [
     1.0,
     1.05
@@ -1542,21 +1545,13 @@
     0.48,
     0.5
    ],
-   "bas": 435.35,
+   "bas": 443.47,
    "altyazi": false,
-   "son": 438.81
-  },
-  {
-   "tip": "klip",
-   "dosya": "klip-30/k6.mp4",
-   "ofset": 0,
-   "bas": 438.81,
-   "altyazi": false,
-   "son": 441.85
+   "son": 447.09
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h068.png",
+   "dosya": "gorsel/gemini/h128.png",
    "kb": [
     1.05,
     1.0
@@ -1569,13 +1564,13 @@
     0.5,
     0.48
    ],
-   "bas": 441.85,
+   "bas": 447.09,
    "altyazi": false,
-   "son": 449.15
+   "son": 453.41
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h103.png",
+   "dosya": "gorsel/gemini/h129.png",
    "kb": [
     1.0,
     1.05
@@ -1588,13 +1583,13 @@
     0.5,
     0.52
    ],
-   "bas": 449.15,
+   "bas": 453.41,
    "altyazi": false,
-   "son": 453.31
+   "son": 461.59
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h119.png",
+   "dosya": "gorsel/gemini/h130.png",
    "kb": [
     1.05,
     1.0
@@ -1607,9 +1602,9 @@
     0.52,
     0.5
    ],
-   "bas": 453.31,
+   "bas": 461.59,
    "altyazi": false,
-   "son": 458.37
+   "son": 466.65
   },
   {
    "tip": "gorsel",
@@ -1626,9 +1621,9 @@
     0.48,
     0.5
    ],
-   "bas": 458.37,
+   "bas": 466.65,
    "altyazi": false,
-   "son": 466.65
+   "son": 475.65
   },
   {
    "tip": "gorsel",
@@ -1645,9 +1640,9 @@
     0.5,
     0.48
    ],
-   "bas": 466.65,
+   "bas": 475.65,
    "altyazi": false,
-   "son": 471.87
+   "son": 480.87
   },
   {
    "tip": "kod",
@@ -1658,10 +1653,10 @@
     "alt": "çokça övülen",
     "seed": 29
    },
-   "bas": 471.87,
+   "bas": 480.87,
    "altyazi": false,
    "gecis": "karar",
-   "son": 476.13
+   "son": 485.13
   },
   {
    "tip": "gorsel",
@@ -1678,10 +1673,10 @@
     0.5,
     0.52
    ],
-   "bas": 476.13,
+   "bas": 485.13,
    "altyazi": false,
    "gecis": "karar",
-   "son": 482.15
+   "son": 491.15
   },
   {
    "tip": "kod",
@@ -1691,10 +1686,10 @@
     "kelime": "Hamd",
     "anlam": "övgü · Muhammed ve Ahmed aynı kökten"
    },
-   "bas": 482.15,
+   "bas": 491.15,
    "altyazi": false,
    "gecis": "karar",
-   "son": 488.63
+   "son": 497.63
   },
   {
    "tip": "kod",
@@ -1721,10 +1716,10 @@
     "ust": false,
     "an": 5.36
    },
-   "bas": 488.63,
+   "bas": 497.63,
    "altyazi": false,
    "gecis": "karar",
-   "son": 504.07
+   "son": 513.07
   },
   {
    "tip": "kod",
@@ -1734,9 +1729,9 @@
     "alt": "Âl-i İmrân 144 · Ahzâb 40 · Muhammed 2 · Fetih 29",
     "seed": 29
    },
-   "bas": 504.07,
+   "bas": 513.07,
    "altyazi": false,
-   "son": 507.59
+   "son": 516.59
   },
   {
    "tip": "gorsel",
@@ -1753,10 +1748,10 @@
     0.48,
     0.5
    ],
-   "bas": 507.59,
+   "bas": 516.59,
    "altyazi": false,
    "gecis": "karar",
-   "son": 511.99
+   "son": 520.99
   },
   {
    "tip": "gorsel",
@@ -1773,9 +1768,9 @@
     0.5,
     0.48
    ],
-   "bas": 511.99,
+   "bas": 520.99,
    "altyazi": false,
-   "son": 517.53
+   "son": 527.81
   },
   {
    "tip": "gorsel",
@@ -1792,9 +1787,9 @@
     0.5,
     0.52
    ],
-   "bas": 517.53,
+   "bas": 527.81,
    "altyazi": false,
-   "son": 523.24
+   "son": 533.52
   },
   {
    "tip": "param",
@@ -1804,10 +1799,10 @@
     "meal": "Ve seni ancak âlemlere rahmet olarak gönderdik.",
     "kaynak": "Enbiyâ Sûresi, 107"
    },
-   "bas": 523.24,
+   "bas": 533.52,
    "altyazi": false,
    "gecis": "karar",
-   "son": 527.52
+   "son": 537.8
   },
   {
    "tip": "kod",
@@ -1817,10 +1812,10 @@
     "alt": "abone olun, yeni bölümleri kaçırmayın",
     "seed": 17
    },
-   "bas": 527.52,
+   "bas": 537.8,
    "altyazi": false,
    "gecis": "karar",
-   "son": 534.52
+   "son": 544.8
   },
   {
    "tip": "gorsel",
@@ -1837,10 +1832,10 @@
     0.52,
     0.5
    ],
-   "bas": 534.52,
+   "bas": 544.8,
    "altyazi": false,
    "gecis": "karar",
-   "son": 539.9
+   "son": 550.18
   },
   {
    "tip": "gorsel",
@@ -1857,9 +1852,9 @@
     0.48,
     0.5
    ],
-   "bas": 539.9,
+   "bas": 550.18,
    "altyazi": false,
-   "son": 542.54
+   "son": 553.86
   },
   {
    "tip": "gorsel",
@@ -1876,9 +1871,9 @@
     0.5,
     0.48
    ],
-   "bas": 542.54,
+   "bas": 553.86,
    "altyazi": false,
-   "son": 549.92
+   "son": 561.0
   },
   {
    "tip": "gorsel",
@@ -1895,9 +1890,9 @@
     0.5,
     0.52
    ],
-   "bas": 549.92,
+   "bas": 561.0,
    "altyazi": false,
-   "son": 555.52
+   "son": 566.6
   },
   {
    "tip": "kod",
@@ -1923,9 +1918,9 @@
     "ust": false,
     "an": 2.24
    },
-   "bas": 555.52,
+   "bas": 566.6,
    "altyazi": false,
-   "son": 568.08
+   "son": 579.16
   },
   {
    "tip": "kod",
@@ -1936,10 +1931,10 @@
     "alt": "hem amcası hem sütkardeşi",
     "seed": 23
    },
-   "bas": 568.08,
+   "bas": 579.16,
    "altyazi": false,
    "gecis": "karar",
-   "son": 575.28
+   "son": 586.6
   },
   {
    "tip": "gorsel",
@@ -1956,10 +1951,10 @@
     0.48,
     0.5
    ],
-   "bas": 575.28,
+   "bas": 586.6,
    "altyazi": false,
    "gecis": "karar",
-   "son": 582.9
+   "son": 594.46
   },
   {
    "tip": "gorsel",
@@ -1976,9 +1971,9 @@
     0.5,
     0.48
    ],
-   "bas": 582.9,
+   "bas": 594.46,
    "altyazi": false,
-   "son": 590.02
+   "son": 601.58
   },
   {
    "tip": "kod",
@@ -1990,9 +1985,9 @@
     "boyut": 120,
     "seed": 23
    },
-   "bas": 590.02,
+   "bas": 601.58,
    "altyazi": false,
-   "son": 594.04
+   "son": 605.6
   },
   {
    "tip": "gorsel",
@@ -2009,10 +2004,10 @@
     0.5,
     0.52
    ],
-   "bas": 594.04,
+   "bas": 605.6,
    "altyazi": false,
    "gecis": "karar",
-   "son": 604.24
+   "son": 616.8
   },
   {
    "tip": "gorsel",
@@ -2029,9 +2024,9 @@
     0.52,
     0.5
    ],
-   "bas": 604.24,
+   "bas": 616.8,
    "altyazi": false,
-   "son": 610.38
+   "son": 622.42
   },
   {
    "tip": "gorsel",
@@ -2048,9 +2043,9 @@
     0.48,
     0.5
    ],
-   "bas": 610.38,
+   "bas": 622.42,
    "altyazi": false,
-   "son": 616.46
+   "son": 628.5
   },
   {
    "tip": "param",
@@ -2060,10 +2055,10 @@
     "meal": "O seni yetim bulup barındırmadı mı?",
     "kaynak": "Duhâ Sûresi, 6"
    },
-   "bas": 616.46,
+   "bas": 628.5,
    "altyazi": false,
    "gecis": "karar",
-   "son": 624.21
+   "son": 636.25
   },
   {
    "tip": "gorsel",
@@ -2080,10 +2075,10 @@
     0.5,
     0.48
    ],
-   "bas": 624.21,
+   "bas": 636.25,
    "altyazi": false,
    "gecis": "karar",
-   "son": 629.97
+   "son": 641.37
   },
   {
    "tip": "kod",
@@ -2108,15 +2103,15 @@
     ],
     "kaynak": "Buhârî, Talâk 25",
     "ust": true,
-    "an": 2.08
+    "an": 1.76
    },
-   "bas": 629.97,
+   "bas": 641.37,
    "altyazi": false,
-   "son": 641.89
+   "son": 652.97
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h029.png",
+   "dosya": "gorsel/gemini/h133.png",
    "kb": [
     1.05,
     1.0
@@ -2129,9 +2124,9 @@
     0.52,
     0.5
    ],
-   "bas": 641.89,
+   "bas": 652.97,
    "altyazi": false,
-   "son": 652.59
+   "son": 664.63
   },
   {
    "tip": "gorsel",
@@ -2148,9 +2143,9 @@
     0.48,
     0.5
    ],
-   "bas": 652.59,
+   "bas": 664.63,
    "altyazi": false,
-   "son": 661.63
+   "son": 673.67
   },
   {
    "tip": "gorsel",
@@ -2167,9 +2162,9 @@
     0.5,
     0.48
    ],
-   "bas": 661.63,
+   "bas": 673.67,
    "altyazi": false,
-   "son": 667.17
+   "son": 679.21
   },
   {
    "tip": "gorsel",
@@ -2186,9 +2181,9 @@
     0.5,
     0.52
    ],
-   "bas": 667.17,
+   "bas": 679.21,
    "altyazi": false,
-   "son": 670.61
+   "son": 682.65
   },
   {
    "tip": "gorsel",
@@ -2205,13 +2200,13 @@
     0.52,
     0.5
    ],
-   "bas": 670.61,
+   "bas": 682.65,
    "altyazi": false,
-   "son": 678.87
+   "son": 690.91
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h096.png",
+   "dosya": "gorsel/gemini/h138.png",
    "kb": [
     1.0,
     1.05
@@ -2224,9 +2219,9 @@
     0.48,
     0.5
    ],
-   "bas": 678.87,
+   "bas": 690.91,
    "altyazi": false,
-   "son": 686.01
+   "son": 698.05
   },
   {
    "tip": "kod",
@@ -2237,19 +2232,19 @@
     "boyut": 110,
     "seed": 37
    },
-   "bas": 686.01,
+   "bas": 698.05,
    "altyazi": false,
    "gecis": "karar",
-   "son": 693.39
+   "son": 706.07
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k9.mp4",
    "ofset": 0,
-   "bas": 693.39,
+   "bas": 706.07,
    "altyazi": false,
    "gecis": "karar",
-   "son": 700.23
+   "son": 713.79
   },
   {
    "tip": "gorsel",
@@ -2266,10 +2261,10 @@
     0.5,
     0.48
    ],
-   "bas": 700.23,
+   "bas": 713.79,
    "altyazi": false,
    "gecis": "karar",
-   "son": 703.11
+   "son": 716.67
   },
   {
    "tip": "gorsel",
@@ -2286,9 +2281,9 @@
     0.5,
     0.52
    ],
-   "bas": 703.11,
+   "bas": 716.67,
    "altyazi": false,
-   "son": 705.27
+   "son": 718.83
   },
   {
    "tip": "gorsel",
@@ -2305,13 +2300,13 @@
     0.52,
     0.5
    ],
-   "bas": 705.27,
+   "bas": 718.83,
    "altyazi": false,
-   "son": 711.93
+   "son": 725.49
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/h100.png",
+   "dosya": "gorsel/gemini/h139.png",
    "kb": [
     1.0,
     1.05
@@ -2324,9 +2319,9 @@
     0.48,
     0.5
    ],
-   "bas": 711.93,
+   "bas": 725.49,
    "altyazi": false,
-   "son": 718.33
+   "son": 731.73
   },
   {
    "tip": "gorsel",
@@ -2343,17 +2338,17 @@
     0.5,
     0.48
    ],
-   "bas": 718.33,
+   "bas": 731.73,
    "altyazi": false,
-   "son": 723.87
+   "son": 737.11
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k10.mp4",
    "ofset": 0,
-   "bas": 723.87,
+   "bas": 737.11,
    "altyazi": false,
-   "son": 729.49
+   "son": 742.73
   },
   {
    "tip": "gorsel",
@@ -2370,9 +2365,9 @@
     0.5,
     0.52
    ],
-   "bas": 729.49,
+   "bas": 742.73,
    "altyazi": false,
-   "son": 735.67
+   "son": 749.63
   },
   {
    "tip": "kod",
@@ -2384,10 +2379,10 @@
     "boyut": 120,
     "seed": 37
    },
-   "bas": 735.67,
+   "bas": 749.63,
    "altyazi": false,
    "gecis": "karar",
-   "son": 745.5
+   "son": 759.5
   }
  ]
 }
