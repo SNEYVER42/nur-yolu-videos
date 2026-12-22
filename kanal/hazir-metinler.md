@@ -17,7 +17,7 @@ Peygamber Efendimiz'in hayatından en çok hangi olayı dinlemek istersiniz? Yaz
 
 **3 — 2. bölüm duyurusu (30 Aralık Çarşamba)**
 ```
-Yarın akşam 20.00'de 2. bölüm: Peygamberimizin doğduğu gece. O gece Mekke'de hangi evin ışığı yanıyordu, Hz. Âmine ne görmüştü? Kaynaklarıyla anlatıyoruz.
+Yarın akşam 20.00'de 2. bölüm: Peygamberimizin doğduğu gece. O gece ne oldu, annesi Hz. Âmine ne görmüştü? Kaynaklarıyla anlatıyoruz.
 ```
 
 **4 — Anket**
