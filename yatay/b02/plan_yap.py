@@ -175,7 +175,7 @@ P = [
     ("Kısa bir süre", g(83), None),
     ("Bunu nereden", g(20), None),
     ("sütkardeşlikten söz", alinti(105, "Beni ve", ["“Beni ve Ebû Seleme'yi Süveybe emzirdi.”"], "Buhârî, Nikâh 20"), None),
-    ("Süveybe, amcası", kart(baslik="Hamza", arapca="حَمْزَة", alt="hem amcası hem sütkardeşi", seed=23), "karar"),
+    ("Süveybe, amcası", kart(baslik="Hz. Hamza", arapca="حَمْزَة", alt="hem amcası hem sütkardeşi", seed=23), "karar"),
     ("Peygamber Efendimiz zor", g(85), "karar"),
     ("Evde bir kişi", g(88), None),
     ("Tarih onu", kart(baslik="Hz. Ümmü Eymen", arapca="أُمُّ أَيْمَن", alt="Bereke", boyut=120, seed=23), None),
@@ -270,7 +270,7 @@ def ekle(t0, sig):
     fon[i:i + n] += sig[:n]
 
 
-SEV = {"tas": 0.6, "vurgu": 0.26, "olay": 0.17, "hafif": 0.10}
+SEV = {"tas": 0.95, "vurgu": 0.26, "olay": 0.17, "hafif": 0.10}
 
 
 def koy(ad, t0, sev="hafif", fade=0.4):
@@ -377,6 +377,6 @@ with wave.open(wav, "wb") as f:
     f.writeframes((fon * 32767).astype("<i2").tobytes())
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-b:a", "160k", os.path.join(K, "fon.mp3")], check=True)
 os.remove(wav)
-json.dump({"ad": "nur_yolu_b02", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "fon_db": 0, "olcek": 4 / 3, "kamera": 2,
+json.dump({"ad": "nur_yolu_b02", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "fon_db": 5, "ses_db": 11.5, "olcek": 4 / 3, "kamera": 2,
            "altyazi": {"acik": False}, "sure": SURE, "sahneler": sahneler}, open(os.path.join(K, "plan.json"), "w"), ensure_ascii=False, indent=1)
 print(len(sahneler), "sahne;", len(no), "görsel;", sum(s["tip"] == "klip" for s in sahneler), "klip")

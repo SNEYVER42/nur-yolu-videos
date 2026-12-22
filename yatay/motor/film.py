@@ -203,7 +203,11 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:{0.45 if motor_k.OLCEK == 1 else 0.25 if plan.get('kamera') != 2 else 0}"
     if ses and fon:
         db = plan.get("fon_db", -24)
-        cmd += ["-filter_complex", f"[2:a]volume={db}dB[f];[f][1:a]sidechaincompress=threshold=0.03:ratio=3:release=400[d];[1:a][d]amix=inputs=2:duration=first:normalize=0,apad[a]" + ("" if girdi else f";[0:v]{vf}[v]"),
+        k, son = "[1:a]anull[a1]", "apad[a]"
+        if plan.get("ses_db") is not None:  # anlatımı sıkıştırıp yükseltir, tepeyi -1,9 dB'de tutar (hedef ≈ -15,5 LUFS)
+            k = f"[1:a]acompressor=threshold=-24dB:ratio=2:attack=6:release=160:knee=6,volume={plan['ses_db']}dB[a1]"
+            son = "aresample=192000,alimiter=limit=0.8:attack=4:release=60:level=0,aresample=48000,apad[a]"
+        cmd += ["-filter_complex", f"{k};[a1]asplit[a2][a3];[2:a]volume={db}dB[f];[f][a3]sidechaincompress=threshold={0.06 if plan.get('ses_db') is not None else 0.03}:ratio=3:release=400[d];[a2][d]amix=inputs=2:duration=first:normalize=0,{son}" + ("" if girdi else f";[0:v]{vf}[v]"),
                 "-map", "0:v" if girdi else "[v]", "-map", "[a]"]
     else:
         if not girdi:
@@ -213,7 +217,9 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     if girdi:  # parçalar zaten kodlandı: video kopyalanır
         cmd += ["-c:v", "copy"]
     else:
-        cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "16", "-maxrate", "20M", "-bufsize", "40M", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+        cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "16", "-maxrate", "20M", "-bufsize", "40M",
+                # B kare kapalı: B/P kareler farklı netlikte kodlanıp 7,5 Hz titreme yapıyordu (netlik nabzı %5 → %0,2)
+                "-x264-params", "bframes=0:ipratio=1.0:mbtree=0", "-pix_fmt", "yuv420p", "-r", str(FPS)]
     if ses:
         cmd += ["-c:a", "aac", "-b:a", "192k", "-t", f"{n / FPS:.3f}"]  # ses kısa kalırsa sessizlikle uzar
     cmd += ["-movflags", "+faststart", out]

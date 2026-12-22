@@ -3,7 +3,8 @@
  "ses": "ses.mp3",
  "kelimeler": "ses.json",
  "fon": "fon.mp3",
- "fon_db": 0,
+ "fon_db": 5,
+ "ses_db": 11.5,
  "olcek": 1.3333333333333333,
  "kamera": 2,
  "altyazi": {
@@ -1926,7 +1927,7 @@
    "tip": "kod",
    "fonk": "kart",
    "p": {
-    "baslik": "Hamza",
+    "baslik": "Hz. Hamza",
     "arapca": "حَمْزَة",
     "alt": "hem amcası hem sütkardeşi",
     "seed": 23
