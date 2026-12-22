@@ -106,6 +106,21 @@ def oran(t, a, b):
     return float(np.clip((t - a) / max(b - a, 1e-6), 0, 1))
 
 
+def fon_yap(plan, pbas, sure, fw):
+    """fon: kütüphane efektleri; anlatım baskın"""
+    N = int(sure * SR); fon = np.zeros(N, np.float32)
+    for adi, p, kay, sev in plan.get("efekt", []):
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(KOK, "ses-kutuphanesi", adi + ".mp3"), "-ac", "1",
+                              "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout
+        x = np.frombuffer(raw, "<i2").astype(np.float32) / 32768; x = x / (np.abs(x).max() + 1e-9)
+        x = x * {"vurgu": 0.28, "olay": 0.18, "hafif": 0.10, "ortam": 0.045}[sev]
+        f = int(0.4 * SR); x[-f:] *= np.linspace(1, 0, f)
+        i0 = int(max(pbas[p] + kay, 0) * SR); n = max(min(len(x), N - i0), 0); fon[i0:i0 + n] += x[:n]
+    with wave.open(fw, "wb") as wf:
+        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
+        wf.writeframes((np.clip(fon, -1, 1) * 32767).astype("<i2").tobytes())
+
+
 def main():
     kl = sys.argv[1]
     plan = json.load(open(os.path.join(kl, "sahneler.json"), encoding="utf-8"))
@@ -191,20 +206,8 @@ def main():
         print("önizleme:", os.path.join(kl, "onizleme"))
         return
 
-    # fon: kütüphane efektleri; anlatım baskın
     od = os.path.join(kl, "cikti"); os.makedirs(od, exist_ok=True)
-    N = int(sure * SR); fon = np.zeros(N, np.float32)
-    for adi, p, kay, sev in plan.get("efekt", []):
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", os.path.join(KOK, "ses-kutuphanesi", adi + ".mp3"), "-ac", "1",
-                              "-ar", str(SR), "-f", "s16le", "-"], capture_output=True, check=True).stdout
-        x = np.frombuffer(raw, "<i2").astype(np.float32) / 32768; x = x / (np.abs(x).max() + 1e-9)
-        x = x * {"vurgu": 0.28, "olay": 0.18, "hafif": 0.10, "ortam": 0.045}[sev]
-        f = int(0.4 * SR); x[-f:] *= np.linspace(1, 0, f)
-        i0 = int(max(pbas[p] + kay, 0) * SR); n = max(min(len(x), N - i0), 0); fon[i0:i0 + n] += x[:n]
-    fw = os.path.join(od, "fon.wav")
-    with wave.open(fw, "wb") as wf:
-        wf.setnchannels(1); wf.setsampwidth(2); wf.setframerate(SR)
-        wf.writeframes((np.clip(fon, -1, 1) * 32767).astype("<i2").tobytes())
+    fw = os.path.join(od, "fon.wav"); fon_yap(plan, pbas, sure, fw)
 
     out = os.path.join(od, ad + ".mp4")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
