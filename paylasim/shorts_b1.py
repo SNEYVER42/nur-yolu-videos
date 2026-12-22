@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""1. bölüm Shorts'larının (s02–s08) paylaşım metinleri. Çalıştırınca plan.json'a ekler (varsa yeniler) ve tanitim/shorts-b1-yukleme.md yazar."""
+import json, os, subprocess
+from datetime import date
+K = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/"
+GUN = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
+AY = ["", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+ORTAK = "Görseller ve ses yapay zekâ yardımıyla üretilmiştir."
+# dosya, gün, YouTube başlığı, metin, kaynak, etiketler (#), YouTube etiketleri, sabit yorum
+V = [
+ ("s02-ebrehe", "2026-12-23", "Ebrehe Kâbe'yi Neden Yıkmak İstedi?",
+  "Ebrehe kararını verdi: Kâbe'yi yıkacaktı.\n\nSan'a'da görkemli bir kilise yaptırdı, Arapların Kâbe yerine oraya gitmesini istedi. Olmayınca önünde dev bir fil, büyük bir orduyla Mekke'ye yürüdü. Peki şehrin büyükleri ne yaptı? Devamı sıradaki videoda.",
+  "Fîl Sûresi; İbn Hişâm, es-Sîre", "#nuryolu #filvakası #kabe #siyer #islamtarihi",
+  "ebrehe, fil vakası, fil suresi, kabe, mekke, abdülmuttalib, siyer, islam tarihi, nur yolu", "Sizce Mekkeliler bu ordu karşısında ne yaptı? Cevabı sıradaki videoda. 🤍"),
+ ("s03-sahibi", "2026-12-25", "Ebrehe, Abdülmuttalib'e Neden Şaşırdı?",
+  "Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyordu. O ise yalnızca develerini istedi.\n\nVe yüzyıllardır anlatılan cevabı verdi: \"Ben develerin sahibiyim. O evin de bir sahibi var; onu O koruyacaktır.\"",
+  "İbn Hişâm, es-Sîre", "#nuryolu #abdülmuttalib #kabe #siyer #islamtarihi",
+  "abdülmuttalib, ebrehe, fil vakası, kabe, o evin bir sahibi var, siyer, islam tarihi, nur yolu", "Bu cevabı daha önce duymuş muydunuz? 🤍"),
+ ("s04-fil", "2026-12-27", "Ebrehe'nin Fili Mekke'ye Neden Yürümedi?",
+  "Yemen'e çevirdiler, kalkıp yürüdü. Mekke'ye çevirdiler, yere çöktü.\n\nOrdunun en büyük gücü tek bir adım atamazken gökyüzünde kuşlar belirdi. Kur'an-ı Kerim bu olayı Fîl Sûresi'nde anlatır.",
+  "Fîl Sûresi, 1–5; İbn Hişâm, es-Sîre", "#nuryolu #filsuresi #kuran #kabe #islamtarihi",
+  "fil suresi, ebabil kuşları, fil vakası, ebrehe, kabe, kuran, ayet, islam tarihi, nur yolu", "Fîl Sûresi'ni ezbere bilenler yoruma \"biliyorum\" yazsın. 🤍"),
+ ("s05-100-deve", "2026-12-29", "Peygamberimizin Dedesi Neden 100 Deve Kurban Etti?",
+  "Abdülmuttalib bir oğlunu kurban etmeye söz vermişti. Kura, Abdullah'a çıktı.\n\nOn deveyle başladılar, onar onar artırdılar. Kura her defasında yine Abdullah'ı gösterdi. Peki yüz deve yetecek miydi?",
+  "İbn Hişâm, es-Sîre", "#nuryolu #abdülmuttalib #peygamberimiz #siyer #islamtarihi",
+  "peygamberimizin dedesi, abdülmuttalib, abdullah, 100 deve, adak, siyer, islam tarihi, nur yolu", "Kuranın yüzüncü devede döneceğini tahmin etmiş miydiniz? 🤍"),
+ ("s06-kayip-zemzem", "2027-01-01", "Zemzem Kuyusu Yüzyıllarca Neden Kayıptı?",
+  "Zemzem kuyusu kapatıldı ve yeri zamanla unutuldu.\n\nYüzyıllar sonra Abdülmuttalib bir rüya gördü, kazmayı eline aldı. Kureyş itiraz etti, o vazgeçmedi. Ve bir gün kazmanın ucu eski taşlara çarptı.",
+  "İbn Hişâm, es-Sîre", "#nuryolu #zemzem #mekke #siyer #islamtarihi",
+  "zemzem kuyusu, zemzem, abdülmuttalib, cürhümlüler, mekke, siyer, islam tarihi, nur yolu", "Zemzem içmek nasip oldu mu? 🤍"),
+ ("s07-360-put", "2027-01-03", "360 Put Vardı: Kâbe Kimin İçin Yapıldı?",
+  "Kâbe'nin çevresinde bir zamanlar üç yüz altmış put vardı.\n\nPeki bu ev en başta kimin için yapılmıştı? Cevap, Hz. İbrahim ile oğlu Hz. İsmail'in duasında: \"Ey Rabbimiz! Bizden kabul buyur.\"",
+  "Bakara Sûresi, 127; Buhârî, 4287", "#nuryolu #kabe #hzibrahim #kuran #islamtarihi",
+  "kabe, kabedeki putlar, 360 put, hz ibrahim, hz ismail, bakara 127, dua, islam tarihi, nur yolu", "Bu duayı bugün kimin için edersiniz? 🤍"),
+ ("s08-zemzem", "2027-01-05", "Hz. Hacer Safa ile Merve Arasında Neden Koştu?",
+  "Bir anne, susuz kalan bebeği için iki tepe arasında yedi kez gidip geldi.\n\nBugün hac ve umrede yapılan sa'y, Hz. Hacer'in tevekkül ve gayretle dolu bu koşusunun hatırasıdır. Ve o vadide Zemzem fışkırdı.",
+  "Buhârî, 3364", "#nuryolu #hzhacer #zemzem #umre #islamtarihi",
+  "hz hacer, zemzem, safa merve, say, umre, hac, hz ismail, hz ibrahim, islam tarihi, nur yolu", "Bu videoyu bir anneye gönderin. 🤍"),
+]
+
+
+def kare(ad):
+    return int(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=nb_frames", "-of", "csv=p=0", K + f"final/{ad}.mp4"], capture_output=True, text=True, check=True).stdout.strip().strip(","))
+
+
+f = K + "paylasim/plan.json"
+plan = [p for p in json.load(open(f, encoding="utf-8")) if p["dosya"] not in {v[0] + ".mp4" for v in V}]
+md = ["# Nur Yolu — 1. bölüm Shorts'ları: YouTube yükleme paketi", "", "Instagram ve TikTok otomatik planlanır; YouTube'a sen yüklersin (saat önerisi 20:00).",
+      "Her videoda aynı: İlgili video = 1. bölüm · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet", ""]
+for i, (ad, gun, baslik, metin, kaynak, et, yet, yorum) in enumerate(V, 2):
+    assert len(baslik) <= 60 and len(yet) <= 500, (ad, len(baslik))
+    d = date.fromisoformat(gun)
+    plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "tiktok": gun + "T21:15:00+03:00", "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
+                 "metin": f"{metin}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}"})
+    md += [f"## {i}. {baslik}", "", f"**Gün:** {d.day} {AY[d.month]} {d.year} {GUN[d.weekday()]}, 20:00", "", "Başlık", "```", baslik, "```", "Açıklama", "```", metin, "",
+           "Hikâyenin tamamı 1. bölümde: https://youtu.be/iMfWY3zffX8", f"Kaynak: {kaynak}", ORTAK, "", et + " #shorts", "```", "Etiketler", "```", yet, "```", "Sabit yorum", "```", yorum, "```", ""]
+json.dump(plan, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+open(K + "tanitim/shorts-b1-yukleme.md", "w", encoding="utf-8").write("\n".join(md))
+print(*[(p["dosya"], p["instagram"], p["kapak_ms"], len(p["metin"])) for p in plan], sep="\n")
