@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 yatay/*/frames/
 yatay/*/minyatur/frames/
+yatay/*/onizleme/

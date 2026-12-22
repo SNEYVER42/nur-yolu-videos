@@ -103,7 +103,7 @@ def ayet(c, t, d, p):
             y += im.shape[0] + 10
     ym = 560 + (50 if len(satir) > 1 else 0)
     yazi(c, p.get("meal", ""), CX, ym, 50, "#f6ead0", family=SERIF, italic=True, maxw=1500, a=seg(t, 0.8, 1.6))
-    text(c, p.get("kaynak", ""), CX, ym + 200, 36, "#d6b25a", family=SERIF, italic=True, a=seg(t, 1.4, 2.0))
+    text(c, p.get("kaynak", ""), CX, p.get("kaynak_y", ym + 200), 36, "#d6b25a", family=SERIF, italic=True, a=seg(t, 1.4, 2.0))
 
 
 # R5 Çöp adam diyalog (gece kıyı). p.konusan: [[saniye, 0|1], ...]

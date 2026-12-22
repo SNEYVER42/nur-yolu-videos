@@ -1,4 +1,4 @@
-# Kullanım: python3 tools/thumb.py girdi.jpg cikti.jpg "SATIR 1|SATIR 2" [ust|sol|sag] [kirp x0,y0,x1,y1]
+# Kullanım: python3 tools/thumb.py girdi.jpg cikti.jpg "SATIR 1|SATIR 2" [ust|sol|sag] [kirp x0,y0,x1,y1] ["ALT YAZI"]
 # Yazı alana sığacak kadar küçültülür; "|" satır böler.
 import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -19,7 +19,7 @@ while True:
     gen = [d0.textbbox((0, 0), t, font=f)[2] for t in satirlar]
     if max(gen) <= maxw or boy <= 60: break
     boy -= 4
-fk = ImageFont.truetype(F + "Montserrat.ttf", 30)
+fk = ImageFont.truetype(F + "Montserrat.ttf", 30); fk.set_variation_by_axes([700])
 tw = max(gen); sh_y = int(boy * 1.05)
 x0 = {"ust": (W - tw) // 2, "sol": 60, "sag": W - tw - 60}[yer]
 y = 40; alt_y = y + sh_y * len(satirlar) + boy // 4
@@ -31,7 +31,7 @@ for i, t in enumerate(satirlar):
     b = sh.filter(ImageFilter.GaussianBlur(8)); im.paste(b, (0, 0), b)
     ImageDraw.Draw(im).text((x, yy), t, font=f, fill=(246, 206, 120), stroke_width=max(3, boy // 30), stroke_fill=(40, 22, 6))
 d = ImageDraw.Draw(im)
-alt = "FİL YILI · NUR YOLU 1. BÖLÜM"
+alt = sys.argv[6] if len(sys.argv) > 6 else "NUR YOLU"
 aw = d.textbbox((0, 0), alt, font=fk)[2]
 d.text((x0 + (tw - aw) // 2, alt_y), alt, font=fk, fill=(240, 232, 215), stroke_width=2, stroke_fill=(0, 0, 0))
 im.save(cik, quality=94)
