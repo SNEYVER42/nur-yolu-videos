@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       ad: {description: "bölüm adı (ör. b02)", required: true}
+      aralik: {description: "yalnız şu saniyeler (ör. 268-286), boş = tümü", required: false}
 jobs:
   yaz:
     runs-on: ubuntu-latest
@@ -13,15 +14,17 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q faster-whisper
       - name: Karşılaştır
         run: |
-          python3 - "${{ inputs.ad }}" <<'P'
+          python3 - "${{ inputs.ad }}" "${{ inputs.aralik }}" <<'P'
           import sys, json, re, difflib, subprocess
           import numpy as np
           from faster_whisper import WhisperModel
           ad = sys.argv[1]
+          kes = ["-ss", sys.argv[2].split("-")[0], "-to", sys.argv[2].split("-")[1]] if sys.argv[2] else []
           n = lambda s: re.sub(r"[^\w ]", "", s.lower().replace("i̇", "i").translate(str.maketrans("âîû", "aiu")).replace("'", "").replace("’", "")).split()
           m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
-          seg, _ = m.transcribe(np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", f"yatay/{ad}/ses.mp3", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True, check=True).stdout, np.int16).astype(np.float32) / 32768, language="tr", word_timestamps=True, condition_on_previous_text=False)
+          seg, _ = m.transcribe(np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", *kes, "-i", f"yatay/{ad}/ses.mp3", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True, check=True).stdout, np.int16).astype(np.float32) / 32768, language="tr", word_timestamps=True, condition_on_previous_text=False)
           duy = [(w2, w.start) for s in seg for w in s.words for w2 in n(w.word)]
+          print("DUYULAN", " ".join(x for x, _ in duy)) if kes else None
           met = [w2 for p in json.load(open(f"tts/{ad}.json"))["parcalar"] for w2 in n(p["metin"])]
           d = difflib.SequenceMatcher(None, met, [x for x, _ in duy], autojunk=False)
           print("benzerlik", round(d.ratio(), 4))
