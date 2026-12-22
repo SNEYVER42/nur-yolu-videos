@@ -1,0 +1,52 @@
+{
+ "ad": "shorts-b1-ek",
+ "klasor": "shorts/ek-b1",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz'in dedesi, bir oğlunu kurban etmeye söz vermişti.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Zemzem kuyusu, yüzyıllar boyunca kayıptı.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kâbe'nin çevresinde bir zamanlar üç yüz altmış put vardı.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. İbrahim ile oğlu Hz. İsmail, bu evi Allah'a kulluk için yükseltirken şöyle dua etmişti:",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir anne, susuz kalan bebeği için yedi kez koştu.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. İbrahim, Allah'ın emriyle eşi Hz. Hacer'i ve bebek oğlu Hz. İsmail'i ıssız bir vadide bıraktı.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. İsmail susuzluktan ağlamaya başladı.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. Hacer önce Safa tepesine çıktı, etrafa baktı.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. Hacer Merve'deyken bir ses işitti.",
+   "bosluk": 0.8
+  }
+ ]
+}
