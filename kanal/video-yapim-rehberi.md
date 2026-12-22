@@ -96,6 +96,19 @@ Bak: senaryo/ozel-mirac-senaryo.md → "v2 NOTLARI".
 
 **Bize öneri (onay bekler):** Miraç açılışında el çırpan Kureyşlinin yakın plan yüzü · 1. bölüme Ebrehe yüzlü bir kapak seçeneği (mevcut test bitince) · Hira bölümü başlığı "Alak Sûresi Neden İndi?" · ileride "Tebbet Sûresi'nin Hikâyesi" (Ebû Leheb).
 
+## 11. Örnek kanal: Merak Edelim (Türkçe, @merak_edelim) [ÖLÇÜM, 22.12.2026]
+17,8 bin abone, 149 video. İslami bilgi ve sahabe hikâyeleri; çoğu Shorts, kodla çizilmiş gibi duran basit 2B siluetler ve basit 3B sahneler.
+
+- **Kanalı Shorts taşıyor.** En çok izlenen 48 Shorts toplam yaklaşık 9 mn. Yatay 16 videonun ortancası yalnız 400 izlenme.
+- Tek istisna: "Peygamberimiz iki kez otur dedi, Hz. Ali yine kalktı" (3:50) 141 bin. Aynı konunun iki Shorts'u 647 ve 648 bin; birinin başlığı izleyiciyi "ilgili video"ya gönderiyor. Ama beğeni yalnız 296 (%0,2), reklamla itilmiş de olabilir. Nedeni kesin değil.
+- **En çok tutan Shorts konuları:** Gece uyurken sevap 1,2 mn · Mizanda ağır gelen iki kelime 1 mn · Peygamberimizin kabrine tünel kazan iki adam 803 bin · Kur'an'da sayılar 732 bin · Hz. Ali ve Amr 647/648 bin · şeytanın meşalesini söndüren dua 284 bin · zehirli kılıçla gelen adam 171 bin.
+- **İki kanalda birden tutan konu:** kabre tünel / Nureddin Zengî (burada 803 bin, Deen Stories TV'de 435 bin). Bizde aday; önce kaynak kontrolü (olay geç dönem kaynaklarında geçer, "rivayet edilir" denmeli).
+- **İlginç biçim:** olayı bir eşyanın ya da hayvanın ağzından anlatmak (bıçak 121 bin, karga 60 bin, ağaç 41 bin). Bizde yalnız uydurma söz yazmadan, gözlemci olarak kullanılabilir.
+- **Çizim:** sade siluet, yüz yerine ışık, tünelin yer altı kesiti, vurgulu kelime altyazısı. Görsel basit, konu güçlü.
+- **Alınmayacak:** Kur'an'da sayı mucizesi iddiaları, kaynağı söylenmeyen fazilet vaatleri.
+
+**Bize sonuç [YORUM]:** Shorts erişim ve abone getirir, uzun videoyu kendiliğinden taşımaz. Her Shorts'ta "ilgili video" bağlantısı uzun bölüme verilir. Shorts'a siyer kesitlerinin yanına "bugün yapabileceğin kısa sünnet/dua" türü denenir (sahih kaynaklı).
+
 ## Kaynaklar
 a overseeros.com/blog/how-to-edit-faceless-youtube-videos · b opus.pro/blog/does-b-roll-increase-watch-time · c air.io "advanced retention editing" · d overseeros.com/blog/background-music-volume-under-voiceover (yalnız arama özeti) · e overseeros.com/blog/youtube-sound-design · f elevenlabs.io/blog/how-to-add-pauses-in-ai-voiceover · g deepmind.google/models/gemini-image/prompt-guide · h dreamina.capcut.com (satıcı yazısı) · i docs.cloud.google.com video best-practice (arama özeti), flowith.io · j support.google.com/flow/answer/16353334 · k outlierkit.com/resources/youtube-tv-viewers-creator-strategy · l socialmediaexaminer.com, blog.youtube · m dev.to/softhubtools (Chloe VS History)
 
