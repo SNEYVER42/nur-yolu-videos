@@ -1,7 +1,7 @@
 # B2 — YouTube yükleme paketi (Doğum Gecesi)
 
 Video: https://github.com/SNEYVER42/nur-yolu-videos/releases/tag/b02 → `nur_yolu_b02.mp4` (2560x1440, 12:39)
-Türkçe altyazı: `yatay/b02/cikti/nur_yolu_b02.tr.srt` · Diğer diller: `tanitim/b02-srt/` (en, ar, id, ur)
+Türkçe altyazı: `yatay/b02/cikti/nur_yolu_b02.tr.srt` · Diğer diller: `tanitim/b02-srt/` (en, ar, id, ur, bn, fr, hi)
 Kapaklar: `tanitim/b02-thumb/` m1_1280 (O GECE), m2_1280 (ANNESİ NE GÖRDÜ?), m3_1280 (DOĞUM GECESİ) → Studio'da "Test ve karşılaştır"
 
 ## TR
@@ -110,4 +110,46 @@ Apa kata sumber-sumber yang kuat tentang kelahiran Nabi ﷺ? Hari apa beliau lah
 
 ```
 نبی کریم ﷺ کی ولادت کے بارے میں مضبوط مآخذ کیا بتاتے ہیں؟ آپ کس دن پیدا ہوئے؟ والدہ آمنہ کا دیکھا ہوا نور شام تک کیوں پھیلا؟ آپ کا نام کس نے رکھا، اور آپ بچپن میں والدہ سے کیوں جدا ہوئے؟ ماخذ: قرآن کریم (البقرہ 129، الصف 6، الانبیاء 107، الضحیٰ 6)، بخاری، مسلم، مسند احمد، ابن ہشام، ٹی ڈی وی اسلامی انسائیکلوپیڈیا۔ تصاویر اور آواز مصنوعی ذہانت کی مدد سے تیار کی گئیں؛ انبیاء کی تصویر کشی نہیں کی گئی۔
+```
+
+## BN
+
+**Başlık:**
+
+```
+সেই রাতে তাঁর মা কী দেখেছিলেন? নবীজি ﷺ-এর জন্ম | Nur Yolu পর্ব ২
+```
+
+**Açıklama:**
+
+```
+নবীজি ﷺ-এর জন্ম সম্পর্কে নির্ভরযোগ্য সূত্রগুলো কী বলে? তিনি কোন দিনে জন্মেছিলেন? তাঁর মা হযরত আমিনার দেখা নূর কেন শামের দিকে ছড়িয়েছিল? তাঁর নাম কে রেখেছিলেন, আর কেন অল্প বয়সে তিনি মায়ের কাছ থেকে আলাদা হলেন? সূত্র: কুরআনুল কারিম (বাকারা ১২৯, সফ ৬, আম্বিয়া ১০৭, দুহা ৬), বুখারি, মুসলিম, মুসনাদে আহমাদ, ইবনে হিশাম, TDV ইসলামি বিশ্বকোষ। আয়াতের অনুবাদ: আবু বকর যাকারিয়া। ছবি ও কণ্ঠ কৃত্রিম বুদ্ধিমত্তার সাহায্যে তৈরি; নবীদের চিত্রায়ণ করা হয় না।
+```
+
+## FR
+
+**Başlık:**
+
+```
+Qu'a vu sa mère cette nuit-là ? La naissance du Prophète ﷺ | Nur Yolu Ép. 2
+```
+
+**Açıklama:**
+
+```
+Que disent les sources solides sur la naissance du Prophète ﷺ ? Quel jour est-il né ? Pourquoi la lumière vue par sa mère Amina s'étendait-elle vers le Cham ? Qui lui a donné son nom, et pourquoi a-t-il été séparé de sa mère si jeune ? Sources : le Coran (2:129, 61:6, 21:107, 93:6), al-Bukhari, Muslim, Musnad Ahmad, Ibn Hicham, Encyclopédie de l'Islam TDV. Traduction des versets : Muhammad Hamidullah. Images et narration réalisées à l'aide de l'IA ; les prophètes ne sont pas représentés.
+```
+
+## HI
+
+**Başlık:**
+
+```
+उस रात उनकी माँ ने क्या देखा? नबी ﷺ की पैदाइश | Nur Yolu एपिसोड 2
+```
+
+**Açıklama:**
+
+```
+नबी ﷺ की पैदाइश के बारे में मज़बूत स्रोत क्या बताते हैं? आप किस दिन पैदा हुए? आपकी माँ हज़रत आमिना का देखा हुआ नूर शाम की ओर क्यों फैला? आपका नाम किसने रखा, और आप छोटी उम्र में माँ से अलग क्यों हुए? स्रोत: क़ुरआन करीम (2:129, 61:6, 21:107, 93:6), बुख़ारी, मुस्लिम, मुसनद अहमद, इब्ने हिशाम, TDV इस्लामी विश्वकोश। आयतों का अनुवाद: मौलाना अज़ीज़ुल हक़ उमरी। तस्वीरें और आवाज़ AI की मदद से बनाई गई हैं; नबियों का चित्रण नहीं किया जाता।
 ```
