@@ -1,0 +1,1090 @@
+{
+"words": [
+{
+"text": "Dua",
+"start": 0.0,
+"end": 0.32,
+"type": "word"
+},
+{
+"text": "kekaisaran",
+"start": 0.44,
+"end": 1.04,
+"type": "word"
+},
+{
+"text": "terbesar",
+"start": 1.16,
+"end": 1.68,
+"type": "word"
+},
+{
+"text": "pada",
+"start": 1.92,
+"end": 2.08,
+"type": "word"
+},
+{
+"text": "masa",
+"start": 2.2,
+"end": 2.4,
+"type": "word"
+},
+{
+"text": "itu",
+"start": 2.56,
+"end": 2.72,
+"type": "word"
+},
+{
+"text": "sedang",
+"start": 2.8,
+"end": 2.96,
+"type": "word"
+},
+{
+"text": "berperang:",
+"start": 3.08,
+"end": 3.92,
+"type": "word"
+},
+{
+"text": "Bizantium",
+"start": 4.04,
+"end": 4.64,
+"type": "word"
+},
+{
+"text": "dan",
+"start": 4.72,
+"end": 4.88,
+"type": "word"
+},
+{
+"text": "Persia.",
+"start": 4.96,
+"end": 5.68,
+"type": "word"
+},
+{
+"text": "Dan",
+"start": 5.92,
+"end": 6.08,
+"type": "word"
+},
+{
+"text": "Al-Qur'an",
+"start": 6.16,
+"end": 6.64,
+"type": "word"
+},
+{
+"text": "mengabarkan",
+"start": 6.693,
+"end": 7.36,
+"type": "word"
+},
+{
+"text": "bahwa",
+"start": 7.6,
+"end": 7.92,
+"type": "word"
+},
+{
+"text": "pihak",
+"start": 8.0,
+"end": 8.24,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 8.32,
+"end": 8.48,
+"type": "word"
+},
+{
+"text": "kalah",
+"start": 8.52,
+"end": 8.88,
+"type": "word"
+},
+{
+"text": "akan",
+"start": 8.96,
+"end": 9.2,
+"type": "word"
+},
+{
+"text": "menang",
+"start": 9.28,
+"end": 9.6,
+"type": "word"
+},
+{
+"text": "dalam",
+"start": 9.68,
+"end": 9.84,
+"type": "word"
+},
+{
+"text": "beberapa",
+"start": 9.88,
+"end": 10.24,
+"type": "word"
+},
+{
+"text": "tahun.",
+"start": 10.32,
+"end": 10.96,
+"type": "word"
+},
+{
+"text": "Tahun",
+"start": 11.18,
+"end": 11.58,
+"type": "word"
+},
+{
+"text": "enam",
+"start": 11.66,
+"end": 11.98,
+"type": "word"
+},
+{
+"text": "ratus",
+"start": 12.02,
+"end": 12.46,
+"type": "word"
+},
+{
+"text": "empat",
+"start": 12.54,
+"end": 13.02,
+"type": "word"
+},
+{
+"text": "belas.",
+"start": 13.14,
+"end": 13.86,
+"type": "word"
+},
+{
+"text": "Persia",
+"start": 14.14,
+"end": 14.54,
+"type": "word"
+},
+{
+"text": "telah",
+"start": 14.62,
+"end": 14.86,
+"type": "word"
+},
+{
+"text": "merebut",
+"start": 14.98,
+"end": 15.26,
+"type": "word"
+},
+{
+"text": "Yerusalem,",
+"start": 15.3,
+"end": 16.22,
+"type": "word"
+},
+{
+"text": "serta",
+"start": 16.38,
+"end": 16.62,
+"type": "word"
+},
+{
+"text": "menguasai",
+"start": 16.66,
+"end": 17.18,
+"type": "word"
+},
+{
+"text": "Suriah",
+"start": 17.26,
+"end": 17.66,
+"type": "word"
+},
+{
+"text": "dan",
+"start": 17.82,
+"end": 17.9,
+"type": "word"
+},
+{
+"text": "Palestina.",
+"start": 17.98,
+"end": 18.86,
+"type": "word"
+},
+{
+"text": "Kaisar",
+"start": 19.08,
+"end": 19.48,
+"type": "word"
+},
+{
+"text": "Bizantium,",
+"start": 19.6,
+"end": 20.44,
+"type": "word"
+},
+{
+"text": "Heraklius,",
+"start": 20.52,
+"end": 21.56,
+"type": "word"
+},
+{
+"text": "menghadapi",
+"start": 21.64,
+"end": 22.12,
+"type": "word"
+},
+{
+"text": "krisis",
+"start": 22.2,
+"end": 22.6,
+"type": "word"
+},
+{
+"text": "terberat",
+"start": 22.68,
+"end": 23.24,
+"type": "word"
+},
+{
+"text": "kekaisarannya.",
+"start": 23.32,
+"end": 24.36,
+"type": "word"
+},
+{
+"text": "Ketika",
+"start": 24.58,
+"end": 24.98,
+"type": "word"
+},
+{
+"text": "kabar",
+"start": 25.02,
+"end": 25.22,
+"type": "word"
+},
+{
+"text": "itu",
+"start": 25.3,
+"end": 25.54,
+"type": "word"
+},
+{
+"text": "sampai",
+"start": 25.62,
+"end": 25.94,
+"type": "word"
+},
+{
+"text": "ke",
+"start": 26.02,
+"end": 26.1,
+"type": "word"
+},
+{
+"text": "Makkah,",
+"start": 26.207,
+"end": 26.9,
+"type": "word"
+},
+{
+"text": "kaum",
+"start": 26.98,
+"end": 27.22,
+"type": "word"
+},
+{
+"text": "musyrik",
+"start": 27.34,
+"end": 27.7,
+"type": "word"
+},
+{
+"text": "bergembira.",
+"start": 27.82,
+"end": 28.66,
+"type": "word"
+},
+{
+"text": "Mereka",
+"start": 28.9,
+"end": 29.3,
+"type": "word"
+},
+{
+"text": "ingin",
+"start": 29.38,
+"end": 29.54,
+"type": "word"
+},
+{
+"text": "Persia",
+"start": 29.62,
+"end": 30.1,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 30.18,
+"end": 30.26,
+"type": "word"
+},
+{
+"text": "Majusi,",
+"start": 30.3,
+"end": 31.14,
+"type": "word"
+},
+{
+"text": "tanpa",
+"start": 31.26,
+"end": 31.46,
+"type": "word"
+},
+{
+"text": "kitab",
+"start": 31.54,
+"end": 31.78,
+"type": "word"
+},
+{
+"text": "suci,",
+"start": 31.82,
+"end": 32.42,
+"type": "word"
+},
+{
+"text": "menang.",
+"start": 32.54,
+"end": 33.14,
+"type": "word"
+},
+{
+"text": "Kaum",
+"start": 33.36,
+"end": 33.68,
+"type": "word"
+},
+{
+"text": "Muslim",
+"start": 33.88,
+"end": 34.08,
+"type": "word"
+},
+{
+"text": "bersedih.",
+"start": 34.16,
+"end": 35.12,
+"type": "word"
+},
+{
+"text": "Sebab",
+"start": 35.2,
+"end": 35.52,
+"type": "word"
+},
+{
+"text": "bangsa",
+"start": 35.76,
+"end": 36.08,
+"type": "word"
+},
+{
+"text": "Romawi",
+"start": 36.16,
+"end": 36.56,
+"type": "word"
+},
+{
+"text": "adalah",
+"start": 36.64,
+"end": 37.04,
+"type": "word"
+},
+{
+"text": "Ahli",
+"start": 37.12,
+"end": 37.36,
+"type": "word"
+},
+{
+"text": "Kitab.",
+"start": 37.44,
+"end": 38.08,
+"type": "word"
+},
+{
+"text": "Saat",
+"start": 38.3,
+"end": 38.62,
+"type": "word"
+},
+{
+"text": "itulah",
+"start": 38.7,
+"end": 39.1,
+"type": "word"
+},
+{
+"text": "turun",
+"start": 39.18,
+"end": 39.58,
+"type": "word"
+},
+{
+"text": "ayat-ayat",
+"start": 39.82,
+"end": 40.78,
+"type": "word"
+},
+{
+"text": "ini:",
+"start": 40.86,
+"end": 41.34,
+"type": "word"
+},
+{
+"text": "Bangsa",
+"start": 41.56,
+"end": 41.96,
+"type": "word"
+},
+{
+"text": "Romawi",
+"start": 42.08,
+"end": 42.68,
+"type": "word"
+},
+{
+"text": "telah",
+"start": 42.68,
+"end": 42.92,
+"type": "word"
+},
+{
+"text": "dikalahkan",
+"start": 43.0,
+"end": 43.56,
+"type": "word"
+},
+{
+"text": "di",
+"start": 43.64,
+"end": 43.72,
+"type": "word"
+},
+{
+"text": "negeri",
+"start": 43.76,
+"end": 44.0,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 44.04,
+"end": 44.12,
+"type": "word"
+},
+{
+"text": "dekat.",
+"start": 44.2,
+"end": 44.68,
+"type": "word"
+},
+{
+"text": "Namun",
+"start": 45.4,
+"end": 45.72,
+"type": "word"
+},
+{
+"text": "setelah",
+"start": 45.8,
+"end": 46.12,
+"type": "word"
+},
+{
+"text": "kekalahan",
+"start": 46.2,
+"end": 46.6,
+"type": "word"
+},
+{
+"text": "itu,",
+"start": 46.68,
+"end": 47.32,
+"type": "word"
+},
+{
+"text": "mereka",
+"start": 47.44,
+"end": 47.64,
+"type": "word"
+},
+{
+"text": "akan",
+"start": 47.72,
+"end": 47.88,
+"type": "word"
+},
+{
+"text": "menang",
+"start": 47.96,
+"end": 48.28,
+"type": "word"
+},
+{
+"text": "dalam",
+"start": 48.36,
+"end": 48.52,
+"type": "word"
+},
+{
+"text": "beberapa",
+"start": 48.6,
+"end": 48.92,
+"type": "word"
+},
+{
+"text": "tahun.",
+"start": 49.0,
+"end": 49.48,
+"type": "word"
+},
+{
+"text": "Milik",
+"start": 50.12,
+"end": 50.36,
+"type": "word"
+},
+{
+"text": "Allah-lah",
+"start": 50.44,
+"end": 50.92,
+"type": "word"
+},
+{
+"text": "segala",
+"start": 51.0,
+"end": 51.32,
+"type": "word"
+},
+{
+"text": "urusan,",
+"start": 51.4,
+"end": 52.28,
+"type": "word"
+},
+{
+"text": "sebelum",
+"start": 52.36,
+"end": 52.84,
+"type": "word"
+},
+{
+"text": "dan",
+"start": 53.08,
+"end": 53.24,
+"type": "word"
+},
+{
+"text": "sesudahnya.",
+"start": 53.32,
+"end": 54.04,
+"type": "word"
+},
+{
+"text": "Pada",
+"start": 54.76,
+"end": 54.92,
+"type": "word"
+},
+{
+"text": "hari",
+"start": 55.0,
+"end": 55.16,
+"type": "word"
+},
+{
+"text": "itu",
+"start": 55.24,
+"end": 55.56,
+"type": "word"
+},
+{
+"text": "orang-orang",
+"start": 55.8,
+"end": 56.28,
+"type": "word"
+},
+{
+"text": "beriman",
+"start": 56.4,
+"end": 56.84,
+"type": "word"
+},
+{
+"text": "bergembira.",
+"start": 56.96,
+"end": 57.88,
+"type": "word"
+},
+{
+"text": "Abu",
+"start": 58.1,
+"end": 58.3,
+"type": "word"
+},
+{
+"text": "Bakar",
+"start": 58.34,
+"end": 58.66,
+"type": "word"
+},
+{
+"text": "mengumumkan",
+"start": 58.7,
+"end": 59.38,
+"type": "word"
+},
+{
+"text": "ayat-ayat",
+"start": 59.46,
+"end": 60.02,
+"type": "word"
+},
+{
+"text": "ini",
+"start": 60.14,
+"end": 60.26,
+"type": "word"
+},
+{
+"text": "di",
+"start": 60.34,
+"end": 60.42,
+"type": "word"
+},
+{
+"text": "Makkah.",
+"start": 60.46,
+"end": 61.14,
+"type": "word"
+},
+{
+"text": "Kaum",
+"start": 61.38,
+"end": 61.62,
+"type": "word"
+},
+{
+"text": "musyrik",
+"start": 61.7,
+"end": 62.02,
+"type": "word"
+},
+{
+"text": "Quraisy",
+"start": 62.1,
+"end": 62.58,
+"type": "word"
+},
+{
+"text": "menentangnya,",
+"start": 62.66,
+"end": 63.7,
+"type": "word"
+},
+{
+"text": "lalu",
+"start": 63.74,
+"end": 64.02,
+"type": "word"
+},
+{
+"text": "mereka",
+"start": 64.1,
+"end": 64.34,
+"type": "word"
+},
+{
+"text": "bertaruh.",
+"start": 64.42,
+"end": 64.98,
+"type": "word"
+},
+{
+"text": "Menurut",
+"start": 65.38,
+"end": 65.78,
+"type": "word"
+},
+{
+"text": "riwayat,",
+"start": 65.86,
+"end": 66.66,
+"type": "word"
+},
+{
+"text": "ini",
+"start": 66.82,
+"end": 66.98,
+"type": "word"
+},
+{
+"text": "sebelum",
+"start": 67.06,
+"end": 67.46,
+"type": "word"
+},
+{
+"text": "taruhan",
+"start": 67.54,
+"end": 67.94,
+"type": "word"
+},
+{
+"text": "diharamkan.",
+"start": 67.993,
+"end": 68.9,
+"type": "word"
+},
+{
+"text": "Batas",
+"start": 69.12,
+"end": 69.52,
+"type": "word"
+},
+{
+"text": "waktunya",
+"start": 69.56,
+"end": 70.08,
+"type": "word"
+},
+{
+"text": "enam",
+"start": 70.16,
+"end": 70.4,
+"type": "word"
+},
+{
+"text": "tahun.",
+"start": 70.48,
+"end": 71.2,
+"type": "word"
+},
+{
+"text": "Enam",
+"start": 71.44,
+"end": 71.68,
+"type": "word"
+},
+{
+"text": "tahun",
+"start": 71.76,
+"end": 72.08,
+"type": "word"
+},
+{
+"text": "berlalu,",
+"start": 72.2,
+"end": 73.04,
+"type": "word"
+},
+{
+"text": "Romawi",
+"start": 73.12,
+"end": 73.52,
+"type": "word"
+},
+{
+"text": "belum",
+"start": 73.6,
+"end": 73.92,
+"type": "word"
+},
+{
+"text": "juga",
+"start": 74.0,
+"end": 74.16,
+"type": "word"
+},
+{
+"text": "menang.",
+"start": 74.24,
+"end": 74.8,
+"type": "word"
+},
+{
+"text": "Kaum",
+"start": 75.04,
+"end": 75.2,
+"type": "word"
+},
+{
+"text": "musyrik",
+"start": 75.28,
+"end": 75.68,
+"type": "word"
+},
+{
+"text": "mengira",
+"start": 75.733,
+"end": 76.16,
+"type": "word"
+},
+{
+"text": "mereka",
+"start": 76.32,
+"end": 76.56,
+"type": "word"
+},
+{
+"text": "menang",
+"start": 76.64,
+"end": 76.96,
+"type": "word"
+},
+{
+"text": "taruhan.",
+"start": 77.04,
+"end": 77.76,
+"type": "word"
+},
+{
+"text": "Namun",
+"start": 77.98,
+"end": 78.3,
+"type": "word"
+},
+{
+"text": "kata",
+"start": 78.38,
+"end": 78.7,
+"type": "word"
+},
+{
+"text": "beberapa",
+"start": 78.78,
+"end": 79.18,
+"type": "word"
+},
+{
+"text": "tahun",
+"start": 79.38,
+"end": 79.58,
+"type": "word"
+},
+{
+"text": "dalam",
+"start": 79.62,
+"end": 79.82,
+"type": "word"
+},
+{
+"text": "ayat",
+"start": 79.9,
+"end": 80.06,
+"type": "word"
+},
+{
+"text": "itu,",
+"start": 80.14,
+"end": 80.86,
+"type": "word"
+},
+{
+"text": "dalam",
+"start": 80.94,
+"end": 81.1,
+"type": "word"
+},
+{
+"text": "bahasa",
+"start": 81.18,
+"end": 81.5,
+"type": "word"
+},
+{
+"text": "Arab",
+"start": 81.58,
+"end": 81.9,
+"type": "word"
+},
+{
+"text": "berarti",
+"start": 81.98,
+"end": 82.54,
+"type": "word"
+},
+{
+"text": "tiga",
+"start": 82.7,
+"end": 83.02,
+"type": "word"
+},
+{
+"text": "sampai",
+"start": 83.1,
+"end": 83.42,
+"type": "word"
+},
+{
+"text": "sembilan.",
+"start": 83.5,
+"end": 84.38,
+"type": "word"
+},
+{
+"text": "Dan",
+"start": 84.46,
+"end": 84.62,
+"type": "word"
+},
+{
+"text": "pada",
+"start": 84.7,
+"end": 84.86,
+"type": "word"
+},
+{
+"text": "tahun",
+"start": 84.94,
+"end": 85.1,
+"type": "word"
+},
+{
+"text": "ketujuh,",
+"start": 85.18,
+"end": 85.98,
+"type": "word"
+},
+{
+"text": "Romawi",
+"start": 86.06,
+"end": 86.46,
+"type": "word"
+},
+{
+"text": "mengalahkan",
+"start": 86.54,
+"end": 87.1,
+"type": "word"
+},
+{
+"text": "Persia.",
+"start": 87.18,
+"end": 87.9,
+"type": "word"
+},
+{
+"text": "Menurut",
+"start": 88.12,
+"end": 88.52,
+"type": "word"
+},
+{
+"text": "riwayat,",
+"start": 88.6,
+"end": 89.4,
+"type": "word"
+},
+{
+"text": "banyak",
+"start": 89.48,
+"end": 89.72,
+"type": "word"
+},
+{
+"text": "orang",
+"start": 89.8,
+"end": 90.04,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 90.12,
+"end": 90.2,
+"type": "word"
+},
+{
+"text": "melihat",
+"start": 90.28,
+"end": 90.6,
+"type": "word"
+},
+{
+"text": "hal",
+"start": 90.72,
+"end": 90.84,
+"type": "word"
+},
+{
+"text": "ini",
+"start": 90.92,
+"end": 91.16,
+"type": "word"
+},
+{
+"text": "masuk",
+"start": 91.24,
+"end": 91.4,
+"type": "word"
+},
+{
+"text": "Islam.",
+"start": 91.48,
+"end": 92.16,
+"type": "word"
+},
+{
+"text": "Kabar",
+"start": 92.44,
+"end": 92.68,
+"type": "word"
+},
+{
+"text": "Al-Qur'an",
+"start": 92.76,
+"end": 93.32,
+"type": "word"
+},
+{
+"text": "terbukti",
+"start": 93.56,
+"end": 93.96,
+"type": "word"
+},
+{
+"text": "tepat",
+"start": 94.12,
+"end": 94.52,
+"type": "word"
+},
+{
+"text": "pada",
+"start": 94.56,
+"end": 94.68,
+"type": "word"
+},
+{
+"text": "waktunya.",
+"start": 94.76,
+"end": 95.56,
+"type": "word"
+}
+]
+}
