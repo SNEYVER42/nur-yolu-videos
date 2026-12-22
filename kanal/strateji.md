@@ -89,7 +89,7 @@ Ayrıntı, sayılar ve kaynaklar: `kanal/arastirma-2026-12-22.md`. Aşağıdakil
 - Kapak: 1. satır tanınan isim, 2. satır olay; en çok 5 kelime; 168 pikselde okunuyor mu bakılır.
 - Başlık: isim + tek somut soru + sonda "| 3. Bölüm"; "Nur Yolu" adı yer yemesin.
 - Açılış: 0–25 sn sahne → soru → 60. saniyeden önce ilk cevap → 3–5 olaylık yol haritası. Kaynak açıklaması açılışa konmaz.
-- Süre: ana bölüm 18–22 dk; 5–8 dakikalık ara bölümler ana bölümle birleşsin.
+- Süre: KARAR (22.12.2026, kullanıcı): bölümler ŞİMDİLİK birleştirilmeyecek, kısa kalacak (18–22 dk önerisi reddedildi).
 - Shorts: isim + çatışma + "neden?"; haftada 2–4.
 - Deneme: "50 Soruda Peygamberimizin Hayatı" (tek video).
 - Ölçüt düzeltmesi: 30. saniye tutma hedefi %60+ (YouTube'un verdiği eşik %50).
