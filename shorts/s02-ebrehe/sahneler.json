@@ -1,0 +1,305 @@
+{
+ "tts": "shorts/s02-ebrehe/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.45,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g70.jpg",
+   "f0": [
+    0.45,
+    0.35
+   ],
+   "f1": [
+    0.45,
+    0.35
+   ],
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g86.jpg",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.06,
+    1.02
+   ],
+   "gecis": 0
+  },
+  {
+   "parca": 2,
+   "tip": "harita",
+   "noktalar": [
+    "MEKKE",
+    "YEMEN"
+   ],
+   "yol": false
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g34.jpg",
+   "f0": [
+    0.6,
+    0.35
+   ],
+   "f1": [
+    0.6,
+    0.35
+   ],
+   "z": [
+    1.0,
+    1.045
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g22.jpg",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.045,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g69.jpg",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.045
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g31.jpg",
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.045
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g71.jpg",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.03,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g01.jpg",
+   "f0": [
+    0.5,
+    0.6
+   ],
+   "f1": [
+    0.5,
+    0.6
+   ],
+   "z": [
+    1.0,
+    1.045
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g72.jpg",
+   "f0": [
+    0.4,
+    0.35
+   ],
+   "f1": [
+    0.4,
+    0.35
+   ],
+   "z": [
+    1.0,
+    1.045
+   ],
+   "gecis": 0.15
+  },
+  {
+   "parca": 10,
+   "tip": "harita",
+   "noktalar": [
+    "SAN'A",
+    "MEKKE"
+   ],
+   "yol": true
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g73.jpg",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.045,
+    1.0
+   ]
+  },
+  {
+   "parca": 12,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g35.jpg",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.045
+   ]
+  },
+  {
+   "parca": 13,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g74.jpg",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.0,
+    1.045
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_yukselen_darbe",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "vurgu_darbe_uzun",
+   1,
+   -0.1,
+   "vurgu"
+  ],
+  [
+   "col_ruzgari",
+   2,
+   0,
+   "hafif"
+  ],
+  [
+   "tas_yerlestirme_uzun",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "deve_suru",
+   5,
+   0,
+   "hafif"
+  ],
+  [
+   "ordu_yuruyus",
+   7,
+   0,
+   "olay"
+  ],
+  [
+   "fil_adim",
+   8,
+   -0.1,
+   "vurgu"
+  ],
+  [
+   "fil_bogurmesi",
+   9,
+   -0.1,
+   "hafif"
+  ],
+  [
+   "ordu_yuruyus",
+   10,
+   0,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   11,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   12,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   13,
+   -0.8,
+   "hafif"
+  ]
+ ]
+}

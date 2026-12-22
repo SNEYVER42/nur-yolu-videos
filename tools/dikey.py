@@ -5,7 +5,7 @@ Kullanım: python3 tools/dikey.py shorts/<ad>            -> shorts/<ad>/cikti/<a
 Girdi: shorts/<ad>/sahneler.json + ses.json (tts.py) + ses.mp3
 sahneler.json: {"tts": "tts/<ad>.json", "sahneler": [{"parca": 0, "tip": "gorsel", "dosya": "gorsel/s01.png",
                "f0": [.5,.5], "f1": [.5,.45], "z": [1.0, 1.05]}, {"parca": 6, "tip": "ayet", "arapca": [...],
-               "meal": "...", "kaynak": "..."}, {"parca": 7, "tip": "harita", "noktalar": ["SAN'A"], "baslik": "YEMEN", "yol": false}],
+               "meal": "...", "kaynak": "..."}, {"parca": 7, "tip": "harita", "noktalar": ["MEKKE", "YEMEN"], "yol": false}],
                "efekt": [["vurgu_darbe", parca, kayma_sn, "vurgu"], ...], "kapak": "kapak.jpg"}
 İsteğe bağlı: sahnede "gecis": 0 (sert kesme; varsayılan 0,5 sn erime), "kapak": son 1 saniyede gösterilen kapak görseli.
 Ses var olan bölümden kesilecekse önce tools/kes.py (tts alanı shorts/<ad>/parcalar.json olur).
@@ -164,11 +164,8 @@ def main():
                 hr.yol_ciz(im, cache["hr"][1], oran(tt, 0.1, s["son"] - s["bas"] - 0.5))
             for ad in s["noktalar"]:
                 x, y = hr.pj(*hr.YER[ad]); hr.nokta(im, x, y)
-                r = cache.setdefault("y" + ad, yazi_rgba(ad, os.path.join(FONT, "Cardo-Bold.ttf"), 104, (255, 242, 210, 255), 700, kontur=9))
-                ust_uste(im, r, x + (0 if ad == "MEKKE" else -20), y - 62 - r.shape[0])
-            if s.get("baslik"):
-                r = cache.setdefault("b" + s["baslik"], yazi_rgba(s["baslik"], os.path.join(FONT, "Cardo-Bold.ttf"), 190, (246, 206, 120, 255), 1300, kontur=12))
-                ust_uste(im, r, W / 2, 330, oran(tt, 0.1, 0.5))
+                r = cache.setdefault("y" + ad, yazi_rgba(ad, os.path.join(FONT, "Cardo-Bold.ttf"), 150 if ad == "YEMEN" else 104, (255, 242, 210, 255), 900, kontur=9))
+                ust_uste(im, r, x, y + 58 if y > 1400 else y - 62 - r.shape[0])  # güneydeki ad noktanın altında: altyazıya binmez
             return im
         if id(s) not in cache:
             cache[id(s)] = ayet_kart(s)
