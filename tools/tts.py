@@ -21,6 +21,7 @@ tts/<ad>.json:
 yeniden üretilmez (kredi harcamaz, "tek take" korunur).
 """
 import base64, hashlib, json, os, subprocess, sys, tempfile, urllib.request, urllib.error, wave
+import glob, shutil
 
 SESLER = {"anlatici": "9IVUOktoy2pc7WdsXQgd", "alinti": "J17lijyP1BHYcM7ld0Rg"}
 SR = 44100
@@ -73,6 +74,10 @@ def wav_yap(mp3, wav):
         return w.getnframes() / SR
 
 
+def karma(p, model):
+    return hashlib.sha1(f'{p["ses"]}|{model}|{p["metin"]}|{json.dumps(p.get("ayar"), sort_keys=True)}'.encode()).hexdigest()[:10]
+
+
 def main():
     if len(sys.argv) < 2:
         sys.exit(__doc__)
@@ -84,6 +89,9 @@ def main():
         assert p.get("metin", "").strip(), f"parça {i}: metin boş"
     toplam = sum(len(p["metin"]) for p in parcalar)
     print(f"{ad}: {len(parcalar)} parça, {toplam} karakter (≈ {toplam} kredi, model {model})")
+    pdir_ = os.path.join(is_.get("klasor", os.path.join("yatay", ad)), "ses_parca")
+    yeni = [p for p in parcalar if not glob.glob(os.path.join(pdir_, "*_" + karma(p, model) + ".mp3"))]
+    print(f"yeni üretilecek: {len(yeni)} parça, ≈ {sum(len(p['metin']) for p in yeni)} kredi")
     if "--kuru" in sys.argv:
         return
 
@@ -95,8 +103,12 @@ def main():
     tmp = tempfile.mkdtemp()
     liste, kelime, t = [], [], 0.0
     for i, p in enumerate(parcalar):
-        anah = hashlib.sha1(f'{p["ses"]}|{model}|{p["metin"]}|{json.dumps(p.get("ayar"), sort_keys=True)}'.encode()).hexdigest()[:10]
+        anah = karma(p, model)
         mp3, js = os.path.join(pdir, f"{i:03d}_{anah}.mp3"), os.path.join(pdir, f"{i:03d}_{anah}.json")
+        for yol in (mp3, js):  # araya parça girince numara kayar: aynı metnin eski sesini yeni numarayla kullan (kredi harcama)
+            eski = [] if os.path.exists(yol) else sorted(glob.glob(os.path.join(pdir, f"*_{anah}{os.path.splitext(yol)[1]}")))
+            if eski:
+                shutil.copy(eski[0], yol)
         if not (os.path.exists(mp3) and os.path.exists(js)):
             print(f"  üret {i:03d} [{p['ses']}] {p['metin'][:50]}…")
             r = iste(SESLER[p["ses"]], p["metin"], model, p.get("ayar") or is_.get("ayar"), anahtar)
