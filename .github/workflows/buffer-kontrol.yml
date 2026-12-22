@@ -1,0 +1,25 @@
+name: buffer-kontrol
+# Buffer'da hangi kanallar bağlı, yalnız okur. Paylaşım yapmaz, anahtarı yazdırmaz.
+on: workflow_dispatch
+permissions: {}
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ secrets.BUFFER_NUR_YOLU }}
+        run: |
+          python3 - <<'P'
+          import json, os, urllib.request, urllib.error
+          t = os.environ["T"].strip()
+          if not t: raise SystemExit("SONUC anahtar bos")
+          def q(g):
+              r = urllib.request.Request("https://api.buffer.com", json.dumps({"query": g}).encode(), {"Authorization": "Bearer " + t, "Content-Type": "application/json", "User-Agent": "nur-yolu"})
+              try: return json.load(urllib.request.urlopen(r, timeout=30))
+              except urllib.error.HTTPError as e: raise SystemExit(f"SONUC HTTP {e.code} {e.read().decode()[:200]}")
+          c = q("{ account { organizations { id name } } }")
+          if c.get("errors"): raise SystemExit("SONUC " + str(c["errors"])[:300])
+          for o in c["data"]["account"]["organizations"]:
+              h = q('{ channels(input: {organizationId: "%s"}) { id name displayName service isDisconnected } }' % o["id"])
+              print("SONUC", o["name"], json.dumps(h.get("data") or h, ensure_ascii=False)[:900])
+          P
