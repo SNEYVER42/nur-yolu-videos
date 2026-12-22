@@ -1,0 +1,1360 @@
+{
+"words": [
+{
+"text": "اس",
+"start": 0.0,
+"end": 0.16,
+"type": "word"
+},
+{
+"text": "دور",
+"start": 0.24,
+"end": 0.48,
+"type": "word"
+},
+{
+"text": "کی",
+"start": 0.52,
+"end": 0.72,
+"type": "word"
+},
+{
+"text": "دو",
+"start": 0.8,
+"end": 0.96,
+"type": "word"
+},
+{
+"text": "عظیم",
+"start": 1.04,
+"end": 1.36,
+"type": "word"
+},
+{
+"text": "سلطنتیں",
+"start": 1.44,
+"end": 2.24,
+"type": "word"
+},
+{
+"text": "جنگ",
+"start": 2.32,
+"end": 2.48,
+"type": "word"
+},
+{
+"text": "کر",
+"start": 2.56,
+"end": 2.64,
+"type": "word"
+},
+{
+"text": "رہی",
+"start": 2.68,
+"end": 2.88,
+"type": "word"
+},
+{
+"text": "تھیں:",
+"start": 2.96,
+"end": 3.6,
+"type": "word"
+},
+{
+"text": "روم",
+"start": 3.68,
+"end": 4.0,
+"type": "word"
+},
+{
+"text": "اور",
+"start": 4.24,
+"end": 4.4,
+"type": "word"
+},
+{
+"text": "فارس۔",
+"start": 4.48,
+"end": 5.44,
+"type": "word"
+},
+{
+"text": "اور",
+"start": 5.52,
+"end": 5.6,
+"type": "word"
+},
+{
+"text": "قرآن",
+"start": 5.68,
+"end": 6.0,
+"type": "word"
+},
+{
+"text": "نے",
+"start": 6.053,
+"end": 6.16,
+"type": "word"
+},
+{
+"text": "خبر",
+"start": 6.32,
+"end": 6.48,
+"type": "word"
+},
+{
+"text": "دی",
+"start": 6.52,
+"end": 6.64,
+"type": "word"
+},
+{
+"text": "کہ",
+"start": 6.96,
+"end": 7.12,
+"type": "word"
+},
+{
+"text": "ہارنے",
+"start": 7.2,
+"end": 7.52,
+"type": "word"
+},
+{
+"text": "والا",
+"start": 7.6,
+"end": 7.76,
+"type": "word"
+},
+{
+"text": "فریق",
+"start": 7.84,
+"end": 8.4,
+"type": "word"
+},
+{
+"text": "چند",
+"start": 8.48,
+"end": 8.72,
+"type": "word"
+},
+{
+"text": "سال",
+"start": 8.76,
+"end": 8.96,
+"type": "word"
+},
+{
+"text": "میں",
+"start": 9.0,
+"end": 9.2,
+"type": "word"
+},
+{
+"text": "جیت",
+"start": 9.24,
+"end": 9.44,
+"type": "word"
+},
+{
+"text": "جائے",
+"start": 9.52,
+"end": 9.68,
+"type": "word"
+},
+{
+"text": "گا۔",
+"start": 9.76,
+"end": 10.24,
+"type": "word"
+},
+{
+"text": "سن",
+"start": 10.46,
+"end": 10.78,
+"type": "word"
+},
+{
+"text": "چھ",
+"start": 10.86,
+"end": 11.02,
+"type": "word"
+},
+{
+"text": "سو",
+"start": 11.1,
+"end": 11.18,
+"type": "word"
+},
+{
+"text": "چودہ۔",
+"start": 11.34,
+"end": 11.74,
+"type": "word"
+},
+{
+"text": "فارسی",
+"start": 12.38,
+"end": 12.94,
+"type": "word"
+},
+{
+"text": "یروشلم",
+"start": 13.18,
+"end": 13.66,
+"type": "word"
+},
+{
+"text": "لے",
+"start": 13.74,
+"end": 13.82,
+"type": "word"
+},
+{
+"text": "چکے",
+"start": 13.9,
+"end": 14.14,
+"type": "word"
+},
+{
+"text": "تھے،",
+"start": 14.18,
+"end": 14.78,
+"type": "word"
+},
+{
+"text": "اور",
+"start": 14.86,
+"end": 14.94,
+"type": "word"
+},
+{
+"text": "شام",
+"start": 15.02,
+"end": 15.34,
+"type": "word"
+},
+{
+"text": "و",
+"start": 15.5,
+"end": 15.58,
+"type": "word"
+},
+{
+"text": "فلسطین",
+"start": 15.66,
+"end": 16.14,
+"type": "word"
+},
+{
+"text": "پر",
+"start": 16.22,
+"end": 16.38,
+"type": "word"
+},
+{
+"text": "قابض",
+"start": 16.46,
+"end": 16.78,
+"type": "word"
+},
+{
+"text": "تھے۔",
+"start": 16.86,
+"end": 17.42,
+"type": "word"
+},
+{
+"text": "رومی",
+"start": 17.64,
+"end": 18.04,
+"type": "word"
+},
+{
+"text": "شہنشاہ",
+"start": 18.12,
+"end": 18.68,
+"type": "word"
+},
+{
+"text": "ہرقل",
+"start": 18.84,
+"end": 19.32,
+"type": "word"
+},
+{
+"text": "اپنی",
+"start": 19.64,
+"end": 19.96,
+"type": "word"
+},
+{
+"text": "سلطنت",
+"start": 20.04,
+"end": 20.44,
+"type": "word"
+},
+{
+"text": "کے",
+"start": 20.52,
+"end": 20.76,
+"type": "word"
+},
+{
+"text": "سب",
+"start": 20.88,
+"end": 21.0,
+"type": "word"
+},
+{
+"text": "سے",
+"start": 21.04,
+"end": 21.24,
+"type": "word"
+},
+{
+"text": "سنگین",
+"start": 21.36,
+"end": 21.72,
+"type": "word"
+},
+{
+"text": "بحران",
+"start": 21.8,
+"end": 22.12,
+"type": "word"
+},
+{
+"text": "سے",
+"start": 22.2,
+"end": 22.28,
+"type": "word"
+},
+{
+"text": "دوچار",
+"start": 22.36,
+"end": 22.76,
+"type": "word"
+},
+{
+"text": "تھا۔",
+"start": 22.8,
+"end": 23.32,
+"type": "word"
+},
+{
+"text": "خبر",
+"start": 23.54,
+"end": 23.86,
+"type": "word"
+},
+{
+"text": "مکہ",
+"start": 23.94,
+"end": 24.26,
+"type": "word"
+},
+{
+"text": "پہنچی",
+"start": 24.3,
+"end": 24.74,
+"type": "word"
+},
+{
+"text": "تو",
+"start": 25.06,
+"end": 25.22,
+"type": "word"
+},
+{
+"text": "مشرکین",
+"start": 25.3,
+"end": 25.78,
+"type": "word"
+},
+{
+"text": "خوش",
+"start": 25.94,
+"end": 26.18,
+"type": "word"
+},
+{
+"text": "ہوئے۔",
+"start": 26.22,
+"end": 26.98,
+"type": "word"
+},
+{
+"text": "وہ",
+"start": 27.06,
+"end": 27.22,
+"type": "word"
+},
+{
+"text": "چاہتے",
+"start": 27.26,
+"end": 27.54,
+"type": "word"
+},
+{
+"text": "تھے",
+"start": 27.62,
+"end": 27.94,
+"type": "word"
+},
+{
+"text": "کہ",
+"start": 28.1,
+"end": 28.18,
+"type": "word"
+},
+{
+"text": "مجوسی",
+"start": 28.26,
+"end": 28.82,
+"type": "word"
+},
+{
+"text": "فارسی",
+"start": 28.94,
+"end": 29.22,
+"type": "word"
+},
+{
+"text": "جیتیں،",
+"start": 29.3,
+"end": 30.1,
+"type": "word"
+},
+{
+"text": "جن",
+"start": 30.18,
+"end": 30.26,
+"type": "word"
+},
+{
+"text": "کے",
+"start": 30.34,
+"end": 30.42,
+"type": "word"
+},
+{
+"text": "پاس",
+"start": 30.46,
+"end": 30.66,
+"type": "word"
+},
+{
+"text": "کتاب",
+"start": 30.7,
+"end": 31.06,
+"type": "word"
+},
+{
+"text": "نہ",
+"start": 31.1,
+"end": 31.18,
+"type": "word"
+},
+{
+"text": "تھی۔",
+"start": 31.22,
+"end": 31.86,
+"type": "word"
+},
+{
+"text": "مسلمان",
+"start": 32.08,
+"end": 32.72,
+"type": "word"
+},
+{
+"text": "غمگین",
+"start": 32.88,
+"end": 33.36,
+"type": "word"
+},
+{
+"text": "ہوئے،",
+"start": 33.44,
+"end": 34.08,
+"type": "word"
+},
+{
+"text": "کیونکہ",
+"start": 34.16,
+"end": 34.48,
+"type": "word"
+},
+{
+"text": "رومی",
+"start": 34.56,
+"end": 34.88,
+"type": "word"
+},
+{
+"text": "اہلِ",
+"start": 35.12,
+"end": 35.32,
+"type": "word"
+},
+{
+"text": "کتاب",
+"start": 35.36,
+"end": 35.76,
+"type": "word"
+},
+{
+"text": "تھے۔",
+"start": 35.8,
+"end": 36.32,
+"type": "word"
+},
+{
+"text": "تب",
+"start": 36.54,
+"end": 36.86,
+"type": "word"
+},
+{
+"text": "یہ",
+"start": 37.18,
+"end": 37.42,
+"type": "word"
+},
+{
+"text": "آیات",
+"start": 37.5,
+"end": 37.9,
+"type": "word"
+},
+{
+"text": "نازل",
+"start": 37.98,
+"end": 38.3,
+"type": "word"
+},
+{
+"text": "ہوئیں:",
+"start": 38.34,
+"end": 38.86,
+"type": "word"
+},
+{
+"text": "رومی",
+"start": 39.08,
+"end": 39.4,
+"type": "word"
+},
+{
+"text": "قریب",
+"start": 39.48,
+"end": 39.88,
+"type": "word"
+},
+{
+"text": "کی",
+"start": 39.96,
+"end": 40.12,
+"type": "word"
+},
+{
+"text": "سرزمین",
+"start": 40.2,
+"end": 40.68,
+"type": "word"
+},
+{
+"text": "میں",
+"start": 40.76,
+"end": 40.92,
+"type": "word"
+},
+{
+"text": "مغلوب",
+"start": 40.96,
+"end": 41.32,
+"type": "word"
+},
+{
+"text": "ہو",
+"start": 41.4,
+"end": 41.52,
+"type": "word"
+},
+{
+"text": "گئے۔",
+"start": 41.56,
+"end": 42.44,
+"type": "word"
+},
+{
+"text": "مگر",
+"start": 42.48,
+"end": 42.68,
+"type": "word"
+},
+{
+"text": "وہ",
+"start": 42.72,
+"end": 42.92,
+"type": "word"
+},
+{
+"text": "اپنی",
+"start": 42.96,
+"end": 43.24,
+"type": "word"
+},
+{
+"text": "شکست",
+"start": 43.32,
+"end": 43.64,
+"type": "word"
+},
+{
+"text": "کے",
+"start": 43.68,
+"end": 43.8,
+"type": "word"
+},
+{
+"text": "بعد",
+"start": 43.96,
+"end": 44.12,
+"type": "word"
+},
+{
+"text": "چند",
+"start": 44.52,
+"end": 44.76,
+"type": "word"
+},
+{
+"text": "سال",
+"start": 44.84,
+"end": 45.08,
+"type": "word"
+},
+{
+"text": "میں",
+"start": 45.16,
+"end": 45.4,
+"type": "word"
+},
+{
+"text": "غالب",
+"start": 45.56,
+"end": 45.88,
+"type": "word"
+},
+{
+"text": "آ",
+"start": 45.92,
+"end": 45.96,
+"type": "word"
+},
+{
+"text": "جائیں",
+"start": 46.04,
+"end": 46.253,
+"type": "word"
+},
+{
+"text": "گے۔",
+"start": 46.28,
+"end": 47.24,
+"type": "word"
+},
+{
+"text": "پہلے",
+"start": 47.28,
+"end": 47.56,
+"type": "word"
+},
+{
+"text": "بھی",
+"start": 47.6,
+"end": 47.84,
+"type": "word"
+},
+{
+"text": "اور",
+"start": 47.96,
+"end": 48.2,
+"type": "word"
+},
+{
+"text": "بعد",
+"start": 48.36,
+"end": 48.6,
+"type": "word"
+},
+{
+"text": "میں",
+"start": 48.68,
+"end": 48.76,
+"type": "word"
+},
+{
+"text": "بھی",
+"start": 48.84,
+"end": 49.0,
+"type": "word"
+},
+{
+"text": "حکم",
+"start": 49.48,
+"end": 49.72,
+"type": "word"
+},
+{
+"text": "اللہ",
+"start": 49.88,
+"end": 50.28,
+"type": "word"
+},
+{
+"text": "ہی",
+"start": 50.32,
+"end": 50.44,
+"type": "word"
+},
+{
+"text": "کا",
+"start": 50.52,
+"end": 50.6,
+"type": "word"
+},
+{
+"text": "ہے۔",
+"start": 50.68,
+"end": 51.32,
+"type": "word"
+},
+{
+"text": "اور",
+"start": 51.44,
+"end": 51.56,
+"type": "word"
+},
+{
+"text": "اس",
+"start": 51.64,
+"end": 51.8,
+"type": "word"
+},
+{
+"text": "دن",
+"start": 51.88,
+"end": 52.12,
+"type": "word"
+},
+{
+"text": "مومن",
+"start": 52.52,
+"end": 52.92,
+"type": "word"
+},
+{
+"text": "خوش",
+"start": 53.08,
+"end": 53.32,
+"type": "word"
+},
+{
+"text": "ہوں",
+"start": 53.4,
+"end": 53.48,
+"type": "word"
+},
+{
+"text": "گے۔",
+"start": 53.56,
+"end": 54.12,
+"type": "word"
+},
+{
+"text": "حضرت",
+"start": 54.34,
+"end": 54.74,
+"type": "word"
+},
+{
+"text": "ابوبکر",
+"start": 54.82,
+"end": 55.38,
+"type": "word"
+},
+{
+"text": "رضی",
+"start": 55.54,
+"end": 55.74,
+"type": "word"
+},
+{
+"text": "اللہ",
+"start": 55.78,
+"end": 56.1,
+"type": "word"
+},
+{
+"text": "عنہ",
+"start": 56.18,
+"end": 56.42,
+"type": "word"
+},
+{
+"text": "نے",
+"start": 56.82,
+"end": 56.9,
+"type": "word"
+},
+{
+"text": "یہ",
+"start": 56.98,
+"end": 57.14,
+"type": "word"
+},
+{
+"text": "آیات",
+"start": 57.22,
+"end": 57.62,
+"type": "word"
+},
+{
+"text": "مکہ",
+"start": 57.7,
+"end": 58.02,
+"type": "word"
+},
+{
+"text": "میں",
+"start": 58.06,
+"end": 58.18,
+"type": "word"
+},
+{
+"text": "سنائیں۔",
+"start": 58.26,
+"end": 59.06,
+"type": "word"
+},
+{
+"text": "قریش",
+"start": 59.14,
+"end": 59.38,
+"type": "word"
+},
+{
+"text": "نے",
+"start": 59.46,
+"end": 59.54,
+"type": "word"
+},
+{
+"text": "مخالفت",
+"start": 59.62,
+"end": 60.1,
+"type": "word"
+},
+{
+"text": "کی",
+"start": 60.18,
+"end": 60.26,
+"type": "word"
+},
+{
+"text": "اور",
+"start": 60.58,
+"end": 60.74,
+"type": "word"
+},
+{
+"text": "شرط",
+"start": 60.82,
+"end": 61.06,
+"type": "word"
+},
+{
+"text": "لگا",
+"start": 61.1,
+"end": 61.3,
+"type": "word"
+},
+{
+"text": "لی۔",
+"start": 61.38,
+"end": 62.02,
+"type": "word"
+},
+{
+"text": "روایت",
+"start": 62.1,
+"end": 62.34,
+"type": "word"
+},
+{
+"text": "کے",
+"start": 62.42,
+"end": 62.5,
+"type": "word"
+},
+{
+"text": "مطابق",
+"start": 62.54,
+"end": 62.98,
+"type": "word"
+},
+{
+"text": "یہ",
+"start": 63.3,
+"end": 63.46,
+"type": "word"
+},
+{
+"text": "شرط",
+"start": 63.54,
+"end": 63.86,
+"type": "word"
+},
+{
+"text": "کے",
+"start": 63.913,
+"end": 64.02,
+"type": "word"
+},
+{
+"text": "حرام",
+"start": 64.1,
+"end": 64.34,
+"type": "word"
+},
+{
+"text": "ہونے",
+"start": 64.42,
+"end": 64.58,
+"type": "word"
+},
+{
+"text": "سے",
+"start": 64.66,
+"end": 64.9,
+"type": "word"
+},
+{
+"text": "پہلے",
+"start": 64.94,
+"end": 65.18,
+"type": "word"
+},
+{
+"text": "کی",
+"start": 65.22,
+"end": 65.38,
+"type": "word"
+},
+{
+"text": "بات",
+"start": 65.5,
+"end": 65.62,
+"type": "word"
+},
+{
+"text": "ہے۔",
+"start": 65.66,
+"end": 66.02,
+"type": "word"
+},
+{
+"text": "مدت",
+"start": 66.24,
+"end": 66.72,
+"type": "word"
+},
+{
+"text": "چھ",
+"start": 66.76,
+"end": 66.96,
+"type": "word"
+},
+{
+"text": "سال",
+"start": 67.04,
+"end": 67.28,
+"type": "word"
+},
+{
+"text": "مقرر",
+"start": 67.36,
+"end": 67.76,
+"type": "word"
+},
+{
+"text": "ہوئی۔",
+"start": 67.8,
+"end": 68.56,
+"type": "word"
+},
+{
+"text": "چھ",
+"start": 68.64,
+"end": 68.8,
+"type": "word"
+},
+{
+"text": "سال",
+"start": 68.88,
+"end": 69.12,
+"type": "word"
+},
+{
+"text": "گزر",
+"start": 69.16,
+"end": 69.44,
+"type": "word"
+},
+{
+"text": "گئے،",
+"start": 69.48,
+"end": 70.16,
+"type": "word"
+},
+{
+"text": "رومی",
+"start": 70.24,
+"end": 70.64,
+"type": "word"
+},
+{
+"text": "اب",
+"start": 70.72,
+"end": 70.88,
+"type": "word"
+},
+{
+"text": "تک",
+"start": 70.92,
+"end": 71.12,
+"type": "word"
+},
+{
+"text": "غالب",
+"start": 71.24,
+"end": 71.44,
+"type": "word"
+},
+{
+"text": "نہ",
+"start": 71.52,
+"end": 71.6,
+"type": "word"
+},
+{
+"text": "آئے",
+"start": 71.68,
+"end": 71.84,
+"type": "word"
+},
+{
+"text": "تھے۔",
+"start": 71.92,
+"end": 72.64,
+"type": "word"
+},
+{
+"text": "مشرکین",
+"start": 72.72,
+"end": 73.2,
+"type": "word"
+},
+{
+"text": "سمجھے",
+"start": 73.28,
+"end": 73.6,
+"type": "word"
+},
+{
+"text": "کہ",
+"start": 73.92,
+"end": 74.0,
+"type": "word"
+},
+{
+"text": "وہ",
+"start": 74.04,
+"end": 74.16,
+"type": "word"
+},
+{
+"text": "شرط",
+"start": 74.24,
+"end": 74.48,
+"type": "word"
+},
+{
+"text": "جیت",
+"start": 74.64,
+"end": 74.88,
+"type": "word"
+},
+{
+"text": "گئے۔",
+"start": 74.92,
+"end": 75.44,
+"type": "word"
+},
+{
+"text": "مگر",
+"start": 75.66,
+"end": 75.98,
+"type": "word"
+},
+{
+"text": "عربی",
+"start": 76.06,
+"end": 76.38,
+"type": "word"
+},
+{
+"text": "میں",
+"start": 76.46,
+"end": 76.62,
+"type": "word"
+},
+{
+"text": "لفظ",
+"start": 76.78,
+"end": 77.02,
+"type": "word"
+},
+{
+"text": "بِضع",
+"start": 77.26,
+"end": 77.66,
+"type": "word"
+},
+{
+"text": "کا",
+"start": 77.74,
+"end": 77.82,
+"type": "word"
+},
+{
+"text": "مطلب",
+"start": 77.9,
+"end": 78.22,
+"type": "word"
+},
+{
+"text": "تین",
+"start": 78.54,
+"end": 78.78,
+"type": "word"
+},
+{
+"text": "سے",
+"start": 78.86,
+"end": 79.02,
+"type": "word"
+},
+{
+"text": "نو",
+"start": 79.18,
+"end": 79.34,
+"type": "word"
+},
+{
+"text": "تک",
+"start": 79.42,
+"end": 79.58,
+"type": "word"
+},
+{
+"text": "ہے۔",
+"start": 79.62,
+"end": 80.3,
+"type": "word"
+},
+{
+"text": "اور",
+"start": 80.38,
+"end": 80.46,
+"type": "word"
+},
+{
+"text": "ساتویں",
+"start": 80.54,
+"end": 80.967,
+"type": "word"
+},
+{
+"text": "سال",
+"start": 81.02,
+"end": 81.26,
+"type": "word"
+},
+{
+"text": "رومی",
+"start": 81.5,
+"end": 81.74,
+"type": "word"
+},
+{
+"text": "فارسیوں",
+"start": 81.82,
+"end": 82.3,
+"type": "word"
+},
+{
+"text": "پر",
+"start": 82.38,
+"end": 82.46,
+"type": "word"
+},
+{
+"text": "غالب",
+"start": 82.54,
+"end": 82.86,
+"type": "word"
+},
+{
+"text": "آ",
+"start": 82.9,
+"end": 82.94,
+"type": "word"
+},
+{
+"text": "گئے۔",
+"start": 83.02,
+"end": 83.5,
+"type": "word"
+},
+{
+"text": "روایت",
+"start": 83.8,
+"end": 84.28,
+"type": "word"
+},
+{
+"text": "کے",
+"start": 84.32,
+"end": 84.4,
+"type": "word"
+},
+{
+"text": "مطابق",
+"start": 84.44,
+"end": 85.0,
+"type": "word"
+},
+{
+"text": "یہ",
+"start": 85.32,
+"end": 85.48,
+"type": "word"
+},
+{
+"text": "دیکھ",
+"start": 85.56,
+"end": 85.76,
+"type": "word"
+},
+{
+"text": "کر",
+"start": 85.8,
+"end": 85.96,
+"type": "word"
+},
+{
+"text": "بہت",
+"start": 86.12,
+"end": 86.36,
+"type": "word"
+},
+{
+"text": "سے",
+"start": 86.44,
+"end": 86.56,
+"type": "word"
+},
+{
+"text": "لوگ",
+"start": 86.6,
+"end": 86.84,
+"type": "word"
+},
+{
+"text": "مسلمان",
+"start": 86.92,
+"end": 87.4,
+"type": "word"
+},
+{
+"text": "ہو",
+"start": 87.48,
+"end": 87.56,
+"type": "word"
+},
+{
+"text": "گئے۔",
+"start": 87.64,
+"end": 88.44,
+"type": "word"
+},
+{
+"text": "قرآن",
+"start": 88.52,
+"end": 88.76,
+"type": "word"
+},
+{
+"text": "کی",
+"start": 88.84,
+"end": 88.92,
+"type": "word"
+},
+{
+"text": "خبر",
+"start": 89.0,
+"end": 89.32,
+"type": "word"
+},
+{
+"text": "ٹھیک",
+"start": 89.64,
+"end": 89.96,
+"type": "word"
+},
+{
+"text": "اپنے",
+"start": 90.04,
+"end": 90.36,
+"type": "word"
+},
+{
+"text": "وقت",
+"start": 90.44,
+"end": 90.68,
+"type": "word"
+},
+{
+"text": "پر",
+"start": 90.76,
+"end": 90.84,
+"type": "word"
+},
+{
+"text": "پوری",
+"start": 90.92,
+"end": 91.16,
+"type": "word"
+},
+{
+"text": "ہوئی۔",
+"start": 91.2,
+"end": 91.64,
+"type": "word"
+}
+]
+}
