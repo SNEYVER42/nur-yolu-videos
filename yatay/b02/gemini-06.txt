@@ -1,4 +1,4 @@
-Bir YouTube belgeseli için 21 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
 
 ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri, zengin ayrıntı. Yatay 16:9. Sıcak altın-amber ışık ile gece mavisi, tozlu çöl havası, derin gölgeler. Altıncı yüzyıl Arabistan'ı, Mekke: kayalık kahverengi dağlar, taş ağırlıklı alçak, düz damlı sade evler. Ana öğe net ve büyük, kadrajın ortasına yakın dursun; sahne çok karanlık olmasın. Görselde hiçbir yazı, harf, rakam, logo veya filigran olmasın. Kan, yara, ceset yok.
 
@@ -15,22 +15,6 @@ YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, kemerli reva
 ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
 
 GÖRSELLER:
-
-h043) Zamanın geçişi: aynı vadide önce çadırlar, sonra birkaç taş ev; uzaktan geçen kervan. Tek bir geniş manzara, bölünmüş kare değil.
-
-h044) Birinci yüzyıl Kudüs çevresi: taşlı tepeler, zeytin ağaçları, sade düz damlı köy evleri, sabah ışığı. İnsan yok.
-
-h045) Birinci yüzyıl Filistin'inde bir tepenin yamacında toplanmış dinleyen erkekler, arkadan. Baktıkları tepede kimse çizilmemiş; yalnız parlak beyaz-altın bir nur var.
-
-h046) Zeytin ağacının altında açık duran eski bir parşömen rulosu, yakın plan; yaprakların arasından ışık süzülüyor. Yazı seçilmiyor.
-
-h047) Bugünkü anlatının Mekke'si, gece: sade Kâbe (Kâbe kuralına uy) önde, arkada tek evden yayılan altın ışık; dua ile doğum aynı karede buluşuyor.
-
-h048) Medâin'deki büyük Sâsânî sarayının dev tuğla kemerli eyvanı, gün batımı, görkemli ve sapasağlam; önünde küçücük insan siluetleri. (Bu sahnede kemer serbest.)
-
-h049) Sâsânî taht salonu: yüksek kemer, zengin dokuma halılar, uzaktan ve arkadan görünen tahttaki hükümdar Kisrâ; saray görevlileri iki yanda. (Kemer ve sütun serbest.)
-
-h050) Gece, saray duvarının tepesindeki tuğla burçlar, alçak açı; bulutlu ve gergin bir gökyüzü. Yıkım yok, yalnız gerilim.
 
 h051) İran'da taş bir ateş tapınağının içi: ortadaki taş sunakta sönmek üzere olan korlar ve yükselen ince duman; beyaz kıyafetli iki görevli, arkadan.
 
@@ -52,10 +36,4 @@ h059) İki âlim karşılıklı oturmuş, aralarındaki açık kitap üzerinde k
 
 h060) Uzaktaki büyük saray sisler içinde soluk ve silik; ön planda ise sade bir Mekke evinin kapısından taşan altın ışık net ve parlak. Karşıtlık.
 
-h061) Gece, dar taş sokakta elinde meşaleyle hızlı adımlarla yürüyen bir haberci, arkadan; Mekke uyuyor.
-
-h062) Haberci bir evin ahşap kapısını çalıyor, arkadan; kapı aralanmış, içeriden sıcak ışık.
-
-h063) Abdülmuttalib arkadan, Kâbe'nin (Kâbe kuralına uy) gölgesinde yere oturmuş; ona doğru koşan haberci uzakta görünüyor.
-
-Görselleri h043, h044 … h063 adlarıyla, numaraları karıştırmadan ver. Hepsini tek bir ZIP dosyasında, bu adlarla ve tam çözünürlükte ver.
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.

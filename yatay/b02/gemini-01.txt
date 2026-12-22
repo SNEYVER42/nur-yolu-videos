@@ -1,4 +1,4 @@
-Bir YouTube belgeseli için 21 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
 
 ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri, zengin ayrıntı. Yatay 16:9. Sıcak altın-amber ışık ile gece mavisi, tozlu çöl havası, derin gölgeler. Altıncı yüzyıl Arabistan'ı, Mekke: kayalık kahverengi dağlar, taş ağırlıklı alçak, düz damlı sade evler. Ana öğe net ve büyük, kadrajın ortasına yakın dursun; sahne çok karanlık olmasın. Görselde hiçbir yazı, harf, rakam, logo veya filigran olmasın. Kan, yara, ceset yok.
 
@@ -36,26 +36,4 @@ h009) Sabah. Dağ patikasından Mekke vadisine inen erkekler, arkadan; aşağıd
 
 h010) Mekke dışındaki tozlu ovada ordudan geriye kalan izler: devrilmiş boş bir araba tekerleği, yere saplı kırık mızraklar, kumda devasa fil ayak izleri. İnsan ve ceset yok.
 
-h011) Vadide sabah: taş kuyudan ip ve deri kovayla su çeken iki erkek, arkadan; sıçrayan su damlaları güneşte parlıyor.
-
-h012) Hareketli sokak: develere çuval ve sandık yükleyen erkekler, tozlu altın ışık, alçak taş evler. Yüzler gölgede.
-
-h013) Sade taş Kâbe'nin (Kâbe kuralına uy) alçak açıdan yakın görünüşü; koyu düz örtüsü rüzgârda dalgalanıyor, arkasında kahverengi dağlar.
-
-h014) Akşam, ateş başında oturan yaşlı bir Kureyşli anlatıyor, gençler dinliyor; herkes arkadan ya da gölgede. Duvarda ateşin oluşturduğu, fili andıran büyük bir gölge.
-
-h015) Yakın plan: ev içinde, hasır üstünde katlanmış sade keten bezler, küçük kil su kabı ve hurma dolu sepet; doğum hazırlığını yalnız eşyalar anlatıyor.
-
-h016) Âmine arkadan, evin düz damında akşam vakti oturuyor; önünde bütün Mekke vadisi ve uzakta sade Kâbe (Kâbe kuralına uy).
-
-h017) Gece, yukarıdan geniş açı: sessiz Mekke vadisi, düz damlı alçak taş evler, çok yıldızlı berrak gökyüzü. Bütün evler karanlık; yalnız ortadaki tek küçük pencere boşluğunda sıcak kandil ışığı var.
-
-h018) Yakın plan: kil ve tahta parçaları, düğüm atılmış bir ip ve sayı saymak için dizilmiş çakıl taşları; zamanı böyle tutan bir dünyayı anlatıyor. Yazı yok.
-
-h019) Yaşlı bir adam, arkadan, kayalık tepeden gün batımına bakıyor; elini ufka uzatmış, yanındaki gence bir olayı anlatıyor.
-
-h020) Sonraki yüzyıllar: kandil ışığında, alçak ahşap rahlenin önünde yazı yazan bir âlim, arkadan; etrafında deri ciltli kalın kitaplar. Sayfalardaki yazılar seçilmiyor.
-
-h021) Yakın plan: yaşlı bir erkeğin mürekkepli kamış kalemi tutan eli, boş parşömen üzerinde; sıcak yan ışık. Yazı yok.
-
-Görselleri h001, h002 … h021 adlarıyla, numaraları karıştırmadan ver. Hepsini tek bir ZIP dosyasında, bu adlarla ve tam çözünürlükte ver.
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.

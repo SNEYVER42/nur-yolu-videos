@@ -1,4 +1,4 @@
-Bir YouTube belgeseli için 21 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
 
 ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri, zengin ayrıntı. Yatay 16:9. Sıcak altın-amber ışık ile gece mavisi, tozlu çöl havası, derin gölgeler. Altıncı yüzyıl Arabistan'ı, Mekke: kayalık kahverengi dağlar, taş ağırlıklı alçak, düz damlı sade evler. Ana öğe net ve büyük, kadrajın ortasına yakın dursun; sahne çok karanlık olmasın. Görselde hiçbir yazı, harf, rakam, logo veya filigran olmasın. Kan, yara, ceset yok.
 
@@ -15,20 +15,6 @@ YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, kemerli reva
 ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
 
 GÖRSELLER:
-
-h064) Hatıra: Abdülmuttalib arkadan, elinde kazma, yeni açılan Zemzem kuyusundan fışkıran suyun önünde; gün ışığı suda parlıyor.
-
-h065) Hatıra: gün doğumunda ufka kadar dizilmiş yüzlerce deve; önlerinde arkadan yan yana duran yaşlı baba ve genç oğul.
-
-h066) Hatıra: Abdülmuttalib arkadan, Mekke'nin çıkışında tek başına; uzaklaşan kervanı izliyor. Uzun gölgeler, hüzün.
-
-h067) Sabahın ilk altın ışığında dar taş sokak. Abdülmuttalib tam arkadan, kadrajın ortasında, asasıyla ileriye doğru kararlı yürüyor. Sokağın sonundaki evin kapısından altın ışık taşıyor. Başka kimse yok.
-
-h068) Abdülmuttalib arkadan, evin eşiğinde durmuş; içeriden gelen parlak altın-beyaz ışık kıyafetinin kenarlarını aydınlatıyor. Elleri görünmüyor.
-
-h069) Sabah, geniş açı: toprak meydanda sade Kâbe'ye (Kâbe kuralına uy) doğru yürüyen Abdülmuttalib, arkadan; önünden yere yumuşak altın bir aydınlık yayılıyor. Kucağında bir şey görünmüyor.
-
-h070) Kâbe'nin içi: kaba taş duvarlar, toprak zemin; bomboş, direk, put ve eşya yok, tavan kadraja girmiyor. Abdülmuttalib tam arkadan, ayakta duruyor. Önünden yayılan altın-beyaz ışık taş duvarlara vuruyor; yukarıdan ince bir güneş huzmesi iniyor.
 
 h071) Kâbe'nin küçük, süssüz ahşap kapısı içeriden dışarıya doğru; açık kapıdan parlak sabah ışığı ve dağlar görünüyor.
 
@@ -50,12 +36,4 @@ h079) Geceden gündüze dönen engin gökyüzü ve altında kıvrılan ufuk; tek
 
 h080) Günümüz: farklı ülkelerden, farklı ten renginde ve kıyafette erkekler sabah ışığında açık bir ovada yan yana saf tutmuş, arkadan. Aynı yağlı boya tarzı. Bina yok.
 
-h081) Gece, ziyafet sonrası taş avlu. Son misafirler uzaktaki kapıdan arkadan çıkıyor. Ön planda sönmekte olan ateş, boş kâseler ve dürülmüş sofra örtüsü.
-
-h082) Sabah, evin içi: Âmine arkadan, hasırın üzerinde oturuyor; önünden odaya sıcak altın-beyaz bir ışık yayılıyor. Çocuk görünmüyor.
-
-h083) Süveybe: koyu kahverengi bol elbiseli, tamamen kapalı bir kadın, arkadan, sabah ışığında evin kapısından giriyor.
-
-h084) Yakın plan: ahşap askıda temiz keten bezler, altında ılık su dolu bakır tas; pencere boşluğundan yumuşak ışık.
-
-Görselleri h064, h065 … h084 adlarıyla, numaraları karıştırmadan ver. Hepsini tek bir ZIP dosyasında, bu adlarla ve tam çözünürlükte ver.
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.

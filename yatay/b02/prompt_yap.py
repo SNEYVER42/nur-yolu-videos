@@ -21,7 +21,7 @@ GÖRSELLER:
 
 {liste}
 
-Görselleri {ilk}, {iki} … {son} adlarıyla, numaraları karıştırmadan ver. Hepsini tek bir ZIP dosyasında, bu adlarla ve tam çözünürlükte ver.
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.
 '''
 # (metindeki bölüm, sahne). F:<n> = o Flow klibinin başlangıç görseli
 G=[
@@ -168,10 +168,10 @@ N=[f'h{i+1:03d}' for i in range(len(G))]
 flow={g[1]:N[i] for i,g in enumerate(G) if g[1]}
 assert sorted(flow,key=lambda x:int(x[1:]))==[f'F{i}' for i in range(1,11)]
 assert len({g[2] for g in G})==len(G)
-B=21; P=[list(range(i,min(i+B,len(G)))) for i in range(0,len(G),B)]
+B=10; P=[list(range(i,min(i+B,len(G)))) for i in range(0,len(G),B)]
 for k,ix in enumerate(P,1):
     l='\n\n'.join(f'{N[i]}) {G[i][2]}' for i in ix)
-    open(f'{D}/gemini-{k}.txt','w').write(ORTAK.format(n=len(ix),liste=l,ilk=N[ix[0]],iki=N[ix[1]],son=N[ix[-1]]))
+    open(f'{D}/gemini-{k:02d}.txt','w').write(ORTAK.format(n=len(ix),liste=l))
 o=['# B2 Flow klipleri (Omni 1.2 Flash) — önce 360p, tutarsa 720p\n']
 for n,(s,c,a,k,w) in F.items():
     o.append(f'## Klip {n} — {s} sn — başlangıç görseli: {flow[f"F{n}"]}\nMetindeki yeri: "{c}"\n\n```\n'+FL.format(s=s,a=a,k=k,w=w)+'\n```\n')
@@ -182,6 +182,6 @@ print(len(G),'görsel',[len(x) for x in P],flow)
 # Kopyalama sayfası
 import html
 def kutu(b,m): return f'<section><h2>{html.escape(b)}</h2><button>PROMPTU KOPYALA</button><textarea readonly>{html.escape(m)}</textarea></section>'
-h=[kutu(f'Gemini {k}/{len(P)} — {N[ix[0]]}–{N[ix[-1]]} ({len(ix)} görsel)',open(f'{D}/gemini-{k}.txt').read()) for k,ix in enumerate(P,1)]
+h=[kutu(f'Gemini {k}/{len(P)} — {N[ix[0]]}–{N[ix[-1]]} ({len(ix)} görsel)',open(f'{D}/gemini-{k:02d}.txt').read()) for k,ix in enumerate(P,1)]
 h+=[kutu(f'Flow klip {n} — {s} sn — başlangıç görseli {flow[f"F{n}"]}',FL.format(s=s,a=a,k=k,w=w)) for n,(s,c,a,k,w) in F.items()]
-open(f'{D}/Nur_Yolu_B2_Promptlar.html','w').write('<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nur Yolu B2 Promptlar</title><style>body{font:17px/1.5 system-ui,sans-serif;max-width:820px;margin:auto;padding:16px;background:#14100b;color:#f3e7d0}section{border-top:1px solid #5a4526;padding:16px 0}h1,h2{margin:0 0 10px}h2{font-size:19px;color:#f0b64a}button{font:600 16px system-ui;padding:12px 18px;border:0;border-radius:8px;background:#f0b64a;color:#14100b;cursor:pointer}button:focus-visible{outline:3px solid #fff}textarea{display:block;box-sizing:border-box;width:100%;height:150px;margin-top:10px;background:#211a11;color:#f3e7d0;border:1px solid #5a4526;font:14px/1.45 monospace}</style><h1>Nur Yolu 2. Bölüm: Promptlar</h1><p>Önce 5 Gemini promptu, sonra 10 Flow klibi. Her Flow klibine yazan Gemini görselini başlangıç karesi olarak ekle; önce 360p dene, tutarsa 720p al.</p>'+''.join(h)+'<script>document.querySelectorAll("button").forEach(b=>b.onclick=async()=>{const t=b.nextElementSibling;t.select();try{await navigator.clipboard.writeText(t.value)}catch(e){document.execCommand("copy")}const o=b.textContent;b.textContent="KOPYALANDI";setTimeout(()=>b.textContent=o,1500)})</script></html>')
+open(f'{D}/Nur_Yolu_B2_Promptlar.html','w').write('<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nur Yolu B2 Promptlar</title><style>body{font:17px/1.5 system-ui,sans-serif;max-width:820px;margin:auto;padding:16px;background:#14100b;color:#f3e7d0}section{border-top:1px solid #5a4526;padding:16px 0}h1,h2{margin:0 0 10px}h2{font-size:19px;color:#f0b64a}button{font:600 16px system-ui;padding:12px 18px;border:0;border-radius:8px;background:#f0b64a;color:#14100b;cursor:pointer}button:focus-visible{outline:3px solid #fff}textarea{display:block;box-sizing:border-box;width:100%;height:150px;margin-top:10px;background:#211a11;color:#f3e7d0;border:1px solid #5a4526;font:14px/1.45 monospace}</style><h1>Nur Yolu 2. Bölüm: Promptlar</h1><p>'+f'Önce {len(P)} Gemini promptu, sonra 10 Flow klibi. Her Flow klibine yazan Gemini görselini başlangıç karesi olarak ekle; önce 360p dene, tutarsa 720p al.'+'</p>'+''.join(h)+'<script>document.querySelectorAll("button").forEach(b=>b.onclick=async()=>{const t=b.nextElementSibling;t.select();try{await navigator.clipboard.writeText(t.value)}catch(e){document.execCommand("copy")}const o=b.textContent;b.textContent="KOPYALANDI";setTimeout(()=>b.textContent=o,1500)})</script></html>')

@@ -1,4 +1,4 @@
-Bir YouTube belgeseli için 21 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
 
 ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri, zengin ayrıntı. Yatay 16:9. Sıcak altın-amber ışık ile gece mavisi, tozlu çöl havası, derin gölgeler. Altıncı yüzyıl Arabistan'ı, Mekke: kayalık kahverengi dağlar, taş ağırlıklı alçak, düz damlı sade evler. Ana öğe net ve büyük, kadrajın ortasına yakın dursun; sahne çok karanlık olmasın. Görselde hiçbir yazı, harf, rakam, logo veya filigran olmasın. Kan, yara, ceset yok.
 
@@ -15,6 +15,8 @@ YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, kemerli reva
 ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
 
 GÖRSELLER:
+
+h021) Yakın plan: yaşlı bir erkeğin mürekkepli kamış kalemi tutan eli, boş parşömen üzerinde; sıcak yan ışık. Yazı yok.
 
 h022) Gece çölünde, tepenin üstünde pirinç bir usturlapla yıldızları ölçen bir gök bilgini, siluet. Gökyüzünde yoğun yıldızlar.
 
@@ -34,28 +36,4 @@ h029) Gece, dar taş sokaktan görünen sade bir ev, hafif alçak açı. Kapalı
 
 h030) Yakın plan: taş eşikte kapı altından yayılan altın-beyaz ışık; havada ince toz zerreleri parlıyor.
 
-h031) Ev içinde boş taş duvara vuran sıcak nur; duvardaki nişte sönük kalmış küçük bir kil kandil. Kimse yok.
-
-h032) Mekke'nin düz damlarının üstünden gökyüzü: sessiz gece, tek evin üstünde yumuşak bir ışık halesi. Işın patlaması değil, sakin bir aydınlık.
-
-h033) Sahabeler, arkadan, akşam bir ateşin çevresinde oturmuş; karşılarında görünen kimse yok, yalnız altın-beyaz nur. Onu dinliyorlar. Çöl gecesi.
-
-h034) Çok geniş gece manzarası, yüksekten: Mekke'nin kayalık dağlarının ardından kuzey ufkuna doğru uzanan, çöl tepelerini yumuşakça aydınlatan altın bir ışık yolu. Gökyüzü derin lacivert ve yıldızlı.
-
-h035) Uzakta, gece, Suriye bozkırındaki Busrâ şehri: koyu bazalt taştan Roma dönemi surlar, sütunlar ve saraylar (sütunlar serbest); yapıların yüzü ufuktan gelen sıcak altın ışıkla aydınlanıyor.
-
-h036) Busrâ yolunda gündüz: taş döşeli eski Roma yolu ve şehre yaklaşan deve kervanı; koyu taş surlar uzakta.
-
-h037) Âmine arkadan, siluet hâlinde, açık kapının eşiğinde; önünde altın ışıkla aydınlanan gece çölü.
-
-h038) İki ayrı ışık huzmesinin çöl göğünde tek noktada birleşmesi; altında sade taş Kâbe (Kâbe kuralına uy) çok küçük. Sembolik, sakin, varlık yok.
-
-h039) Çok eski çağ: evlerin olmadığı ıssız, kurak Mekke vadisi, sabah sisi. Ortada yeni kazılmış, taşlarla başlanmış kare bir temel.
-
-h040) Gün batımında yarısı yükselmiş sade taş Kâbe duvarı, örtüsüz. Önünde iki peygamber: beyaz-bej cübbeli Hz. İbrahim ve açık kahverengi cübbeli Hz. İsmail, birlikte duvara taş yerleştiriyor. Görünen her yerleri (yüz, eller, ayaklar) parlak beyaz-altın nur.
-
-h041) Aynı yarım duvarın önünde iki nurdan kişi, arkadan, elleri dua için göğe açık; eller de ışıktan. Gökyüzünde açılan altın bulutlar.
-
-h042) Yakın plan: üst üste konmuş kaba yontulmuş taşlar, yanında sade bir taş çekici ve ip; akşam güneşi.
-
-Görselleri h022, h023 … h042 adlarıyla, numaraları karıştırmadan ver. Hepsini tek bir ZIP dosyasında, bu adlarla ve tam çözünürlükte ver.
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.
