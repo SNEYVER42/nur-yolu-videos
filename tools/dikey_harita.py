@@ -56,8 +56,8 @@ def tepeler_zemini():
     z = sum(_gurultu(r, o) * a for o, a in ((190, .5), (80, .4), (34, .3), (14, .16)))
     for x, y in (MERVE, SAFA):
         d = np.sqrt(((xx - x) / 330) ** 2 + ((yy - y) / 215) ** 2)
-        t = np.exp(-d ** 2 * 1.3); z = z * (1 + 1.4 * t) + 8 * t + sum(_gurultu(r, o) * a for o, a in ((60, .9), (24, .5))) * t
-    isik = np.clip((cv2.Sobel(z, cv2.CV_32F, 1, 0, ksize=5) + cv2.Sobel(z, cv2.CV_32F, 0, 1, ksize=5)) * -0.05, -0.5, 0.38)[:, :, None]
+        t = np.exp(-d ** 2 * 1.3); z = z * (1 + 1.4 * t) + 26 * t + sum(_gurultu(r, o) * a for o, a in ((60, .9), (24, .5))) * t
+    isik = 0.5 * np.tanh((cv2.Sobel(z, cv2.CV_32F, 1, 0, ksize=5) + cv2.Sobel(z, cv2.CV_32F, 0, 1, ksize=5)) * 0.045)[:, :, None]  # ışık sol üstten: tepeler kabarık görünür
     leke = (_gurultu(r, 420) * .06 + _gurultu(r, 90) * .035 + cv2.GaussianBlur(r.normal(0, 1, (H, W)).astype(np.float32), (0, 0), 1.1) * .05)[:, :, None]
     im = np.array([92, 144, 180], np.float32) * (1 + isik + leke)
     d = ((xx - W / 2) / (W / 2)) ** 2 + ((yy - H * .42) / (H / 2)) ** 2

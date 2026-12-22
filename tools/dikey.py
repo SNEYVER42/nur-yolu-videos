@@ -105,11 +105,12 @@ def zemin_kart():
 
 
 def ayet_kart(sh):
-    """Amiri Arapça + meal + kaynak"""
+    """Amiri Arapça + meal + kaynak; "boy": yazı büyüklüğü çarpanı"""
+    b = sh.get("boy", 1.0)
     zem = zemin_kart()
-    ar = [yazi_rgba(s, os.path.join(FONT, "Amiri-Regular.ttf"), 84, (232, 196, 108, 255), 1300, rtl=True) for s in sh["arapca"]]
-    meal = yazi_rgba(sh["meal"], os.path.join(FONT, "Lora-Italic-Variable.ttf"), 62, (246, 234, 208, 255), 1180, 1.35)
-    kay = yazi_rgba(sh["kaynak"], os.path.join(FONT, "Cardo-Italic.ttf"), 50, (214, 178, 90, 255), 1100)
+    ar = [yazi_rgba(s, os.path.join(FONT, "Amiri-Regular.ttf"), round(84 * b), (232, 196, 108, 255), 1300, rtl=True) for s in sh["arapca"]]
+    meal = yazi_rgba(sh["meal"], os.path.join(FONT, "Lora-Italic-Variable.ttf"), round(62 * b), (246, 234, 208, 255), 1180, 1.35)
+    kay = yazi_rgba(sh["kaynak"], os.path.join(FONT, "Cardo-Italic.ttf"), round(50 * b), (214, 178, 90, 255), 1200)
     return zem, ar, meal, kay
 
 

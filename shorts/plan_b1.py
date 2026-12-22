@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.join(K, "tools"))
 B1, B2 = "yatay/b01/gorsel/", "yatay/b02/gorsel/gemini/"
 EK = lambda m: {"kaynak": "shorts/ek-b1", "metin": m}
 S = lambda t: round(int(t.split(":")[0]) * 60 + float(t.split(":")[1]), 2)
-ar = lambda a, meal, kay: {"tip": "ayet", "arapca": a, "meal": meal, "kaynak": kay}
+ar = lambda a, meal, kay: {"tip": "ayet", "boy": 1.2, "arapca": a, "meal": meal, "kaynak": kay}
 yazi = lambda m, y, boy, **k: {"yazi": [{"metin": m, "y": y, "boy": boy, **k}]}
 
 # kadraj: (yatay merkez, yakınlık, dikey merkez)
@@ -48,7 +48,7 @@ P = {
   ("Ve tam o anda, gökyüzünde kuşlar belirdi.", "g85", {}),
   ("Kur'an-ı Kerim bu olayı Fil Sûresi'nde şöyle anlatır:", "s11", {}),
   ("Rabbinin fil sahiplerine neler yaptığını görmedin mi? Onların tuzaklarını boşa çıkarmadı mı?", ar(["أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ", "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ"], "“Rabbinin fil sahiplerine neler yaptığını görmedin mi? Onların tuzaklarını boşa çıkarmadı mı?”", FIL + "1–2"), {}),
-  ("Üzerlerine sürü sürü kuşlar gönderdi. Onlara siccîlden taşlar atıyorlardı.", ar(["وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ", "تَرْمِيهِمْ بِحِجَارَةٍ مِنْ سِجِّيلٍ"], "“Üzerlerine sürü sürü kuşlar gönderdi. Onlara siccîlden taşlar atıyorlardı.”", FIL + "3–4 · siccîl: pişmiş ya da taşlaşmış çamur"), {}),
+  ("Üzerlerine sürü sürü kuşlar gönderdi. Onlara siccîlden taşlar atıyorlardı.", ar(["وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ", "تَرْمِيهِمْ بِحِجَارَةٍ مِنْ سِجِّيلٍ"], "“Üzerlerine sürü sürü kuşlar gönderdi. Onlara siccîlden taşlar atıyorlardı.”", FIL + "3–4 · siccîl: pişmiş çamur"), {}),
   ("Böylece onları yenilip çiğnenmiş ekin yaprakları gibi yaptı.", ar(["فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ"], "“Böylece onları yenilip çiğnenmiş ekin yaprakları gibi yaptı.”", FIL + "5"), {}),
   ("Kâbe'yi yıkmaya gelen ordu bozguna uğradı.", "g39", {}),
   ("Allah, kutsal evini saldırganların planından korudu.", "g38", {})],

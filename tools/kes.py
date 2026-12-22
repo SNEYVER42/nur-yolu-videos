@@ -44,8 +44,18 @@ for n, ks in enumerate(k["kesimler"]):
     if n < len(k["kesimler"]) - 1:
         g = int((k.get("ara", 0.35) - 2 * PAY) * SR); ses.append(np.zeros(g, np.float32)); t += g / SR
 assert " ".join(w["text"] for w in kelime) == " ".join(k["parcalar"]), "parça metinleri kesilen kelimelerle aynı değil:\n" + " ".join(w["text"] for w in kelime)
+# parçalar arası düzey farkı (alıntı sesi anlatıcıdan ~5 dB yüksek): 2 dB'den çok sapan parça ortancaya çekilir
+y = np.concatenate(ses); i, kz = 0, np.ones(len(y), np.float32); ar = []
+for m in k["parcalar"]:
+    g = kelime[i:i + len(m.split())]; i += len(g); a, b = int(g[0]["start"] * SR), int(g[-1]["end"] * SR)
+    ar.append((a, b, 20 * np.log10(np.sqrt((y[a:b] ** 2).mean()))))
+ort = float(np.median([d for *_, d in ar]))
+for n, (a, b, d) in enumerate(ar):
+    son = ar[n + 1][0] if n + 1 < len(ar) else len(y)
+    kz[a if n else 0:son] = 10 ** (np.clip(ort - d, -7, 4) / 20) if abs(d - ort) > 2 else 1.0
+kr = int(0.03 * SR); c = np.cumsum(np.r_[np.full(kr, kz[0]), kz, np.full(kr, kz[-1])]); y = y * ((c[2 * kr:] - c[:-2 * kr]) / (2 * kr))[:len(y)]
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", "-b:a", "192k", os.path.join(kl, "ses.mp3")],
-               input=np.clip(np.concatenate(ses), -32767, 32767).astype("<i2").tobytes(), check=True)
+               input=np.clip(y, -32767, 32767).astype("<i2").tobytes(), check=True)
 json.dump({"words": kelime}, open(os.path.join(kl, "ses.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 json.dump({"parcalar": [{"metin": m} for m in k["parcalar"]]}, open(os.path.join(kl, "parcalar.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"ses {t:.2f} sn, {len(kelime)} kelime, {len(k['parcalar'])} parça")
