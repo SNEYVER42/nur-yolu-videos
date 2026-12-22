@@ -1,0 +1,17 @@
+name: paylas
+on:
+  workflow_dispatch:
+    inputs:
+      mode: {description: 'dry | live', default: 'dry'}
+permissions: {contents: read}
+concurrency: paylas
+jobs:
+  planla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: 'blob:none', sparse-checkout: paylasim}
+      - run: python3 paylasim/planla.py
+        env:
+          T: ${{ secrets.BUFFER_NUR_YOLU }}
+          MODE: ${{ inputs.mode }}

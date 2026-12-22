@@ -1,0 +1,40 @@
+"""Nur Yolu: paylasim/plan.json'daki saatleri Buffer'a (Instagram + TikTok) planlar. MODE=dry yazar, MODE=live planlar.
+Buffer'da zaten olan videoyu ikinci kez planlamaz. Her gönderide yapay zekâ etiketi açıktır."""
+import json, os, sys, urllib.request, urllib.error
+from datetime import datetime, timedelta, timezone
+CANLI = os.environ.get("MODE") == "live"
+RAW = "https://raw.githubusercontent.com/SNEYVER42/nur-yolu-videos/main/final/"
+META = {"instagram": {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}},
+        "tiktok": {"tiktok": {"isAiGenerated": True}}}
+
+def gql(q, v=None):
+    r = urllib.request.Request("https://api.buffer.com", json.dumps({"query": q, "variables": v or {}}).encode(),
+        {"Authorization": "Bearer " + os.environ["T"].strip(), "Content-Type": "application/json", "User-Agent": "nur-yolu"})
+    try: d = json.load(urllib.request.urlopen(r, timeout=90))
+    except urllib.error.HTTPError as e: sys.exit(f"HATA HTTP {e.code} {e.read().decode()[:600]}")
+    if d.get("errors"): sys.exit("HATA " + json.dumps(d["errors"], ensure_ascii=False)[:900])
+    return d["data"]
+
+org, = gql("{account{organizations{id}}}")["account"]["organizations"]
+org = org["id"]
+kanal = {c["service"]: c["id"] for c in gql("query($o:OrganizationId!){channels(input:{organizationId:$o}){id service}}", {"o": org})["channels"]}
+
+def gonderiler(c):  # shortcut: ilk 100 gönderi, kanal 100'ü geçince sayfalama ekle
+    d = gql("query($o:OrganizationId!,$c:[ChannelId!]){posts(input:{organizationId:$o,filter:{channelIds:$c,status:[scheduled,sending,sent,draft,error]},sort:[{field:dueAt,direction:desc}]},first:100){edges{node{id status dueAt text assets{source}}}}}", {"o": org, "c": [c]})
+    return [e["node"] for e in d["posts"]["edges"]]
+
+def var(c, ad): return [p for p in gonderiler(c) if any((a.get("source") or "").endswith("/" + ad) for a in p["assets"] or [])]
+
+for v in json.load(open("paylasim/plan.json", encoding="utf-8")):
+    for svc in META:
+        if svc not in v: continue
+        c, zaman = kanal[svc], datetime.fromisoformat(v[svc])
+        if var(c, v["dosya"]): print("SONUC zaten var", svc, v["dosya"], [(p["status"], p["dueAt"]) for p in var(c, v["dosya"])]); continue
+        if zaman < datetime.now(timezone.utc) + timedelta(minutes=10): print("SONUC saat geçmiş, atlandı", svc, v["dosya"]); continue
+        print("SONUC", "PLANLANIYOR" if CANLI else "DENEME", svc, v["dosya"], zaman)
+        if not CANLI: continue
+        r = gql("mutation($i:CreatePostInput!){createPost(input:$i){__typename ... on MutationError{message}}}", {"i": {
+            "channelId": c, "schedulingType": "automatic", "mode": "customScheduled", "dueAt": zaman.isoformat(), "text": v["metin"], "needsApproval": False,
+            "assets": [{"video": {"url": RAW + v["dosya"], "metadata": {"thumbnailOffset": v["kapak_ms"]}}}], "metadata": META[svc]}})
+        print("SONUC yanıt", svc, r)
+        print("SONUC Buffer'da", svc, [(p["status"], p["dueAt"], p["text"][:40]) for p in var(c, v["dosya"])])
