@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q faster-whisper
+      - run: pip install -q faster-whisper "av<14"
       - name: Karşılaştır
         run: |
           python3 - "${{ inputs.ad }}" <<'P'

@@ -155,9 +155,8 @@ P = [
     ("Oğlu Abdullah'ı", g(125), None),
     ("Sonra o oğlunu", g(126), None),
     ("Şimdi Abdullah'ın", g(127), None),
-    ("Abdülmuttalib geldi", k(6), None),
-    ("Kaynaklar, o an", g(128), None),
-    ("Annesi vefat", g(129), None),
+    ("Abdülmuttalib geldi", g(128), None),  # k6 klibinde sakal kenarı görünüyordu
+    ("Ama ona yıllar", g(129), None),
     ("Kureyş'in büyükleriyle", g(130), None),
     ("Fakat önce", g(30), None),
     ("Siyer kaynaklarına göre torununa", g(72), None),
@@ -337,7 +336,7 @@ koy("vurgu_darbe_uzun", T["Cevap tek"] + 1.4, "vurgu")
 koy("su_fiskirma", T["Zemzem'i yeniden"])
 koy("deve_suru", T["Oğlu Abdullah'ı"])
 koy("vurgu_huzun", T["Sonra o oğlunu"])
-koy("vurgu_ilahi_isik", T["Kaynaklar, o an"] - 1.0)
+koy("vurgu_ilahi_isik", T["Abdülmuttalib geldi"] + 1.0)
 koy("mesale", T["Kureyş'in büyükleriyle"])
 koy("vurgu_yukselen_darbe", T["Muhammed"] - 2.5, "olay")
 koy("vurgu_ilahi_isik", T["Çünkü o, yalnız"])
