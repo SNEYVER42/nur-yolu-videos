@@ -90,6 +90,8 @@ Bizim durum (ölçüldü):
 **Kanca kalıbı (3. bölümden itibaren):** 0–25 sn tek sahne → 25–40 sn soru → 60. saniyeden önce ilk cevap → 3–5 olaylık yol haritası → bölüm. Kaynak vurgusu açılışta değil, ilk cevabın içinde verilir ("Müslim'de geçiyor" + ekranda kaynak).
 
 ## 6. Süre
+> DÜZELTME (22.12.2026 akşamı): 270 videoluk daha geniş ölçümde 8–15 dk ile 25–40 dk arasında belirgin fark çıkmadı (ortanca 26 bin / 31 bin). Kısa bölüm kararı geçerli; aşağıdaki 18–22 dk önerisi reddedildi. Ayrıntı: ajans-plani-2026-12-22.md bölüm 2.
+
 - Peygamber/sahabe videolarında öne çıkan aralık 19–60 dk [GÖZLEM].
 - Kanal içi karşılaştırmada 30–60 dk videolar kanalın alışılmış düzeyinden %40 fazla, 3–8 dk videolar %77 az izlenme almış (2).
 - **Öneri:** ana bölüm 18–22 dk. Yol haritasındaki 5–8 dakikalık "ara bölüm"ler (R) tek başına yayınlanmasın, ana bölümle birleşsin. Uzatmak için laf kalabalığı yapılmaz; olay sayısı artar.

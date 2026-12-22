@@ -94,3 +94,11 @@ Ayrıntı, sayılar ve kaynaklar: `kanal/arastirma-2026-12-22.md`. Aşağıdakil
 - Deneme: "50 Soruda Peygamberimizin Hayatı" (tek video).
 - Ölçüt düzeltmesi: 30. saniye tutma hedefi %60+ (YouTube'un verdiği eşik %50).
 
+## 11. Ajans planı özeti (22.12.2026 akşamı)
+Tam plan, takvim, ölçüm: `kanal/ajans-plani-2026-12-22.md` · başlıklar: `kanal/baslik-bankasi.md` · gönderi/WhatsApp/iş birliği/yorum metinleri: `kanal/hazir-metinler.md`. Öneriler kullanıcı onayı bekliyor.
+- Karne: 1. bölüm tıklama %1,8, izlenme %32, TV %59; Rûm Shorts'unda izlemeye devam %34. Öncelik kapak, başlık ve ilk 2 saniye.
+- Düzen önerisi: iki siyer bölümüne bir "kapı" videosu (Miraç, Hz. Hamza, Hz. Ömer, Hira; yol haritasından öne çekilir, numarasız).
+- İlk hedef 500 abone + 3.000 saat (TV'de dizi görünümü, Hype, Süper Teşekkür).
+- Açılış listesi güncel: anahtar kelime, yükleme varsayılanı, engellenen kelime, oynatma listesi TAMAM; fragman, bağlantı, topluluk gönderisi, ana sayfa bölümleri EKSİK.
+- Rakip bakma aracı: YouTube Studio > Analizler > Araştırma (abone < 10 B, son 365 gün, "sıra dışı skor").
+
