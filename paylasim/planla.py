@@ -1,11 +1,13 @@
-"""Nur Yolu: paylasim/plan.json'daki saatleri Buffer'a (Instagram + TikTok) planlar. MODE=dry yazar, MODE=live planlar.
+"""Nur Yolu: paylasim/plan.json'daki saatleri Buffer'a (Instagram + TikTok + YouTube) planlar.
+YouTube'a yalnız Shorts girer: plan satırında "youtube" saati ve "baslik" olmalı (metin_yt yoksa metin). MODE=dry yazar, MODE=live planlar.
 Buffer'da zaten olan videoyu ikinci kez planlamaz. Her gönderide yapay zekâ etiketi açıktır."""
 import json, os, sys, urllib.request, urllib.error
 from datetime import datetime, timedelta, timezone
 CANLI = os.environ.get("MODE") == "live"
 RAW = "https://raw.githubusercontent.com/SNEYVER42/nur-yolu-videos/main/final/"
 META = {"instagram": {"instagram": {"type": "reel", "shouldShareToFeed": True, "isAiGenerated": True}},
-        "tiktok": {"tiktok": {"isAiGenerated": True}}}
+        "tiktok": {"tiktok": {"isAiGenerated": True}},
+        "youtube": {"youtube": {"type": "short", "categoryId": "27", "privacy": "public", "madeForKids": False, "isAiGenerated": True}}}
 
 def gql(q, v=None):
     r = urllib.request.Request("https://api.buffer.com", json.dumps({"query": q, "variables": v or {}}).encode(),
@@ -26,9 +28,11 @@ def gonderiler(c):  # shortcut: ilk 100 gönderi, kanal 100'ü geçince sayfalam
 def var(c, ad): return [p for p in gonderiler(c) if any((a.get("source") or "").endswith("/" + ad) for a in p["assets"] or [])]
 
 def gonder(is_, tip, ek, svc, v, zaman):
+    meta = json.loads(json.dumps(META[svc]))
+    if svc == "youtube": meta["youtube"]["title"] = v["baslik"]
     r = gql("mutation($i:%s!){%s(input:$i){__typename ... on MutationError{message}}}" % (tip, is_), {"i": {**ek,
-        "schedulingType": "automatic", "mode": "customScheduled", "dueAt": zaman.isoformat(), "text": v["metin"],
-        "assets": [{"video": {"url": RAW + v["dosya"], "metadata": {"thumbnailOffset": v["kapak_ms"]}}}], "metadata": META[svc]}})
+        "schedulingType": "automatic", "mode": "customScheduled", "dueAt": zaman.isoformat(), "text": v.get("metin_yt", v["metin"]) if svc == "youtube" else v["metin"],
+        "assets": [{"video": {"url": RAW + v["dosya"], "metadata": {"thumbnailOffset": v["kapak_ms"]}}}], "metadata": meta}})
     print("SONUC yanıt", svc, r)
 
 for v in json.load(open("paylasim/plan.json", encoding="utf-8")):

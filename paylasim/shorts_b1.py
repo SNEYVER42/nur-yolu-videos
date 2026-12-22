@@ -5,6 +5,7 @@ from datetime import date
 K = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + "/"
 GUN = ["Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi", "Pazar"]
 AY = ["", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+BAG = "Hikâyenin tamamı 1. bölümde: https://youtu.be/iMfWY3zffX8"
 ORTAK = "Görseller ve ses yapay zekâ yardımıyla üretilmiştir."
 # dosya, gün, YouTube başlığı, metin, kaynak, etiketler (#), YouTube etiketleri, sabit yorum
 V = [
@@ -45,15 +46,16 @@ def kare(ad):
 
 f = K + "paylasim/plan.json"
 plan = [p for p in json.load(open(f, encoding="utf-8")) if p["dosya"] not in {v[0] + ".mp4" for v in V}]
-md = ["# Nur Yolu — 1. bölüm Shorts'ları: YouTube yükleme paketi", "", "Instagram ve TikTok otomatik planlanır; YouTube'a sen yüklersin (saat önerisi 20:00).",
+md = ["# Nur Yolu — 1. bölüm Shorts'ları: YouTube yükleme paketi", "", "Üç hesap da Buffer'dan otomatik: YouTube 20:00, Instagram 20:30, TikTok 21:15.",
       "Her videoda aynı: İlgili video = 1. bölüm · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet", ""]
 for i, (ad, gun, baslik, metin, kaynak, et, yet, yorum) in enumerate(V, 2):
     assert len(baslik) <= 60 and len(yet) <= 500, (ad, len(baslik))
     d = date.fromisoformat(gun)
-    plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "tiktok": gun + "T21:15:00+03:00", "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
-                 "metin": f"{metin}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}"})
+    plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "tiktok": gun + "T21:15:00+03:00", "youtube": gun + "T20:00:00+03:00", "baslik": baslik, "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
+                 "metin": f"{metin}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}",
+                 "metin_yt": f"{metin}\n\n{BAG}\nKaynak: {kaynak}\n{ORTAK}\n\n{et} #shorts"})
     md += [f"## {i}. {baslik}", "", f"**Gün:** {d.day} {AY[d.month]} {d.year} {GUN[d.weekday()]}, 20:00", "", "Başlık", "```", baslik, "```", "Açıklama", "```", metin, "",
-           "Hikâyenin tamamı 1. bölümde: https://youtu.be/iMfWY3zffX8", f"Kaynak: {kaynak}", ORTAK, "", et + " #shorts", "```", "Etiketler", "```", yet, "```", "Sabit yorum", "```", yorum, "```", ""]
+           BAG, f"Kaynak: {kaynak}", ORTAK, "", et + " #shorts", "```", "Etiketler", "```", yet, "```", "Sabit yorum", "```", yorum, "```", ""]
 json.dump(plan, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 open(K + "tanitim/shorts-b1-yukleme.md", "w", encoding="utf-8").write("\n".join(md))
 print(*[(p["dosya"], p["instagram"], p["kapak_ms"], len(p["metin"])) for p in plan], sep="\n")
