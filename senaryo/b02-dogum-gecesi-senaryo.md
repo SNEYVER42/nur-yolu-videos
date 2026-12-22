@@ -1,4 +1,4 @@
-# Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v1)
+# Nur Yolu — 2. Bölüm: Doğum Gecesi (onay metni v2, internet kontrolünden geçti 22.12.2026)
 
 Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verildi. "başla" gelmeden ses ve render yok.
 İki ses: **ANLATICI** ve yalnız ayet/hadis mealleri için **ALINTI**.
@@ -75,7 +75,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Sonra asırlar geçti. Bu kez Hz. İsa, kendi kavmine seslendi. Kur'an-ı Kerim onun şu sözünü aktarır:
 
-**ALINTI:** Ey İsrailoğulları! Şüphesiz ben, Allah'ın size, benden önce gelen Tevrat'ı doğrulayıcı ve benden sonra gelecek, Ahmed adında bir peygamberi müjdeleyici olarak gönderdiği peygamberiyim.
+**ALINTI:** Ey İsrâiloğulları! Bilin ki benden önceki Tevrat'ı doğrulamak ve benden sonra gelecek Ahmed isimli elçiyi müjdelemek üzere size Allah tarafından gönderilmiş elçiyim.
 
 **ANLATICI:** Bir dua, Kâbe'nin yanında yapılmıştı. Bir müjde, asırlar sonra verilmişti. Şimdi, duanın yapıldığı aynı şehirde, bir çocuk doğmuştu.
 
@@ -95,7 +95,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Bu yüzden biz, "saray yıkıldı" demiyoruz. "Böyle bir rivayet anlatılır, ama sağlamlığı kesin değildir" diyoruz.
 
-**ANLATICI:** Şimdi baştaki soruya dönelim. Hangisi sağlam? Pazartesi günü doğduğu, sahih hadisle bilinir. Annesinin gördüğü nur, hadis kaynaklarında yer alan ve âlimlerin kabul ettiği bir rivayettir. Saray, ateş ve göl ise çok anlatılan, ama zayıf bulunan haberlerdir.
+**ANLATICI:** Şimdi baştaki soruya dönelim. Hangisi sağlam? Pazartesi günü doğduğu, sahih hadisle bilinir. Annesinin gördüğü nur, hadis kaynaklarında yer alan ve birçok âlimin kabul ettiği bir rivayettir. Saray, ateş ve göl ise çok anlatılan, ama zayıf bulunan haberlerdir.
 
 **ANLATICI:** Peygamber Efendimiz'in değeri, bir sarayın yıkılmasına bağlı değildir. O gece Mekke'de asıl haber, bir evden diğerine gidiyordu.
 
@@ -119,7 +119,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Bu isim, çokça övülen demektir. Araplar arasında bütünüyle bilinmeyen bir isim değildi; ama çok az kişiye verilmişti.
 
-**ANLATICI:** Hz. İsa'nın müjdesindeki Ahmed ismi de aynı kökten gelir: hamd, yani övgü. Muhammed ismi, yıllar sonra inecek Kur'an-ı Kerim'de dört kez geçecekti.
+**ANLATICI:** Hz. İsa'nın müjdesindeki Ahmed ismi de aynı kökten gelir: hamd, yani övgü. Muhammed ismi, yıllar sonra inecek Kur'an-ı Kerim'de dört kez geçecekti. Bazı rivayetlerde, bu ismin Âmine'ye daha hamileyken rüyasında bildirildiği de aktarılır.
 
 **ANLATICI:** Misafirler, neden aile büyüklerinden birinin adını seçmediğini merak etti. Senedi güçlü olmayan bir rivayet, dedenin cevabını şöyle aktarır: Gökte Allah'ın, yeryüzünde insanların onu övmesini istedim.
 
@@ -147,7 +147,7 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Babası yoktu. Ama annesi, dedesi ve ona bakan şefkatli eller vardı. Yıllar sonra inen Duhâ Sûresi, ona bu günleri şöyle hatırlatacaktı:
 
-**ALINTI:** Seni yetim bulup da barındırmadı mı?
+**ALINTI:** O seni yetim bulup barındırmadı mı?
 
 **ANLATICI:** Bir yetim, sahipsiz bırakılmamıştı. Peki öyleyse, neden bu evden ayrılacaktı?
 
@@ -161,13 +161,13 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 **ANLATICI:** Yani bu, bir terk ediş değildi. Bir annenin, çocuğunun iyiliği için kabul ettiği bir ayrılıktı.
 
-**ANLATICI:** Üstelik kısa bir ayrılık da değildi. Çocuklar çölde aylarca, bazen yıllarca kalırdı. İlk adımlarını orada atar, ilk kelimelerini orada söylerlerdi.
+**ANLATICI:** Üstelik kısa bir ayrılık da değildi. Siyer kaynaklarına göre bu çocuk, dört beş yaşına kadar çölde kalacaktı.
 
 **ANLATICI:** Âmine, eşini bir yolculukta kaybetmişti. Şimdi oğlu da bir yolculuğa çıkacaktı.
 
 ### 11. Çölden gelen kadınlar
 
-**ANLATICI:** Kurak bir yıldı. Çölde ot azalmış, hayvanların sütü çekilmişti. Benî Sa'd kabilesinden bir grup kadın, Mekke'ye doğru yola çıktı. Emzirecek çocuk arıyorlardı.
+**ANLATICI:** Kıtlık yılıydı. Çölde ot azalmış, hayvanların sütü çekilmişti. Benî Sa'd kabilesinden bir grup kadın, Mekke'ye doğru yola çıktı. Emzirecek çocuk arıyorlardı.
 
 **ANLATICI:** Bu iş, onların geçim kapısıydı. Karşılığını da çoğunlukla çocuğun babasından beklerlerdi. Bu yüzden her kapıda aynı şeyi öğrenmek istiyorlardı: Bu çocuğun babası kim?
 
@@ -183,27 +183,29 @@ Durum: kullanıcı 22.12.2026'da "devam edelim" dedi, görsel promptları verild
 
 | Bilgi | Kaynak | Derece | Kontrol |
 |---|---|---|---|
-| Pazartesi doğum | Müslim, Sıyâm (1162) | Sahih hadis | Dört cevap da aynı; Claude hadis sayfasını açamadı |
+| Pazartesi doğum | Müslim, Sıyâm 197-198 (1162) | Sahih hadis | Arapça ve Türkçe metinden bakıldı |
 | Fil Yılı, 50–55 gün, 12 Rebîülevvel, 571 / 569 hesapları | TDV "Muhammed"; "Mevlid" | Siyer / hesap | TDV'den bakıldı |
 | 8, 9, 10 Rebîülevvel görüşleri; gündüz doğum | islamqa 147601; TDV "Mevlid" | İhtilaflı | Bakıldı (10. gün: yalnız YZ cevapları) |
 | Dua, müjde, annesinin rüyası, nur | Ahmed, Müsned 17150, 17151, 17163; İbn Hibbân 6404; Hâkim | Zehebî: isnadı hasen; Hâkim: sahih | Bakıldı |
 | Bakara 129 | Diyanet meali | Kur'an | Bakıldı (âyetin son cümlesi seslendirmede yok) |
-| Saff 6 | Diyanet meali | Kur'an | Cümle seslendirme için düzenlendi; kelimesi kelimesine meal ile son kontrol gerekli |
+| Saff 6 | Diyanet, Kur'an Yolu meali | Kur'an | Kelimesi kelimesine |
 | Kisrâ, ateş, göl; "yüz elli yaş" | Taberî; Beyhakî, Delâil; Ebû Nuaym | Zayıf; işaret sayan âlimler de var | Bakıldı |
-| İbn Hişâm'da bu olayların olmayışı | İbn Hişâm, doğum bahsi | Metin tespiti | YZ cevapları + genel bilgi; metnin tamamı taranmadı |
+| İbn Hişâm'da bu olayların olmayışı | İbn Hişâm, doğum bahsi | Metin tespiti | B. Özkan, Şırnak Ü. İlahiyat Dergisi 2016/2: İbn İshak, İbn Hişâm ve İbn Sa'd'da yok |
 | Dedeye haber, Kâbe'de dua, anneye geri getirme | İbn Hişâm (İbn İshak: "iddia ederler ki" kaydıyla) | Siyer rivayeti | Metinden bakıldı |
 | Yedinci gün ziyafeti ve dedenin cevabı | Beyhakî, Delâil | Zayıf senet (metinde söyleniyor) | Bakıldı |
-| İsmin az kullanılması | Siyer kaynakları | Tarihî bilgi | YZ cevapları + genel bilgi |
+| İsmin az kullanılması | Siyer kaynakları (Süheylî geleneği: üç kişi) | Tarihî bilgi | Bakıldı |
+| İsmin Âmine'ye bildirilmesi | TDV "Muhammed"; İbn Hişâm | Siyer rivayeti | Bakıldı |
+| Çölde dört beş yaşına kadar kalması | TDV "Muhammed" | Siyer | Bakıldı |
 | Süveybe, Ebû Seleme | Buhârî 5101 | Sahih hadis | Bakıldı |
 | Hamza ile sütkardeşlik | Buhârî 5100, 2645 | Sahih hadis | Bakıldı |
-| Seni yetim bulup barındırmadı mı? | Kur'an, Duhâ 93:6 | Kur'an | Meal bilgiden yazıldı; son kontrol gerekli |
-| Busrâ adı | İbn Hişâm; sened analizi PDF'i | Siyer rivayeti | YZ cevapları |
+| O seni yetim bulup barındırmadı mı? | Duhâ 93:6, Diyanet, Kur'an Yolu meali | Kur'an | Kelimesi kelimesine |
+| Busrâ adı | İbn İshak/İbn Hişâm | Siyer rivayeti | Metinden bakıldı |
 | Muhammed isminin Kur'an'da dört kez geçmesi | 3:144, 33:40, 47:2, 48:29 | Kur'an | Bakıldı |
 | Yılları Fil Yılı'na göre anma | B1 kaynakları | Siyer | B1'de doğrulandı |
 | Ümmü Eymen'in bakması, azat edilmesi | Müslim 1771 (İbn Şihâb açıklaması) | Sahih kaynakta | Bakıldı |
 | Peygamberimizin onu ziyaret etmesi | Müslim 2454; TDV "Ümmü Eymen" | Sahih / biyografi | TDV metninden bakıldı |
 | Sütanne geleneği (çöl, dil) | TDV "Muhammed" | Tarihî bilgi | Bakıldı |
-| Benî Sa'd kadınları, kuraklık, babadan karşılık beklentisi | İbn Hişâm (Halîme anlatımı) | Siyer rivayeti | Bakıldı (kuraklık: YZ cevapları) |
+| Benî Sa'd kadınları, kuraklık, babadan karşılık beklentisi | İbn Hişâm (Halîme anlatımı) | Siyer rivayeti | Bakıldı (kaynakta kıtlık yılı) |
 
 ## GÖRSEL PLAN
 
