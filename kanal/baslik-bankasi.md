@@ -17,6 +17,7 @@ Kural: tanınan isim/olay + tek soru, en çok 60 karakter. Kanıt = benzer konun
 | Hz. Yusuf'u Kuyuya Neden Attılar? | 219 bin |
 | Hz. Süleyman'ın Ordusunda Kimler Vardı? | 301 bin |
 | Ashâb-ı Kehf Mağarada Ne Kadar Uyudu? | 28 bin |
+| Peygamberimizin Kabrine Tünel Kazan İki Adam Kimdi? (KAYITLI ÖNERİ, tarihi yok) | Shorts 803 bin (17,8 bin aboneli); İngilizce 435 bin |
 
 ## Ev (siyer serisi)
 | Başlık | Bölüm | Kanıt |
@@ -41,3 +42,10 @@ Kural: tanınan isim/olay + tek soru, en çok 60 karakter. Kanıt = benzer konun
 | Uyurken Dinle: Peygamberimizin Çocukluğu | 223 bin (benzer biçim) |
 | Peygamberimizin Hayatı: Doğumundan Gençliğine (Tek Parça) | 121 bin (büyük kanal, 21 kat) |
 | Peygamberimizin Bir Günü Nasıl Geçerdi? | 118 bin (büyük kanal, 12 kat) |
+
+## Kayıtlı öneriler (22.12.2026, 22:17, kullanıcı: "Önerini kaydet")
+Fikir havuzunda durur; üretim ve tarih için ayrıca onay gerekir.
+1. **Peygamberimizin kabrine tünel kazan iki adam** (Nureddin Zengî). Önce kaynak kontrolü: olay geç dönem kaynaklarında geçer, sağlam çıkmazsa yapılmaz; yapılırsa "rivayet edilir" denir. Görsel fikri: yer altı kesiti, siluetler, gece Medine.
+2. **Shorts: kısa dua ve sünnet.** Yalnız sahih kaynaklı, kaynağı ekranda yazan, 20–40 sn. Sevap sayısı/vaat yalnız hadiste geçtiği kadar söylenir. Shorts sohbeti üretir.
+
+Cevap bekleyen öneriler (Deen Stories TV incelemesinden): Miraç açılışında el çırpan Kureyşlinin yakın plan yüzü · 1. bölüme Ebrehe yüzlü kapak seçeneği · Hira bölümü başlığı "Alak Sûresi Neden İndi?"
