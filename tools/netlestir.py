@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Düşük çözünürlüklü Gemini görsellerini Real-ESRGAN x2 ile netleştirir (CPU).
 Kullanım: python3 tools/netlestir.py <klasör/gorsel/gemini> <çıktı klasörü> <model.pth> [parça i/m]
-Genişliği 2000 pikselden küçük g*.png dosyaları işlenir; çıktı JPEG q95, aynı adla (.jpg).
+Genişliği 2000 pikselden küçük g*.png ve h*.png dosyaları işlenir; çıktı JPEG q95, aynı adla (.jpg).
 Çıktı git'e konmaz: Release'e zip olarak yüklenir, render sırasında görsellerin üstüne açılır."""
 import glob, os, sys, time
 import numpy as np, cv2, torch
@@ -31,7 +31,7 @@ def x2(img):
     return (res[0].clamp(0, 1).permute(1, 2, 0).numpy()[:, :, ::-1] * 255).round().astype(np.uint8)
 
 
-fs = [f for f in sorted(glob.glob(os.path.join(src, "g*.png"))) if cv2.imread(f).shape[1] < 2000]
+fs = [f for f in sorted(glob.glob(os.path.join(src, "[gh]*.png"))) if cv2.imread(f).shape[1] < 2000]
 fs = fs[i_::m_]
 print(len(fs), "görsel", flush=True)
 for f in fs:

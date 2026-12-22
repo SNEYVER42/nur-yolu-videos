@@ -1,6 +1,6 @@
 # B2 görsel listesi (h001–h122)
 
-Dosyalar: `yatay/b02/gorsel/hNNN.png`. Açıklama = üretildiği promptun son hali. KULLANILMAYACAK 19 görselin sahnesi metinden çıktı; kalan 103 görsel kullanılabilir. Aynı görsel iki kez kullanılmaz.
+Dosyalar: `yatay/b02/gorsel/gemini/hNNN.png`. Açıklama = üretildiği promptun son hali. KULLANILMAYACAK 19 görselin sahnesi metinden çıktı; kalan 103 görsel kullanılabilir. Aynı görsel iki kez kullanılmaz.
 
 | No | Durum | Ne var |
 |---|---|---|
