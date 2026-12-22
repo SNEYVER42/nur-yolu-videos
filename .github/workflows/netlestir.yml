@@ -14,7 +14,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: {i: [0, 1, 2, 3, 4, 5]}
+      matrix: {i: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,7 +29,7 @@ jobs:
       - name: Klip kareleri (dikey Shorts'ta Flow klibi varsa)
         run: if [ -f "${{ inputs.klasor }}/sahneler.json" ]; then python3 tools/klip_kare.py "${{ inputs.klasor }}"; fi
       - name: Netleştir
-        run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" cikan model.pth ${{ matrix.i }}/6
+        run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" cikan model.pth ${{ matrix.i }}/18
       - uses: actions/upload-artifact@v4
         with: {name: "net-${{ matrix.i }}", path: cikan/, retention-days: 1}
   yukle:
