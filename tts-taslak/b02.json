@@ -75,7 +75,7 @@
   {
    "ses": "alinti",
    "metin": "O gün, benim doğduğum ve bana vahyin indirildiği gündür.",
-   "bosluk": 0.5
+   "bosluk": 0.35
   },
   {
    "ses": "anlatici",
@@ -115,7 +115,7 @@
   {
    "ses": "alinti",
    "metin": "Ben, atam İbrahim'in duası, İsa'nın müjdesi ve annemin gördüğü rüyayım. Annem, kendisinden bir nurun çıktığını ve o nurun Şam saraylarını aydınlattığını görmüştü.",
-   "bosluk": 0.5
+   "bosluk": 0.35
   },
   {
    "ses": "anlatici",
@@ -145,7 +145,7 @@
   {
    "ses": "alinti",
    "metin": "Rabbimiz! İçlerinden onlara bir peygamber gönder; onlara âyetlerini okusun, kitabı ve hikmeti öğretsin ve onları her kötülükten arındırsın.",
-   "bosluk": 0.5
+   "bosluk": 0.6
   },
   {
    "ses": "anlatici",
@@ -155,7 +155,7 @@
   {
    "ses": "alinti",
    "metin": "Ey İsrâiloğulları! Bilin ki benden önceki Tevrat'ı doğrulamak ve benden sonra gelecek Ahmed isimli elçiyi müjdelemek üzere size Allah tarafından gönderilmiş elçiyim.",
-   "bosluk": 0.5
+   "bosluk": 0.6
   },
   {
    "ses": "anlatici",
@@ -215,7 +215,7 @@
   {
    "ses": "alinti",
    "metin": "Allah, İsmail'in oğullarından Kinâne'yi seçti. Kinâne'den Kureyş'i seçti. Kureyş'ten Hâşimoğullarını seçti. Hâşimoğullarından da beni seçti.",
-   "bosluk": 0.5
+   "bosluk": 0.35
   },
   {
    "ses": "anlatici",
@@ -280,7 +280,7 @@
   {
    "ses": "alinti",
    "metin": "Benim beş ismim vardır: Ben Muhammed'im, ben Ahmed'im.",
-   "bosluk": 0.5
+   "bosluk": 0.35
   },
   {
    "ses": "anlatici",
@@ -300,7 +300,7 @@
   {
    "ses": "alinti",
    "metin": "Ve seni ancak âlemlere rahmet olarak gönderdik.",
-   "bosluk": 0.5
+   "bosluk": 0.6
   },
   {
    "ses": "anlatici",
@@ -325,7 +325,7 @@
   {
    "ses": "alinti",
    "metin": "Beni ve Ebû Seleme'yi Süveybe emzirdi.",
-   "bosluk": 0.5
+   "bosluk": 0.35
   },
   {
    "ses": "anlatici",
@@ -355,7 +355,7 @@
   {
    "ses": "alinti",
    "metin": "O seni yetim bulup barındırmadı mı?",
-   "bosluk": 0.5
+   "bosluk": 0.6
   },
   {
    "ses": "anlatici",
@@ -365,7 +365,7 @@
   {
    "ses": "alinti",
    "metin": "Ben ve yetimi himâye eden kimse, cennette şöylece beraber bulunacağız.",
-   "bosluk": 0.5
+   "bosluk": 0.35
   },
   {
    "ses": "anlatici",
@@ -435,7 +435,7 @@
   {
    "ses": "anlatici",
    "metin": "Nur Yolu'nda buluşmak üzere.",
-   "bosluk": 1.0
+   "bosluk": 1.5
   }
  ]
 }
