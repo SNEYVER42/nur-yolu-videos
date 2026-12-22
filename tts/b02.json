@@ -9,17 +9,17 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Abdullah, bir ticaret yolculuğundan dönerken hastalanmış, bugün Medine dediğimiz Yesrib'de vefat etmişti. Geride genç eşi Âmine kaldı. Bir de henüz doğmamış bir çocuk.",
+   "metin": "Abdullah, bir ticaret yolculuğundan dönerken hastalanmış, bugün Medine dediğimiz Yesrib'de vefat etmişti. Geride genç eşi Hz. Âmine kaldı. Peygamber Efendimiz henüz dünyaya gelmemişti.",
    "bosluk": 0.5
   },
   {
    "ses": "anlatici",
-   "metin": "O çocuğun doğumu hakkında asırlardır çok şey anlatılır. Biz bu bölümde yalnız sağlam kaynaklara bakacağız.",
+   "metin": "Peygamber Efendimiz'in doğumu hakkında asırlardır çok şey anlatılır. Biz bu bölümde yalnız sağlam kaynaklara bakacağız.",
    "bosluk": 0.5
   },
   {
    "ses": "anlatici",
-   "metin": "Annesi gerçekten ne gördü? Gördüğü ışık, neden çok uzak bir ülkeye uzanıyordu? Ve bu çocuk, babasından sonra neden annesinden de ayrılacaktı?",
+   "metin": "Annesi gerçekten ne gördü? Gördüğü ışık, neden çok uzak bir ülkeye uzanıyordu? Ve Peygamber Efendimiz, küçük yaşta neden annesinden ayrı kalacaktı?",
    "bosluk": 1.0
   },
   {
@@ -44,7 +44,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Kaynaklar, Âmine'nin o günlerde ne düşündüğünü bize anlatmaz. Biz de onun adına konuşmayacağız. Bildiğimiz şu: Eşini kaybetmişti. Ve onun çocuğunu taşıyordu.",
+   "metin": "Kaynaklar, Hz. Âmine'nin o günlerde ne düşündüğünü bize anlatmaz. Biz de onun adına konuşmayacağız. Bildiğimiz şu: Eşini kaybetmişti. Ve Peygamber Efendimiz'e hamileydi.",
    "bosluk": 0.5
   },
   {
@@ -99,7 +99,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "O pazartesi, Mekke'de bir çocuk dünyaya geldi.",
+   "metin": "O pazartesi, Mekke'de Peygamber Efendimiz dünyaya geldi.",
    "bosluk": 0.5
   },
   {
@@ -139,7 +139,12 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Çok eski bir zamana gidelim. Aynı vadide, Hz. İbrahim ile oğlu Hz. İsmail, Kâbe'nin duvarlarını yükseltiyordu. Kur'an-ı Kerim, o sırada yaptıkları duayı şöyle bildirir:",
+   "metin": "Çok eski bir zamana gidelim. Aynı vadide, Hz. İbrahim ile oğlu Hz. İsmail, Kâbe'nin duvarlarını yükseltiyordu.",
+   "bosluk": 1.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kur'an-ı Kerim, o sırada yaptıkları duayı şöyle bildirir:",
    "bosluk": 0.35
   },
   {
@@ -159,7 +164,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Bir dua, Kâbe'nin yanında yapılmıştı. Bir müjde, asırlar sonra verilmişti. Şimdi, duanın yapıldığı aynı şehirde, bir çocuk doğmuştu.",
+   "metin": "Bir dua, Kâbe'nin yanında yapılmıştı. Bir müjde, asırlar sonra verilmişti. Şimdi, duanın yapıldığı aynı şehirde, Peygamber Efendimiz dünyaya gelmişti.",
    "bosluk": 0.5
   },
   {
@@ -174,7 +179,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Aradan elli yılı aşkın bir zaman geçti. O çocuk büyüdü. Allah'ın elçisi oldu. Ve Şam topraklarına bir mektup gönderdi.",
+   "metin": "Aradan elli yılı aşkın bir zaman geçti. Peygamber Efendimiz, Allah'ın elçisi olarak görevlendirilmişti. Ve Şam topraklarına bir mektup gönderdi.",
    "bosluk": 0.5
   },
   {
@@ -204,7 +209,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Annesinin gördüğü ışık, Şam'a uzanmıştı. Yıllar sonra, oğlunun sözü de Şam'a ulaşmıştı.",
+   "metin": "Annesinin gördüğü ışık, Şam'a uzanmıştı. Yıllar sonra, Peygamber Efendimiz'in sözü de Şam'a ulaşmıştı.",
    "bosluk": 0.5
   },
   {
@@ -229,7 +234,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Âmine, kayınpederi Abdülmuttalib'e haber gönderdi. Bir torunu olmuştu.",
+   "metin": "Hz. Âmine, kayınpederi Abdülmuttalib'e haber gönderdi. Bir torunu olmuştu.",
    "bosluk": 0.5
   },
   {
@@ -239,7 +244,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Şimdi Abdullah'ın çocuğu dünyaya gelmişti.",
+   "metin": "Şimdi Abdullah'ın emaneti dünyaya gelmişti.",
    "bosluk": 0.5
   },
   {
@@ -254,7 +259,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Fakat önce, bu çocuğun bir adı olmalıydı. Ve seçilen isim, Mekke'de herkesin alışık olduğu bir isim değildi.",
+   "metin": "Fakat önce, Peygamber Efendimiz'e bir isim verilmeliydi. Ve seçilen isim, Mekke'de herkesin alışık olduğu bir isim değildi.",
    "bosluk": 1.0
   },
   {
@@ -289,7 +294,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Muhammed ismi, Kur'an-ı Kerim'de dört kez geçer. Bugün ise dünyanın her yerinde, günün her saatinde anılır. Her ezanda. Her namazda. Babasını hiç görmemiş bir çocuğun ismi.",
+   "metin": "Muhammed ismi, Kur'an-ı Kerim'de dört kez geçer. Bugün ise dünyanın her yerinde, günün her saatinde anılır. Her ezanda. Her namazda. Babasını hiç görmeden dünyaya gelen Peygamber Efendimiz'in ismi.",
    "bosluk": 0.5
   },
   {
@@ -314,7 +319,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "İlk günlerde onu annesi emzirdi. Kısa bir süre de Süveybe adında bir kadın emzirdi. Süveybe, çocuğun amcası Ebû Leheb'in cariyesiydi.",
+   "metin": "İlk günlerde Peygamber Efendimiz'i annesi emzirdi. Kısa bir süre de Süveybe adında bir kadın emzirdi. Süveybe, amcası Ebû Leheb'in cariyesiydi.",
    "bosluk": 0.5
   },
   {
@@ -334,7 +339,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Süveybe, amcası Hamza'yı da emzirmişti. Böylece Hamza, onun hem amcası hem sütkardeşi oldu. Bu çocuk büyüyüp zor günler yaşadığında, yanında duracak en cesur insanlardan biri, işte o Hamza olacaktı.",
+   "metin": "Süveybe, amcası Hamza'yı da emzirmişti. Böylece Hamza, onun hem amcası hem sütkardeşi oldu. Peygamber Efendimiz zor günler yaşadığında, yanında duracak en cesur insanlardan biri, işte o Hamza olacaktı.",
    "bosluk": 0.5
   },
   {
@@ -344,7 +349,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Sahih Müslim'de aktarılan bilgiye göre, çocuk babasının vefatından sonra dünyaya gelince ona Ümmü Eymen baktı. O büyüyene kadar yanında oldu. Peygamber Efendimiz büyüdüğünde onu hürriyetine kavuşturacak, ömrü boyunca da ziyaret edecekti.",
+   "metin": "Sahih Müslim'de aktarılan bilgiye göre, Peygamber Efendimiz babasının vefatından sonra dünyaya gelince ona Hz. Ümmü Eymen baktı. O büyüyene kadar yanında oldu. Efendimiz büyüdüğünde onu hürriyetine kavuşturacak, ömrü boyunca da ziyaret edecekti.",
    "bosluk": 0.5
   },
   {
@@ -359,7 +364,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Yetimliği küçük yaşta tanıyan o çocuk, büyüdüğünde bütün yetimleri düşünecekti. Peygamber Efendimiz,",
+   "metin": "Yetimliği küçük yaşta tanıyan Peygamber Efendimiz, bütün yetimleri düşünürdü. Bir hadisinde,",
    "bosluk": 0.35
   },
   {
@@ -374,7 +379,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "O evde bir yetim, sahipsiz bırakılmamıştı. Peki öyleyse, neden oradan ayrılacaktı?",
+   "metin": "Peygamber Efendimiz, o evde sevgi ve himaye içindeydi. Peki öyleyse, neden oradan ayrılacaktı?",
    "bosluk": 1.0
   },
   {
@@ -399,12 +404,12 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Üstelik kısa bir ayrılık da değildi. Siyer kaynaklarına göre bu çocuk, dört beş yaşına kadar çölde kalacaktı.",
+   "metin": "Üstelik kısa bir ayrılık da değildi. Siyer kaynaklarına göre Peygamber Efendimiz, dört beş yaşına kadar çölde kalacaktı.",
    "bosluk": 0.5
   },
   {
    "ses": "anlatici",
-   "metin": "Âmine, eşini bir yolculukta kaybetmişti. Şimdi oğlu da bir yolculuğa çıkacaktı.",
+   "metin": "Hz. Âmine, eşini bir yolculukta kaybetmişti. Şimdi Peygamber Efendimiz de bir yolculuğa çıkacaktı.",
    "bosluk": 1.0
   },
   {
@@ -414,7 +419,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Bu iş, onların geçim kapısıydı. Karşılığını da çoğunlukla çocuğun babasından beklerlerdi. Bu yüzden her kapıda aynı şeyi öğrenmek istiyorlardı: Bu çocuğun babası kim?",
+   "metin": "Bu iş, onların geçim kapısıydı. Karşılığını da çoğunlukla çocuğun babasından beklerlerdi. Bu yüzden her kapıda aynı şeyi öğrenmek istiyorlardı: Çocuğun babası kim?",
    "bosluk": 0.5
   },
   {
@@ -424,7 +429,7 @@
   },
   {
    "ses": "anlatici",
-   "metin": "Bir evde ise, babasını hiç görmemiş bir çocuk vardı.",
+   "metin": "Bir evde ise, babasını hiç görmemiş olan Peygamber Efendimiz vardı.",
    "bosluk": 0.5
   },
   {
