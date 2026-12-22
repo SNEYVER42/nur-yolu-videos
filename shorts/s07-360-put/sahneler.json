@@ -1,0 +1,126 @@
+{
+ "tts": "shorts/s07-360-put/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.35,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g11.jpg",
+   "z": [
+    1.0,
+    1.05
+   ],
+   "yazi": [
+    {
+     "metin": "360",
+     "y": 330,
+     "boy": 420,
+     "say": 1.6,
+     "an": 0.5,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g55.jpg",
+   "z": [
+    1.036,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g10.jpg",
+   "z": [
+    1.0,
+    1.042
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g42.jpg",
+   "z": [
+    1.0,
+    1.045
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h137.jpg",
+   "z": [
+    1.039,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h136.jpg",
+   "z": [
+    1.0,
+    1.052
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "رَبَّنَا تَقَبَّلْ مِنَّا",
+    "إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ"
+   ],
+   "meal": "“Ey Rabbimiz! Bizden kabul buyur. Şüphesiz Sen hakkıyla işitensin, hakkıyla bilensin.”",
+   "kaynak": "Bakara Sûresi, 127"
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_yukselen_darbe",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "mesale",
+   0,
+   0,
+   "ortam"
+  ],
+  [
+   "kalabalik",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "tas_yerlestirme_uzun",
+   4,
+   0,
+   "olay"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   5,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   6,
+   2.0,
+   "hafif"
+  ]
+ ]
+}

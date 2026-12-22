@@ -1,0 +1,192 @@
+{
+ "tts": "shorts/s06-kayip-zemzem/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.35,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g56.jpg",
+   "z": [
+    1.0,
+    1.042
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g20.jpg",
+   "z": [
+    1.038,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g14.jpg",
+   "z": [
+    1.0,
+    1.025
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g93.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g57.jpg",
+   "z": [
+    1.05,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h123.jpg",
+   "z": [
+    1.0,
+    1.048
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g29.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g15.jpg",
+   "z": [
+    1.034,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g58.jpg",
+   "z": [
+    1.0,
+    1.049
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g19.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g80.jpg",
+   "z": [
+    1.043,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g16.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 12,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h124.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_gizem",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "tas_yerlestirme_uzun",
+   2,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   6,
+   0,
+   "ortam"
+  ],
+  [
+   "kazma_tas",
+   8,
+   1.2,
+   "olay"
+  ],
+  [
+   "kazma_tas",
+   8,
+   2.6,
+   "olay"
+  ],
+  [
+   "kalabalik",
+   9,
+   0,
+   "hafif"
+  ],
+  [
+   "kazma_tas",
+   11,
+   1.6,
+   "vurgu"
+  ],
+  [
+   "vurgu_darbe_uzun",
+   11,
+   3.2,
+   "olay"
+  ],
+  [
+   "su_fiskirma",
+   12,
+   0,
+   "hafif"
+  ]
+ ]
+}

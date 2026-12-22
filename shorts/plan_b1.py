@@ -116,7 +116,7 @@ P = {
   ("suyun fışkırdığını gördü.", "g12", {}),
   ("Bu su, Zemzem'di.", "g50", {})],
   efekt=[["vurgu_gizem", 0, 0, "olay"], ["col_ruzgari", 1, 0, "hafif"], ["vurgu_huzun", 3, 0, "hafif"], ["col_ruzgari", 5, 0, "hafif"], ["vurgu_gizem", 7, 0, "hafif"], ["vurgu_ilahi_isik", 10, 0, "olay"], ["su_fiskirma", 12, -0.2, "vurgu"], ["vurgu_ilahi_isik", 13, -0.1, "hafif"]],
-  kapak=("g26", ["HZ. HACER", "NEDEN KOŞTU?"])),
+  kapak=("g49", ["HZ. HACER", "NEDEN KOŞTU?"])),
 }
 
 

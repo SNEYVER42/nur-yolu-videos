@@ -1,0 +1,181 @@
+{
+ "tts": "shorts/s03-sahibi/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.35,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g_s10.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g36.jpg",
+   "z": [
+    1.052,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g79.jpg",
+   "z": [
+    1.0,
+    1.05
+   ],
+   "yazi": [
+    {
+     "metin": "200 DEVE",
+     "y": 330,
+     "boy": 190,
+     "an": 1.2,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g78.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g75.jpg",
+   "z": [
+    1.05,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g54.jpg",
+   "z": [
+    1.0,
+    1.039
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g76-sol.jpg",
+   "z": [
+    1.0,
+    1.048
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g77.jpg",
+   "z": [
+    1.053,
+    1.0
+   ],
+   "gecis": 0.15
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g76-sag.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g37.jpg",
+   "z": [
+    1.0,
+    1.048
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g13.jpg",
+   "z": [
+    1.022,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g02.jpg",
+   "z": [
+    1.0,
+    1.051
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "fil_adim",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "vurgu_yukselen_darbe",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "deve_suru",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "mesale",
+   4,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   6,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_darbe_uzun",
+   7,
+   -0.1,
+   "olay"
+  ],
+  [
+   "gece_col",
+   9,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   11,
+   -0.1,
+   "hafif"
+  ]
+ ]
+}

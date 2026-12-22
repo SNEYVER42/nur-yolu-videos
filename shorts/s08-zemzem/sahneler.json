@@ -1,0 +1,178 @@
+{
+ "tts": "shorts/s08-zemzem/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.35,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g26.jpg",
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g43.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g92.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g45.jpg",
+   "z": [
+    1.0,
+    1.043
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g46.jpg",
+   "z": [
+    1.045,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g51.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g47.jpg",
+   "z": [
+    1.0,
+    1.039
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "sa'y"
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g09.jpg",
+   "z": [
+    1.0,
+    1.035
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g87.jpg",
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g48.jpg",
+   "z": [
+    1.046,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g49.jpg",
+   "z": [
+    1.0,
+    1.051
+   ]
+  },
+  {
+   "parca": 12,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g12.jpg",
+   "z": [
+    1.0,
+    1.022
+   ]
+  },
+  {
+   "parca": 13,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g50.jpg",
+   "z": [
+    1.031,
+    1.0
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_gizem",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "col_ruzgari",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   5,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   7,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   10,
+   0,
+   "olay"
+  ],
+  [
+   "su_fiskirma",
+   12,
+   -0.2,
+   "vurgu"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   13,
+   -0.1,
+   "hafif"
+  ]
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "tts": "shorts/s04-fil/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.35,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g81.jpg",
+   "z": [
+    1.0,
+    1.047
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g07.jpg",
+   "z": [
+    1.052,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g08.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g82.jpg",
+   "z": [
+    1.0,
+    1.037
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g83.jpg",
+   "z": [
+    1.032,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g85.jpg",
+   "z": [
+    1.0,
+    1.043
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g_s11.jpg",
+   "z": [
+    1.0,
+    1.047
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
+    "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ"
+   ],
+   "meal": "“Rabbinin fil sahiplerine neler yaptığını görmedin mi? Onların tuzaklarını boşa çıkarmadı mı?”",
+   "kaynak": "Fîl Sûresi, 1–2"
+  },
+  {
+   "parca": 8,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+    "تَرْمِيهِمْ بِحِجَارَةٍ مِنْ سِجِّيلٍ"
+   ],
+   "meal": "“Üzerlerine sürü sürü kuşlar gönderdi. Onlara siccîlden taşlar atıyorlardı.”",
+   "kaynak": "Fîl Sûresi, 3–4 · siccîl: pişmiş çamur"
+  },
+  {
+   "parca": 9,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "فَجَعَلَهُمْ كَعَصْفٍ مَأْكُولٍ"
+   ],
+   "meal": "“Böylece onları yenilip çiğnenmiş ekin yaprakları gibi yaptı.”",
+   "kaynak": "Fîl Sûresi, 5"
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g39.jpg",
+   "z": [
+    1.038,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g38.jpg",
+   "z": [
+    1.0,
+    1.052
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_darbe_uzun",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "fil_adim",
+   1,
+   0,
+   "olay"
+  ],
+  [
+   "ordu_yuruyus",
+   1,
+   0.5,
+   "hafif"
+  ],
+  [
+   "fil_bogurmesi",
+   2,
+   4.6,
+   "hafif"
+  ],
+  [
+   "fil_adim",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_darbe_uzun",
+   4,
+   1.3,
+   "olay"
+  ],
+  [
+   "kus_suru",
+   5,
+   0.3,
+   "olay"
+  ],
+  [
+   "gok_gurultusu",
+   6,
+   0,
+   "hafif"
+  ],
+  [
+   "kus_suru",
+   8,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   10,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   11,
+   -0.1,
+   "hafif"
+  ]
+ ]
+}

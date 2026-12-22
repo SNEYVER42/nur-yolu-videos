@@ -245,15 +245,18 @@ def main():
         return im
 
     # altyazı: 3 kelimelik gruplar, konuşulan kelime sarı; ayet kartında yok (meal kartta yazılı)
+    # satır 1180 pikseli geçmez (kenara değmez); "Hz." isminden ayrılmaz
+    afont = ImageFont.truetype(os.path.join(FONT, "ArchivoBlack-Regular.ttf"), 76)
     gruplar, cur = [], []
     for w in ws:
+        if cur and (len(cur) == 3 or (len(cur) == 2 and w["text"] == "Hz.") or afont.getlength(" ".join(x["text"] for x in cur + [w])) > 1180):
+            gruplar.append(cur); cur = []
         cur.append(w)
-        if len(cur) == 3 or re.search(r"[.,:;!?]$", w["text"]):
+        if re.search(r"[.,:;!?]$", w["text"]) and w["text"] != "Hz.":
             gruplar.append(cur); cur = []
     if cur:
         gruplar.append(cur)
     ayet_ar = [(s["bas"], s["son"]) for s in sh if s["tip"] == "ayet"]
-    afont = ImageFont.truetype(os.path.join(FONT, "ArchivoBlack-Regular.ttf"), 76)
     acache = {}
 
     def altyazi(gi, j):
