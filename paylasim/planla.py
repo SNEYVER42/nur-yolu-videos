@@ -19,7 +19,9 @@ def gql(q, v=None):
 
 org, = gql("{account{organizations{id}}}")["account"]["organizations"]
 org = org["id"]
-kanal = {c["service"]: c["id"] for c in gql("query($o:OrganizationId!){channels(input:{organizationId:$o}){id service}}", {"o": org})["channels"]}
+kanallar = gql("query($o:OrganizationId!){channels(input:{organizationId:$o}){id service name displayName}}", {"o": org})["channels"]
+kanal = {c["service"]: c["id"] for c in kanallar}
+print("SONUC hesaplar", [(c["service"], c["name"], c["displayName"]) for c in kanallar])
 
 def gonderiler(c):  # shortcut: ilk 100 gönderi, kanal 100'ü geçince sayfalama ekle
     d = gql("query($o:OrganizationId!,$c:[ChannelId!]){posts(input:{organizationId:$o,filter:{channelIds:$c,status:[scheduled,sending,sent,draft,error]},sort:[{field:dueAt,direction:desc}]},first:100){edges{node{id status dueAt text assets{source}}}}}", {"o": org, "c": [c]})
