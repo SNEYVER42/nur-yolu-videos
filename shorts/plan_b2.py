@@ -105,7 +105,7 @@ o.P = {
   ("Bir annenin, çocuğunun iyiliği için kabul ettiği bir ayrılıktı.", "h072", {}),
   ("Siyer kaynaklarına göre Peygamber Efendimiz, dört beş yaşına kadar çölde kalacaktı.", "h095", {})],
   efekt=[["vurgu_huzun", 0, 0, "olay"], ["col_ruzgari", 0, 0, "ortam"], ["kalabalik", 1, 0, "hafif"], ["col_ruzgari", 3, 0, "hafif"], ["vurgu_darbe", 5, "dil", "hafif"], ["kalabalik", 6, 0, "ortam"], ["mesale", 7, 0, "ortam"], ["vurgu_huzun", 8, 0, "hafif"], ["col_ruzgari", 10, 0, "hafif"]],
-  kapak=("h139", ["PEYGAMBERİMİZ", "NEDEN ÇÖLDE BÜYÜDÜ?"])),
+  kapak=("h139", ["PEYGAMBERİMİZ", "NEDEN ÇÖLDE?"])),
  "s15-ummu-eymen": dict(kesim=[EK("Peygamber Efendimiz, bu kadını ömrü boyunca ziyaret etti."), [S("9:56.61"), S("10:16.87")],
    EK("Efendimiz'in vefatından sonra, Halife Ebû Bekir ile Ömer onu ziyarete gitti. Onları görünce ağladı. Vahiy artık kesildi, ona ağlıyorum, dedi. Onlar da onunla birlikte ağladılar.")], sahne=[
   ("Peygamber Efendimiz, bu kadını ömrü boyunca ziyaret etti.", "h087", soru("BU KADIN", "KİMDİ?", 1300)),
@@ -120,7 +120,7 @@ o.P = {
   ("Vahiy artık kesildi, ona ağlıyorum, dedi.", "h028", kay("Müslim, Fezâilü's-sahâbe 103")),
   ("Onlar da onunla birlikte ağladılar.", "h127", {})],
   efekt=[["vurgu_gizem", 0, 0, "olay"], ["col_ruzgari", 0, .5, "ortam"], ["mesale", 1, 0, "ortam"], ["vurgu_darbe", 2, .6, "hafif"], ["vurgu_ilahi_isik", 4, 0, "hafif"], ["col_ruzgari", 6, 0, "hafif"], ["vurgu_huzun", 8, 0, "hafif"], ["gece_col", 9, 0, "ortam"], ["vurgu_huzun", 10, 0, "hafif"]],
-  kapak=("h087", ["PEYGAMBERİMİZ ONU", "NEDEN ZİYARET ETTİ?"])),
+  kapak=("h087", ["BU KADIN", "KİMDİ?"])),
  "s16-hamza": dict(kesim=[EK("Hamza, Peygamber Efendimiz'in hem amcası, hem kardeşiydi. Peki nasıl?"), [S("9:10.33"), S("9:20.73")], [S("9:25.55"), S("9:33.77")], [S("9:39.31"), S("9:54.19")]], sahne=[
   ("Hamza, Peygamber Efendimiz'in hem amcası, hem kardeşiydi. Peki nasıl?", "h085", soru("HZ. HAMZA", "NEDEN KARDEŞİ?", 1300)),
   ("İlk günlerde Peygamber Efendimiz'i annesi emzirdi.", "h082", {}),
