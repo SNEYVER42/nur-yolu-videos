@@ -1,6 +1,6 @@
 # Nur Yolu — 2. bölüm Shorts'ları: YouTube yükleme paketi
 
-YouTube: Studio'dan elle planlanır, 20:00. Instagram 20:30 ve TikTok 21:15 Buffer'dan otomatik.
+YouTube: Studio'dan elle planlanır, 20:00. TikTok telefondan ya da TikTok Studio'dan elle (tanitim/tiktok-elle.md). Instagram 20:30 Buffer'dan otomatik.
 Her videoda aynı: İlgili video = 2. bölüm · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet
 
 ## 9. Hz. Âmine'nin Gördüğü Nur Nereye Uzandı?

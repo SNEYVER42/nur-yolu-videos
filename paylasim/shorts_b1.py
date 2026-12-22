@@ -48,12 +48,12 @@ def yaz(V, bolum, md_ad, ilk, bag, plana=True):
     """yükleme paketini (md) yazar; plana=True ise plan.json'a da ekler (paylas.yml live onu Buffer'a sokar)"""
     f = K + "paylasim/plan.json"
     plan = [p for p in json.load(open(f, encoding="utf-8")) if p["dosya"] not in {v[0] + ".mp4" for v in V}]
-    md = [f"# Nur Yolu — {bolum}. bölüm Shorts'ları: YouTube yükleme paketi", "", "YouTube: Studio'dan elle planlanır, 20:00. Instagram 20:30 ve TikTok 21:15 Buffer'dan otomatik.",
+    md = [f"# Nur Yolu — {bolum}. bölüm Shorts'ları: YouTube yükleme paketi", "", "YouTube: Studio'dan elle planlanır, 20:00. TikTok telefondan ya da TikTok Studio'dan elle (tanitim/tiktok-elle.md). Instagram 20:30 Buffer'dan otomatik.",
           f"Her videoda aynı: İlgili video = {bolum}. bölüm · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet", ""]
     for i, (ad, gun, baslik, metin, kaynak, et, yet, yorum) in enumerate(V, ilk):
         assert len(baslik) <= 60 and len(yet) <= 500, (ad, len(baslik))
         d = date.fromisoformat(gun)
-        if plana: plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "tiktok": gun + "T21:15:00+03:00", "baslik": baslik, "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
+        if plana: plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "baslik": baslik, "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
                      "metin": f"{metin}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}",
                      "metin_yt": f"{metin}\n\n{bag}\nKaynak: {kaynak}\n{ORTAK}\n\n{et} #shorts"})
         md += [f"## {i}. {baslik}", "", f"**Gün:** {d.day} {AY[d.month]} {d.year} {GUN[d.weekday()]}, 20:00", "", "Başlık", "```", baslik, "```", "Açıklama", "```", metin, "",

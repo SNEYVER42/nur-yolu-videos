@@ -2,7 +2,7 @@ name: paylas
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: 'dry | live | youtube-sil', default: 'dry'}
+      mode: {description: 'dry | live | youtube-sil | tiktok-sil', default: 'dry'}
 permissions: {contents: read}
 concurrency: paylas
 jobs:

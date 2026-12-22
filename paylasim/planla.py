@@ -43,10 +43,13 @@ def gonder(is_, tip, ek, svc, v, zaman):
         "assets": [{"video": {"url": RAW + v["dosya"], "metadata": {"thumbnailOffset": v["kapak_ms"]}}}], "metadata": meta}})
     print("SONUC yanıt", svc, r)
 
-if os.environ.get("MODE") == "youtube-sil":  # YouTube Shorts'larını kullanıcı Studio'dan elle planlıyor (22.12.2026 23:54)
-    for p in [p for p in cek(kanal["youtube"]) if p["status"] == "scheduled"]:
-        print("SONUC siliniyor", p["dueAt"], p["assets"][0]["source"].split("/")[-1], gql("mutation($i:DeletePostInput!){deletePost(input:$i){__typename ... on MutationError{message}}}", {"i": {"id": p["id"]}}))
-    print("SONUC YouTube'da kalan planlı:", [p["dueAt"] for p in cek(kanal["youtube"]) if p["status"] == "scheduled"])
+MODE = os.environ.get("MODE", "")
+if MODE in ("youtube-sil", "tiktok-sil"):  # kullanıcı bunları elle paylaşıyor (YouTube 22.12.2026, TikTok 23.12.2026: Buffer'dan çıkan video 0 izlenme aldı)
+    svc = MODE[:-4]
+    for p in [p for p in cek(kanal[svc]) if p["status"] == "scheduled"]:
+        print("SONUC siliniyor", svc, p["dueAt"], p["assets"][0]["source"].split("/")[-1], gql("mutation($i:DeletePostInput!){deletePost(input:$i){__typename ... on MutationError{message}}}", {"i": {"id": p["id"]}}))
+    print("SONUC", svc, "kalan planlı:", [p["dueAt"] for p in cek(kanal[svc]) if p["status"] == "scheduled"])
+    print("SONUC instagram planlı (dokunulmadı):", sorted(p["dueAt"] for p in cek(kanal["instagram"]) if p["status"] == "scheduled"))
     sys.exit()
 
 for v in json.load(open("paylasim/plan.json", encoding="utf-8")):
