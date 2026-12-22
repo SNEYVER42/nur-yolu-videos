@@ -2,6 +2,7 @@
 import math, random
 import numpy as np, cv2
 import cairocffi as cairo
+import k as _mk
 from k import *
 
 
@@ -148,8 +149,18 @@ if not __import__("os").path.exists(_AR):
     _AR = "/usr/share/fonts/truetype/freefont/FreeSerif.ttf"
 
 
+_IRI = {}  # id(görüntü) -> (görüntü, aynı yazının büyük çizimi): OLCEK > 1 iken harfler bulanıklaşmasın
+
+
 def arabic_rgba(s, size, color=(214, 178, 90), font=_AR):
     """Arapça metni raqm ile bağlı harflerle RGBA döndürür."""
+    im = _arabic(s, size, color, font)
+    if _mk.OLCEK > 1:
+        _IRI[id(im)] = (im, _arabic(s, size * 2, color, font))
+    return im
+
+
+def _arabic(s, size, color, font):
     from PIL import Image, ImageDraw, ImageFont
     f = ImageFont.truetype(font, size, layout_engine=ImageFont.Layout.RAQM)
     bb = f.getbbox(s, direction="rtl")
@@ -163,6 +174,13 @@ def arabic_rgba(s, size, color=(214, 178, 90), font=_AR):
 
 def paste(c, bgra, x, y, a=1.0):
     h, w = bgra.shape[:2]
+    if id(bgra) in _IRI:
+        b2 = _IRI[id(bgra)][1]
+        bh, bw = b2.shape[:2]
+        c.save(); c.translate(x, y); c.scale(0.5, 0.5)
+        c.set_source_surface(cairo.ImageSurface.create_for_data(memoryview(b2.reshape(-1)), cairo.FORMAT_ARGB32, bw, bh), -bw / 2, -bh / 2)
+        c.paint_with_alpha(a); c.restore()
+        return
     s = cairo.ImageSurface.create_for_data(memoryview(bgra.reshape(-1)), cairo.FORMAT_ARGB32, w, h)
     c.set_source_surface(s, x - w / 2, y - h / 2)
     c.paint_with_alpha(a)

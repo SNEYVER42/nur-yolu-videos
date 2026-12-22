@@ -308,7 +308,7 @@ def pano(c, t, d, p):
 SABLON = {k: globals()[k] for k in ["kandil", "ayet", "diyalog", "secim", "kartlar", "mekanik", "katman", "topo", "cam", "pano"]}
 POST = {
     "kandil": lambda im, t: vignette(grain(im, 5, int(t * 10)), 0.45),
-    "ayet": lambda im, t: vignette(grain(im, 4, int(t * 10)), 0.5),
+    "ayet": lambda im, t: vignette(grain(im, 3, 1), 0.5),
     "diyalog": lambda im, t: vignette(im, 0.3),
     "secim": lambda im, t: vignette(glow(grain(im, 6, int(t * 15)), 0.4, 30), 0.5),
     "kartlar": lambda im, t: vignette(grain(im, 6, int(t * 18)), 0.5),

@@ -9,6 +9,7 @@ import sys, os, json, importlib, subprocess, multiprocessing as mp
 import numpy as np, cv2
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import k as motor_k  # noqa: E402
 from k import W, H, FPS, new, to_bgr, paint_img, grain, seg, ease, cl  # noqa: E402
 import ek  # noqa: E402
 import katalog, param, gorsel  # noqa: E402
@@ -42,6 +43,7 @@ def yukle(klasor):
         elif tip != "kod":
             raise ValueError(f"sahne {i}: tip hazir|param|gorsel|klip|kod olmalı")
     plan["sure"] = sure
+    motor_k.OLCEK = plan.get("olcek", 1.0)
     return plan
 
 
@@ -106,7 +108,10 @@ def sahne_kare(i, t):
         n = max(int(cap.get(cv2.CAP_PROP_FRAME_COUNT)) - 1, 0)
         cap.set(cv2.CAP_PROP_POS_FRAMES, min(int((s.get("ofset", 0.0) + tr) * cap.get(cv2.CAP_PROP_FPS)), n))
         ok, img = cap.read()
-        return cv2.resize(img, (W, H), interpolation=cv2.INTER_AREA) if ok else np.zeros((H, W, 3), np.uint8)
+        gw, gh = round(W * motor_k.OLCEK), round(H * motor_k.OLCEK)
+        if ok and img.shape[1] != gw:
+            img = cv2.resize(img, (gw, gh), interpolation=cv2.INTER_AREA if img.shape[1] > gw else cv2.INTER_LANCZOS4)
+        return img if ok else np.zeros((gh, gw, 3), np.uint8)
     srf, c = new()
     if tip == "hazir":
         ad, setup, draw, post = katalog.stil(s["stil"])
@@ -178,7 +183,7 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     out = os.path.join(klasor, "cikti", f"{ad}.mp4")
     n = int(plan["sure"] * FPS)
     kareler = range(n)
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{round(W * motor_k.OLCEK)}x{round(H * motor_k.OLCEK)}", "-r", str(FPS), "-i", "-"]
     ses = plan.get("ses")
     fon = plan.get("fon")
     if parca:  # (i, adet): sessiz parça
@@ -192,7 +197,7 @@ def render(klasor, plan, caps, parca=None, girdi=None):
         cmd += ["-i", os.path.join(klasor, ses)]
     if fon:
         cmd += ["-stream_loop", "-1", "-i", os.path.join(klasor, fon)]
-    vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:0.45"
+    vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:{0.45 if motor_k.OLCEK == 1 else 0.25}"
     if ses and fon:
         db = plan.get("fon_db", -24)
         cmd += ["-filter_complex", f"[2:a]volume={db}dB[f];[f][1:a]sidechaincompress=threshold=0.03:ratio=3:release=400[d];[1:a][d]amix=inputs=2:duration=first:normalize=0,apad[a]" + ("" if girdi else f";[0:v]{vf}[v]"),
@@ -205,7 +210,7 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     if girdi:  # parçalar zaten kodlandı: video kopyalanır
         cmd += ["-c:v", "copy"]
     else:
-        cmd += ["-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-maxrate", "16M", "-bufsize", "32M", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+        cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "16", "-maxrate", "20M", "-bufsize", "40M", "-pix_fmt", "yuv420p", "-r", str(FPS)]
     if ses:
         cmd += ["-c:a", "aac", "-b:a", "192k", "-t", f"{n / FPS:.3f}"]  # ses kısa kalırsa sessizlikle uzar
     cmd += ["-movflags", "+faststart", out]

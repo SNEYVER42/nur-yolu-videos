@@ -4,6 +4,7 @@ import numpy as np, cv2
 import cairocffi as cairo
 
 W, H, FPS, DUR = 1920, 1080, 30, 10.0
+OLCEK = 1.0  # plan.json "olcek": 4/3 → tasarım 1920x1080 kalır, çizim doğrudan 2560x1440 yapılır
 PI = math.pi
 
 
@@ -35,13 +36,15 @@ def lerp(a, b, u):
 
 
 def new():
-    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
-    return s, cairo.Context(s)
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, round(W * OLCEK), round(H * OLCEK))
+    c = cairo.Context(s)
+    c.scale(OLCEK, OLCEK)
+    return s, c
 
 
 def to_bgr(s):
     s.flush()
-    a = np.ndarray((H, W, 4), np.uint8, s.get_data())
+    a = np.ndarray((s.get_height(), s.get_width(), 4), np.uint8, s.get_data())
     return a[:, :, :3].copy()
 
 
@@ -57,8 +60,11 @@ def surf_from_bgr(img):
 
 def paint_img(c, img, alpha=1.0):
     s = surf_from_bgr(img)
+    c.save()
+    c.scale(W / img.shape[1], H / img.shape[0])  # doku hangi boyda olursa olsun kareyi doldurur
     c.set_source_surface(s, 0, 0)
     c.paint_with_alpha(alpha)
+    c.restore()
 
 
 def noise(seed, scale, w=W, h=H):
@@ -95,8 +101,9 @@ def paper(base, seed=1, var=0.10, burn=0.0, fiber=0.05):
 
 def grain(img, amt=10, seed=0):
     r = np.random.default_rng(seed)
-    g = r.integers(-amt, amt + 1, (H // 2, W // 2), dtype=np.int16)
-    g = cv2.resize(g, (W, H), interpolation=cv2.INTER_NEAREST)
+    h, w = img.shape[:2]
+    g = r.integers(-amt, amt + 1, (h // 2, w // 2), dtype=np.int16)
+    g = cv2.resize(g, (w, h), interpolation=cv2.INTER_NEAREST)
     return np.clip(img.astype(np.int16) + g[:, :, None], 0, 255).astype(np.uint8)
 
 
@@ -112,11 +119,12 @@ _VIG = {}
 
 
 def vignette(img, k=0.35):
-    if k not in _VIG:
-        yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-        d = ((xx - W / 2) / (W / 2)) ** 2 + ((yy - H / 2) / (H / 2)) ** 2
-        _VIG[k] = (1 - k * np.clip(d, 0, 1.5) / 1.5)[:, :, None]
-    return (img * _VIG[k]).astype(np.uint8)
+    h, w = img.shape[:2]
+    if (k, w) not in _VIG:
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
+        d = ((xx - w / 2) / (w / 2)) ** 2 + ((yy - h / 2) / (h / 2)) ** 2
+        _VIG[k, w] = (1 - k * np.clip(d, 0, 1.5) / 1.5)[:, :, None]
+    return (img * _VIG[k, w]).astype(np.uint8)
 
 
 # ---------------- şekiller ----------------
