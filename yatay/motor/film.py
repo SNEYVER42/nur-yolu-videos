@@ -77,6 +77,7 @@ def altyazi_grupla(ws, n=3, maxc=24):
 def _init(plan, klasor, caps):
     global PLAN, KLASOR, CAPS
     PLAN, KLASOR, CAPS = plan, klasor, caps
+    motor_k.OLCEK = plan.get("olcek", 1.0)  # alt süreç modülü baştan yükleyebilir (forkserver/spawn)
 
 
 def _sahne_no(t):
@@ -221,6 +222,7 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     with mp.Pool(os.cpu_count() or 2, initializer=_init, initargs=(plan, klasor, caps)) as pool:
         for k_, img in enumerate(pool.imap(kare, kareler, chunksize=4)):
+            assert img.shape == (round(H * motor_k.OLCEK), round(W * motor_k.OLCEK), 3), f"kare {k_}: boyut {img.shape}"
             ff.stdin.write(img.tobytes())
             if k_ % (FPS * 10) == 0:
                 print(f"{(kareler[0] + k_) / FPS:.0f}/{plan['sure']:.0f} sn", flush=True)

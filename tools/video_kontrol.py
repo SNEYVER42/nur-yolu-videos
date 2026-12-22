@@ -24,6 +24,8 @@ sure = float(pr["format"]["duration"])
 rap.append(f"Görüntü: {v['width']}x{v['height']} {v['r_frame_rate']} fps, {v['codec_name']}; süre {sure:.1f} sn (plan {plan['sure']:.1f}); boyut {int(pr['format']['size']) / 1e9:.2f} GB")
 if (v["width"], v["height"]) != (2560, 1440):
     hata.append("çözünürlük 2560x1440 değil")
+if abs(float(v.get("duration", sure)) - plan["sure"]) > 1.5:  # ses tam olsa da görüntü kısa kalabilir
+    hata.append(f"görüntü akışı {float(v['duration']):.1f} sn, plan {plan['sure']:.1f}")
 if abs(sure - plan["sure"]) > 1.5:
     hata.append(f"süre plandan farklı ({sure:.1f} / {plan['sure']:.1f})")
 if not a:
