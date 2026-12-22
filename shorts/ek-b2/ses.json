@@ -1,0 +1,802 @@
+{
+"words": [
+{
+"text": "Hz.",
+"start": 0.0,
+"end": 0.48,
+"type": "word"
+},
+{
+"text": "Âmine'nin",
+"start": 0.56,
+"end": 1.04,
+"type": "word"
+},
+{
+"text": "gördüğünü,",
+"start": 1.12,
+"end": 1.84,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 1.92,
+"end": 2.32,
+"type": "word"
+},
+{
+"text": "Efendimiz",
+"start": 2.4,
+"end": 2.96,
+"type": "word"
+},
+{
+"text": "yıllar",
+"start": 3.0,
+"end": 3.28,
+"type": "word"
+},
+{
+"text": "sonra",
+"start": 3.36,
+"end": 3.68,
+"type": "word"
+},
+{
+"text": "anlattı.",
+"start": 3.76,
+"end": 4.48,
+"type": "word"
+},
+{
+"text": "Bizans",
+"start": 5.2,
+"end": 5.6,
+"type": "word"
+},
+{
+"text": "imparatoru,",
+"start": 5.68,
+"end": 6.48,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 6.64,
+"end": 7.04,
+"type": "word"
+},
+{
+"text": "Efendimiz'i",
+"start": 7.12,
+"end": 7.84,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 7.96,
+"end": 8.08,
+"type": "word"
+},
+{
+"text": "karşı",
+"start": 8.16,
+"end": 8.4,
+"type": "word"
+},
+{
+"text": "savaşan",
+"start": 8.48,
+"end": 8.88,
+"type": "word"
+},
+{
+"text": "adama",
+"start": 8.92,
+"end": 9.2,
+"type": "word"
+},
+{
+"text": "sordu.",
+"start": 9.28,
+"end": 9.92,
+"type": "word"
+},
+{
+"text": "İmparator",
+"start": 10.64,
+"end": 11.2,
+"type": "word"
+},
+{
+"text": "Herakleios'a,",
+"start": 11.28,
+"end": 12.24,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 12.28,
+"end": 12.72,
+"type": "word"
+},
+{
+"text": "Efendimiz'in",
+"start": 12.8,
+"end": 13.36,
+"type": "word"
+},
+{
+"text": "mektubu",
+"start": 13.4,
+"end": 13.76,
+"type": "word"
+},
+{
+"text": "ulaşmıştı.",
+"start": 13.88,
+"end": 14.72,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 15.44,
+"end": 15.6,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 15.68,
+"end": 15.92,
+"type": "word"
+},
+{
+"text": "şunu",
+"start": 16.08,
+"end": 16.32,
+"type": "word"
+},
+{
+"text": "sordu:",
+"start": 16.36,
+"end": 17.04,
+"type": "word"
+},
+{
+"text": "Bunun",
+"start": 17.84,
+"end": 18.08,
+"type": "word"
+},
+{
+"text": "üzerine",
+"start": 18.16,
+"end": 18.64,
+"type": "word"
+},
+{
+"text": "Herakleios",
+"start": 18.72,
+"end": 19.44,
+"type": "word"
+},
+{
+"text": "şöyle",
+"start": 19.52,
+"end": 19.76,
+"type": "word"
+},
+{
+"text": "dedi:",
+"start": 19.84,
+"end": 20.4,
+"type": "word"
+},
+{
+"text": "İnsanlara",
+"start": 20.72,
+"end": 21.28,
+"type": "word"
+},
+{
+"text": "yalan",
+"start": 21.36,
+"end": 21.6,
+"type": "word"
+},
+{
+"text": "söylemeyen,",
+"start": 21.68,
+"end": 22.64,
+"type": "word"
+},
+{
+"text": "Allah",
+"start": 22.72,
+"end": 22.96,
+"type": "word"
+},
+{
+"text": "adına",
+"start": 23.04,
+"end": 23.36,
+"type": "word"
+},
+{
+"text": "da",
+"start": 23.4,
+"end": 23.44,
+"type": "word"
+},
+{
+"text": "yalan",
+"start": 23.52,
+"end": 23.76,
+"type": "word"
+},
+{
+"text": "söylemez.",
+"start": 23.8,
+"end": 24.64,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 25.36,
+"end": 25.84,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 25.92,
+"end": 26.72,
+"type": "word"
+},
+{
+"text": "pazartesi",
+"start": 26.76,
+"end": 27.28,
+"type": "word"
+},
+{
+"text": "orucuna",
+"start": 27.36,
+"end": 27.84,
+"type": "word"
+},
+{
+"text": "neden",
+"start": 27.88,
+"end": 28.16,
+"type": "word"
+},
+{
+"text": "önem",
+"start": 28.24,
+"end": 28.4,
+"type": "word"
+},
+{
+"text": "verirdi?",
+"start": 28.48,
+"end": 29.2,
+"type": "word"
+},
+{
+"text": "Bir",
+"start": 29.92,
+"end": 30.16,
+"type": "word"
+},
+{
+"text": "sebebi",
+"start": 30.24,
+"end": 30.56,
+"type": "word"
+},
+{
+"text": "daha",
+"start": 30.6,
+"end": 30.8,
+"type": "word"
+},
+{
+"text": "vardı.",
+"start": 30.88,
+"end": 31.56,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 31.84,
+"end": 32.24,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 32.32,
+"end": 33.12,
+"type": "word"
+},
+{
+"text": "Ameller,",
+"start": 33.34,
+"end": 34.02,
+"type": "word"
+},
+{
+"text": "pazartesi",
+"start": 34.14,
+"end": 34.7,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 34.78,
+"end": 34.86,
+"type": "word"
+},
+{
+"text": "perşembe",
+"start": 35.02,
+"end": 35.5,
+"type": "word"
+},
+{
+"text": "günleri",
+"start": 35.58,
+"end": 35.98,
+"type": "word"
+},
+{
+"text": "Allah'a",
+"start": 36.14,
+"end": 36.54,
+"type": "word"
+},
+{
+"text": "arz",
+"start": 36.7,
+"end": 36.94,
+"type": "word"
+},
+{
+"text": "olunur.",
+"start": 37.02,
+"end": 37.42,
+"type": "word"
+},
+{
+"text": "Ben,",
+"start": 38.06,
+"end": 38.42,
+"type": "word"
+},
+{
+"text": "oruçluyken",
+"start": 38.54,
+"end": 39.26,
+"type": "word"
+},
+{
+"text": "amellerimin",
+"start": 39.42,
+"end": 40.14,
+"type": "word"
+},
+{
+"text": "arz",
+"start": 40.22,
+"end": 40.38,
+"type": "word"
+},
+{
+"text": "olunmasını",
+"start": 40.46,
+"end": 40.94,
+"type": "word"
+},
+{
+"text": "isterim.",
+"start": 41.1,
+"end": 41.74,
+"type": "word"
+},
+{
+"text": "diye",
+"start": 41.96,
+"end": 42.28,
+"type": "word"
+},
+{
+"text": "buyurmuştur.",
+"start": 42.4,
+"end": 43.32,
+"type": "word"
+},
+{
+"text": "Abdülmuttalib,",
+"start": 44.04,
+"end": 45.08,
+"type": "word"
+},
+{
+"text": "torununa",
+"start": 45.2,
+"end": 45.64,
+"type": "word"
+},
+{
+"text": "Mekke'de",
+"start": 45.8,
+"end": 46.28,
+"type": "word"
+},
+{
+"text": "çok",
+"start": 46.36,
+"end": 46.52,
+"type": "word"
+},
+{
+"text": "az",
+"start": 46.6,
+"end": 46.68,
+"type": "word"
+},
+{
+"text": "duyulan",
+"start": 46.76,
+"end": 47.08,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 47.16,
+"end": 47.24,
+"type": "word"
+},
+{
+"text": "isim",
+"start": 47.32,
+"end": 47.56,
+"type": "word"
+},
+{
+"text": "verdi.",
+"start": 47.68,
+"end": 48.2,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 48.92,
+"end": 49.4,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 49.48,
+"end": 50.16,
+"type": "word"
+},
+{
+"text": "babasını",
+"start": 50.28,
+"end": 50.76,
+"type": "word"
+},
+{
+"text": "hiç",
+"start": 50.84,
+"end": 51.0,
+"type": "word"
+},
+{
+"text": "görmedi.",
+"start": 51.08,
+"end": 51.8,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 52.52,
+"end": 53.0,
+"type": "word"
+},
+{
+"text": "Efendimiz",
+"start": 53.08,
+"end": 53.64,
+"type": "word"
+},
+{
+"text": "neden",
+"start": 53.8,
+"end": 54.04,
+"type": "word"
+},
+{
+"text": "annesinin",
+"start": 54.12,
+"end": 54.6,
+"type": "word"
+},
+{
+"text": "yanında",
+"start": 54.68,
+"end": 55.0,
+"type": "word"
+},
+{
+"text": "değil,",
+"start": 55.08,
+"end": 55.48,
+"type": "word"
+},
+{
+"text": "çölde",
+"start": 55.52,
+"end": 55.88,
+"type": "word"
+},
+{
+"text": "büyüdü?",
+"start": 55.92,
+"end": 56.6,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 57.32,
+"end": 57.8,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 57.88,
+"end": 58.6,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 58.68,
+"end": 58.76,
+"type": "word"
+},
+{
+"text": "kadını",
+"start": 58.84,
+"end": 59.24,
+"type": "word"
+},
+{
+"text": "ömrü",
+"start": 59.28,
+"end": 59.56,
+"type": "word"
+},
+{
+"text": "boyunca",
+"start": 59.64,
+"end": 59.96,
+"type": "word"
+},
+{
+"text": "ziyaret",
+"start": 60.04,
+"end": 60.44,
+"type": "word"
+},
+{
+"text": "etti.",
+"start": 60.52,
+"end": 61.08,
+"type": "word"
+},
+{
+"text": "Efendimiz'in",
+"start": 61.8,
+"end": 62.44,
+"type": "word"
+},
+{
+"text": "vefatından",
+"start": 62.52,
+"end": 63.16,
+"type": "word"
+},
+{
+"text": "sonra,",
+"start": 63.24,
+"end": 63.64,
+"type": "word"
+},
+{
+"text": "Halife",
+"start": 63.96,
+"end": 64.36,
+"type": "word"
+},
+{
+"text": "Ebû",
+"start": 64.44,
+"end": 64.6,
+"type": "word"
+},
+{
+"text": "Bekir",
+"start": 64.68,
+"end": 65.0,
+"type": "word"
+},
+{
+"text": "ile",
+"start": 65.08,
+"end": 65.16,
+"type": "word"
+},
+{
+"text": "Ömer",
+"start": 65.24,
+"end": 65.56,
+"type": "word"
+},
+{
+"text": "onu",
+"start": 65.8,
+"end": 65.96,
+"type": "word"
+},
+{
+"text": "ziyarete",
+"start": 66.04,
+"end": 66.44,
+"type": "word"
+},
+{
+"text": "gitti.",
+"start": 66.52,
+"end": 67.08,
+"type": "word"
+},
+{
+"text": "Onları",
+"start": 67.32,
+"end": 67.64,
+"type": "word"
+},
+{
+"text": "görünce",
+"start": 67.72,
+"end": 68.12,
+"type": "word"
+},
+{
+"text": "ağladı.",
+"start": 68.2,
+"end": 69.0,
+"type": "word"
+},
+{
+"text": "Vahiy",
+"start": 69.32,
+"end": 69.64,
+"type": "word"
+},
+{
+"text": "artık",
+"start": 69.72,
+"end": 70.04,
+"type": "word"
+},
+{
+"text": "kesildi,",
+"start": 70.12,
+"end": 70.92,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 71.0,
+"end": 71.24,
+"type": "word"
+},
+{
+"text": "ağlıyorum,",
+"start": 71.36,
+"end": 72.04,
+"type": "word"
+},
+{
+"text": "dedi.",
+"start": 72.12,
+"end": 72.44,
+"type": "word"
+},
+{
+"text": "Onlar",
+"start": 73.0,
+"end": 73.32,
+"type": "word"
+},
+{
+"text": "da",
+"start": 73.4,
+"end": 73.48,
+"type": "word"
+},
+{
+"text": "onunla",
+"start": 73.8,
+"end": 74.12,
+"type": "word"
+},
+{
+"text": "birlikte",
+"start": 74.2,
+"end": 74.52,
+"type": "word"
+},
+{
+"text": "ağladılar.",
+"start": 74.6,
+"end": 75.4,
+"type": "word"
+},
+{
+"text": "Hamza,",
+"start": 76.12,
+"end": 76.84,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 76.88,
+"end": 77.32,
+"type": "word"
+},
+{
+"text": "Efendimiz'in",
+"start": 77.4,
+"end": 78.04,
+"type": "word"
+},
+{
+"text": "hem",
+"start": 78.12,
+"end": 78.28,
+"type": "word"
+},
+{
+"text": "amcası,",
+"start": 78.36,
+"end": 79.08,
+"type": "word"
+},
+{
+"text": "hem",
+"start": 79.16,
+"end": 79.24,
+"type": "word"
+},
+{
+"text": "kardeşiydi.",
+"start": 79.32,
+"end": 80.44,
+"type": "word"
+},
+{
+"text": "Peki",
+"start": 80.48,
+"end": 80.84,
+"type": "word"
+},
+{
+"text": "nasıl?",
+"start": 81.0,
+"end": 81.64,
+"type": "word"
+}
+]
+}
