@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shorts dil paketini üretir: paket/<gün - video>/<dil>/başlık-açıklama.txt + altyazı.srt ve zip. Süreler shorts/<ad>/ses.json'dan."""
+"""Shorts dil paketini üretir (python3 uret.py [b2]; b2 metinleri tanitim/shorts-b2-diller/ceviri.py): paket/<gün - video>/<dil>/başlık-açıklama.txt + altyazı.srt ve zip. Süreler shorts/<ad>/ses.json'dan."""
 import json, os, shutil, sys
 K = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + "/"
 sys.path.insert(0, K + "paylasim"); import shorts_b1 as sb
@@ -17,6 +17,13 @@ KL = {"2 İngilizce": ("Sources: ", "Surah al-Fil", "Ibn Hisham, al-Sirah", "al-
 # kaynak sırası: 1 Fîl, 2 İbn Hişâm, 3 Bakara 127, 4 Buhârî + numara
 KAY = {"s02-ebrehe": [1, 2], "s03-sahibi": [2], "s04-fil": [1, 2], "s05-100-deve": [2], "s06-kayip-zemzem": [2], "s07-360-put": [3, (4, "4287")], "s08-zemzem": [(4, "3364")]}
 
+LINK, ILK = "https://youtu.be/iMfWY3zffX8", 2
+if sys.argv[1:] == ["b2"]:
+    sys.path.insert(0, K + "tanitim/shorts-b2-diller"); import ceviri as m, shorts_b2
+    TR, C, BAG, KL, KAY, V, LINK, ILK = m.TR, m.C, m.BAG, m.AD, m.KAY, shorts_b2.V, "https://youtu.be/5kof7GoQFIk", 9
+else:
+    V = sb.V
+
 
 def zaman(t):
     m = round(t * 1000); return f"{m // 3600000:02d}:{m // 60000 % 60:02d}:{m // 1000 % 60:02d},{m % 1000:03d}"
@@ -32,15 +39,15 @@ def sureler(ad):
     return out
 
 
-pk = os.path.join(K, "tanitim/shorts-b1-diller/paket"); shutil.rmtree(pk, ignore_errors=True)
-for i, v in enumerate(sb.V, 2):
+pk = os.path.join(K, f"tanitim/shorts-{'b2' if ILK == 9 else 'b1'}-diller/paket"); shutil.rmtree(pk, ignore_errors=True)
+for i, v in enumerate(V, ILK):
     ad, gun = v[0], sb.date.fromisoformat(v[1]); sr = sureler(ad)
     kl = f"{pk}/{i} - {gun.day} {sb.AY[gun.month]} - {v[2].replace('?', '').replace(':', '').replace(chr(39), '')}"
     for dil, c in C.items():
         c = c[ad]; assert len(c["a"]) == len(sr) and len(c["t"]) <= 100, (ad, dil)
         os.makedirs(f"{kl}/{dil}"); k = KL[dil]
-        kay = k[0] + ("، " if dil in ("3 Arapça", "5 Urduca") else "; ").join(k[x] if isinstance(x, int) else f"{k[x[0]]} {x[1]}" for x in KAY[ad])
-        ac = f"{c['d']}\n\n{BAG[dil]}https://youtu.be/iMfWY3zffX8\n{kay}\n{YZ[dil]}\n\n#NurYolu #Islam #Seerah #shorts"
+        kay = k[0] + ("، " if dil in ("3 Arapça", "5 Urduca") else "; ").join(k[x] if isinstance(x, int) else f"{k[x[0]]} {x[1]}".strip() for x in KAY[ad])
+        ac = f"{c['d']}\n\n{BAG[dil]}{LINK}\n{kay}\n{YZ[dil]}\n\n#NurYolu #Islam #Seerah #shorts"
         ad2 = dil.split()[1]
         open(f"{kl}/{dil}/{ad2} başlık.txt", "w", encoding="utf-8").write(c["t"]); open(f"{kl}/{dil}/{ad2} açıklama.txt", "w", encoding="utf-8").write(ac)
         open(f"{kl}/{dil}/{ad2} altyazı.srt", "w", encoding="utf-8").write("\n".join(f"{n}\n{zaman(a)} --> {zaman(b)}\n{m}\n" for n, ((a, b), m) in enumerate(zip(sr, c["a"]), 1)))
