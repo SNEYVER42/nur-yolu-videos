@@ -1,6 +1,6 @@
 # Nur Yolu — 1. bölüm Shorts'ları: YouTube yükleme paketi
 
-Üç hesap da Buffer'dan otomatik: YouTube 20:00, Instagram 20:30, TikTok 21:15.
+YouTube: Studio'dan elle planlanır, 20:00. Instagram 20:30 ve TikTok 21:15 Buffer'dan otomatik.
 Her videoda aynı: İlgili video = 1. bölüm · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet
 
 ## 2. Ebrehe Kâbe'yi Neden Yıkmak İstedi?
