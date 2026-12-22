@@ -1,0 +1,82 @@
+{
+ "ad": "shorts-b2-ek",
+ "klasor": "shorts/ek-b2",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Hz. Âmine'nin gördüğünü, Peygamber Efendimiz yıllar sonra anlattı.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bizans imparatoru, Peygamber Efendimiz'i ona karşı savaşan adama sordu.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İmparator Herakleios'a, Peygamber Efendimiz'in mektubu ulaşmıştı.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ve ona şunu sordu:",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bunun üzerine Herakleios şöyle dedi: İnsanlara yalan söylemeyen, Allah adına da yalan söylemez.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz, pazartesi orucuna neden önem verirdi?",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir sebebi daha vardı. Peygamber Efendimiz,",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ameller, pazartesi ve perşembe günleri Allah'a arz olunur. Ben, oruçluyken amellerimin arz olunmasını isterim.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "anlatici",
+   "metin": "diye buyurmuştur.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Abdülmuttalib, torununa Mekke'de çok az duyulan bir isim verdi.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz, babasını hiç görmedi.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz neden annesinin yanında değil, çölde büyüdü?",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz, bu kadını ömrü boyunca ziyaret etti.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz'in vefatından sonra, Halife Ebû Bekir ile Ömer onu ziyarete gitti. Onları görünce ağladı. Vahiy artık kesildi, ona ağlıyorum, dedi. Onlar da onunla birlikte ağladılar.",
+   "bosluk": 0.8
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hamza, Peygamber Efendimiz'in hem amcası, hem kardeşiydi. Peki nasıl?",
+   "bosluk": 0.8
+  }
+ ]
+}
