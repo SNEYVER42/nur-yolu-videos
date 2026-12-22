@@ -213,7 +213,7 @@ def main():
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", os.path.join(kl, "ses.mp3"), "-i", fw, "-filter_complex",
            "[1:a]apad[s];[s][2:a]amix=inputs=2:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-           "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+           "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-x264-params", "bframes=0:ipratio=1.0:mbtree=0", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{sure:.2f}", "-movflags", "+faststart", out]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for n in range(int(sure * FPS)):
