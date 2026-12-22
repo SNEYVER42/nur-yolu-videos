@@ -46,7 +46,7 @@ Animate the attached start image as ONE continuous 10-second shot. Landscape 16:
 
 STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
 
-ACTION: The soft golden-white light under the door and in the window opening slowly grows brighter, spreads gently over the street stones and then holds steady. Fine dust sparkles in the light. The door stays closed the whole time. No explosion, no rays shooting, no figure.
+ACTION: The soft golden-white light around the door and in the window openings slowly grows brighter, spreads gently over the street stones and then holds steady. Fine dust sparkles in the light. The door stays closed the whole time. No explosion, no rays shooting, no figure.
 
 CAMERA: locked camera with an almost invisible push-in. One single shot, no cuts, no shake, no angle change.
 
@@ -84,7 +84,7 @@ Animate the attached start image as ONE continuous 8-second shot. Landscape 16:9
 
 STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
 
-ACTION: The two robed figures slowly lower one stone onto the wall together and it settles into place. A little dust falls. Their faces, hands and feet remain pure bright white-gold light at all times and never turn into skin or facial features.
+ACTION: The two robed figures slowly lower one stone onto the wall together and it settles into place. A little dust falls. Their heads, hands and feet remain pure bright white-gold light at all times and never turn into skin, hair or facial features. They never turn around.
 
 CAMERA: locked camera, very slow push-in. One single shot, no cuts, no shake, no angle change.
 
