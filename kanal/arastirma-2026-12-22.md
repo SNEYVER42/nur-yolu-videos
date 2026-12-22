@@ -79,10 +79,11 @@ Sonra her 1–2 dakikada yeni olay (16 zaman damgası). Bölüm sonlarında iler
 Ölçütler [KAYNAK]:
 - YouTube yardım sayfasında verilen tek eşik: 30. saniyede %50 hâlâ izliyor (4). Şirketlerin ölçütü %60 civarı (5).
 - 25 büyük kanalın 50 videosunun 43'ünde ses ilk saniyede başlıyor; başlık kartı en erken 52. saniyede (6).
-- Belgesellerde fon müziği konuşmanın 24–31 dB altında (6). Siyer Kadrajı'nın en beğenilen yorumu "müziği olmasa iyi olurdu, anlaşılmıyor". [GÖZLEM]
+- Belgesellerde fon müziği konuşmanın 24–31 dB altında (6). Siyer Kadrajı'nın 85 binlik videosunda en üstteki yorum, müziğin anlatımı anlaşılmaz yaptığından şikâyet ediyor. [GÖZLEM]
 
 Bizim durum (ölçüldü):
-- Ses 0. saniyede başlıyor ✔ · fon konuşmanın 25 dB'den fazla altında ✔ · konuşma hızı 110 kelime/dk, rakip yaklaşık 120 ✔
+- Ses 0. saniyede başlıyor ✔ · konuşma hızı 110 kelime/dk, rakip yaklaşık 120 ✔
+- 2. bölümde fon, konuşma aralarında konuşmanın 20–28 dB altında (ortanca 22; 11 ara ölçüldü). Belgesel aralığının biraz üstünde; 3. bölümde 2–3 dB daha kısılabilir.
 - 2. bölümde ilk cümle güçlü ("Bu evin kapısında bekleyen bir baba yoktu"). Ama 14–24. saniyeler açıklamaya gidiyor ("asırlardır çok şey anlatılır, yalnız sağlam kaynaklara bakacağız"). İlk soru 26. saniyede ve cevabı dakikalar sonra.
 - 1. bölümde ilk soru 86. saniyede.
 
