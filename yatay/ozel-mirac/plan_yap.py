@@ -241,11 +241,18 @@ def ekle(t0, sig):
     HEDEF[i:i + n] += sig[:n]
 
 
-SEV = {"tas": 0.95, "vurgu": 0.26, "olay": 0.17, "hafif": 0.10}
+SEV = {"vurgu": -17, "olay": -18, "hafif": -20}  # dB; konuşma ≈ -12
+yazi = np.zeros(N)  # efekt.mp3: konuşma altında kısılmaz
+
+
+def seviye(x, db):
+    """en yüksek 50 ms'lik RMS verilen dB'ye gelir"""
+    n = int(.05 * SR); e = np.sqrt(np.convolve(x.astype(np.float64) ** 2, np.ones(n) / n, "same")[::200]).max()
+    return x * 10 ** (db / 20) / (e + 1e-9)
 
 
 def koy(ad, t0, sev="hafif", fade=0.4):
-    x = sfx(ad) * SEV[sev]
+    x = seviye(sfx(ad), SEV[sev])
     n = int(fade * SR); x[-n:] *= np.linspace(1, 0, n)
     ekle(t0, x)
 
@@ -280,6 +287,7 @@ ambiyans(Q, "Mescidi görmüş", "Siyer kaynaklarında", 0.04)
 ambiyans(G, "O geceyi", "Miraç'ın tam", 0.04)
 ambiyans(G, "Siz bu", None, 0.035)
 
+HEDEF = yazi
 koy("vurgu_gizem", T["Madem gittin"])
 koy("deve_suru", T["Kervanların yaklaşık"])
 koy("vurgu_gizem", T["O gece gerçekten"])
@@ -302,19 +310,19 @@ koy("vurgu_huzun", T["En zor"])
 koy("vurgu_ilahi_isik", T["ona bir kapı"], "olay")
 
 # ekrana yazı gelirken hafif efekt: kodla üretilen yumuşak çan ve kâğıt hışırtısı. Âyetlerde ve "Onlar beştir"de efekt yok.
-yazi = HEDEF = np.zeros(N)  # fondan ayrı seviye: konuşmanın 13 dB altında kalır (fon 18 dB)
 AN = {cap: s.get("p", {}) for (cap, *_x), s in zip(P, sahneler)}
 
 
-def can(t0, f=659.25, sev=0.10):
+def can(t0, f=659.25, sev=-19):
+    f *= 2  # bir oktav ince: konuşmanın arasından seçilsin
     n = int(2.2 * SR); t_ = np.arange(n) / SR
     x = sum(g_ * np.sin(2 * np.pi * f * k_ * t_) * np.exp(-t_ * z_) for k_, g_, z_ in ((1, 1, 2.2), (2, .35, 3.4), (3.01, .16, 5), (.5, .4, 1.8)))
-    ekle(t0, x / np.abs(x).max() * sev * np.clip(t_ / 0.02, 0, 1) * np.clip((2.2 - t_) / 0.4, 0, 1))
+    ekle(t0, seviye(x, sev) * np.clip(t_ / 0.02, 0, 1) * np.clip((2.2 - t_) / 0.4, 0, 1))
 
 
-def hisirti(t0, sev=0.09):
-    n = int(0.7 * SR); x = sosfilt(butter(2, [500, 3200], "bp", fs=SR, output="sos"), np.random.default_rng(int(t0 * 10)).normal(size=n))
-    ekle(t0 - 0.15, x / np.abs(x).max() * sev * np.sin(np.pi * np.linspace(0, 1, n)) ** 2)
+def hisirti(t0, sev=-20):
+    n = int(0.7 * SR); x = sosfilt(butter(2, [1800, 7000], "bp", fs=SR, output="sos"), np.random.default_rng(int(t0 * 10)).normal(size=n))
+    ekle(t0 - 0.15, seviye(x, sev) * np.sin(np.pi * np.linspace(0, 1, n)) ** 2)
 
 
 for cap, dt in (("Peygamber Efendimiz'in hayatını", 0.3), ("Peygamber Efendimiz'in hayatını", 1.5), ("Dönüşte Hz.", 0.2), ("Dönüşte Hz.", AN["Dönüşte Hz."]["an2"]),
@@ -328,14 +336,14 @@ for cap in ("İşte o günlerde", "Müslim'deki bir", "Bir nur", "Beş vakit nam
     koy("vurgu_ilahi_isik", T[cap] + AN[cap]["an"], "olay")
 koy("vurgu_huzun", T["Ama Peygamber"] + 0.2)
 for _s, a, _c, b in AN["Göğün ilk"]["satir"]:
-    hisirti(T["Göğün ilk"] + a); can(T["Göğün ilk"] + b, 493.88, 0.07)
+    hisirti(T["Göğün ilk"] + a); can(T["Göğün ilk"] + b, 493.88, -21)
 for (_a, _n, x), f in zip(AN["Birinci gökte"]["kat"], (329.63, 392.0, 440.0, 493.88, 587.33, 659.25, 783.99)):
     can(T["Birinci gökte"] + x, f)  # her katta bir perde yükselir
 for x, _k in AN["Sayı azaldı"]["adim"]:
-    hisirti(T["Sayı azaldı"] + x, 0.11)
+    hisirti(T["Sayı azaldı"] + x)
 _d = T["Günde beş"] - T["Ama hediyesi"]
 for v_ in (0.0, 0.34, 0.58, 0.78, 0.95):
-    can(T["Ama hediyesi"] + 0.15 + v_ * (_d - 0.95), 587.33, 0.08)
+    can(T["Ama hediyesi"] + 0.15 + v_ * (_d - 0.95), 587.33, -20)
 
 # üç sessizlik anı: gök kapısı, "Onlar beştir", "O söylediyse, doğrudur"
 for a, b in (("Evet.", "Ve kapı"), ("bildirildi.", "Onlar beştir"), ("geçti.", "O söylediyse")):
@@ -361,21 +369,19 @@ ses = np.zeros(N); x = np.frombuffer(raw, "<i2") / 32768; ses[:min(N, len(x))] =
 adim = SR // 100
 sv = maximum_filter1d(duzey(ses)[::adim], 45)  # ±0,22 sn
 konusma = sv > -40
-yazi *= 2.2
-for iz, alt in ((fon, 18), (yazi, 13)):
+for iz, alt in ((fon, 18),):
     kaz = np.where(konusma, np.minimum(0, (sv - alt) - maximum_filter1d(duzey(iz)[::adim], 9)), 0)
     kaz = uniform_filter1d(np.minimum(kaz, uniform_filter1d(kaz, 25)), 13)
     iz *= np.interp(np.arange(N), np.arange(len(kaz)) * adim, 10 ** (kaz / 20))
-fon += yazi
 fark = (sv - duzey(fon)[::adim])[konusma]
 print("konuşma-fon farkı dB: en az", round(float(np.percentile(fark, 0.5)), 1), "medyan", round(float(np.median(fark)), 1))
-fon = np.clip(fon, -1, 1)
-wav = os.path.join(K, "fon.wav")
-with wave.open(wav, "wb") as f:
-    f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR)
-    f.writeframes((fon * 32767).astype("<i2").tobytes())
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-b:a", "160k", os.path.join(K, "fon.mp3")], check=True)
-os.remove(wav)
-json.dump({"ad": "nur_yolu_mirac", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "fon_db": 5, "ses_db": 11.5, "olcek": 4 / 3, "kamera": 2,
+for ad, iz in (("fon", fon), ("efekt", yazi)):
+    wav = os.path.join(K, ad + ".wav")
+    with wave.open(wav, "wb") as f:
+        f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR)
+        f.writeframes((np.clip(iz, -1, 1) * 32767).astype("<i2").tobytes())
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-b:a", "160k", os.path.join(K, ad + ".mp3")], check=True)
+    os.remove(wav)
+json.dump({"ad": "nur_yolu_mirac", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "efekt": "efekt.mp3", "fon_db": 5, "ses_db": 11.5, "olcek": 4 / 3, "kamera": 2,
            "altyazi": {"acik": False}, "sure": SURE, "sahneler": sahneler}, open(os.path.join(K, "plan.json"), "w"), ensure_ascii=False, indent=1)
 print(len(sahneler), "sahne;", len(no), "görsel;", sum(s["tip"] == "klip" for s in sahneler), "klip")

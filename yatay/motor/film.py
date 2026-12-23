@@ -200,6 +200,9 @@ def render(klasor, plan, caps, parca=None, girdi=None):
         cmd += ["-i", os.path.join(klasor, ses)]
     if fon:
         cmd += ["-stream_loop", "-1", "-i", os.path.join(klasor, fon)]
+    efekt = plan.get("efekt") if ses and fon else None  # konuşma altında kısılmayan ayrı efekt kanalı
+    if efekt:
+        cmd += ["-i", os.path.join(klasor, efekt)]
     vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:{0.45 if motor_k.OLCEK == 1 else 0.25 if plan.get('kamera') != 2 else 0}"
     if ses and fon:
         db = plan.get("fon_db", -24)
@@ -207,7 +210,7 @@ def render(klasor, plan, caps, parca=None, girdi=None):
         if plan.get("ses_db") is not None:  # anlatımı sıkıştırıp yükseltir, tepeyi -1,9 dB'de tutar (hedef ≈ -15,5 LUFS)
             k = f"[1:a]apad,acompressor=threshold=-24dB:ratio=2:attack=6:release=160:knee=6,volume={plan['ses_db']}dB[a1]"
             son = "aresample=192000,alimiter=limit=0.8:attack=4:release=60:level=0,aresample=48000,apad[a]"
-        cmd += ["-filter_complex", f"{k};[a1]asplit[a2][a3];[2:a]volume={db}dB[f];[f][a3]sidechaincompress=threshold={0.06 if plan.get('ses_db') is not None else 0.03}:ratio=3:release=400[d];[a2][d]amix=inputs=2:duration=first:normalize=0,{son}" + ("" if girdi else f";[0:v]{vf}[v]"),
+        cmd += ["-filter_complex", f"{k};[a1]asplit[a2][a3];[2:a]volume={db}dB[f];[f][a3]sidechaincompress=threshold={0.06 if plan.get('ses_db') is not None else 0.03}:ratio=3:release=400[d];[a2][d]{'[3:a]' if efekt else ''}amix=inputs={3 if efekt else 2}:duration=first:normalize=0,{son}" + ("" if girdi else f";[0:v]{vf}[v]"),
                 "-map", "0:v" if girdi else "[v]", "-map", "[a]"]
     else:
         if not girdi:
