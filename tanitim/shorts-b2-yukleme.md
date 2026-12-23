@@ -34,7 +34,7 @@ Sizce o nur neden Şam'a uzandı? 🤍
 
 ## 10. Hz. Hamza Neden Peygamberimizin Sütkardeşiydi?
 
-**Gün:** 1 Ocak 2027 Cuma, 20:00
+**Gün:** 31 Aralık 2026 Perşembe, 20:00
 
 Başlık
 ```
@@ -92,7 +92,7 @@ Pazartesi orucu tutanlar burada mı? Allah kabul etsin. 🤍
 
 ## 12. Bizans İmparatoru Peygamberimizi Neden Sordu?
 
-**Gün:** 5 Ocak 2027 Salı, 20:00
+**Gün:** 1 Ocak 2027 Cuma, 20:00
 
 Başlık
 ```
@@ -121,7 +121,7 @@ O gün ona karşı olanlar bile "yalan söylemez" dedi. 🤍
 
 ## 13. Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?
 
-**Gün:** 8 Ocak 2027 Cuma, 20:00
+**Gün:** 2 Ocak 2027 Cumartesi, 20:00
 
 Başlık
 ```
@@ -150,7 +150,7 @@ Sizin de unutmadığınız, kapısını çaldığınız biri var mı? 🤍
 
 ## 14. Peygamberimiz Yetimleri Neden Hiç Unutmadı?
 
-**Gün:** 10 Ocak 2027 Pazar, 20:00
+**Gün:** 4 Ocak 2027 Pazartesi, 20:00
 
 Başlık
 ```
@@ -179,7 +179,7 @@ Bu videoyu bir yetime sahip çıkan birine gönderin. 🤍
 
 ## 15. Muhammed İsmini Kim Verdi, Ne Demek?
 
-**Gün:** 12 Ocak 2027 Salı, 20:00
+**Gün:** 5 Ocak 2027 Salı, 20:00
 
 Başlık
 ```
@@ -208,7 +208,7 @@ Ailenizde bu ismi taşıyan kim var? 🤍
 
 ## 16. Peygamberimiz Neden Çölde Büyüdü?
 
-**Gün:** 13 Ocak 2027 Çarşamba, 20:00
+**Gün:** 6 Ocak 2027 Çarşamba, 20:00
 
 Başlık
 ```

@@ -107,7 +107,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 10. Hz. Hamza Neden Peygamberimizin Sütkardeşiydi?
-1 Ocak Cuma
+31 Aralık Perşembe
 ```
 Hz. Hamza, Peygamber Efendimiz'in hem amcası hem de sütkardeşiydi.
 
@@ -133,7 +133,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 12. Bizans İmparatoru Peygamberimizi Neden Sordu?
-5 Ocak Salı
+1 Ocak Cuma
 ```
 Bizans imparatoru Herakleios, Peygamber Efendimiz'i o gün ona karşı savaşan Ebû Süfyân'a sordu: "Onu hiç yalancılıkla suçladınız mı?"
 
@@ -146,7 +146,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 13. Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?
-8 Ocak Cuma
+2 Ocak Cumartesi
 ```
 Peygamber Efendimiz, onu ömrü boyunca ziyaret etti: Hz. Ümmü Eymen. Babası vefat etmişti; ona bakan, büyüyene kadar yanında olan oydu.
 
@@ -159,7 +159,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 14. Peygamberimiz Yetimleri Neden Hiç Unutmadı?
-10 Ocak Pazar
+4 Ocak Pazartesi
 ```
 Peygamber Efendimiz babasını hiç görmedi. Yıllar sonra bir hadisinde, yetimi himaye eden kimsenin cennette yanında olacağını müjdeledi ve iki parmağını yan yana gösterdi.
 
@@ -172,7 +172,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 15. Muhammed İsmini Kim Verdi, Ne Demek?
-12 Ocak Salı
+5 Ocak Salı
 ```
 Mekke'de çok az duyulan bir isimdi. Dedesi Abdülmuttalib, torununa bu ismi verdi: Muhammed, yani çokça övülen.
 
@@ -185,7 +185,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 16. Peygamberimiz Neden Çölde Büyüdü?
-13 Ocak Çarşamba
+6 Ocak Çarşamba
 ```
 Peygamber Efendimiz neden annesinin yanında değil, çölde büyüdü? Mekke'nin eski bir geleneği vardı: açık hava ve duru bir Arapça.
 
