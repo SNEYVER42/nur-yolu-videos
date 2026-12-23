@@ -1,0 +1,182 @@
+{
+ "tts": "shorts/s21-siddik/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m33.jpg",
+   "z": [
+    1.0,
+    1.047
+   ],
+   "yazi": [
+    {
+     "metin": "HZ. EBÛ BEKİR",
+     "y": 320,
+     "boy": 122,
+     "an": -0.3
+    },
+    {
+     "metin": "NE CEVAP VERDİ?",
+     "y": 472,
+     "boy": 122,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m46.jpg",
+   "z": [
+    1.049,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m34.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: İbn Hişâm, es-Sîre",
+     "y": 250,
+     "boy": 66,
+     "renk": "krem",
+     "font": "Cardo",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m10.jpg",
+   "z": [
+    1.0,
+    1.036
+   ],
+   "yazi": [
+    {
+     "metin": "DOĞRUDUR",
+     "y": 330,
+     "boy": 200,
+     "an": 1.32,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m25.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m35.jpg",
+   "z": [
+    1.0,
+    1.032
+   ],
+   "yazi": [
+    {
+     "metin": "ES-SIDDÎK",
+     "y": 330,
+     "boy": 200,
+     "an": 0.72,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m52.jpg",
+   "z": [
+    1.0,
+    1.034
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m14.jpg",
+   "z": [
+    1.036,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m39.jpg",
+   "z": [
+    1.0,
+    1.042
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "ordu_yuruyus",
+   0,
+   -1,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   0,
+   -1,
+   "hafif"
+  ],
+  [
+   "kalabalik",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   2,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_darbe_uzun",
+   3,
+   1.32,
+   "olay"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   5,
+   0.72,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   7,
+   0,
+   "ortam"
+  ]
+ ]
+}

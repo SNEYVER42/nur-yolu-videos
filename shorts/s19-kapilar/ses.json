@@ -1,0 +1,448 @@
+{
+"words": [
+{
+"text": "Göğün",
+"start": 1.04,
+"end": 1.44,
+"type": "word"
+},
+{
+"text": "ilk",
+"start": 1.52,
+"end": 1.68,
+"type": "word"
+},
+{
+"text": "kapısına",
+"start": 1.76,
+"end": 2.16,
+"type": "word"
+},
+{
+"text": "geldiler.",
+"start": 2.24,
+"end": 3.04,
+"type": "word"
+},
+{
+"text": "İçeriden",
+"start": 3.28,
+"end": 3.76,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 3.84,
+"end": 3.92,
+"type": "word"
+},
+{
+"text": "ses",
+"start": 4.0,
+"end": 4.16,
+"type": "word"
+},
+{
+"text": "sordu:",
+"start": 4.24,
+"end": 4.64,
+"type": "word"
+},
+{
+"text": "Kim",
+"start": 5.04,
+"end": 5.2,
+"type": "word"
+},
+{
+"text": "o?",
+"start": 5.28,
+"end": 5.44,
+"type": "word"
+},
+{
+"text": "Cebrâil,",
+"start": 5.92,
+"end": 6.8,
+"type": "word"
+},
+{
+"text": "dedi.",
+"start": 6.88,
+"end": 7.2,
+"type": "word"
+},
+{
+"text": "Yanındaki",
+"start": 7.6,
+"end": 8.08,
+"type": "word"
+},
+{
+"text": "kim?",
+"start": 8.16,
+"end": 8.72,
+"type": "word"
+},
+{
+"text": "Muhammed.",
+"start": 8.76,
+"end": 9.36,
+"type": "word"
+},
+{
+"text": "Ona",
+"start": 9.76,
+"end": 9.92,
+"type": "word"
+},
+{
+"text": "davet",
+"start": 10.0,
+"end": 10.24,
+"type": "word"
+},
+{
+"text": "gönderildi",
+"start": 10.32,
+"end": 10.84,
+"type": "word"
+},
+{
+"text": "mi?",
+"start": 10.88,
+"end": 11.36,
+"type": "word"
+},
+{
+"text": "Evet.",
+"start": 11.4,
+"end": 12.0,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 13.32,
+"end": 13.48,
+"type": "word"
+},
+{
+"text": "kapı,",
+"start": 13.56,
+"end": 14.12,
+"type": "word"
+},
+{
+"text": "hoş",
+"start": 14.2,
+"end": 14.36,
+"type": "word"
+},
+{
+"text": "geldin",
+"start": 14.44,
+"end": 14.76,
+"type": "word"
+},
+{
+"text": "sözleriyle",
+"start": 14.8,
+"end": 15.32,
+"type": "word"
+},
+{
+"text": "açıldı.",
+"start": 15.4,
+"end": 16.04,
+"type": "word"
+},
+{
+"text": "Her",
+"start": 16.76,
+"end": 17.0,
+"type": "word"
+},
+{
+"text": "kapıda",
+"start": 17.08,
+"end": 17.48,
+"type": "word"
+},
+{
+"text": "aynı",
+"start": 17.56,
+"end": 17.8,
+"type": "word"
+},
+{
+"text": "soru",
+"start": 17.88,
+"end": 18.04,
+"type": "word"
+},
+{
+"text": "soruldu.",
+"start": 18.12,
+"end": 18.84,
+"type": "word"
+},
+{
+"text": "Her",
+"start": 19.08,
+"end": 19.24,
+"type": "word"
+},
+{
+"text": "kapının",
+"start": 19.32,
+"end": 19.64,
+"type": "word"
+},
+{
+"text": "ardında",
+"start": 19.72,
+"end": 20.2,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 20.36,
+"end": 20.44,
+"type": "word"
+},
+{
+"text": "peygamber",
+"start": 20.52,
+"end": 21.08,
+"type": "word"
+},
+{
+"text": "vardı.",
+"start": 21.16,
+"end": 21.8,
+"type": "word"
+},
+{
+"text": "Birinci",
+"start": 22.22,
+"end": 22.62,
+"type": "word"
+},
+{
+"text": "gökte",
+"start": 22.7,
+"end": 23.1,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 23.34,
+"end": 23.74,
+"type": "word"
+},
+{
+"text": "Âdem.",
+"start": 23.82,
+"end": 24.46,
+"type": "word"
+},
+{
+"text": "İkincisinde",
+"start": 24.7,
+"end": 25.5,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 25.74,
+"end": 26.22,
+"type": "word"
+},
+{
+"text": "Îsâ",
+"start": 26.3,
+"end": 26.7,
+"type": "word"
+},
+{
+"text": "ile",
+"start": 26.82,
+"end": 26.94,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 27.1,
+"end": 27.5,
+"type": "word"
+},
+{
+"text": "Yahyâ.",
+"start": 27.54,
+"end": 28.46,
+"type": "word"
+},
+{
+"text": "Üçüncüsünde",
+"start": 28.54,
+"end": 29.26,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 29.42,
+"end": 29.82,
+"type": "word"
+},
+{
+"text": "Yûsuf.",
+"start": 29.9,
+"end": 30.86,
+"type": "word"
+},
+{
+"text": "Dördüncüsünde",
+"start": 30.9,
+"end": 31.74,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 31.9,
+"end": 32.34,
+"type": "word"
+},
+{
+"text": "İdrîs.",
+"start": 32.38,
+"end": 33.18,
+"type": "word"
+},
+{
+"text": "Beşincisinde",
+"start": 33.42,
+"end": 34.22,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 34.38,
+"end": 34.78,
+"type": "word"
+},
+{
+"text": "Hârûn.",
+"start": 34.86,
+"end": 35.74,
+"type": "word"
+},
+{
+"text": "Altıncısında",
+"start": 35.86,
+"end": 36.62,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 36.78,
+"end": 37.18,
+"type": "word"
+},
+{
+"text": "Mûsâ.",
+"start": 37.26,
+"end": 38.14,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 38.18,
+"end": 38.22,
+"type": "word"
+},
+{
+"text": "yedincisinde",
+"start": 38.3,
+"end": 39.02,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 39.34,
+"end": 39.78,
+"type": "word"
+},
+{
+"text": "İbrâhim.",
+"start": 39.82,
+"end": 40.7,
+"type": "word"
+},
+{
+"text": "Mekke'de",
+"start": 41.12,
+"end": 41.68,
+"type": "word"
+},
+{
+"text": "kavminin",
+"start": 41.84,
+"end": 42.32,
+"type": "word"
+},
+{
+"text": "yalanladığı",
+"start": 42.4,
+"end": 42.96,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 43.0,
+"end": 43.44,
+"type": "word"
+},
+{
+"text": "Efendimiz'i,",
+"start": 43.52,
+"end": 44.48,
+"type": "word"
+},
+{
+"text": "göklerde",
+"start": 44.52,
+"end": 45.04,
+"type": "word"
+},
+{
+"text": "peygamberler",
+"start": 45.2,
+"end": 45.92,
+"type": "word"
+},
+{
+"text": "hoş",
+"start": 46.08,
+"end": 46.24,
+"type": "word"
+},
+{
+"text": "geldin",
+"start": 46.32,
+"end": 46.64,
+"type": "word"
+},
+{
+"text": "diyerek",
+"start": 46.72,
+"end": 47.04,
+"type": "word"
+},
+{
+"text": "karşılıyordu.",
+"start": 47.16,
+"end": 48.08,
+"type": "word"
+}
+]
+}

@@ -123,6 +123,8 @@ P = {
 
 def kaynak(n):
     n = n.split("@")[0]
+    if n[0] == "m":
+        return os.path.join(K, "yatay/ozel-mirac/gorsel/gemini", n + ".png")
     return os.path.join(K, B2 + n + ".png" if n[0] == "h" else B1 + n + ".jpg" if n[0] == "s" else B1 + "gemini/" + n + ".png")
 
 
@@ -133,7 +135,7 @@ def dosya(n):
 def yap(ad):
     p, kl = P[ad], os.path.join(K, "shorts", ad)
     os.makedirs(os.path.join(kl, "gorsel", "gemini"), exist_ok=True)
-    json.dump({"kaynak": ANA, "ara": 0.35, "kesimler": p["kesim"], "parcalar": [s[0] for s in p["sahne"]]}, open(os.path.join(kl, "kesim.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump({"kaynak": ANA, "ara": 0.35, "bas": p.get("bas", 0), "kesimler": p["kesim"], "parcalar": [s[0] for s in p["sahne"]]}, open(os.path.join(kl, "kesim.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     subprocess.run([sys.executable, os.path.join(K, "tools", "kes.py"), kl], check=True)
     import dikey
     ws, pb = dikey.zamanla(kl, {"tts": f"shorts/{ad}/parcalar.json"})
@@ -142,7 +144,7 @@ def yap(ad):
     assert len(set(kul)) == len(kul) and set(kul) == set(KADRAJ[ad]), set(kul) ^ set(KADRAJ[ad])
     out = []
     for i, (m, g, ek) in enumerate(p["sahne"]):
-        sure = (pb[i + 1] if i + 1 < len(pb) else ws[-1]["end"] + .8) - pb[i]
+        sure = (pb[i + 1] if i + 1 < len(pb) else ws[-1]["end"] + .8) - (pb[i] if i else 0)
         if isinstance(g, str):
             z = min(0.012 * sure, 0.055)
             s = {"parca": i, "tip": "gorsel", "dosya": f"gorsel/x4/{dosya(g)}.jpg", "z": [1.0, round(1 + z, 3)] if i % 3 != 1 else [round(1 + z, 3), 1.0]}

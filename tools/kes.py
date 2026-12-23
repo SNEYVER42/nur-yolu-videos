@@ -24,7 +24,9 @@ def oku(kaynak):
 
 
 KAY = {k["kaynak"]: oku(k["kaynak"])}
-ses, kelime, t = [], [], 0.0
+ses, kelime, t = [], [], float(k.get("bas", 0))  # "bas": anlatımdan önce görüntü + ortam sesi (sn)
+if t:
+    ses.append(np.zeros(int(t * SR), np.float32))
 for n, ks in enumerate(k["kesimler"]):
     if isinstance(ks, dict):
         if ks["kaynak"] not in KAY:

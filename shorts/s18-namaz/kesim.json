@@ -1,0 +1,32 @@
+{
+ "kaynak": "yatay/ozel-mirac",
+ "ara": 0.35,
+ "bas": 1.0,
+ "kesimler": [
+  [
+   234.3,
+   258.9
+  ],
+  [
+   262.18,
+   289.68
+  ]
+ ],
+ "parcalar": [
+  "O gece bir emir verildi.",
+  "Günde elli vakit namaz.",
+  "Dönüşte Hz. Mûsâ sordu: Rabbin ümmetine neyi farz kıldı?",
+  "Elli vakit namaz.",
+  "Hz. Mûsâ insanları tanıyordu.",
+  "Ümmetin buna güç yetiremez, dedi. Rabbine dön ve hafifletmesini iste.",
+  "Peygamber Efendimiz döndü. Sayı azaldı.",
+  "Hz. Mûsâ yine aynı sözü söyledi.",
+  "Böylece gidip geldi, ta ki beş vakit kalana kadar.",
+  "Ve o söz bildirildi.",
+  "Onlar beştir ve onlar ellidir. Benim katımda söz değişmez.",
+  "Sayısı beş. Sevabı elli.",
+  "Hz. Mûsâ bir kez daha dönmesini istedi.",
+  "Ama Peygamber Efendimiz, artık Rabbimden utandım, dedi.",
+  "Beş vakit namaz, işte o gece farz kılındı."
+ ]
+}

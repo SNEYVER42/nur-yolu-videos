@@ -1,0 +1,353 @@
+{
+ "tts": "shorts/s19-kapilar/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k07",
+   "kaynak": "yatay/ozel-mirac/klip-30/k07.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k07-%04d.jpg",
+   "kare": 104,
+   "yazi": [
+    {
+     "metin": "YEDİ KAT GÖKTE",
+     "y": 320,
+     "boy": 127,
+     "an": -0.3
+    },
+    {
+     "metin": "KİMLER VARDI?",
+     "y": 479,
+     "boy": 127,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m18.jpg",
+   "z": [
+    1.032,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m48.jpg",
+   "z": [
+    1.0,
+    1.046
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m25.jpg",
+   "z": [
+    1.0,
+    1.043
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m43.jpg",
+   "z": [
+    1.041,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m17.jpg",
+   "z": [
+    1.0,
+    1.028
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m12.jpg",
+   "z": [
+    1.0,
+    1.038
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m47.jpg",
+   "z": [
+    1.03,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "1. GÖK",
+     "y": 300,
+     "boy": 170,
+     "an": 0,
+     "renk": "sari"
+    },
+    {
+     "metin": "HZ. ÂDEM",
+     "y": 510,
+     "boy": 110,
+     "an": 0.3
+    }
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m20.jpg",
+   "z": [
+    1.0,
+    1.046
+   ],
+   "yazi": [
+    {
+     "metin": "2. GÖK",
+     "y": 300,
+     "boy": 170,
+     "an": 0,
+     "renk": "sari"
+    },
+    {
+     "metin": "HZ. ÎSÂ",
+     "y": 510,
+     "boy": 110,
+     "an": 0.3
+    },
+    {
+     "metin": "HZ. YAHYÂ",
+     "y": 640,
+     "boy": 110,
+     "an": 0.3
+    }
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m09-gok.jpg",
+   "z": [
+    1.0,
+    1.028
+   ],
+   "yazi": [
+    {
+     "metin": "3. GÖK",
+     "y": 300,
+     "boy": 170,
+     "an": 0,
+     "renk": "sari"
+    },
+    {
+     "metin": "HZ. YÛSUF",
+     "y": 510,
+     "boy": 110,
+     "an": 0.3
+    }
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "klip",
+   "ad": "k08",
+   "kaynak": "yatay/ozel-mirac/klip-30/k08.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.6,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k08-%04d.jpg",
+   "kare": 81,
+   "yazi": [
+    {
+     "metin": "4. GÖK",
+     "y": 300,
+     "boy": 170,
+     "an": 0,
+     "renk": "sari"
+    },
+    {
+     "metin": "HZ. İDRÎS",
+     "y": 510,
+     "boy": 110,
+     "an": 0.3
+    }
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m14-gok.jpg",
+   "z": [
+    1.0,
+    1.029
+   ],
+   "yazi": [
+    {
+     "metin": "5. GÖK",
+     "y": 300,
+     "boy": 170,
+     "an": 0,
+     "renk": "sari"
+    },
+    {
+     "metin": "HZ. HÂRÛN",
+     "y": 510,
+     "boy": 110,
+     "an": 0.3
+    }
+   ]
+  },
+  {
+   "parca": 12,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m16.jpg",
+   "z": [
+    1.0,
+    1.028
+   ],
+   "yazi": [
+    {
+     "metin": "6. GÖK",
+     "y": 300,
+     "boy": 170,
+     "an": 0,
+     "renk": "sari"
+    },
+    {
+     "metin": "HZ. MÛSÂ",
+     "y": 510,
+     "boy": 110,
+     "an": 0.3
+    }
+   ]
+  },
+  {
+   "parca": 13,
+   "tip": "klip",
+   "ad": "k06",
+   "kaynak": "yatay/ozel-mirac/klip-30/k06.mp4",
+   "ofset": 1,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k06-%04d.jpg",
+   "kare": 94,
+   "yazi": [
+    {
+     "metin": "7. GÖK",
+     "y": 300,
+     "boy": 170,
+     "an": 0,
+     "renk": "sari"
+    },
+    {
+     "metin": "HZ. İBRÂHİM",
+     "y": 510,
+     "boy": 110,
+     "an": 0.3
+    }
+   ]
+  },
+  {
+   "parca": 14,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m19.jpg",
+   "z": [
+    1.0,
+    1.041
+   ]
+  },
+  {
+   "parca": 15,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m49.jpg",
+   "z": [
+    1.0,
+    1.052
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Müslim, Îmân 259",
+     "y": 250,
+     "boy": 66,
+     "renk": "krem",
+     "font": "Cardo",
+     "an": 0.4
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_ilahi_isik",
+   0,
+   -1,
+   "olay"
+  ],
+  [
+   "vurgu_gizem",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   7,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   10,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   13,
+   0,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   14,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   15,
+   0,
+   "hafif"
+  ]
+ ]
+}

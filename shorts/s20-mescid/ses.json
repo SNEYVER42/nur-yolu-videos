@@ -1,0 +1,454 @@
+{
+"words": [
+{
+"text": "Kureyş",
+"start": 1.04,
+"end": 1.36,
+"type": "word"
+},
+{
+"text": "inanmadı.",
+"start": 1.44,
+"end": 2.24,
+"type": "word"
+},
+{
+"text": "İçlerinde",
+"start": 2.48,
+"end": 3.04,
+"type": "word"
+},
+{
+"text": "Kudüs'teki",
+"start": 3.2,
+"end": 3.68,
+"type": "word"
+},
+{
+"text": "mescidi",
+"start": 3.76,
+"end": 4.08,
+"type": "word"
+},
+{
+"text": "görmüş",
+"start": 4.16,
+"end": 4.48,
+"type": "word"
+},
+{
+"text": "olanlar",
+"start": 4.6,
+"end": 4.88,
+"type": "word"
+},
+{
+"text": "vardı.",
+"start": 4.96,
+"end": 5.56,
+"type": "word"
+},
+{
+"text": "Madem",
+"start": 5.84,
+"end": 6.24,
+"type": "word"
+},
+{
+"text": "gittin,",
+"start": 6.32,
+"end": 6.76,
+"type": "word"
+},
+{
+"text": "dediler,",
+"start": 6.88,
+"end": 7.48,
+"type": "word"
+},
+{
+"text": "bize",
+"start": 7.68,
+"end": 7.84,
+"type": "word"
+},
+{
+"text": "orayı",
+"start": 7.92,
+"end": 8.16,
+"type": "word"
+},
+{
+"text": "anlat.",
+"start": 8.24,
+"end": 8.8,
+"type": "word"
+},
+{
+"text": "Gece",
+"start": 9.15,
+"end": 9.39,
+"type": "word"
+},
+{
+"text": "girdiğiniz",
+"start": 9.47,
+"end": 9.95,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 10.03,
+"end": 10.11,
+"type": "word"
+},
+{
+"text": "yapının",
+"start": 10.163,
+"end": 10.59,
+"type": "word"
+},
+{
+"text": "her",
+"start": 10.67,
+"end": 10.83,
+"type": "word"
+},
+{
+"text": "ayrıntısını",
+"start": 10.91,
+"end": 11.47,
+"type": "word"
+},
+{
+"text": "hatırlar",
+"start": 11.55,
+"end": 11.87,
+"type": "word"
+},
+{
+"text": "mıydınız?",
+"start": 11.95,
+"end": 12.71,
+"type": "word"
+},
+{
+"text": "Kureyş,",
+"start": 12.99,
+"end": 13.47,
+"type": "word"
+},
+{
+"text": "onun",
+"start": 13.71,
+"end": 13.95,
+"type": "word"
+},
+{
+"text": "aklında",
+"start": 14.07,
+"end": 14.35,
+"type": "word"
+},
+{
+"text": "tutmadığı",
+"start": 14.43,
+"end": 14.83,
+"type": "word"
+},
+{
+"text": "şeyleri",
+"start": 14.91,
+"end": 15.23,
+"type": "word"
+},
+{
+"text": "soruyordu.",
+"start": 15.31,
+"end": 16.31,
+"type": "word"
+},
+{
+"text": "Müslim'deki",
+"start": 16.75,
+"end": 17.31,
+"type": "word"
+},
+{
+"text": "hadiste,",
+"start": 17.39,
+"end": 18.03,
+"type": "word"
+},
+{
+"text": "o",
+"start": 18.19,
+"end": 18.27,
+"type": "word"
+},
+{
+"text": "an,",
+"start": 18.35,
+"end": 18.59,
+"type": "word"
+},
+{
+"text": "daha",
+"start": 18.91,
+"end": 19.07,
+"type": "word"
+},
+{
+"text": "önce",
+"start": 19.15,
+"end": 19.39,
+"type": "word"
+},
+{
+"text": "hiç",
+"start": 19.47,
+"end": 19.63,
+"type": "word"
+},
+{
+"text": "yaşamadığı",
+"start": 19.71,
+"end": 20.19,
+"type": "word"
+},
+{
+"text": "kadar",
+"start": 20.27,
+"end": 20.59,
+"type": "word"
+},
+{
+"text": "ağır",
+"start": 20.75,
+"end": 20.99,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 21.07,
+"end": 21.15,
+"type": "word"
+},
+{
+"text": "sıkıntıya",
+"start": 21.203,
+"end": 21.63,
+"type": "word"
+},
+{
+"text": "düştüğünü",
+"start": 21.67,
+"end": 22.11,
+"type": "word"
+},
+{
+"text": "söyler.",
+"start": 22.137,
+"end": 22.99,
+"type": "word"
+},
+{
+"text": "Sonra",
+"start": 23.11,
+"end": 23.39,
+"type": "word"
+},
+{
+"text": "olanı",
+"start": 23.71,
+"end": 23.99,
+"type": "word"
+},
+{
+"text": "da",
+"start": 24.03,
+"end": 24.11,
+"type": "word"
+},
+{
+"text": "kendisi",
+"start": 24.19,
+"end": 24.59,
+"type": "word"
+},
+{
+"text": "anlatır.",
+"start": 24.67,
+"end": 25.31,
+"type": "word"
+},
+{
+"text": "Kureyş",
+"start": 25.63,
+"end": 26.03,
+"type": "word"
+},
+{
+"text": "beni",
+"start": 26.11,
+"end": 26.31,
+"type": "word"
+},
+{
+"text": "yalanlayınca",
+"start": 26.35,
+"end": 27.15,
+"type": "word"
+},
+{
+"text": "Hicr'de",
+"start": 27.47,
+"end": 27.87,
+"type": "word"
+},
+{
+"text": "ayağa",
+"start": 28.03,
+"end": 28.35,
+"type": "word"
+},
+{
+"text": "kalktım.",
+"start": 28.39,
+"end": 29.27,
+"type": "word"
+},
+{
+"text": "Allah",
+"start": 29.71,
+"end": 29.95,
+"type": "word"
+},
+{
+"text": "bana",
+"start": 30.03,
+"end": 30.27,
+"type": "word"
+},
+{
+"text": "Beytülmakdis'i",
+"start": 30.51,
+"end": 31.31,
+"type": "word"
+},
+{
+"text": "gösterdi.",
+"start": 31.39,
+"end": 32.03,
+"type": "word"
+},
+{
+"text": "Ona",
+"start": 32.67,
+"end": 32.87,
+"type": "word"
+},
+{
+"text": "bakarak",
+"start": 32.91,
+"end": 33.39,
+"type": "word"
+},
+{
+"text": "özelliklerini",
+"start": 33.55,
+"end": 34.27,
+"type": "word"
+},
+{
+"text": "onlara",
+"start": 34.35,
+"end": 34.75,
+"type": "word"
+},
+{
+"text": "anlatmaya",
+"start": 34.83,
+"end": 35.31,
+"type": "word"
+},
+{
+"text": "başladım.",
+"start": 35.39,
+"end": 36.03,
+"type": "word"
+},
+{
+"text": "Mescidi",
+"start": 36.63,
+"end": 37.11,
+"type": "word"
+},
+{
+"text": "görmüş",
+"start": 37.15,
+"end": 37.43,
+"type": "word"
+},
+{
+"text": "olanlar,",
+"start": 37.51,
+"end": 38.15,
+"type": "word"
+},
+{
+"text": "tarifin",
+"start": 38.27,
+"end": 38.63,
+"type": "word"
+},
+{
+"text": "doğru",
+"start": 38.75,
+"end": 38.95,
+"type": "word"
+},
+{
+"text": "olduğunu",
+"start": 39.03,
+"end": 39.35,
+"type": "word"
+},
+{
+"text": "söyledi.",
+"start": 39.39,
+"end": 40.07,
+"type": "word"
+},
+{
+"text": "Ama",
+"start": 40.31,
+"end": 40.47,
+"type": "word"
+},
+{
+"text": "inanmak",
+"start": 40.55,
+"end": 40.95,
+"type": "word"
+},
+{
+"text": "istemeyenler",
+"start": 41.11,
+"end": 41.75,
+"type": "word"
+},
+{
+"text": "yine",
+"start": 41.99,
+"end": 42.15,
+"type": "word"
+},
+{
+"text": "inanmadı.",
+"start": 42.23,
+"end": 43.03,
+"type": "word"
+}
+]
+}

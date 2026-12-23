@@ -1,0 +1,207 @@
+{
+ "tts": "shorts/s20-mescid/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k09",
+   "kaynak": "yatay/ozel-mirac/klip-30/k09.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.3,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k09-%04d.jpg",
+   "kare": 80,
+   "yazi": [
+    {
+     "metin": "KUDÜS'Ü NASIL",
+     "y": 320,
+     "boy": 138,
+     "an": -0.3
+    },
+    {
+     "metin": "ANLATTI?",
+     "y": 492,
+     "boy": 138,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m13.jpg",
+   "z": [
+    1.04,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m29.jpg",
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m28.jpg",
+   "z": [
+    1.0,
+    1.046
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m40.jpg",
+   "z": [
+    1.045,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m44.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m12.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m30.jpg",
+   "z": [
+    1.049,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m31.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "klip",
+   "ad": "k05",
+   "kaynak": "yatay/ozel-mirac/klip-30/k05.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k05-%04d.jpg",
+   "kare": 124,
+   "yazi": [
+    {
+     "metin": "Kaynak: Müslim, Îmân 278",
+     "y": 250,
+     "boy": 66,
+     "renk": "krem",
+     "font": "Cardo",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m32.jpg",
+   "z": [
+    1.044,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m45.jpg",
+   "z": [
+    1.0,
+    1.042
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "kalabalik",
+   0,
+   -1,
+   "olay"
+  ],
+  [
+   "vurgu_gizem",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "kalabalik",
+   2,
+   0,
+   "hafif"
+  ],
+  [
+   "mesale",
+   3,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_huzun",
+   5,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   8,
+   0,
+   "olay"
+  ],
+  [
+   "gece_col",
+   9,
+   0,
+   "ortam"
+  ],
+  [
+   "kalabalik",
+   10,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   11,
+   0,
+   "hafif"
+  ]
+ ]
+}

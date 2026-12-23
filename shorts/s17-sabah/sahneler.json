@@ -1,0 +1,191 @@
+{
+ "tts": "shorts/s17-sabah/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k01",
+   "kaynak": "yatay/ozel-mirac/klip-30/k01.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.66,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k01-%04d.jpg",
+   "kare": 129,
+   "yazi": [
+    {
+     "metin": "O SABAH",
+     "y": 320,
+     "boy": 180,
+     "an": -0.3
+    },
+    {
+     "metin": "NE OLDU?",
+     "y": 545,
+     "boy": 180,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m01.jpg",
+   "z": [
+    1.023,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m02.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m08.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m03.jpg",
+   "z": [
+    1.038,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m32.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m29.jpg",
+   "z": [
+    1.0,
+    1.041
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m04.jpg",
+   "z": [
+    1.033,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m16.jpg",
+   "z": [
+    1.0,
+    1.027
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "klip",
+   "ad": "k07",
+   "kaynak": "yatay/ozel-mirac/klip-30/k07.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k07-%04d.jpg",
+   "kare": 90
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m39.jpg",
+   "z": [
+    1.041,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "CEVABI",
+     "y": 330,
+     "boy": 150,
+     "an": 1
+    },
+    {
+     "metin": "MİRAÇ ÖZEL'DE",
+     "y": 518,
+     "boy": 140,
+     "an": 1,
+     "renk": "sari"
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "kalabalik",
+   0,
+   -1,
+   "olay"
+  ],
+  [
+   "vurgu_darbe_uzun",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "deve_suru",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "kalabalik",
+   6,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   7,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   8,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   9,
+   0,
+   "hafif"
+  ]
+ ]
+}

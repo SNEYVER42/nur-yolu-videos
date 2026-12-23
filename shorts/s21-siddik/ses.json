@@ -1,0 +1,316 @@
+{
+"words": [
+{
+"text": "Bazıları",
+"start": 1.04,
+"end": 1.6,
+"type": "word"
+},
+{
+"text": "koşup",
+"start": 1.68,
+"end": 2.0,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 2.08,
+"end": 2.44,
+"type": "word"
+},
+{
+"text": "Ebû",
+"start": 2.48,
+"end": 2.64,
+"type": "word"
+},
+{
+"text": "Bekir'e",
+"start": 2.72,
+"end": 3.04,
+"type": "word"
+},
+{
+"text": "gitti.",
+"start": 3.147,
+"end": 3.44,
+"type": "word"
+},
+{
+"text": "Arkadaşın",
+"start": 3.92,
+"end": 4.48,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 4.56,
+"end": 4.64,
+"type": "word"
+},
+{
+"text": "gecede",
+"start": 4.72,
+"end": 5.04,
+"type": "word"
+},
+{
+"text": "Kudüs'e",
+"start": 5.08,
+"end": 5.4,
+"type": "word"
+},
+{
+"text": "gidip",
+"start": 5.44,
+"end": 5.6,
+"type": "word"
+},
+{
+"text": "döndüğünü",
+"start": 5.68,
+"end": 6.08,
+"type": "word"
+},
+{
+"text": "söylüyor,",
+"start": 6.16,
+"end": 6.8,
+"type": "word"
+},
+{
+"text": "dediler.",
+"start": 6.88,
+"end": 7.64,
+"type": "word"
+},
+{
+"text": "Siyer",
+"start": 8.0,
+"end": 8.24,
+"type": "word"
+},
+{
+"text": "kaynaklarında",
+"start": 8.32,
+"end": 8.96,
+"type": "word"
+},
+{
+"text": "aktarılan",
+"start": 9.08,
+"end": 9.52,
+"type": "word"
+},
+{
+"text": "cevabı,",
+"start": 9.6,
+"end": 10.2,
+"type": "word"
+},
+{
+"text": "tarihe",
+"start": 10.32,
+"end": 10.72,
+"type": "word"
+},
+{
+"text": "geçti.",
+"start": 10.8,
+"end": 11.44,
+"type": "word"
+},
+{
+"text": "O",
+"start": 12.66,
+"end": 12.82,
+"type": "word"
+},
+{
+"text": "söylediyse,",
+"start": 12.86,
+"end": 13.86,
+"type": "word"
+},
+{
+"text": "doğrudur.",
+"start": 13.98,
+"end": 14.74,
+"type": "word"
+},
+{
+"text": "Çünkü",
+"start": 15.66,
+"end": 15.98,
+"type": "word"
+},
+{
+"text": "o,",
+"start": 16.06,
+"end": 16.46,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 16.54,
+"end": 16.94,
+"type": "word"
+},
+{
+"text": "Efendimiz'e",
+"start": 17.02,
+"end": 17.58,
+"type": "word"
+},
+{
+"text": "gökten",
+"start": 17.66,
+"end": 17.98,
+"type": "word"
+},
+{
+"text": "haber",
+"start": 18.06,
+"end": 18.3,
+"type": "word"
+},
+{
+"text": "geldiğine",
+"start": 18.38,
+"end": 18.86,
+"type": "word"
+},
+{
+"text": "zaten",
+"start": 18.94,
+"end": 19.26,
+"type": "word"
+},
+{
+"text": "inanıyordu.",
+"start": 19.38,
+"end": 19.98,
+"type": "word"
+},
+{
+"text": "Bu",
+"start": 20.46,
+"end": 20.54,
+"type": "word"
+},
+{
+"text": "yüzden",
+"start": 20.58,
+"end": 20.94,
+"type": "word"
+},
+{
+"text": "es-Sıddîk",
+"start": 21.18,
+"end": 21.9,
+"type": "word"
+},
+{
+"text": "diye",
+"start": 22.06,
+"end": 22.22,
+"type": "word"
+},
+{
+"text": "anıldı.",
+"start": 22.3,
+"end": 22.7,
+"type": "word"
+},
+{
+"text": "Yani,",
+"start": 23.1,
+"end": 23.5,
+"type": "word"
+},
+{
+"text": "tereddütsüz",
+"start": 23.82,
+"end": 24.54,
+"type": "word"
+},
+{
+"text": "doğrulayan.",
+"start": 24.62,
+"end": 25.5,
+"type": "word"
+},
+{
+"text": "O",
+"start": 25.92,
+"end": 26.0,
+"type": "word"
+},
+{
+"text": "geceyi",
+"start": 26.08,
+"end": 26.48,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 26.64,
+"end": 27.04,
+"type": "word"
+},
+{
+"text": "Ebû",
+"start": 27.12,
+"end": 27.28,
+"type": "word"
+},
+{
+"text": "Bekir",
+"start": 27.32,
+"end": 27.6,
+"type": "word"
+},
+{
+"text": "de",
+"start": 27.64,
+"end": 27.68,
+"type": "word"
+},
+{
+"text": "görmemişti.",
+"start": 27.76,
+"end": 28.64,
+"type": "word"
+},
+{
+"text": "Tıpkı",
+"start": 28.88,
+"end": 29.16,
+"type": "word"
+},
+{
+"text": "bizim",
+"start": 29.2,
+"end": 29.44,
+"type": "word"
+},
+{
+"text": "gibi.",
+"start": 29.52,
+"end": 30.0,
+"type": "word"
+},
+{
+"text": "Görmeden",
+"start": 30.24,
+"end": 30.8,
+"type": "word"
+},
+{
+"text": "inandı.",
+"start": 30.88,
+"end": 31.6,
+"type": "word"
+}
+]
+}

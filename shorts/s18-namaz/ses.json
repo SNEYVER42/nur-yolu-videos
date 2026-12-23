@@ -1,0 +1,568 @@
+{
+"words": [
+{
+"text": "O",
+"start": 1.04,
+"end": 1.2,
+"type": "word"
+},
+{
+"text": "gece",
+"start": 1.28,
+"end": 1.52,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 1.68,
+"end": 1.84,
+"type": "word"
+},
+{
+"text": "emir",
+"start": 1.92,
+"end": 2.16,
+"type": "word"
+},
+{
+"text": "verildi.",
+"start": 2.24,
+"end": 2.88,
+"type": "word"
+},
+{
+"text": "Günde",
+"start": 3.12,
+"end": 3.44,
+"type": "word"
+},
+{
+"text": "elli",
+"start": 3.6,
+"end": 3.84,
+"type": "word"
+},
+{
+"text": "vakit",
+"start": 3.92,
+"end": 4.16,
+"type": "word"
+},
+{
+"text": "namaz.",
+"start": 4.24,
+"end": 4.96,
+"type": "word"
+},
+{
+"text": "Dönüşte",
+"start": 5.38,
+"end": 5.94,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 6.1,
+"end": 6.46,
+"type": "word"
+},
+{
+"text": "Mûsâ",
+"start": 6.5,
+"end": 6.9,
+"type": "word"
+},
+{
+"text": "sordu:",
+"start": 6.98,
+"end": 7.38,
+"type": "word"
+},
+{
+"text": "Rabbin",
+"start": 7.94,
+"end": 8.34,
+"type": "word"
+},
+{
+"text": "ümmetine",
+"start": 8.42,
+"end": 8.9,
+"type": "word"
+},
+{
+"text": "neyi",
+"start": 9.06,
+"end": 9.26,
+"type": "word"
+},
+{
+"text": "farz",
+"start": 9.3,
+"end": 9.54,
+"type": "word"
+},
+{
+"text": "kıldı?",
+"start": 9.62,
+"end": 10.02,
+"type": "word"
+},
+{
+"text": "Elli",
+"start": 10.5,
+"end": 10.74,
+"type": "word"
+},
+{
+"text": "vakit",
+"start": 10.82,
+"end": 11.06,
+"type": "word"
+},
+{
+"text": "namaz.",
+"start": 11.14,
+"end": 11.78,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 12.02,
+"end": 12.42,
+"type": "word"
+},
+{
+"text": "Mûsâ",
+"start": 12.46,
+"end": 12.9,
+"type": "word"
+},
+{
+"text": "insanları",
+"start": 12.98,
+"end": 13.46,
+"type": "word"
+},
+{
+"text": "tanıyordu.",
+"start": 13.54,
+"end": 14.34,
+"type": "word"
+},
+{
+"text": "Ümmetin",
+"start": 14.58,
+"end": 14.98,
+"type": "word"
+},
+{
+"text": "buna",
+"start": 15.06,
+"end": 15.22,
+"type": "word"
+},
+{
+"text": "güç",
+"start": 15.3,
+"end": 15.46,
+"type": "word"
+},
+{
+"text": "yetiremez,",
+"start": 15.54,
+"end": 16.34,
+"type": "word"
+},
+{
+"text": "dedi.",
+"start": 16.42,
+"end": 16.66,
+"type": "word"
+},
+{
+"text": "Rabbine",
+"start": 17.14,
+"end": 17.54,
+"type": "word"
+},
+{
+"text": "dön",
+"start": 17.62,
+"end": 17.86,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 18.1,
+"end": 18.18,
+"type": "word"
+},
+{
+"text": "hafifletmesini",
+"start": 18.26,
+"end": 19.06,
+"type": "word"
+},
+{
+"text": "iste.",
+"start": 19.22,
+"end": 19.7,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 20.12,
+"end": 20.52,
+"type": "word"
+},
+{
+"text": "Efendimiz",
+"start": 20.6,
+"end": 21.08,
+"type": "word"
+},
+{
+"text": "döndü.",
+"start": 21.16,
+"end": 21.8,
+"type": "word"
+},
+{
+"text": "Sayı",
+"start": 22.04,
+"end": 22.28,
+"type": "word"
+},
+{
+"text": "azaldı.",
+"start": 22.36,
+"end": 23.08,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 23.32,
+"end": 23.72,
+"type": "word"
+},
+{
+"text": "Mûsâ",
+"start": 23.76,
+"end": 24.2,
+"type": "word"
+},
+{
+"text": "yine",
+"start": 24.28,
+"end": 24.52,
+"type": "word"
+},
+{
+"text": "aynı",
+"start": 24.6,
+"end": 24.84,
+"type": "word"
+},
+{
+"text": "sözü",
+"start": 24.88,
+"end": 25.08,
+"type": "word"
+},
+{
+"text": "söyledi.",
+"start": 25.16,
+"end": 25.64,
+"type": "word"
+},
+{
+"text": "Böylece",
+"start": 25.99,
+"end": 26.47,
+"type": "word"
+},
+{
+"text": "gidip",
+"start": 26.55,
+"end": 26.79,
+"type": "word"
+},
+{
+"text": "geldi,",
+"start": 26.87,
+"end": 27.51,
+"type": "word"
+},
+{
+"text": "ta",
+"start": 27.63,
+"end": 27.75,
+"type": "word"
+},
+{
+"text": "ki",
+"start": 27.83,
+"end": 27.99,
+"type": "word"
+},
+{
+"text": "beş",
+"start": 28.15,
+"end": 28.31,
+"type": "word"
+},
+{
+"text": "vakit",
+"start": 28.39,
+"end": 28.63,
+"type": "word"
+},
+{
+"text": "kalana",
+"start": 28.71,
+"end": 29.03,
+"type": "word"
+},
+{
+"text": "kadar.",
+"start": 29.07,
+"end": 29.43,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 29.83,
+"end": 29.91,
+"type": "word"
+},
+{
+"text": "o",
+"start": 30.07,
+"end": 30.11,
+"type": "word"
+},
+{
+"text": "söz",
+"start": 30.15,
+"end": 30.47,
+"type": "word"
+},
+{
+"text": "bildirildi.",
+"start": 30.55,
+"end": 31.43,
+"type": "word"
+},
+{
+"text": "Onlar",
+"start": 32.75,
+"end": 33.15,
+"type": "word"
+},
+{
+"text": "beştir",
+"start": 33.23,
+"end": 33.79,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 34.27,
+"end": 34.43,
+"type": "word"
+},
+{
+"text": "onlar",
+"start": 34.59,
+"end": 34.99,
+"type": "word"
+},
+{
+"text": "ellidir.",
+"start": 35.15,
+"end": 35.79,
+"type": "word"
+},
+{
+"text": "Benim",
+"start": 36.35,
+"end": 36.59,
+"type": "word"
+},
+{
+"text": "katımda",
+"start": 36.67,
+"end": 37.07,
+"type": "word"
+},
+{
+"text": "söz",
+"start": 37.15,
+"end": 37.39,
+"type": "word"
+},
+{
+"text": "değişmez.",
+"start": 37.47,
+"end": 38.43,
+"type": "word"
+},
+{
+"text": "Sayısı",
+"start": 39.55,
+"end": 40.03,
+"type": "word"
+},
+{
+"text": "beş.",
+"start": 40.11,
+"end": 40.71,
+"type": "word"
+},
+{
+"text": "Sevabı",
+"start": 40.91,
+"end": 41.47,
+"type": "word"
+},
+{
+"text": "elli.",
+"start": 41.71,
+"end": 42.35,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 42.77,
+"end": 43.17,
+"type": "word"
+},
+{
+"text": "Mûsâ",
+"start": 43.25,
+"end": 43.57,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 43.81,
+"end": 43.97,
+"type": "word"
+},
+{
+"text": "kez",
+"start": 44.05,
+"end": 44.21,
+"type": "word"
+},
+{
+"text": "daha",
+"start": 44.25,
+"end": 44.45,
+"type": "word"
+},
+{
+"text": "dönmesini",
+"start": 44.49,
+"end": 44.93,
+"type": "word"
+},
+{
+"text": "istedi.",
+"start": 45.09,
+"end": 45.41,
+"type": "word"
+},
+{
+"text": "Ama",
+"start": 45.81,
+"end": 46.05,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 46.21,
+"end": 46.61,
+"type": "word"
+},
+{
+"text": "Efendimiz,",
+"start": 46.69,
+"end": 47.41,
+"type": "word"
+},
+{
+"text": "artık",
+"start": 47.65,
+"end": 48.05,
+"type": "word"
+},
+{
+"text": "Rabbimden",
+"start": 48.13,
+"end": 48.61,
+"type": "word"
+},
+{
+"text": "utandım,",
+"start": 48.69,
+"end": 49.41,
+"type": "word"
+},
+{
+"text": "dedi.",
+"start": 49.49,
+"end": 49.81,
+"type": "word"
+},
+{
+"text": "Beş",
+"start": 50.37,
+"end": 50.53,
+"type": "word"
+},
+{
+"text": "vakit",
+"start": 50.61,
+"end": 50.85,
+"type": "word"
+},
+{
+"text": "namaz,",
+"start": 50.93,
+"end": 51.65,
+"type": "word"
+},
+{
+"text": "işte",
+"start": 51.73,
+"end": 51.89,
+"type": "word"
+},
+{
+"text": "o",
+"start": 51.97,
+"end": 52.05,
+"type": "word"
+},
+{
+"text": "gece",
+"start": 52.13,
+"end": 52.37,
+"type": "word"
+},
+{
+"text": "farz",
+"start": 52.45,
+"end": 52.69,
+"type": "word"
+},
+{
+"text": "kılındı.",
+"start": 52.73,
+"end": 53.49,
+"type": "word"
+}
+]
+}
