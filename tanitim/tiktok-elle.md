@@ -196,3 +196,72 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
 #nuryolu #peygamberimiz #hzhalime #sütanne #siyer
 ```
+
+# Miraç Shorts'ları (17–21)
+
+## 17. Miraç Gecesinin Sabahında Mekke'de Ne Oldu?
+2 Ocak Cumartesi, 10:00 · final/s17-sabah.mp4
+```
+O sabah Kâbe'nin yanında bir haber yayıldı: Peygamber Efendimiz bir gecede Mekke'den Kudüs'e götürüldüğünü söylemişti.
+
+Kimi alayla el çırptı, kimi hayretle ellerini başına koydu. Sonra zor bir soru geldi: "Madem gittin, bize orayı anlat."
+
+Devamı bu akşam 20.00'de YouTube'da: Nur Yolu.
+
+Kaynak: İsrâ Sûresi, 1; Müslim, Îmân 278
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #miraç #miraçkandili #kudüs #peygamberimiz
+```
+
+## 18. 50 Vakit Namaz Nasıl 5 Vakte İndi?
+8 Ocak Cuma, 21:15 · final/s18-namaz.mp4
+```
+Miraç gecesi günde elli vakit namaz emredildi. Dönüşte Hz. Mûsâ, "Ümmetin buna güç yetiremez," dedi.
+
+Sonunda beş vakit kaldı, sevabı elli olarak bildirildi: "Onlar beştir ve onlar ellidir."
+
+Kaynak: Buhârî, Salât 1; Müslim, Îmân 259 ve 263
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #miraçkandili #namaz #beşvakitnamaz #hadis
+```
+
+## 19. Miraç'ta Yedi Kat Gökte Kimler Vardı?
+9 Ocak Cumartesi, 21:15 · final/s19-kapilar.mp4
+```
+Göğün ilk kapısında bir ses sordu: "Kim o?" Her kapıda aynı soru soruldu, her kapının ardında bir peygamber vardı.
+
+Hz. Âdem'den Hz. İbrâhim'e, yedi kat gökte kim nerede karşıladı?
+
+Kaynak: Müslim, Îmân 259
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #miraçkandili #yedikatgök #peygamberler #hadis
+```
+
+## 20. Peygamberimiz Kudüs'ü Kureyş'e Nasıl Anlattı?
+10 Ocak Pazar, 21:15 · final/s20-mescid.mp4
+```
+Kureyş, Peygamber Efendimiz'den gece girdiği mescidin ayrıntılarını istedi. İçlerinde orayı görmüş olanlar vardı.
+
+O an ağır bir sıkıntıya düştüğünü söyler. Sonra Allah ona Beytülmakdis'i gösterdi ve bakarak anlattı.
+
+Kaynak: Müslim, Îmân 278
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #miraç #kudüs #mescidiaksa #peygamberimiz
+```
+
+## 21. Hz. Ebû Bekir Miraç Haberini Duyunca Ne Dedi?
+11 Ocak Pazartesi, 21:15 · final/s21-siddik.mp4
+```
+Bazıları koşup Hz. Ebû Bekir'e gitti: "Arkadaşın bir gecede Kudüs'e gidip döndüğünü söylüyor."
+
+Cevabı tarihe geçti: "O söylediyse, doğrudur." Bu yüzden es-Sıddîk, yani tereddütsüz doğrulayan diye anıldı.
+
+Kaynak: İbn Hişâm, es-Sîre; Hâkim, Müstedrek 4407
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzebubekir #sıddık #miraç #sahabe
+```
