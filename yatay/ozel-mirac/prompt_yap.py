@@ -87,8 +87,8 @@ F=[
  "SCENE: evening inside a simple stone house in seventh-century Mecca. Rough stone wall, an empty woven mat on the floor, one clay oil lamp burning in a wall niche, an old plain woven cloth hanging in the open doorway. Nobody is there. MOVEMENT: the lamp flame trembles and shrinks a little but does not go out, and the hanging cloth moves gently in the wind.",
  "very slow, smooth push-in toward the lamp.","soft evening wind, faint cloth movement."),
 (4,8,None,"Burak'ın bir adımı, gözün görebildiği en uzak yere kadardı",
- "SCENE: a vast empty Arabian desert at night seen from high above, long sand ridges and dark rocky mountains under a sky full of stars. MOVEMENT: one soft, shapeless streak of golden-white light glides from the near ground toward the far horizon in a single smooth motion, gently lighting each ridge as it passes, and becomes a calm glow on the horizon. The streak is only light: it has no body, no animal shape, no wings, no rider, no comet head.",
- "slow, level forward glide high above the desert.","deep wide desert wind, one long soft whoosh."),
+ "SCENE: a vast empty Arabian desert at night seen from high above, long sand ridges and dark rocky mountains under a sky full of stars. MOVEMENT: a wide, soft, diffuse golden brightness on the ground sweeps quickly from the nearest dunes to the far horizon, like sunlight sliding over the land when clouds open. It lights one whole ridge after another across the full width of the frame, each ridge fades back to night after it passes, and at the end only the horizon keeps a calm warm glow. The brightness is only light lying on the sand, broad and blurred everywhere. It is NEVER a ribbon, line, beam, thread, smoke, snake, road, river, spark or comet, and nothing glowing floats in the air.",
+ "fast but smooth, level forward glide high above the desert.","deep wide desert wind, one long soft whoosh."),
 (5,7,"f5","Kudüs'e vardılar",
  "A soft golden-white glow slowly appears on the empty stone platform between the walls and holds steady. A thin night mist drifts over the hills. The walls and houses stay exactly the same.",
  "very slow, smooth descent toward the stone platform.","quiet night wind in olive trees."),
@@ -105,7 +105,7 @@ F=[
  "The men in the ring take one slow step closer to the middle, and two of them stretch out an open hand as if demanding an answer. Eyebrows are raised, shoulders lean forward. The light on the ground in the middle stays calm and shapeless, nobody enters it.",
  "very slow, smooth push-in toward the light in the middle.","morning wind, sandals on dry soil, low distant crowd hum."),
 (10,7,None,"Günde beş kez, aynı kıbleye dönen milyonlar",
- "SCENE: present day, inside a large, bright, simple mosque with a plain single-color carpet and warm morning light from the side. Straight rows of men in modest everyday clothes stand shoulder to shoulder in prayer, all seen exactly from behind, all facing the same direction. MOVEMENT: all rows bow forward together, slowly and in harmony, and stay bowed until the end. Morning light rays move gently in the air.",
+ "SCENE: present day, inside a large, simple mosque with warm morning light from tall windows on the left. The front wall is completely plain and empty: no writing, no calligraphy, no medallion, no clock. There is exactly ONE single straight row of about twelve men in modest everyday clothes, standing shoulder to shoulder on a plain single-color carpet, seen exactly from behind. Nobody stands in front of this row and nobody is behind it; the space between the row and the wall is empty carpet. MOVEMENT: all twelve men bow forward together at the same moment, slowly, hands on knees, backs level, and stay bowed until the end. Nobody stays upright. Fine dust drifts in the light rays.",
  "completely locked, no movement.","quiet large hall, soft rustle of clothes."),
 ]
 def flow(n,sn,g,yer,olay,kam,ses):
