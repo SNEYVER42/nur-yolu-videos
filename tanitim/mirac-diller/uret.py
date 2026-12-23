@@ -1,14 +1,18 @@
 #!/usr/bin/env python3
-"""Miraç özel dil paketi: <dil>.txt (92 satır) + Türkçe SRT zamanları → paket/<dil>/ + zip."""
-import os, re, shutil
+"""Miraç özel dil paketi: <dil>.txt (92 satır) + ses.json zamanları → paket/<dil>/ + zip."""
+import json, os, re, shutil
 D = os.path.dirname(os.path.abspath(__file__)); K = os.path.dirname(os.path.dirname(D))
-# her satırın kapsadığı son Türkçe altyazı numarası
-SON = [1,3,5,6,8,11,13,15,17,18,20,22,24,25,28,30,32,34,36,37,39,41,44,46,48,51,54,57,59,62,63,67,69,71,73,75,80,84,88,90,92,93,95,96,98,100,101,103,105,107,109,110,112,115,118,121,123,127,129,130,132,134,136,139,141,144,148,149,151,155,157,159,161,162,164,166,168,170,172,175,179,180,182,185,187,190,192,194,196,199,200,201]
-bl = [b.split("\n") for b in open(f"{K}/yatay/ozel-mirac/cikti/nur_yolu_mirac.tr.srt", encoding="utf-8").read().strip().split("\n\n")]
-assert len(SON) == 92 and len(bl) == 201
-Z, TR, a = [], [], 0
-for b in SON:
-    Z.append(bl[a][1].split(" --> ")[0] + " --> " + bl[b - 1][1].split(" --> ")[1]); TR.append(" ".join(" ".join(x[2:]) for x in bl[a:b])); a = b
+W = json.load(open(f"{K}/yatay/ozel-mirac/ses.json", encoding="utf-8"))["words"]
+TR = open(f"{D}/tr.txt", encoding="utf-8").read().strip().split("\n")
+def zaman(t):
+    m = round(t * 1000); return f"{m // 3600000:02d}:{m // 60000 % 60:02d}:{m // 1000 % 60:02d},{m % 1000:03d}"
+B, i = [], 0
+for s in TR:
+    n = len(s.split()); assert " ".join(w["text"] for w in W[i:i + n]) == s, (s, [w["text"] for w in W[i:i + n]])
+    B.append([W[i]["start"], W[i + n - 1]["end"]]); i += n
+assert i == len(W) and len(TR) == 92
+for a, b in zip(B, B[1:]): a[1] = min(a[1] + 0.3, b[0])
+Z = [f"{zaman(a)} --> {zaman(b)}" for a, b in B]
 META = {
 "2 İngilizce": ("en", "One Night to Jerusalem: What Happened on the Night of Mi'raj?", """That morning, news spread beside the Kaaba: the Prophet ﷺ had been taken from Makkah to Jerusalem in a single night. What really happened that night? Whom did he meet in the heavens? How did fifty prayers become five? And why was Abu Bakr called as-Siddiq? Sources: the Qur'an (17:1, 53:13-18), al-Bukhari, Muslim, Ibn Hisham, TDV Encyclopedia of Islam. Images and narration were produced with AI assistance; prophets and angels are not depicted."""),
 "3 Arapça": ("ar", "إلى القدس في ليلة واحدة: ماذا حدث ليلة المعراج؟", """في ذلك الصباح انتشر خبر عند الكعبة: أُسري بالنبي ﷺ من مكة إلى بيت المقدس في ليلة واحدة. ماذا حدث حقًّا في تلك الليلة؟ بمن التقى في السماوات؟ وكيف صارت الصلوات الخمسون خمسًا؟ ولماذا سُمّي أبو بكر بالصدّيق؟ المصادر: القرآن الكريم (الإسراء 1، النجم 13-18)، البخاري، مسلم، ابن هشام، موسوعة الإسلام التركية. أُنتجت الصور والتعليق الصوتي بمساعدة الذكاء الاصطناعي، ولا يُصوَّر الأنبياء ولا الملائكة."""),

@@ -17,12 +17,12 @@ Bu videoda yalnız Kur'an-ı Kerim'e, sahih hadislere ve temel siyer kaynakları
 
 📖 Bölümler
 0:00 Kureyş'in sorusu
-0:39 En zor günler
-1:02 Mekke'den Kudüs'e
-2:16 Göğün yedi kapısı
-3:46 Elli vakitten beşe
-4:42 Kim inandı?
-5:58 Bize kalan
+0:47 En zor günler
+1:10 Mekke'den Kudüs'e
+2:24 Göğün yedi kapısı
+3:54 Elli vakitten beşe
+4:50 Kim inandı?
+6:06 Bize kalan
 
 📚 Kaynaklar: Kur'an-ı Kerim (İsrâ 1, Necm 13-18; Kur'an Yolu Meali); Buhârî (Salât 1, Bed'ü'l-halk 6, Menâkıbü'l-ensâr 41-42); Müslim (Îmân 259, 263, 278, 291); İbn Hişâm, es-Sîre; TDV İslâm Ansiklopedisi (Mi'rac).
 ℹ️ Görseller ve seslendirme yapay zekâ yardımıyla üretilmiştir. Peygamberler ve melekler tasvir edilmez.
