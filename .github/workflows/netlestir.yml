@@ -8,15 +8,17 @@ on:
       olcek: {description: "2 (yatay) / 4 (shorts)", default: "2"}
 permissions:
   contents: write
+  actions: write  # shorts bitince dikey-render kendiliğinden başlar
 jobs:
   parca:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: {i: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]}
+      matrix: {i: "${{ fromJSON(inputs.olcek == '4' && '[0,1,2,3]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]') }}"}  # shorts 4 makine: 5 Shorts aynı anda çalışır
     steps:
       - uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: "tools\n${{ inputs.klasor }}/gorsel"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: Kurulum
@@ -26,10 +28,8 @@ jobs:
           pip install -q spandrel opencv-python-headless numpy
           if [ "${{ inputs.olcek }}" = 4 ]; then U=v0.1.0/RealESRGAN_x4plus.pth; else U=v0.2.1/RealESRGAN_x2plus.pth; fi
           curl -sSfL -o model.pth "https://github.com/xinntao/Real-ESRGAN/releases/download/$U"
-      - name: Klip kareleri (dikey Shorts'ta Flow klibi varsa)
-        run: if [ -f "${{ inputs.klasor }}/sahneler.json" ]; then python3 tools/klip_kare.py "${{ inputs.klasor }}"; fi
       - name: Netleştir
-        run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" cikan model.pth ${{ matrix.i }}/18
+        run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" cikan model.pth ${{ matrix.i }}/${{ strategy.job-total }}
       - uses: actions/upload-artifact@v4
         with: {name: "net-${{ matrix.i }}", path: cikan/, retention-days: 1}
   yukle:
@@ -46,3 +46,4 @@ jobs:
           (cd cikan && zip -q -0 "../$Z" *.jpg)
           gh release view "$A" >/dev/null 2>&1 || gh release create "$A" --title "$A" --notes "render"
           gh release upload "$A" "$Z" --clobber
+          if [ "${K%%/*}" = shorts ]; then gh workflow run dikey-render.yml --ref main -f klasor="$K"; fi
