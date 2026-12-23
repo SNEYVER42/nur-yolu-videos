@@ -110,7 +110,7 @@ Bak: senaryo/ozel-mirac-senaryo.md → "v2 NOTLARI".
 **Bize sonuç [YORUM]:** Shorts erişim ve abone getirir, uzun videoyu kendiliğinden taşımaz. Her Shorts'ta "ilgili video" bağlantısı uzun bölüme verilir. Shorts'a siyer kesitlerinin yanına "bugün yapabileceğin kısa sünnet/dua" türü denenir (sahih kaynaklı).
 
 ## 12. MrBeast'in izletme düzeni (23.12.2026, kullanıcı linki: youtube.com/watch?v=5zu8s38ZwtQ, Aprilynne Alter, 2023; konuşma metni okundu)
-| Kural | Bizde şu an | 3. bölümde uygulanacak [ÖNERİ, onay yok] |
+| Kural | Bizde şu an | 3. bölümden itibaren uygulanacak [KAYDEDİLDİ, kullanıcı 23.12.2026 15:21] |
 |---|---|---|
 | İlk cümle = başlık, ilk kare = kapak (ilk 5 sn) | Miraç kare olarak Kâbe önü kalabalığı; kapaklar gökyüzü/kapı | Kapak görseli ilk 2 sn'lik sessiz açılış karesi olur, ilk cümle başlıktaki soruyu söyler |
 | Açılış en çok 20 sn: bağlam + risk + merak, sonra konu | Miraç'ta konu 0:43'te başlıyor (abone çağrısı 0:35) | Olay en geç 20. saniyede; abone çağrısı ilk 2 dakikada DEĞİL, bir cevabın hemen ardından |

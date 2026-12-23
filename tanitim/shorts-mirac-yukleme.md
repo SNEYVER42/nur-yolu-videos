@@ -1,6 +1,6 @@
 # Nur Yolu — Miraç özel Shorts'ları: YouTube yükleme paketi
 
-YouTube: s17 2 Ocak 10:00; s18–s21 günleri öneri, onay bekliyor. TikTok telefondan ya da TikTok Studio'dan elle (tanitim/tiktok-elle.md). Instagram 20:30 Buffer'dan otomatik.
+YouTube: s17 2 Ocak 10:00; s18–s21 8–11 Ocak 20:00. TikTok telefondan ya da TikTok Studio'dan elle (tanitim/tiktok-elle.md). Instagram 20:30 Buffer'dan otomatik.
 Her videoda aynı: İlgili video = Miraç özel · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet
 
 ## 17. Miraç Gecesinin Sabahında Mekke'de Ne Oldu?
@@ -17,7 +17,7 @@ O sabah Kâbe'nin yanında bir haber yayıldı: Peygamber Efendimiz bir gecede M
 
 Kimi alayla el çırptı, kimi hayretle ellerini başına koydu. Sonra zor bir soru geldi: "Madem gittin, bize orayı anlat."
 
-Miraç özel videosu (2 Ocak 20.00): https://youtu.be/jhh_Avp8kzw
+Miraç özel videosu: https://youtu.be/jhh_Avp8kzw
 Kaynak: İsrâ Sûresi, 1; Müslim, Îmân 278
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
@@ -34,7 +34,7 @@ Miraç deyince aklınıza ilk ne geliyor? 🤍
 
 ## 18. 50 Vakit Namaz Nasıl 5 Vakte İndi?
 
-**Gün:** 3 Ocak 2027 Pazar, 10:00
+**Gün:** 8 Ocak 2027 Cuma, 20:00
 
 Başlık
 ```
@@ -46,7 +46,7 @@ Miraç gecesi günde elli vakit namaz emredildi. Dönüşte Hz. Mûsâ, "Ümmeti
 
 Sonunda beş vakit kaldı, sevabı elli olarak bildirildi: "Onlar beştir ve onlar ellidir."
 
-Miraç özel videosu (2 Ocak 20.00): https://youtu.be/jhh_Avp8kzw
+Miraç özel videosu: https://youtu.be/jhh_Avp8kzw
 Kaynak: Buhârî, Salât 1; Müslim, Îmân 259 ve 263
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
@@ -63,7 +63,7 @@ Beş vaktin hangisi size en çok huzur veriyor? 🤍
 
 ## 19. Miraç'ta Yedi Kat Gökte Kimler Vardı?
 
-**Gün:** 4 Ocak 2027 Pazartesi, 10:00
+**Gün:** 9 Ocak 2027 Cumartesi, 20:00
 
 Başlık
 ```
@@ -75,7 +75,7 @@ Göğün ilk kapısında bir ses sordu: "Kim o?" Her kapıda aynı soru soruldu,
 
 Hz. Âdem'den Hz. İbrâhim'e, yedi kat gökte kim nerede karşıladı?
 
-Miraç özel videosu (2 Ocak 20.00): https://youtu.be/jhh_Avp8kzw
+Miraç özel videosu: https://youtu.be/jhh_Avp8kzw
 Kaynak: Müslim, Îmân 259
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
@@ -87,12 +87,12 @@ yedi kat gök, miraç, miraç kandili, miraçta görülen peygamberler, hz adem,
 ```
 Sabit yorum
 ```
-Miraç Kandiliniz mübarek olsun. Bugün kimin için dua ediyorsunuz? 🤍
+Bu peygamberlerden hangisinin hayatını dinlemek istersiniz? 🤍
 ```
 
 ## 20. Peygamberimiz Kudüs'ü Kureyş'e Nasıl Anlattı?
 
-**Gün:** 8 Ocak 2027 Cuma, 20:00
+**Gün:** 10 Ocak 2027 Pazar, 20:00
 
 Başlık
 ```
@@ -104,7 +104,7 @@ Kureyş, Peygamber Efendimiz'den gece girdiği mescidin ayrıntılarını istedi
 
 O an ağır bir sıkıntıya düştüğünü söyler. Sonra Allah ona Beytülmakdis'i gösterdi ve bakarak anlattı.
 
-Miraç özel videosu (2 Ocak 20.00): https://youtu.be/jhh_Avp8kzw
+Miraç özel videosu: https://youtu.be/jhh_Avp8kzw
 Kaynak: Müslim, Îmân 278
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
@@ -121,7 +121,7 @@ Kudüs'e gitmek nasip olsun diyenler burada mı? 🤍
 
 ## 21. Hz. Ebû Bekir Miraç Haberini Duyunca Ne Dedi?
 
-**Gün:** 9 Ocak 2027 Cumartesi, 20:00
+**Gün:** 11 Ocak 2027 Pazartesi, 20:00
 
 Başlık
 ```
@@ -133,7 +133,7 @@ Bazıları koşup Hz. Ebû Bekir'e gitti: "Arkadaşın bir gecede Kudüs'e gidip
 
 Cevabı tarihe geçti: "O söylediyse, doğrudur." Bu yüzden es-Sıddîk, yani tereddütsüz doğrulayan diye anıldı.
 
-Miraç özel videosu (2 Ocak 20.00): https://youtu.be/jhh_Avp8kzw
+Miraç özel videosu: https://youtu.be/jhh_Avp8kzw
 Kaynak: İbn Hişâm, es-Sîre; Hâkim, Müstedrek 4407
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
