@@ -8,7 +8,7 @@ IŞIK KURALI (ışık görünen her görselde): Işık, kadrajın en parlak yeri
 
 KİŞİ KURALI: Müslümanlar ve sahabe kameraya SIRTI TAM DÖNÜK durur; başları dümdüz ileri bakar; yanak, burun, sakal ve profil HİÇ GÖRÜNMEZ. Kureyşli erkeklerin yüzü yalnız maddede yazıyorsa görünür. Hepsi yedinci yüzyıl kıyafetli: bol, uzun, sade kumaş ve sarık. Kadın çizilmez. Yüzü simsiyah boşluk gibi görünen kimse olmasın. Eller ve parmaklar doğru sayıda ve düzgün olsun.
 
-KÂBE KURALI (Kâbe görünen her görselde): Kaba yontulmuş koyu gri taşlardan sade küp bir yapı. Örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; örtüde HİÇBİR şerit, kuşak, bant, altın çizgi, yazı veya desen YOK. Kapısı küçük, süssüz, eski ahşap. Etrafı açık toprak meydan. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
+KÂBE KURALI (Kâbe görünen her görselde): Kaba yontulmuş koyu gri taşlardan sade küp bir yapı. Örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; örtüde HİÇBİR şerit, kuşak, bant, altın çizgi, yazı veya desen YOK. Örtü yalnız ÜST YARIYI kaplar; alt yarıda koyu gri taşlar ve kapı açıkta görünür, bu her görselde aynıdır. Kapısı küçük, süssüz, eski ahşap. Etrafı açık toprak meydan. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
 
 KUDÜS KURALI (Kudüs görünen her görselde): Çok büyük, eski, kaba kesme taş duvarların çevirdiği geniş, açık ve boş bir taş alan; etrafta zeytin ağaçlı tepeler ve alçak taş evler. Altın kubbeli yapı, kubbe, minare, haç, çan kulesi KESİNLİKLE YOK.
 
@@ -18,11 +18,11 @@ YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, haç, kemerl
 
 GÖRSELLER:
 
-m19) Gece, Mekke sokağı: Kureyşli birkaç erkek tam arkadan, uzaklaşarak yürüyor; geride kalan boş sokağın toprağında tek başına küçük, sıcak altın bir ışık. Yalnızlık duygusu.
+m19) Gece, Mekke sokağı: beş altı Kureyşli erkek tam arkadan, uzaklaşarak yürüyor. Ön planda bomboş toprak zemin; üstüne gökten çok yumuşak, soluk altın bir aydınlık düşüyor. Alev, ateş, kandil, meşale, kıvılcım KESİNLİKLE YOK. Yalnızlık duygusu.
 
 m20) Lacivert gökte dev, yumuşak kenarlı, çok parlak beyaz-altın bir ışık merkezi; ona doğru her yönden akan ve öteki yandan çıkan sayısız minik ışık noktası, yıldız ırmakları gibi. Bina, melek, insan, kanat yok.
 
-m21) Gündüz, Medine: hurma ağaçlarının gölgesinde yere oturmuş tek bir sahabe, tam arkadan, sırtı kameraya tam dönük. Tam karşısında, ağaçların arasında geniş, sıcak, biçimsiz altın-beyaz ışık.
+m21) Gündüz, Medine: iki yanda hurma ağaçları, ortada toprak yol. Kadrajın TAM ORTASINDA yere oturmuş tek bir sahabe; kamera dümdüz arkasında, baş ve omuzlar simetrik. Sarığının altından ensesini, kulaklarını ve omuzlarını tamamen örten geniş, bej bir örtü iniyor; yanak, burun ve SAKAL hiç görünmüyor. Tam karşısında, aynı eksende, yolun ucunda geniş, sıcak, biçimsiz altın-beyaz ışık.
 
 m22) Yalnız ışık: lacivert karanlığın ortasında, kenarları yumuşak, çok parlak beyaz-altın saf bir nur; çevresinde ince ışık tozu. Hiçbir şekil, nesne, insan yok. Kadrajın alt üçte biri sade ve koyu kalsın, üstüne sonradan yazı gelecek.
 

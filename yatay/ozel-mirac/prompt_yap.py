@@ -11,7 +11,7 @@ IŞIK KURALI (ışık görünen her görselde): Işık, kadrajın en parlak yeri
 
 KİŞİ KURALI: Müslümanlar ve sahabe kameraya SIRTI TAM DÖNÜK durur; başları dümdüz ileri bakar; yanak, burun, sakal ve profil HİÇ GÖRÜNMEZ. Kureyşli erkeklerin yüzü yalnız maddede yazıyorsa görünür. Hepsi yedinci yüzyıl kıyafetli: bol, uzun, sade kumaş ve sarık. Kadın çizilmez. Yüzü simsiyah boşluk gibi görünen kimse olmasın. Eller ve parmaklar doğru sayıda ve düzgün olsun.
 
-KÂBE KURALI (Kâbe görünen her görselde): Kaba yontulmuş koyu gri taşlardan sade küp bir yapı. Örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; örtüde HİÇBİR şerit, kuşak, bant, altın çizgi, yazı veya desen YOK. Kapısı küçük, süssüz, eski ahşap. Etrafı açık toprak meydan. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
+KÂBE KURALI (Kâbe görünen her görselde): Kaba yontulmuş koyu gri taşlardan sade küp bir yapı. Örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; örtüde HİÇBİR şerit, kuşak, bant, altın çizgi, yazı veya desen YOK. Örtü yalnız ÜST YARIYI kaplar; alt yarıda koyu gri taşlar ve kapı açıkta görünür, bu her görselde aynıdır. Kapısı küçük, süssüz, eski ahşap. Etrafı açık toprak meydan. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
 
 KUDÜS KURALI (Kudüs görünen her görselde): Çok büyük, eski, kaba kesme taş duvarların çevirdiği geniş, açık ve boş bir taş alan; etrafta zeytin ağaçlı tepeler ve alçak taş evler. Altın kubbeli yapı, kubbe, minare, haç, çan kulesi KESİNLİKLE YOK.
 
@@ -27,33 +27,33 @@ Görselleri yukarıdaki numara sırasıyla, tek tek ver.
 '''
 # (ad, sahne, metindeki yeri); f1 = 1. Flow klibinin başlangıç görseli
 G=[
-("f1","Sabah, sade Kâbe'nin (Kâbe kuralına uy) yanındaki toprak meydanda yirmi kadar Kureyşli erkek yarım halka olmuş, çoğu sırtı dönük. Halkanın ortasında yalnız boş toprak var. Sağ önde iki erkek ellerini göğüs hizasında birbirine yaklaştırmış, solda bir erkek iki elini başının yanına kaldırmış. Uzun sabah gölgeleri, havada ince toz.","klip 1: O sabah Kâbe'nin yanında"),
+("f1","Sabah, sade Kâbe'nin (Kâbe kuralına uy) yanındaki toprak meydanda yirmi kadar Kureyşli erkek yarım halka olmuş, çoğu sırtı dönük. Halkanın ortasında yalnız boş toprak var. Sağ önde TEK BAŞINA duran bir erkek kendi iki avucunu göğüs hizasında birbirine vuruyor, el çırpıyor; kimseye dokunmuyor, yanında bir kol boyu boşluk var, yüzü yandan görünüyor. Solda sırtı dönük bir erkek iki elini başının yanına kaldırmış. Uzun sabah gölgeleri, havada ince toz.","klip 1: O sabah Kâbe'nin yanında"),
 ("m01","Yakın plan, sabah ışığı: orta yaşlı Kureyşli bir erkek alaycı bir gülümsemeyle el çırpıyor. Bu maddede yüzü görünür. Arkasında bulanık kalabalık.","Kimi alayla el çırptı"),
 ("m02","Yakın plan, sabah ışığı: başka bir Kureyşli erkek, iki elini hayretle başının üstüne koymuş, gözleri büyümüş. Bu maddede yüzü görünür; m01'deki adamdan farklı, daha genç ve ince yüzlü. Arkasında taş evler.","Kimi hayretle ellerini başına koydu"),
 ("m03","Çok geniş açı, gündüz: taşlı çölde ufka kadar kıvrılan uzun, yorgun bir deve kervanı; yolun ucu sisli dağlarda kayboluyor. Yolun uzunluğu hissedilsin.","Kervanların yaklaşık bir ayda gittiği yol"),
 ("m04","Sabah, Kâbe'nin (Kâbe kuralına uy) önünde ayakta bekleyen kalabalık Kureyşli erkekler, hepsi tam arkadan. Hepsi ilerideki aynı boş noktaya bakıyor; o noktada toprağa vuran geniş, sıcak, biçimsiz altın-beyaz ışık.","Şimdi herkes cevabı bekliyordu"),
-("f2","Sabah, sade Kâbe (Kâbe kuralına uy) kadrajın tam ortasında, karşıdan; etrafı bomboş toprak meydan, arkada kayalık Mekke dağları ve kadrajın üst yarısını kaplayan açık, geniş gökyüzü. İnsan ve hayvan yok.","klip 2: geceye dönelim"),
+("f2","Sabah, sade Kâbe (Kâbe kuralına uy; örtü yalnız üst yarıda, alt yarıda koyu gri taşlar açıkta) kadrajın tam ortasında; etrafı bomboş toprak meydan, arkada kayalık Mekke dağları ve kadrajın üst yarısını kaplayan açık, geniş, bulutsuz mavi-altın sabah gökyüzü. İnsan ve hayvan yok.","klip 2: geceye dönelim"),
 ("m05","Akşam, sade taş evin sessiz bir köşesi, insan yok: boş bir hasır, özenle katlanmış koyu lacivert bir örtü, duvar nişinde tek kil kandil. Hüzün ve özlem duygusu.","Hz. Hatice vefat etmişti"),
 ("m06","Akşam, Mekke'de taş duvar dibindeki sohbet yeri, insan yok: yere serili minderler yarım halka; baş köşedeki en büyük minder boş, yanında duvara dayalı eski bir asa. Son güneş ışığı boş minderin üstünde.","Ebû Tâlib de artık yoktu"),
 ("m07","Alacakaranlık, dar Mekke sokağı, insan yok: iki yanda sıra sıra sıkıca kapalı ahşap kapılar, uzun gölgeler, rüzgârla savrulan toz.","Kapılar bir bir kapanıyordu"),
 ("m08","Gece, Mekke vadisi yukarıdan: bütün evler karanlık. Tam üstünde kara bulutlar aralanmış; aralıktan vadiye tek, net, dikey altın-beyaz ışık iniyor.","Başka bir kapı açıldı"),
 ("m09","Gece, çok geniş açı: sade Kâbe (Kâbe kuralına uy) uzakta, küçük, kadrajın alt ortasında; üstte kadrajın dörtte üçünü kaplayan, yıldızlarla dolu sakin lacivert gökyüzü. İnsan yok. Gökyüzü sade kalsın, üstüne sonradan yazı gelecek.","İsrâ 1 ayet kartının zemini"),
 
-("m10","Gece, sade Kâbe'nin (Kâbe kuralına uy) yanı, insan yok. Gökten meydana inen, kenarları seçilen net altın-beyaz ışık toprağı ve taş duvarın bir yüzünü aydınlatıyor. İçinde şekil yok.","Cebrâil geldi"),
+("m10","Gece, sade Kâbe'nin (Kâbe kuralına uy; koyu örtü üst yarıda MUTLAKA var, alt yarıda taşlar açıkta) yanı, insan yok. Gökten meydanın boş toprağına inen, kenarları seçilen net altın-beyaz ışık; Kâbe'nin bir yüzü bu ışıkla hafif aydınlanıyor. Işığın içinde şekil yok.","Cebrâil geldi"),
 ("m11","Gece, yüksek bir kayalıktan uçsuz bucaksız çöl: art arda uzanan kum ve dağ sıraları; en uzaktaki ufuk çizgisinde ince, parlak altın bir aydınlık. İnsan ve hayvan yok. Uzaklık duygusu.","Gözün görebildiği en uzak yer"),
 ("f5","Gece, yüksekten: Kudüs (Kudüs kuralına uy). Dev taş duvarlar ve ortasındaki geniş boş taş alan kadrajın ortasında; tepelerde zeytin ağaçları, birkaç evin penceresinde zayıf kandil ışığı, yıldızlı gökyüzü. İnsan yok.","klip 5: Kudüs'e vardılar"),
-("m12","Gece, Kudüs'teki (Kudüs kuralına uy) geniş boş taş alanın içi, göz hizasından. Taş zeminin ortasında yumuşak ama net, geniş altın-beyaz ışık; eski taşların dokusu seçiliyor. İnsan yok.","Mescide girdi, iki rekât namaz kıldı"),
+("m12","Gece, Kudüs'teki (Kudüs kuralına uy) geniş boş taş alanın içi, göz hizasından. Taş zeminin ortasına yukarıdan yumuşakça vuran geniş altın-beyaz ışık; ışık merkezde en parlak, kenarlara doğru yavaşça azalıp karanlığa karışıyor. Yerde çember, halka, çizgi, daire biçimli sınır KESİNLİKLE YOK. Eski taşların dokusu seçiliyor. İnsan yok.","Mescide girdi, iki rekât namaz kıldı"),
 ("m13","Yakın plan, gece: Kudüs'teki dev, eski, kaba kesme taşlardan bir duvar ve içindeki sade, düz üst taşlı büyük giriş; taşların çatlakları, aşınmış basamaklar ayrıntılı. Girişten altın ışık süzülüyor. İnsan yok.","Kureyş'in soracağı yer burasıydı"),
 ("m14","Gece, Kudüs'teki (Kudüs kuralına uy) geniş boş taş alanın üstünde olağanüstü parlak, sık yıldızlı gökyüzü; taş zemin baştan sona yumuşak altın ışıkla aydınlanmış. İnsan yok, insan biçimli ışık yok. Huşû duygusu.","Peygamberlere imam olduğu bildirilir"),
 ("m15","Yakın plan: eski bir taşın üstünde yan yana iki sade kil kap. Soldakinde koyu kırmızı içecek, sağdakinde bembeyaz süt. Sağdaki kabın üstüne sıcak altın ışık vuruyor, soldaki gölgede. El ve insan yok.","İki kap getirildi, sütü seçti"),
 ("m16","Gece, Kudüs'teki (Kudüs kuralına uy) boş taş alan yerden yukarı doğru bakışla: taş zeminden gökyüzüne yükselen tek, net, dikey altın-beyaz ışık sütunu bulutları delip geçiyor. İçinde şekil yok.","Asıl yükseliş başlıyordu, Mi'rac"),
 ("f7","Bulutların üstünde, lacivert yıldızlı gökte, tam karşıdan: ışıktan yapılmış, çok büyük, iki kanatlı, KAPALI bir kapı. Dümdüz dikdörtgen, süssüz, desensiz; kenarlarından ve iki kanadın arasındaki ince çizgiden altın-beyaz ışık sızıyor. Kemer, sütun, bina yok. İnsan ve melek yok.","klip 7: Göğün ilk kapısı"),
-("m17","Bulutların üstünde art arda uzanan yedi sıra ince, saydam ışık katmanı, aşağıdan yukarı; en alttaki lacivert, en üstteki en parlak altın. Sakin, sade, derinlik duygusu. İnsan, melek, bina yok.","Her kapıda aynı soru soruldu"),
+("m17","Bulutların üstünde, yıldızlı lacivert gökte art arda uzaklaşan, giderek küçülen, süssüz, dikdörtgen, açık ışık kapıları; en öndeki büyük, en uzaktaki parlak bir noktaya dönüşüyor, sonu görünmüyor. Kemer, sütun, bina, insan, melek yok. Sonsuzluk ve merak duygusu.","Her kapıda aynı soru soruldu"),
 ("m18","Bulutların üstünde sonsuz bir gök: pembe-altın ve lacivert bulut vadileri, arkada ardına kadar açık, süssüz, dikdörtgen bir ışık kapısı; içinden sıcak ışık bulutlara yayılıyor. İnsan ve melek yok. Karşılanma duygusu.","Göklerde hoş geldin diyerek karşılıyordu"),
 
-("m19","Gece, Mekke sokağı: Kureyşli birkaç erkek tam arkadan, uzaklaşarak yürüyor; geride kalan boş sokağın toprağında tek başına küçük, sıcak altın bir ışık. Yalnızlık duygusu.","Mekke'de kavminin yalanladığı"),
+("m19","Gece, Mekke sokağı: beş altı Kureyşli erkek tam arkadan, uzaklaşarak yürüyor. Ön planda bomboş toprak zemin; üstüne gökten çok yumuşak, soluk altın bir aydınlık düşüyor. Alev, ateş, kandil, meşale, kıvılcım KESİNLİKLE YOK. Yalnızlık duygusu.","Mekke'de kavminin yalanladığı"),
 ("m20","Lacivert gökte dev, yumuşak kenarlı, çok parlak beyaz-altın bir ışık merkezi; ona doğru her yönden akan ve öteki yandan çıkan sayısız minik ışık noktası, yıldız ırmakları gibi. Bina, melek, insan, kanat yok.","Beytü'l-Ma'mûr"),
-("m21","Gündüz, Medine: hurma ağaçlarının gölgesinde yere oturmuş tek bir sahabe, tam arkadan, sırtı kameraya tam dönük. Tam karşısında, ağaçların arasında geniş, sıcak, biçimsiz altın-beyaz ışık.","Bunu ona Ebû Zer sordu"),
+("m21","Gündüz, Medine: iki yanda hurma ağaçları, ortada toprak yol. Kadrajın TAM ORTASINDA yere oturmuş tek bir sahabe; kamera dümdüz arkasında, baş ve omuzlar simetrik. Sarığının altından ensesini, kulaklarını ve omuzlarını tamamen örten geniş, bej bir örtü iniyor; yanak, burun ve SAKAL hiç görünmüyor. Tam karşısında, aynı eksende, yolun ucunda geniş, sıcak, biçimsiz altın-beyaz ışık.","Bunu ona Ebû Zer sordu"),
 ("m22","Yalnız ışık: lacivert karanlığın ortasında, kenarları yumuşak, çok parlak beyaz-altın saf bir nur; çevresinde ince ışık tozu. Hiçbir şekil, nesne, insan yok. Kadrajın alt üçte biri sade ve koyu kalsın, üstüne sonradan yazı gelecek.","Bir nur. O'nu nasıl görebilirim?"),
 ("m23","Gece, karanlık taş zeminde ufka doğru sıra sıra uzanan çok sayıda yanan kil kandil; yüzlercesi varmış gibi. Üstte yıldızlı gök. İnsan yok.","Günde elli vakit namaz"),
 ("m24","Akşamüstü, tarladan ve kuyudan dönen yorgun köylü erkekler, tam arkadan, omuzlarında aletleriyle taşlı yolda ağır ağır yürüyor. Gün batımı. Merhamet duygusu.","Ümmetin buna güç yetiremez"),
@@ -78,7 +78,7 @@ G=[
 STIL="Realistic cinematic oil painting, visible brush strokes, rich detail, warm gold-amber light against deep night blue, epic historical mood."
 F=[
 (1,7,"f1","O sabah Kâbe'nin yanında bir haber yayıldı",
- "The two men on the right clap their hands slowly, three times, in mockery. The man on the left keeps both hands at his head and slowly shakes his head in disbelief. Everyone else stays in place. The empty ground in the middle stays empty.",
+ "The man standing alone at the front right claps his own two hands together slowly, three times, in mockery. He touches nobody. The man on the left keeps both hands at his head and slowly shakes his head in disbelief. Everyone else stays in place. The empty ground in the middle stays empty.",
  "very slow, smooth push-in toward the middle of the group.","morning wind, a few slow hand claps, faint distant crowd hum."),
 (2,7,"f2","Birkaç saat geriye, geceye dönelim",
  "Only the sky changes: the bright morning sky smoothly turns back into deep blue night, the shadows fade and thousands of stars appear. The simple stone cube and the ground keep exactly the same shape and position, only their light changes from morning to night.",
@@ -119,6 +119,9 @@ def flow(n,sn,g,yer,olay,kam,ses):
 def yaz(ad,s): open(os.path.join(D,ad),"w",encoding="utf-8").write(s)
 paket=[G[i:i+11] for i in range(0,len(G),11)]
 bol=[]
+DUZ=["f1","f2","m10","m12","m17","m19","m21"]
+duz=[g for g in G if g[0] in DUZ]
+yaz("Nur_Yolu_Mirac_Duzeltme_7_Gorsel.txt",ORTAK.format(n=len(duz),liste="\n\n".join(f"{a}) {s}" for a,s,_ in duz)))
 for i,p in enumerate(paket,1):
     t=ORTAK.format(n=len(p),liste="\n\n".join(f"{a}) {s}" for a,s,_ in p)); yaz(f"gemini-{i}.txt",t)
     bol.append((f"Gemini {i}. paket: {p[0][0]} – {p[-1][0]} ({len(p)} görsel)",t))

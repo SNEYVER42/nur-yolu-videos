@@ -8,7 +8,7 @@ IŞIK KURALI (ışık görünen her görselde): Işık, kadrajın en parlak yeri
 
 KİŞİ KURALI: Müslümanlar ve sahabe kameraya SIRTI TAM DÖNÜK durur; başları dümdüz ileri bakar; yanak, burun, sakal ve profil HİÇ GÖRÜNMEZ. Kureyşli erkeklerin yüzü yalnız maddede yazıyorsa görünür. Hepsi yedinci yüzyıl kıyafetli: bol, uzun, sade kumaş ve sarık. Kadın çizilmez. Yüzü simsiyah boşluk gibi görünen kimse olmasın. Eller ve parmaklar doğru sayıda ve düzgün olsun.
 
-KÂBE KURALI (Kâbe görünen her görselde): Kaba yontulmuş koyu gri taşlardan sade küp bir yapı. Örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; örtüde HİÇBİR şerit, kuşak, bant, altın çizgi, yazı veya desen YOK. Kapısı küçük, süssüz, eski ahşap. Etrafı açık toprak meydan. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
+KÂBE KURALI (Kâbe görünen her görselde): Kaba yontulmuş koyu gri taşlardan sade küp bir yapı. Örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; örtüde HİÇBİR şerit, kuşak, bant, altın çizgi, yazı veya desen YOK. Örtü yalnız ÜST YARIYI kaplar; alt yarıda koyu gri taşlar ve kapı açıkta görünür, bu her görselde aynıdır. Kapısı küçük, süssüz, eski ahşap. Etrafı açık toprak meydan. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
 
 KUDÜS KURALI (Kudüs görünen her görselde): Çok büyük, eski, kaba kesme taş duvarların çevirdiği geniş, açık ve boş bir taş alan; etrafta zeytin ağaçlı tepeler ve alçak taş evler. Altın kubbeli yapı, kubbe, minare, haç, çan kulesi KESİNLİKLE YOK.
 
@@ -18,7 +18,7 @@ YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, haç, kemerl
 
 GÖRSELLER:
 
-f1) Sabah, sade Kâbe'nin (Kâbe kuralına uy) yanındaki toprak meydanda yirmi kadar Kureyşli erkek yarım halka olmuş, çoğu sırtı dönük. Halkanın ortasında yalnız boş toprak var. Sağ önde iki erkek ellerini göğüs hizasında birbirine yaklaştırmış, solda bir erkek iki elini başının yanına kaldırmış. Uzun sabah gölgeleri, havada ince toz.
+f1) Sabah, sade Kâbe'nin (Kâbe kuralına uy) yanındaki toprak meydanda yirmi kadar Kureyşli erkek yarım halka olmuş, çoğu sırtı dönük. Halkanın ortasında yalnız boş toprak var. Sağ önde TEK BAŞINA duran bir erkek kendi iki avucunu göğüs hizasında birbirine vuruyor, el çırpıyor; kimseye dokunmuyor, yanında bir kol boyu boşluk var, yüzü yandan görünüyor. Solda sırtı dönük bir erkek iki elini başının yanına kaldırmış. Uzun sabah gölgeleri, havada ince toz.
 
 m01) Yakın plan, sabah ışığı: orta yaşlı Kureyşli bir erkek alaycı bir gülümsemeyle el çırpıyor. Bu maddede yüzü görünür. Arkasında bulanık kalabalık.
 
@@ -28,7 +28,7 @@ m03) Çok geniş açı, gündüz: taşlı çölde ufka kadar kıvrılan uzun, yo
 
 m04) Sabah, Kâbe'nin (Kâbe kuralına uy) önünde ayakta bekleyen kalabalık Kureyşli erkekler, hepsi tam arkadan. Hepsi ilerideki aynı boş noktaya bakıyor; o noktada toprağa vuran geniş, sıcak, biçimsiz altın-beyaz ışık.
 
-f2) Sabah, sade Kâbe (Kâbe kuralına uy) kadrajın tam ortasında, karşıdan; etrafı bomboş toprak meydan, arkada kayalık Mekke dağları ve kadrajın üst yarısını kaplayan açık, geniş gökyüzü. İnsan ve hayvan yok.
+f2) Sabah, sade Kâbe (Kâbe kuralına uy; örtü yalnız üst yarıda, alt yarıda koyu gri taşlar açıkta) kadrajın tam ortasında; etrafı bomboş toprak meydan, arkada kayalık Mekke dağları ve kadrajın üst yarısını kaplayan açık, geniş, bulutsuz mavi-altın sabah gökyüzü. İnsan ve hayvan yok.
 
 m05) Akşam, sade taş evin sessiz bir köşesi, insan yok: boş bir hasır, özenle katlanmış koyu lacivert bir örtü, duvar nişinde tek kil kandil. Hüzün ve özlem duygusu.
 

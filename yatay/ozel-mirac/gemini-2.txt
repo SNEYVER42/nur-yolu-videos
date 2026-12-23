@@ -8,7 +8,7 @@ IŞIK KURALI (ışık görünen her görselde): Işık, kadrajın en parlak yeri
 
 KİŞİ KURALI: Müslümanlar ve sahabe kameraya SIRTI TAM DÖNÜK durur; başları dümdüz ileri bakar; yanak, burun, sakal ve profil HİÇ GÖRÜNMEZ. Kureyşli erkeklerin yüzü yalnız maddede yazıyorsa görünür. Hepsi yedinci yüzyıl kıyafetli: bol, uzun, sade kumaş ve sarık. Kadın çizilmez. Yüzü simsiyah boşluk gibi görünen kimse olmasın. Eller ve parmaklar doğru sayıda ve düzgün olsun.
 
-KÂBE KURALI (Kâbe görünen her görselde): Kaba yontulmuş koyu gri taşlardan sade küp bir yapı. Örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; örtüde HİÇBİR şerit, kuşak, bant, altın çizgi, yazı veya desen YOK. Kapısı küçük, süssüz, eski ahşap. Etrafı açık toprak meydan. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
+KÂBE KURALI (Kâbe görünen her görselde): Kaba yontulmuş koyu gri taşlardan sade küp bir yapı. Örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; örtüde HİÇBİR şerit, kuşak, bant, altın çizgi, yazı veya desen YOK. Örtü yalnız ÜST YARIYI kaplar; alt yarıda koyu gri taşlar ve kapı açıkta görünür, bu her görselde aynıdır. Kapısı küçük, süssüz, eski ahşap. Etrafı açık toprak meydan. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
 
 KUDÜS KURALI (Kudüs görünen her görselde): Çok büyük, eski, kaba kesme taş duvarların çevirdiği geniş, açık ve boş bir taş alan; etrafta zeytin ağaçlı tepeler ve alçak taş evler. Altın kubbeli yapı, kubbe, minare, haç, çan kulesi KESİNLİKLE YOK.
 
@@ -18,13 +18,13 @@ YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, haç, kemerl
 
 GÖRSELLER:
 
-m10) Gece, sade Kâbe'nin (Kâbe kuralına uy) yanı, insan yok. Gökten meydana inen, kenarları seçilen net altın-beyaz ışık toprağı ve taş duvarın bir yüzünü aydınlatıyor. İçinde şekil yok.
+m10) Gece, sade Kâbe'nin (Kâbe kuralına uy; koyu örtü üst yarıda MUTLAKA var, alt yarıda taşlar açıkta) yanı, insan yok. Gökten meydanın boş toprağına inen, kenarları seçilen net altın-beyaz ışık; Kâbe'nin bir yüzü bu ışıkla hafif aydınlanıyor. Işığın içinde şekil yok.
 
 m11) Gece, yüksek bir kayalıktan uçsuz bucaksız çöl: art arda uzanan kum ve dağ sıraları; en uzaktaki ufuk çizgisinde ince, parlak altın bir aydınlık. İnsan ve hayvan yok. Uzaklık duygusu.
 
 f5) Gece, yüksekten: Kudüs (Kudüs kuralına uy). Dev taş duvarlar ve ortasındaki geniş boş taş alan kadrajın ortasında; tepelerde zeytin ağaçları, birkaç evin penceresinde zayıf kandil ışığı, yıldızlı gökyüzü. İnsan yok.
 
-m12) Gece, Kudüs'teki (Kudüs kuralına uy) geniş boş taş alanın içi, göz hizasından. Taş zeminin ortasında yumuşak ama net, geniş altın-beyaz ışık; eski taşların dokusu seçiliyor. İnsan yok.
+m12) Gece, Kudüs'teki (Kudüs kuralına uy) geniş boş taş alanın içi, göz hizasından. Taş zeminin ortasına yukarıdan yumuşakça vuran geniş altın-beyaz ışık; ışık merkezde en parlak, kenarlara doğru yavaşça azalıp karanlığa karışıyor. Yerde çember, halka, çizgi, daire biçimli sınır KESİNLİKLE YOK. Eski taşların dokusu seçiliyor. İnsan yok.
 
 m13) Yakın plan, gece: Kudüs'teki dev, eski, kaba kesme taşlardan bir duvar ve içindeki sade, düz üst taşlı büyük giriş; taşların çatlakları, aşınmış basamaklar ayrıntılı. Girişten altın ışık süzülüyor. İnsan yok.
 
@@ -36,7 +36,7 @@ m16) Gece, Kudüs'teki (Kudüs kuralına uy) boş taş alan yerden yukarı doğr
 
 f7) Bulutların üstünde, lacivert yıldızlı gökte, tam karşıdan: ışıktan yapılmış, çok büyük, iki kanatlı, KAPALI bir kapı. Dümdüz dikdörtgen, süssüz, desensiz; kenarlarından ve iki kanadın arasındaki ince çizgiden altın-beyaz ışık sızıyor. Kemer, sütun, bina yok. İnsan ve melek yok.
 
-m17) Bulutların üstünde art arda uzanan yedi sıra ince, saydam ışık katmanı, aşağıdan yukarı; en alttaki lacivert, en üstteki en parlak altın. Sakin, sade, derinlik duygusu. İnsan, melek, bina yok.
+m17) Bulutların üstünde, yıldızlı lacivert gökte art arda uzaklaşan, giderek küçülen, süssüz, dikdörtgen, açık ışık kapıları; en öndeki büyük, en uzaktaki parlak bir noktaya dönüşüyor, sonu görünmüyor. Kemer, sütun, bina, insan, melek yok. Sonsuzluk ve merak duygusu.
 
 m18) Bulutların üstünde sonsuz bir gök: pembe-altın ve lacivert bulut vadileri, arkada ardına kadar açık, süssüz, dikdörtgen bir ışık kapısı; içinden sıcak ışık bulutlara yayılıyor. İnsan ve melek yok. Karşılanma duygusu.
 

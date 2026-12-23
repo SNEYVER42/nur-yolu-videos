@@ -8,7 +8,7 @@ Animate the attached start image as ONE continuous 7-second shot. Landscape 16:9
 
 STYLE LOCK: Keep the look, colors, lighting and composition of the start image for the whole clip. Realistic cinematic oil painting, visible brush strokes, rich detail, warm gold-amber light against deep night blue, epic historical mood. No style change, no flicker, no morphing.
 
-ACTION: The two men on the right clap their hands slowly, three times, in mockery. The man on the left keeps both hands at his head and slowly shakes his head in disbelief. Everyone else stays in place. The empty ground in the middle stays empty.
+ACTION: The man standing alone at the front right claps his own two hands together slowly, three times, in mockery. He touches nobody. The man on the left keeps both hands at his head and slowly shakes his head in disbelief. Everyone else stays in place. The empty ground in the middle stays empty.
 
 CAMERA: very slow, smooth push-in toward the middle of the group. One single shot, no cuts, no shake.
 
