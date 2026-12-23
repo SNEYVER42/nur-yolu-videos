@@ -154,3 +154,8 @@ Bilerek KONMAYANLAR: Ümmü Hânî'nin evinden başlama ayrıntısı, cennet–c
 - Hiçbir kart 8 sn'yi ikinci bir olay olmadan geçmez; ayet kartı satır satır açılır. Müzik 3–4 dB açık, önce 30 sn örnek.
 - Kapak: gökten şehre tek net ışık sütunu, en çok 3–4 kelime, 3840x2160.
 - Miraç Kandili 4 Ocak 2027 ve 24 Aralık 2027: metinde yıl/tarih söylenmez.
+
+## v3 (23.12.2026): 3 YZ denetiminden sonra, SON METİN: yatay/ozel-mirac/Nur_Yolu_Mirac_Senaryo_v3.txt (kullanıcı onayı bekliyor)
+- Alınanlar: "yaklaşık bir ayda" (İbn Hişâm: bir ay gidiş, bir ay dönüş), "ağır bir sıkıntı" (Müslim 172), "davet gönderildi mi", "Siyer kaynaklarında aktarılan", rü'yet cümlesi "o gece" ile sınırlandı, "kapı günde beş kez açılıyor" çıktı, km cümlesi çıktı (haritada yazı olur), kapanış kısaldı.
+- Alınmayanlar: İsrâ 1 değişmedi (Diyanet Kur'an Yolu meali; bir rapor eski Diyanet mealiyle karşılaştırmış). "Onlar beştir…" sırası değişmedi (Buhârî 349: önce bu söz, sonra Hz. Mûsâ, sonra "utandım"; sunnah.com'dan kontrol). "O bir nurdur" alınmadı. Peygamberlere imamlık cümlesi kaldı (Müslim 172).
+- Başlık (2/3 oy): Bir Gecede Kudüs'e: Miraç Gecesi Neler Yaşandı? · Kapak (2/3): ELLİ VAKİTTEN BEŞE
