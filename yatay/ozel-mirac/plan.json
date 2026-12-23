@@ -1,0 +1,1490 @@
+{
+ "ad": "nur_yolu_mirac",
+ "ses": "ses.mp3",
+ "kelimeler": "ses.json",
+ "fon": "fon.mp3",
+ "fon_db": 5,
+ "ses_db": 11.5,
+ "olcek": 1.3333333333333333,
+ "kamera": 2,
+ "altyazi": {
+  "acik": false
+ },
+ "sure": 405.8,
+ "sahneler": [
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k01.mp4",
+   "ofset": 0,
+   "bas": 0,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 2.97
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m01.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 2.97,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 4.89
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m02.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 4.89,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 7.87
+  },
+  {
+   "tip": "kod",
+   "fonk": "gece_haritasi",
+   "p": {
+    "varis": 3.6,
+    "yazi": 2.2
+   },
+   "bas": 7.87,
+   "altyazi": false,
+   "son": 12.75
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m03.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 12.75,
+   "altyazi": false,
+   "son": 15.95
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m40.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 15.95,
+   "altyazi": false,
+   "son": 20.75
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "“Bize orayı anlat.”",
+    "alt": "Kureyş",
+    "boyut": 130,
+    "seed": 3
+   },
+   "bas": 20.75,
+   "altyazi": false,
+   "son": 24.13
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m04.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 24.13,
+   "altyazi": false,
+   "son": 26.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m48.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 26.85,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 29.09
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m49.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 29.09,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 31.89
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m50.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 31.89,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 34.95
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k02.mp4",
+   "ofset": 0,
+   "bas": 34.95,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 39.25
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k03.mp4",
+   "ofset": 0,
+   "bas": 39.25,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 42.05
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m05.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 42.05,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 45.65
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m06.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 45.65,
+   "altyazi": false,
+   "son": 49.59
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ust": "NUR YOLU · MİRAÇ ÖZEL",
+    "baslik": "Miraç Gecesi",
+    "alt": "hicretten yaklaşık bir yıl önce",
+    "seed": 7
+   },
+   "bas": 49.59,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 55.19
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m07.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 55.19,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 57.99
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m08.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 57.99,
+   "altyazi": false,
+   "son": 62.77
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "İsrâ Sûresi",
+    "arapca": "سُورَةُ الْإِسْرَاءِ",
+    "alt": "ilk ayet",
+    "seed": 9
+   },
+   "bas": 62.77,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 67.73
+  },
+  {
+   "tip": "kod",
+   "fonk": "ayet_gece",
+   "p": {
+    "dosya": "gorsel/gemini/m09.png",
+    "arapca": [
+     "سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى",
+     "الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا"
+    ],
+    "meal": [
+     [
+      "Bir gece, kendisine bazı âyetlerimizi gösterelim diye",
+      0.6
+     ],
+     [
+      "kulunu Mescid-i Harâm'dan",
+      4.29
+     ],
+     [
+      "çevresini mübarek kıldığımız Mescid-i Aksâ'ya götüren",
+      5.97
+     ],
+     [
+      "Allah eksikliklerden münezzehtir.",
+      9.01
+     ]
+    ],
+    "kaynak": "İsrâ Sûresi, 1 · Kur'an Yolu Meali"
+   },
+   "bas": 67.73,
+   "altyazi": false,
+   "son": 79.89
+  },
+  {
+   "tip": "param",
+   "sablon": "ayet",
+   "p": {
+    "arapca": "إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ",
+    "meal": "O, gerçekten her şeyi işitmekte ve görmektedir.",
+    "kaynak": "İsrâ Sûresi, 1 · Kur'an Yolu Meali"
+   },
+   "bas": 79.89,
+   "altyazi": false,
+   "son": 84.65
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m10.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 84.65,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 88.49
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k04.mp4",
+   "ofset": 0,
+   "bas": 88.49,
+   "altyazi": false,
+   "son": 93.53
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m11.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 93.53,
+   "altyazi": false,
+   "son": 96.67
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k05.mp4",
+   "ofset": 0,
+   "bas": 96.67,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 100.83
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m12.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 100.83,
+   "altyazi": false,
+   "son": 102.75
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m13.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 102.75,
+   "altyazi": false,
+   "son": 106.77
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m14.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 106.77,
+   "altyazi": false,
+   "son": 112.23
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m15.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 112.23,
+   "altyazi": false,
+   "son": 117.23
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m41.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 117.23,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 122.41
+  },
+  {
+   "tip": "kod",
+   "fonk": "sozluk",
+   "p": {
+    "arapca": "إِسْرَاء",
+    "kelime": "İsrâ",
+    "anlam": "gece yürüyüşü"
+   },
+   "bas": 122.41,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 127.93
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m16.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 127.93,
+   "altyazi": false,
+   "son": 133.13
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k06.mp4",
+   "ofset": 0,
+   "bas": 133.13,
+   "altyazi": false,
+   "son": 136.47
+  },
+  {
+   "tip": "kod",
+   "fonk": "kapi_soru",
+   "p": {
+    "satir": [
+     [
+      "Kim o?",
+      4.05,
+      "Cebrâil",
+      4.93
+     ],
+     [
+      "Yanındaki kim?",
+      6.61,
+      "Muhammed (s.a.v.)",
+      7.77
+     ],
+     [
+      "Davet gönderildi mi?",
+      8.77,
+      "Evet",
+      10.41
+     ]
+    ]
+   },
+   "bas": 136.47,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 147.85
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k07.mp4",
+   "ofset": 0,
+   "bas": 147.85,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 152.19
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m17.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 152.19,
+   "altyazi": false,
+   "son": 157.65
+  },
+  {
+   "tip": "kod",
+   "fonk": "yedi_gok",
+   "p": {
+    "kat": [
+     [
+      "Hz. Âdem",
+      0.1,
+      1.65
+     ],
+     [
+      "Hz. Îsâ ile Hz. Yahyâ",
+      2.53,
+      4.13
+     ],
+     [
+      "Hz. Yûsuf",
+      6.37,
+      7.73
+     ],
+     [
+      "Hz. İdrîs",
+      8.73,
+      10.21
+     ],
+     [
+      "Hz. Hârûn",
+      11.25,
+      12.69
+     ],
+     [
+      "Hz. Mûsâ",
+      13.69,
+      15.09
+     ],
+     [
+      "Hz. İbrâhim",
+      16.13,
+      17.65
+     ]
+    ]
+   },
+   "bas": 157.65,
+   "altyazi": false,
+   "son": 176.55
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m19.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 176.55,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 179.95
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m18.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 179.95,
+   "altyazi": false,
+   "son": 183.93
+  },
+  {
+   "tip": "kod",
+   "fonk": "isimli",
+   "p": {
+    "dosya": "gorsel/gemini/m20.png",
+    "arapca": "الْبَيْتُ الْمَعْمُورُ",
+    "baslik": "Beytü'l-Ma'mûr",
+    "alt": "her gün yetmiş bin meleğin girdiği ibadet evi",
+    "an": 2.93
+   },
+   "bas": 183.93,
+   "altyazi": false,
+   "son": 192.43
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Sidretü'l-Müntehâ",
+    "arapca": "سِدْرَةُ الْمُنْتَهَى",
+    "boyut": 130,
+    "alt": "Necm Sûresi, 14",
+    "alt2": "yaratılmışların bilgisinin son bulduğu yer",
+    "an2": 3.1,
+    "seed": 13
+   },
+   "bas": 192.43,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 200.67
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k08.mp4",
+   "ofset": 0,
+   "bas": 200.67,
+   "altyazi": false,
+   "son": 207.65
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Rabbini gördü mü?",
+    "alt": "sahabeden Ebû Zer'in sorusu",
+    "boyut": 130,
+    "seed": 19
+   },
+   "bas": 207.65,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 211.49
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m21.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 211.49,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 216.31
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m22.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.52,
+      0.5
+     ],
+     [
+      0.48,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "“Bir nur. O'nu nasıl görebilirim?”"
+    ],
+    "kaynak": "Müslim, Îmân 291",
+    "ust": false,
+    "an": 0.05
+   },
+   "bas": 216.31,
+   "altyazi": false,
+   "son": 226.17
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m23.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 226.17,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 230.51
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "“Rabbin neyi farz kıldı?”",
+    "alt": "Hz. Mûsâ",
+    "alt2": "“Elli vakit namaz.”",
+    "an2": 5.17,
+    "boyut": 120,
+    "seed": 29
+   },
+   "bas": 230.51,
+   "altyazi": false,
+   "son": 237.15
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m24.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 237.15,
+   "altyazi": false,
+   "son": 242.27
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m25.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 242.27,
+   "altyazi": false,
+   "son": 247.17
+  },
+  {
+   "tip": "kod",
+   "fonk": "kandil_sayac",
+   "p": {
+    "adim": [
+     [
+      0.8,
+      40
+     ],
+     [
+      6.46,
+      30
+     ],
+     [
+      7.38,
+      20
+     ],
+     [
+      9.02,
+      10
+     ],
+     [
+      9.54,
+      5
+     ]
+    ]
+   },
+   "bas": 247.17,
+   "altyazi": false,
+   "son": 257.89
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m26.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.52,
+      0.5
+     ],
+     [
+      0.48,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "“Onlar beştir ve onlar ellidir.",
+     "Benim katımda söz değişmez.”"
+    ],
+    "kaynak": "Buhârî, Salât 1",
+    "ust": false,
+    "an": 2.97
+   },
+   "bas": 257.89,
+   "altyazi": false,
+   "son": 267.61
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Beş vakit",
+    "alt": "sevabı elli",
+    "seed": 29
+   },
+   "bas": 267.61,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 270.83
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m43.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 270.83,
+   "altyazi": false,
+   "son": 273.87
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "“Artık Rabbimden utandım.”",
+    "alt": "Buhârî, Salât 1",
+    "boyut": 115,
+    "seed": 29
+   },
+   "bas": 273.87,
+   "altyazi": false,
+   "son": 278.43
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m27.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 278.43,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 282.57
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k02r.mp4",
+   "ofset": 0,
+   "bas": 282.57,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 287.85
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k09.mp4",
+   "ofset": 0,
+   "bas": 287.85,
+   "altyazi": false,
+   "son": 290.49
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m28.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 290.49,
+   "altyazi": false,
+   "son": 296.27
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m29.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 296.27,
+   "altyazi": false,
+   "son": 300.03
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m44.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 300.03,
+   "altyazi": false,
+   "son": 306.39
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m30.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "“Kureyş beni yalanlayınca",
+     "Hicr'de ayağa kalktım…”"
+    ],
+    "kaynak": "Müslim, Îmân 278",
+    "ust": false,
+    "an": 2.57
+   },
+   "bas": 306.39,
+   "altyazi": false,
+   "son": 312.99
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m31.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.48,
+      0.5
+     ],
+     [
+      0.52,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "“…Allah bana Beytülmakdis'i gösterdi. Ona bakarak",
+     "özelliklerini onlara anlatmaya başladım.”"
+    ],
+    "kaynak": "Müslim, Îmân 278",
+    "ust": false,
+    "an": 0.05
+   },
+   "bas": 312.99,
+   "altyazi": false,
+   "son": 319.91
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m32.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 319.91,
+   "altyazi": false,
+   "son": 323.59
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m45.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 323.59,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 326.73
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m33.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 326.73,
+   "altyazi": false,
+   "son": 329.61
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m34.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 329.61,
+   "altyazi": false,
+   "son": 333.69
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m46.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 333.69,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 338.35
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "“O söylediyse, doğrudur.”",
+    "alt": "Hz. Ebû Bekir",
+    "boyut": 120,
+    "seed": 37
+   },
+   "bas": 338.35,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 341.35
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m47.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 341.35,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 346.15
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "es-Sıddîk",
+    "arapca": "الصِّدِّيقُ",
+    "alt": "tereddütsüz doğrulayan",
+    "seed": 37
+   },
+   "bas": 346.15,
+   "altyazi": false,
+   "son": 351.61
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m35.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 351.61,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 358.31
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Receb ayı, 27. gece",
+    "arapca": "رَجَب",
+    "alt": "tam günü hakkında farklı rivayetler vardır",
+    "boyut": 125,
+    "seed": 23
+   },
+   "bas": 358.31,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 361.91
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m36.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 361.91,
+   "altyazi": false,
+   "son": 366.71
+  },
+  {
+   "tip": "kod",
+   "fonk": "vakitler",
+   "p": {},
+   "bas": 366.71,
+   "altyazi": false,
+   "son": 370.97
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k10.mp4",
+   "ofset": 0,
+   "bas": 370.97,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 373.45
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m37.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 373.45,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 375.39
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m51.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 375.39,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 378.87
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m52.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 378.87,
+   "altyazi": false,
+   "son": 380.75
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m38.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 380.75,
+   "altyazi": false,
+   "son": 385.33
+  },
+  {
+   "tip": "kod",
+   "fonk": "bolumler",
+   "p": {},
+   "bas": 385.33,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 389.49
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Nur Yolu",
+    "alt": "abone olun, birlikte devam edelim",
+    "seed": 17
+   },
+   "bas": 389.49,
+   "altyazi": false,
+   "son": 392.71
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/m39.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 392.71,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 400.55
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ust": "NUR YOLU",
+    "baslik": "Miraç Kandiliniz",
+    "alt": "mübarek olsun",
+    "boyut": 140,
+    "seed": 7
+   },
+   "bas": 400.55,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 405.8
+  }
+ ]
+}
