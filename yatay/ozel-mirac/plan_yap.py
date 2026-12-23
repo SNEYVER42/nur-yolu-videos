@@ -221,7 +221,7 @@ PENCERE = [("O sabah", "Bir gece, kendisine"), ("Buhârî ve Müslim'deki", "Yol
            ("O gece bir", "Sayısı beş"), ("Hz. Mûsâ bir", "Sonra olanı"), ("Mescidi görmüş", "O söylediyse"), ("Çünkü o", "Miraç'ın tam"), ("Ama hediyesi", None)]
 env = np.zeros(N)
 for a, b in PENCERE:
-    a_, b_ = T[a], T[b] if b else SURE
+    a_, b_ = T[a], T[b] if b else SURE - 1
     env = np.maximum(env, np.clip((tt - a_) / 3, 0, 1) * np.clip((b_ + 1 - tt) / 3, 0, 1))
 fon = pad * 0.05 * env
 
