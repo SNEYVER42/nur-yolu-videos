@@ -64,8 +64,10 @@ def kb_kare(im, sh, u):
     return np.array(im.resize((W, H), Image.LANCZOS, box=(x0, y0, x0 + cw, y0 + ch)))
 
 
-def yazi_rgba(metin, font, boy, renk, maxw, satir_ara=1.25, rtl=False, kontur=0):
+def yazi_rgba(metin, font, boy, renk, maxw, satir_ara=1.25, rtl=False, kontur=0, bant=False):
     f = ImageFont.truetype(font, boy, layout_engine=ImageFont.Layout.RAQM)
+    if font.endswith("Montserrat.ttf"):
+        f.set_variation_by_axes([800])
     yon = "rtl" if rtl else None
     satirlar, cur = [], ""
     for w in metin.split():  # sözcük kaydırma
@@ -83,7 +85,12 @@ def yazi_rgba(metin, font, boy, renk, maxw, satir_ara=1.25, rtl=False, kontur=0)
         d.text(((im.width - tw) / 2, k * lh + boy * 0.1), s, font=f, fill=renk, direction=yon, stroke_width=kontur, stroke_fill=(30, 19, 11, 255))
     a = np.array(im)
     ys = np.where(a[:, :, 3].max(1) > 0)[0]
-    return a[ys[0]:ys[-1] + 1] if len(ys) else a
+    a = a[ys[0]:ys[-1] + 1] if len(ys) else a
+    if bant:  # yazının arkasında yarı saydam koyu bant (açık zeminde de okunur)
+        xs = np.where(a[:, :, 3].max(0) > 0)[0]; px, py = 44, 30; y = Image.fromarray(a[:, xs[0]:xs[-1] + 1])
+        z = Image.new("RGBA", (y.width + 2 * px, y.height + 2 * py), (0, 0, 0, 0))
+        ImageDraw.Draw(z).rounded_rectangle((0, 0, z.width - 1, z.height - 1), 34, fill=(12, 10, 8, 175)); z.alpha_composite(y, (px, py)); a = np.array(z)
+    return a
 
 
 def ust_uste(dst, rgba, cx, y, alfa=1.0):
@@ -181,8 +188,8 @@ def main():
     def etiket(metin, boy, renk="beyaz", font="Archivo"):
         k = (metin, boy, renk, font)
         if k not in cache:
-            yol = os.path.join(FONT, {"Archivo": "ArchivoBlack-Regular.ttf", "Cardo": "Cardo-Bold.ttf"}[font])
-            cache[k] = yazi_rgba(metin, yol, boy, RENK[renk], 1320, 1.15, kontur=max(5, boy // 20))
+            yol = os.path.join(FONT, {"Archivo": "ArchivoBlack-Regular.ttf", "Cardo": "Cardo-Bold.ttf", "Montserrat": "Montserrat.ttf"}[font])
+            cache[k] = yazi_rgba(metin, yol, boy, RENK[renk], 1320 if font != "Montserrat" else 1180, 1.15, kontur=max(5, boy // 20), bant=font == "Montserrat")
         return cache[k]
 
     def sahne_kare(s, t):

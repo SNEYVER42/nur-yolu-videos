@@ -18,7 +18,7 @@ def soru(a, b, y=320):
     return {"yazi": [{"metin": a, "y": y, "boy": boy, "an": -.3}, {"metin": b, "y": y + round(boy * 1.25), "boy": boy, "an": -.3, "renk": "sari"}]}
 
 
-kay = lambda m: yazi("Kaynak: " + m, 250, 66, renk="krem", font="Cardo", an=.4)
+kay = lambda m: yazi("Kaynak: " + m, 250, 62, renk="sari", font="Montserrat", an=.4)
 
 o.KADRAJ = {
  "s09-amine": {"h033": (.57, 1, .5), "h136": (.5, 1, .5), "h005": (.42, 1, .5), "h037": (.5, 1, .5), "h035": (.42, 1, .5), "h036": (.3, 1, .5), "h002": (.72, 1, .5)},
