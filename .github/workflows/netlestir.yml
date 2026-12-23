@@ -15,10 +15,10 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      matrix: {i: "${{ fromJSON(inputs.olcek == '4' && '[0,1,2,3]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]') }}"}  # shorts 4 makine: 5 Shorts aynı anda çalışır
+      matrix: {i: "${{ fromJSON(inputs.olcek == '4' && '[0,1,2,3,4,5,6,7,8,9]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17]') }}"}  # shorts 10 makine: iki Shorts aynı anda
     steps:
       - uses: actions/checkout@v4
-        with: {filter: "blob:none", sparse-checkout: "tools\n${{ inputs.klasor }}/gorsel"}
+        with: {filter: "blob:none", sparse-checkout: "tools\n${{ inputs.klasor }}\nyatay/b02/klip-30\nyatay/ozel-mirac/klip-30"}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - name: Kurulum
@@ -28,8 +28,11 @@ jobs:
           pip install -q spandrel opencv-python-headless numpy
           if [ "${{ inputs.olcek }}" = 4 ]; then U=v0.1.0/RealESRGAN_x4plus.pth; else U=v0.2.1/RealESRGAN_x2plus.pth; fi
           curl -sSfL -o model.pth "https://github.com/xinntao/Real-ESRGAN/releases/download/$U"
+          curl -sSfL -o klip.pth "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth"
+      - name: Klip kareleri (dikey Shorts'ta Flow klibi varsa)
+        run: if [ -f "${{ inputs.klasor }}/sahneler.json" ]; then python3 tools/klip_kare.py "${{ inputs.klasor }}"; fi
       - name: Netleştir
-        run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" cikan model.pth ${{ matrix.i }}/${{ strategy.job-total }}
+        run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" cikan model.pth ${{ matrix.i }}/${{ strategy.job-total }} klip.pth
       - uses: actions/upload-artifact@v4
         with: {name: "net-${{ matrix.i }}", path: cikan/, retention-days: 1}
   yukle:

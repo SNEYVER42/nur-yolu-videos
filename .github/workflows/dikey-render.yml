@@ -29,9 +29,8 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           if gh release download "shorts-$(basename "$K")" -p gorsel_x4.zip -D /tmp 2>/dev/null; then unzip -oq /tmp/gorsel_x4.zip -d "$K/gorsel/x4"; ls "$K/gorsel/x4" | wc -l; fi
-      - name: Klip kareleri + net görselden kapak
+      - name: Net görselden kapak
         run: |
-          mkdir -p "$K/gorsel/x4"; python3 tools/klip_kare.py "$K"
           P=$(grep -l "\"$(basename "$K")\": dict" shorts/plan_*.py | head -1); if [ -n "$P" ]; then python3 "$P" --kapak "$(basename "$K")"; fi
       - name: Render
         run: python3 tools/dikey.py "$K"

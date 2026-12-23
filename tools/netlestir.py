@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Düşük çözünürlüklü Gemini görsellerini Real-ESRGAN ile netleştirir (CPU). Büyütme oranı modelden gelir: yatay için x2, dikeye kırpılmış Shorts görselleri için x4.
-Kullanım: python3 tools/netlestir.py <klasör/gorsel/gemini> <çıktı klasörü> <model.pth> [parça i/m]
+Kullanım: python3 tools/netlestir.py <klasör/gorsel/gemini> <çıktı klasörü> <model.pth> [parça i/m] [klip_model.pth]
 Genişliği 2000 pikselden küçük g*.png, h*.png, m*.png ve k*.png (klip karesi) dosyaları işlenir; çıktı JPEG q95, aynı adla (.jpg).
 Çıktı git'e konmaz: Release'e zip olarak yüklenir, render sırasında görsellerin üstüne açılır."""
 import glob, os, sys, time
@@ -11,11 +11,13 @@ src, out, mp = sys.argv[1:4]
 i_, m_ = map(int, (sys.argv[4] if len(sys.argv) > 4 else "0/1").split("/"))
 os.makedirs(out, exist_ok=True)
 torch.set_num_threads(os.cpu_count() or 2)
-m = ModelLoader().load_from_file(mp); model, S = m.model.eval(), m.scale
+MODEL = {}
+for tur, yol in (("g", mp), ("k", sys.argv[5] if len(sys.argv) > 5 else mp)):  # "k": klip kareleri x2 modelle, x4'ten ~2 kat hızlı ve kaynaktan daha çok ayrıntı alır
+    m = ModelLoader().load_from_file(yol); MODEL[tur] = (m.model.eval(), m.scale)
 TILE, PAD = 320, 16
 
 
-def buyut(img):
+def buyut(img, model, S):
     """Kenar izi olmasın diye kaplamalar PAD kadar taşırılarak işlenir."""
     h, w = img.shape[:2]
     t = torch.from_numpy(img[:, :, ::-1].copy()).permute(2, 0, 1).float().div(255).unsqueeze(0)
@@ -37,9 +39,8 @@ print(len(fs), "görsel", flush=True)
 for f in fs:
     t0 = time.time()
     img = cv2.imread(f)
-    o = buyut(img)
+    model, S = MODEL["k" if os.path.basename(f)[0] == "k" else "g"]
+    o = buyut(img, model, S)
     assert o.shape[:2] == (img.shape[0] * S, img.shape[1] * S)
-    if os.path.basename(f)[0] == "k":  # klip karesi: çıktı boyu yeter (zip küçülür)
-        o = cv2.resize(o, (1440, 2560), interpolation=cv2.INTER_AREA)
     cv2.imwrite(os.path.join(out, os.path.basename(f)[:-4] + ".jpg"), o, [cv2.IMWRITE_JPEG_QUALITY, 95])
     print("tamam", os.path.basename(f), o.shape[1], "x", o.shape[0], f"{time.time() - t0:.0f} sn", flush=True)

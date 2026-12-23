@@ -1,4 +1,6 @@
 # Telifsiz Kur'an tilaveti kaynakları (araştırma 23.12.2026, Claude)
+
+**KARAR (23.12.2026 15:35, kullanıcı): Arapça okunuştan VAZGEÇİLDİ. Ayet yalnız ekranda yazılı, Türkçe meali okunur. Yeniden önerilmez.**
 Lisanslar Wikimedia Commons API'sinden okundu. Hiçbir ses indirilmedi, dinlenmedi. Hukuki görüş değildir.
 
 | Sıra | Kaynak | İzin | Not |
