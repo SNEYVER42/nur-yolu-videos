@@ -123,6 +123,13 @@ Bak: senaryo/ozel-mirac-senaryo.md → "v2 NOTLARI".
 - El kitabı (2024 sızan PDF, gwern.net): en çok kayıp ilk dakikada; başlık ve kapak söz verir, video o sözü tutar; 3. ve 6. dakikada yeniden bağlayan sahne; son ani biter.
 - Alınmayacak: abartı, ödül ve bağırma tarzı. Siyerde heyecan yalnız gerçek olaydan ve sorudan gelir.
 
+**İkinci video (kullanıcı linki): youtube.com/watch?v=KeOHE-Yeb6g, Fazıl İşler, 4 Nisan 2025, 14:26, konuşma metni okundu.** Yukarıdakine eklenenler:
+- Akış 4 aşama: 0–20 sn kanca (çatışma + ne göreceksin) · 1–3. dk göstermeye geç, hikâyenin yalnız ilk gününü değil sonrasından parçaları da ver · 3. dk'da şaşırtan sahne (çok izleyicinin çıktığı yer) · son bölümde çatışma yavaş ve duygulu çözülür.
+- Yarısını izleyen çoğunlukla sonunu da izliyor: emek ilk yarıya.
+- Başlıkta fiil gücü: "geçirdim" değil "mahsur kaldım". Bizde: yalan ya da abartı olmadan en güçlü doğru fiil.
+- Kapak: yakın plan, duygulu yüz + iri, az yazı + sade arka plan; telefon boyuna küçültüp bak. Bizde yüz yalnız Kureyşli/Ebrehe gibi kişilerde (el çırpan Kureyşli, m01/m02).
+- 3 kapaklı test öneriyor: bizde zaten var. Düzeltme: video "en çok tıklanan kazanır" diyor; YouTube Yardım'a göre test izlenme süresine göre karar verir (arastirma-2026-12-22.md kaynak 3).
+
 ## Kaynaklar
 a overseeros.com/blog/how-to-edit-faceless-youtube-videos · b opus.pro/blog/does-b-roll-increase-watch-time · c air.io "advanced retention editing" · d overseeros.com/blog/background-music-volume-under-voiceover (yalnız arama özeti) · e overseeros.com/blog/youtube-sound-design · f elevenlabs.io/blog/how-to-add-pauses-in-ai-voiceover · g deepmind.google/models/gemini-image/prompt-guide · h dreamina.capcut.com (satıcı yazısı) · i docs.cloud.google.com video best-practice (arama özeti), flowith.io · j support.google.com/flow/answer/16353334 · k outlierkit.com/resources/youtube-tv-viewers-creator-strategy · l socialmediaexaminer.com, blog.youtube · m dev.to/softhubtools (Chloe VS History)
 
