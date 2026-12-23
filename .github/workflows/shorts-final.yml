@@ -1,0 +1,31 @@
+name: shorts-final
+# Release'deki Shorts'u paylaşım kopyasına çevirir (crf 22, 100 MB altı, B karesiz), final/ içine koyar; ölçüm loga, kontrol karesi (kontrol.jpg) Release'e.
+on:
+  workflow_dispatch:
+    inputs:
+      adlar: {description: "boşlukla ayrılmış: s18-namaz s21-siddik", required: true}
+permissions: {contents: write}
+concurrency: shorts-final
+jobs:
+  final:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: paylasim}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          set -e
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg; mkdir -p final
+          for A in ${{ inputs.adlar }}; do
+            gh release download "shorts-$A" -p "$A.mp4" -O "/tmp/$A.mp4" --clobber
+            ffmpeg -v error -y -i "/tmp/$A.mp4" -c:v libx264 -preset medium -crf 22 -x264-params bframes=0:ipratio=1.0:mbtree=0 -pix_fmt yuv420p -c:a copy -movflags +faststart "final/$A.mp4"
+            echo "== $A $(stat -c %s final/$A.mp4) bayt"; test "$(stat -c %s final/$A.mp4)" -lt 99000000
+            ffprobe -v error -select_streams v -show_entries stream=width,height,nb_frames,has_b_frames:format=duration -of csv=p=0 "final/$A.mp4"
+            ffmpeg -hide_banner -nostats -i "final/$A.mp4" -af ebur128=peak=true -vn -f null - 2>&1 | grep -E "^ +(I|Peak):"
+            ffmpeg -v error -y -i "final/$A.mp4" -vf "fps=1/2,scale=270:-1,tile=10x3" -frames:v 1 /tmp/kontrol.jpg
+            gh release upload "shorts-$A" /tmp/kontrol.jpg --clobber
+          done
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add --sparse final; git commit -qm "final: ${{ inputs.adlar }} [skip ci]" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
