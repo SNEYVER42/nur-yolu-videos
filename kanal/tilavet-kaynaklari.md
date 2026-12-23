@@ -11,3 +11,8 @@ Kullanma: quranicaudio.com (ticari kullanım yasak), alquran.cloud (yalnız kiş
 Kullanmadan önce: okuyuşu ekrandaki Arapça metinle kelime kelime karşılaştır, bilen birine dinlet; dosya sayfasının lisans ekran görüntüsünü sakla; önce liste dışı yükleyip telif denetimine bak.
 
 **23.12.2026 15:23, kullanıcı:** Aaqib Azeez ve Minşâvî örneklerini beğenmedi ("kulağa hitap etmiyor"). İkisi de KULLANILMAZ. İzni açık, güzel sesli başka hazır kayıt bulunamadı; "no copyright" yazan YouTube kanalları kanıt değil. Öneri: sevilen bir hafızdan ya da Diyanet'ten yazılı izin. O zamana kadar ayet yalnız ekranda yazılı. Bakılmayan tek aday: pixabay.com/music/search/quran/ (yükleyenin okuyan kişi olduğu belli değil).
+
+**2. arama (23.12.2026 15:30, kullanıcı "sen hazır kaynak ara"):** dinlenmedi, kullanıcı seçecek.
+- Pixabay, arunangshubanerjee: Hucurât tamamı 7:46 ve Amme cüzünden kısımlar 8:16. Sitede ücretsiz, atıf gerekmez yazıyor; okuyanın kim olduğu yazmıyor, Content ID riski bilinmiyor.
+- Freesound 101979 "man praying (Istanbul)": CC0, Rahmân Sûresi'nden (yorumcuya göre 2:50'ye kadar). Saha kaydı; okuyan kişinin haberi/izni belli değil.
+- Freesound 28775 "patara-ezan": CC BY 4.0, tilavet değil sabah ezanı; Bilâl/ezan bölümü için aday (isim yazılır).
