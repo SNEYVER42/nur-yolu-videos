@@ -83,6 +83,7 @@ def srt(ad, dil):
             # kesim satırın ilk cümlesinden sonra: her dilde yalnız ilk cümle kalır
             ilk = lambda m: re.split(r"(?<!Hz\.)(?<=[.।۔])\s", m)[0]
             b = W[i - n + len(ilk(tr).split()) - 1]["end"]; s = ilk(s)
+            s = s.split("، ")[0] + "." if dil == "ar" else s  # Arapçada cümleler virgülle bağlı
             ic = [q for q in ks if q[0] - .02 <= a and b <= q[1] + .02]
             assert ic, ("satır kesimle bölünüyor", tr)
         if ic: out.append([a + ic[0][2], b + ic[0][2], s])
