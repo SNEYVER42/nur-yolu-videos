@@ -10,7 +10,7 @@
  "altyazi": {
   "acik": false
  },
- "sure": 405.8,
+ "sure": 406.7,
  "sahneler": [
   {
    "tip": "klip",
@@ -200,25 +200,46 @@
    "bas": 31.89,
    "altyazi": false,
    "gecis": "kes",
-   "son": 34.95
+   "son": 35.25
+  },
+  {
+   "tip": "kod",
+   "fonk": "bolumler",
+   "p": {},
+   "bas": 35.25,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 39.41
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Nur Yolu",
+    "alt": "abone olun, birlikte devam edelim",
+    "seed": 17
+   },
+   "bas": 39.41,
+   "altyazi": false,
+   "son": 42.93
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k02.mp4",
    "ofset": 0,
-   "bas": 34.95,
+   "bas": 42.93,
    "altyazi": false,
    "gecis": "karar",
-   "son": 39.25
+   "son": 47.23
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k03.mp4",
    "ofset": 0,
-   "bas": 39.25,
+   "bas": 47.23,
    "altyazi": false,
    "gecis": "karar",
-   "son": 42.05
+   "son": 50.03
   },
   {
    "tip": "gorsel",
@@ -235,10 +256,10 @@
     0.48,
     0.5
    ],
-   "bas": 42.05,
+   "bas": 50.03,
    "altyazi": false,
    "gecis": "kes",
-   "son": 45.65
+   "son": 53.63
   },
   {
    "tip": "gorsel",
@@ -255,9 +276,9 @@
     0.5,
     0.48
    ],
-   "bas": 45.65,
+   "bas": 53.63,
    "altyazi": false,
-   "son": 49.59
+   "son": 57.57
   },
   {
    "tip": "kod",
@@ -268,10 +289,10 @@
     "alt": "hicretten yaklaşık bir yıl önce",
     "seed": 7
    },
-   "bas": 49.59,
+   "bas": 57.57,
    "altyazi": false,
    "gecis": "karar",
-   "son": 55.19
+   "son": 63.17
   },
   {
    "tip": "gorsel",
@@ -288,29 +309,38 @@
     0.5,
     0.52
    ],
-   "bas": 55.19,
+   "bas": 63.17,
    "altyazi": false,
    "gecis": "karar",
-   "son": 57.99
+   "son": 65.97
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/m08.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 57.99,
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m08.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.48,
+      0.5
+     ],
+     [
+      0.52,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "Başka bir kapı açıldı."
+    ],
+    "kaynak": "",
+    "ust": false,
+    "an": 2.37
+   },
+   "bas": 65.97,
    "altyazi": false,
-   "son": 62.77
+   "son": 70.75
   },
   {
    "tip": "kod",
@@ -321,10 +351,10 @@
     "alt": "ilk ayet",
     "seed": 9
    },
-   "bas": 62.77,
+   "bas": 70.75,
    "altyazi": false,
    "gecis": "karar",
-   "son": 67.73
+   "son": 75.71
   },
   {
    "tip": "kod",
@@ -355,9 +385,9 @@
     ],
     "kaynak": "İsrâ Sûresi, 1 · Kur'an Yolu Meali"
    },
-   "bas": 67.73,
+   "bas": 75.71,
    "altyazi": false,
-   "son": 79.89
+   "son": 87.87
   },
   {
    "tip": "param",
@@ -367,9 +397,9 @@
     "meal": "O, gerçekten her şeyi işitmekte ve görmektedir.",
     "kaynak": "İsrâ Sûresi, 1 · Kur'an Yolu Meali"
    },
-   "bas": 79.89,
+   "bas": 87.87,
    "altyazi": false,
-   "son": 84.65
+   "son": 92.63
   },
   {
    "tip": "gorsel",
@@ -386,18 +416,18 @@
     0.48,
     0.5
    ],
-   "bas": 84.65,
+   "bas": 92.63,
    "altyazi": false,
    "gecis": "karar",
-   "son": 88.49
+   "son": 96.47
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k04.mp4",
    "ofset": 0,
-   "bas": 88.49,
+   "bas": 96.47,
    "altyazi": false,
-   "son": 93.53
+   "son": 101.51
   },
   {
    "tip": "gorsel",
@@ -414,18 +444,18 @@
     0.5,
     0.48
    ],
-   "bas": 93.53,
+   "bas": 101.51,
    "altyazi": false,
-   "son": 96.67
+   "son": 104.65
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k05.mp4",
    "ofset": 0,
-   "bas": 96.67,
+   "bas": 104.65,
    "altyazi": false,
    "gecis": "karar",
-   "son": 100.83
+   "son": 108.81
   },
   {
    "tip": "gorsel",
@@ -442,9 +472,9 @@
     0.5,
     0.52
    ],
-   "bas": 100.83,
+   "bas": 108.81,
    "altyazi": false,
-   "son": 102.75
+   "son": 110.73
   },
   {
    "tip": "gorsel",
@@ -461,28 +491,37 @@
     0.52,
     0.5
    ],
-   "bas": 102.75,
+   "bas": 110.73,
    "altyazi": false,
-   "son": 106.77
+   "son": 114.75
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/m14.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 106.77,
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m14.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.52,
+      0.5
+     ],
+     [
+      0.48,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "O gece peygamberlere imam oldu."
+    ],
+    "kaynak": "Müslim, Îmân 278",
+    "ust": false,
+    "an": 2.21
+   },
+   "bas": 114.75,
    "altyazi": false,
-   "son": 112.23
+   "son": 120.21
   },
   {
    "tip": "gorsel",
@@ -499,29 +538,38 @@
     0.5,
     0.48
    ],
-   "bas": 112.23,
+   "bas": 120.21,
    "altyazi": false,
-   "son": 117.23
+   "son": 125.21
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/m41.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 117.23,
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m41.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "“Yaratılışa uygun olanı seçtin.”"
+    ],
+    "kaynak": "Müslim, Îmân 259",
+    "ust": false,
+    "an": 2.33
+   },
+   "bas": 125.21,
    "altyazi": false,
    "gecis": "kes",
-   "son": 122.41
+   "son": 130.39
   },
   {
    "tip": "kod",
@@ -531,10 +579,10 @@
     "kelime": "İsrâ",
     "anlam": "gece yürüyüşü"
    },
-   "bas": 122.41,
+   "bas": 130.39,
    "altyazi": false,
    "gecis": "karar",
-   "son": 127.93
+   "son": 135.91
   },
   {
    "tip": "gorsel",
@@ -551,17 +599,17 @@
     0.52,
     0.5
    ],
-   "bas": 127.93,
+   "bas": 135.91,
    "altyazi": false,
-   "son": 133.13
+   "son": 141.11
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k06.mp4",
    "ofset": 0,
-   "bas": 133.13,
+   "bas": 141.11,
    "altyazi": false,
-   "son": 136.47
+   "son": 144.45
   },
   {
    "tip": "kod",
@@ -588,19 +636,19 @@
      ]
     ]
    },
-   "bas": 136.47,
+   "bas": 144.45,
    "altyazi": false,
    "gecis": "karar",
-   "son": 147.85
+   "son": 155.83
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k07.mp4",
    "ofset": 0,
-   "bas": 147.85,
+   "bas": 155.83,
    "altyazi": false,
    "gecis": "kes",
-   "son": 152.19
+   "son": 160.17
   },
   {
    "tip": "gorsel",
@@ -617,9 +665,9 @@
     0.48,
     0.5
    ],
-   "bas": 152.19,
+   "bas": 160.17,
    "altyazi": false,
-   "son": 157.65
+   "son": 165.63
   },
   {
    "tip": "kod",
@@ -663,9 +711,9 @@
      ]
     ]
    },
-   "bas": 157.65,
+   "bas": 165.63,
    "altyazi": false,
-   "son": 176.55
+   "son": 184.53
   },
   {
    "tip": "gorsel",
@@ -682,10 +730,10 @@
     0.5,
     0.48
    ],
-   "bas": 176.55,
+   "bas": 184.53,
    "altyazi": false,
    "gecis": "karar",
-   "son": 179.95
+   "son": 187.93
   },
   {
    "tip": "gorsel",
@@ -702,9 +750,9 @@
     0.5,
     0.52
    ],
-   "bas": 179.95,
+   "bas": 187.93,
    "altyazi": false,
-   "son": 183.93
+   "son": 191.91
   },
   {
    "tip": "kod",
@@ -716,9 +764,9 @@
     "alt": "her gün yetmiş bin meleğin girdiği ibadet evi",
     "an": 2.93
    },
-   "bas": 183.93,
+   "bas": 191.91,
    "altyazi": false,
-   "son": 192.43
+   "son": 200.41
   },
   {
    "tip": "kod",
@@ -732,18 +780,18 @@
     "an2": 3.1,
     "seed": 13
    },
-   "bas": 192.43,
+   "bas": 200.41,
    "altyazi": false,
    "gecis": "karar",
-   "son": 200.67
+   "son": 208.65
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k08.mp4",
    "ofset": 0,
-   "bas": 200.67,
+   "bas": 208.65,
    "altyazi": false,
-   "son": 207.65
+   "son": 215.63
   },
   {
    "tip": "kod",
@@ -754,10 +802,10 @@
     "boyut": 130,
     "seed": 19
    },
-   "bas": 207.65,
+   "bas": 215.63,
    "altyazi": false,
    "gecis": "karar",
-   "son": 211.49
+   "son": 219.47
   },
   {
    "tip": "gorsel",
@@ -774,10 +822,10 @@
     0.52,
     0.5
    ],
-   "bas": 211.49,
+   "bas": 219.47,
    "altyazi": false,
    "gecis": "karar",
-   "son": 216.31
+   "son": 224.29
   },
   {
    "tip": "kod",
@@ -803,9 +851,9 @@
     "ust": false,
     "an": 0.05
    },
-   "bas": 216.31,
+   "bas": 224.29,
    "altyazi": false,
-   "son": 226.17
+   "son": 234.15
   },
   {
    "tip": "gorsel",
@@ -822,10 +870,10 @@
     0.5,
     0.48
    ],
-   "bas": 226.17,
+   "bas": 234.15,
    "altyazi": false,
    "gecis": "karar",
-   "son": 230.51
+   "son": 238.49
   },
   {
    "tip": "kod",
@@ -838,9 +886,9 @@
     "boyut": 120,
     "seed": 29
    },
-   "bas": 230.51,
+   "bas": 238.49,
    "altyazi": false,
-   "son": 237.15
+   "son": 245.13
   },
   {
    "tip": "gorsel",
@@ -857,28 +905,37 @@
     0.5,
     0.52
    ],
-   "bas": 237.15,
+   "bas": 245.13,
    "altyazi": false,
-   "son": 242.27
+   "son": 250.25
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/m25.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 242.27,
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m25.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.48,
+      0.5
+     ],
+     [
+      0.52,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "“Rabbine dön ve hafifletmesini iste.”"
+    ],
+    "kaynak": "Buhârî, Salât 1",
+    "ust": false,
+    "an": 0.05
+   },
+   "bas": 250.25,
    "altyazi": false,
-   "son": 247.17
+   "son": 255.15
   },
   {
    "tip": "kod",
@@ -907,9 +964,9 @@
      ]
     ]
    },
-   "bas": 247.17,
+   "bas": 255.15,
    "altyazi": false,
-   "son": 257.89
+   "son": 265.87
   },
   {
    "tip": "kod",
@@ -936,9 +993,9 @@
     "ust": false,
     "an": 2.97
    },
-   "bas": 257.89,
+   "bas": 265.87,
    "altyazi": false,
-   "son": 267.61
+   "son": 275.59
   },
   {
    "tip": "kod",
@@ -948,10 +1005,10 @@
     "alt": "sevabı elli",
     "seed": 29
    },
-   "bas": 267.61,
+   "bas": 275.59,
    "altyazi": false,
    "gecis": "karar",
-   "son": 270.83
+   "son": 278.81
   },
   {
    "tip": "gorsel",
@@ -968,9 +1025,9 @@
     0.5,
     0.48
    ],
-   "bas": 270.83,
+   "bas": 278.81,
    "altyazi": false,
-   "son": 273.87
+   "son": 281.85
   },
   {
    "tip": "kod",
@@ -981,46 +1038,55 @@
     "boyut": 115,
     "seed": 29
    },
-   "bas": 273.87,
+   "bas": 281.85,
    "altyazi": false,
-   "son": 278.43
+   "son": 286.41
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/m27.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 278.43,
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m27.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "Beş vakit namaz, o gece farz kılındı."
+    ],
+    "kaynak": "",
+    "ust": false,
+    "an": 1.41
+   },
+   "bas": 286.41,
    "altyazi": false,
    "gecis": "karar",
-   "son": 282.57
+   "son": 290.55
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k02r.mp4",
    "ofset": 0,
-   "bas": 282.57,
+   "bas": 290.55,
    "altyazi": false,
    "gecis": "karar",
-   "son": 287.85
+   "son": 295.83
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k09.mp4",
    "ofset": 0,
-   "bas": 287.85,
+   "bas": 295.83,
    "altyazi": false,
-   "son": 290.49
+   "son": 298.47
   },
   {
    "tip": "gorsel",
@@ -1037,9 +1103,9 @@
     0.52,
     0.5
    ],
-   "bas": 290.49,
+   "bas": 298.47,
    "altyazi": false,
-   "son": 296.27
+   "son": 304.25
   },
   {
    "tip": "gorsel",
@@ -1056,9 +1122,9 @@
     0.48,
     0.5
    ],
-   "bas": 296.27,
+   "bas": 304.25,
    "altyazi": false,
-   "son": 300.03
+   "son": 308.01
   },
   {
    "tip": "gorsel",
@@ -1075,9 +1141,9 @@
     0.5,
     0.48
    ],
-   "bas": 300.03,
+   "bas": 308.01,
    "altyazi": false,
-   "son": 306.39
+   "son": 314.37
   },
   {
    "tip": "kod",
@@ -1104,9 +1170,9 @@
     "ust": false,
     "an": 2.57
    },
-   "bas": 306.39,
+   "bas": 314.37,
    "altyazi": false,
-   "son": 312.99
+   "son": 320.97
   },
   {
    "tip": "kod",
@@ -1133,9 +1199,9 @@
     "ust": false,
     "an": 0.05
    },
-   "bas": 312.99,
+   "bas": 320.97,
    "altyazi": false,
-   "son": 319.91
+   "son": 327.89
   },
   {
    "tip": "gorsel",
@@ -1152,9 +1218,9 @@
     0.48,
     0.5
    ],
-   "bas": 319.91,
+   "bas": 327.89,
    "altyazi": false,
-   "son": 323.59
+   "son": 331.57
   },
   {
    "tip": "gorsel",
@@ -1171,10 +1237,10 @@
     0.5,
     0.48
    ],
-   "bas": 323.59,
+   "bas": 331.57,
    "altyazi": false,
    "gecis": "kes",
-   "son": 326.73
+   "son": 334.71
   },
   {
    "tip": "gorsel",
@@ -1191,9 +1257,9 @@
     0.5,
     0.52
    ],
-   "bas": 326.73,
+   "bas": 334.71,
    "altyazi": false,
-   "son": 329.61
+   "son": 337.59
   },
   {
    "tip": "gorsel",
@@ -1210,9 +1276,9 @@
     0.52,
     0.5
    ],
-   "bas": 329.61,
+   "bas": 337.59,
    "altyazi": false,
-   "son": 333.69
+   "son": 341.67
   },
   {
    "tip": "gorsel",
@@ -1229,10 +1295,10 @@
     0.48,
     0.5
    ],
-   "bas": 333.69,
+   "bas": 341.67,
    "altyazi": false,
    "gecis": "kes",
-   "son": 338.35
+   "son": 346.33
   },
   {
    "tip": "kod",
@@ -1243,10 +1309,10 @@
     "boyut": 120,
     "seed": 37
    },
-   "bas": 338.35,
+   "bas": 346.33,
    "altyazi": false,
    "gecis": "kes",
-   "son": 341.35
+   "son": 349.33
   },
   {
    "tip": "gorsel",
@@ -1263,10 +1329,10 @@
     0.5,
     0.48
    ],
-   "bas": 341.35,
+   "bas": 349.33,
    "altyazi": false,
    "gecis": "karar",
-   "son": 346.15
+   "son": 354.13
   },
   {
    "tip": "kod",
@@ -1277,29 +1343,38 @@
     "alt": "tereddütsüz doğrulayan",
     "seed": 37
    },
-   "bas": 346.15,
+   "bas": 354.13,
    "altyazi": false,
-   "son": 351.61
+   "son": 359.59
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/m35.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 351.61,
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/m35.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "Hz. Ebû Bekir, görmeden inandı."
+    ],
+    "kaynak": "",
+    "ust": false,
+    "an": 4.37
+   },
+   "bas": 359.59,
    "altyazi": false,
    "gecis": "karar",
-   "son": 358.31
+   "son": 366.29
   },
   {
    "tip": "kod",
@@ -1311,10 +1386,10 @@
     "boyut": 125,
     "seed": 23
    },
-   "bas": 358.31,
+   "bas": 366.29,
    "altyazi": false,
    "gecis": "karar",
-   "son": 361.91
+   "son": 369.89
   },
   {
    "tip": "gorsel",
@@ -1331,26 +1406,26 @@
     0.52,
     0.5
    ],
-   "bas": 361.91,
+   "bas": 369.89,
    "altyazi": false,
-   "son": 366.71
+   "son": 374.69
   },
   {
    "tip": "kod",
    "fonk": "vakitler",
    "p": {},
-   "bas": 366.71,
+   "bas": 374.69,
    "altyazi": false,
-   "son": 370.97
+   "son": 378.95
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k10.mp4",
    "ofset": 0,
-   "bas": 370.97,
+   "bas": 378.95,
    "altyazi": false,
    "gecis": "karar",
-   "son": 373.45
+   "son": 381.43
   },
   {
    "tip": "gorsel",
@@ -1367,10 +1442,10 @@
     0.48,
     0.5
    ],
-   "bas": 373.45,
+   "bas": 381.43,
    "altyazi": false,
    "gecis": "kes",
-   "son": 375.39
+   "son": 383.37
   },
   {
    "tip": "gorsel",
@@ -1387,10 +1462,10 @@
     0.5,
     0.48
    ],
-   "bas": 375.39,
+   "bas": 383.37,
    "altyazi": false,
    "gecis": "karar",
-   "son": 378.87
+   "son": 386.85
   },
   {
    "tip": "gorsel",
@@ -1407,49 +1482,38 @@
     0.5,
     0.52
    ],
-   "bas": 378.87,
+   "bas": 386.85,
    "altyazi": false,
-   "son": 380.75
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/m38.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 380.75,
-   "altyazi": false,
-   "son": 385.33
+   "son": 388.73
   },
   {
    "tip": "kod",
-   "fonk": "bolumler",
-   "p": {},
-   "bas": 385.33,
-   "altyazi": false,
-   "gecis": "karar",
-   "son": 389.49
-  },
-  {
-   "tip": "kod",
-   "fonk": "kart",
+   "fonk": "alinti",
    "p": {
-    "baslik": "Nur Yolu",
-    "alt": "abone olun, birlikte devam edelim",
-    "seed": 17
+    "dosya": "gorsel/gemini/m38.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.48,
+      0.5
+     ],
+     [
+      0.52,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "O geceden kalan en büyük hediye:",
+     "beş vakit namaz"
+    ],
+    "kaynak": "",
+    "ust": false,
+    "an": 1.33
    },
-   "bas": 389.49,
+   "bas": 388.73,
    "altyazi": false,
-   "son": 392.71
+   "son": 393.61
   },
   {
    "tip": "gorsel",
@@ -1466,10 +1530,10 @@
     0.48,
     0.5
    ],
-   "bas": 392.71,
+   "bas": 393.61,
    "altyazi": false,
    "gecis": "karar",
-   "son": 400.55
+   "son": 401.45
   },
   {
    "tip": "kod",
@@ -1481,10 +1545,10 @@
     "boyut": 140,
     "seed": 7
    },
-   "bas": 400.55,
+   "bas": 401.45,
    "altyazi": false,
    "gecis": "karar",
-   "son": 405.8
+   "son": 406.7
   }
  ]
 }

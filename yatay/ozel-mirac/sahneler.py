@@ -8,8 +8,7 @@ import gorsel
 _K = os.path.dirname(os.path.abspath(__file__))
 _s = importlib.util.spec_from_file_location("b02_sahneler", os.path.join(_K, "..", "b02", "sahneler.py"))
 _b2 = importlib.util.module_from_spec(_s); _s.loader.exec_module(_b2)
-_b2._K = _K  # alinti() görsellerini bu klasörden alsın
-sozluk, alinti, CX, ALTIN, _zemin = _b2.sozluk, _b2.alinti, _b2.CX, _b2.ALTIN, _b2._b1._zemin
+sozluk, CX, ALTIN, _zemin = _b2.sozluk, _b2.CX, _b2.ALTIN, _b2._b1._zemin
 KREM = "#f3e2b8"
 _ON = {}
 
@@ -27,6 +26,16 @@ def _foto(c, dosya, u, z0=1.0, z1=1.0, koyu=0.0):
     paint_img(c, gorsel.kb2(_ON[dosya], u, z0, z1))
     if koyu:
         box(c, 0, 0, W, H, "#070b18", koyu)
+
+
+def alinti(c, t, d, p):
+    """B2 alıntısının büyük yazılı hâli; kaynak yoksa yazı bantta ortalanır"""
+    _foto(c, p["dosya"], t / d, *p["kb"][:2])
+    a = ease(seg(t, p["an"], p["an"] + 0.7)); n = len(p["satirlar"]); h = 90 * n + (140 if p["kaynak"] else 90)
+    box(c, 0, H - h, W, h, "#120c07", 0.72 * a)
+    for i, s in enumerate(p["satirlar"]):
+        text(c, s, CX, H - h + 90 + i * 90, 74, "#f6ead0", family="Cardo", italic=True, bold=False, a=a)
+    text(c, p["kaynak"], CX, H - 45, 40, "#d6b25a", family="Cardo", italic=True, bold=False, a=a)
 
 
 def ayet_gece(c, t, d, p):

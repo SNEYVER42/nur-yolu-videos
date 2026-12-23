@@ -6,7 +6,7 @@ from scipy.signal import butter, sosfilt
 
 K = os.path.dirname(os.path.abspath(__file__))
 W = [w for w in json.load(open(os.path.join(K, "ses.json")))["words"] if w.get("type", "word") == "word"]
-SURE = 405.8
+SURE = 406.7
 
 
 def nrm(s):
@@ -79,13 +79,15 @@ P = [
     ("O gece gerçekten", g(48), "kes"),
     ("Peygamber Efendimiz kimlerle", g(49), "kes"),
     ("Ve o geceden", g(50), "kes"),
+    ("Peygamber Efendimiz'in hayatını", kod("bolumler"), "karar"),
+    ("Nur Yolu'na", kart(baslik="Nur Yolu", alt="abone olun, birlikte devam edelim", seed=17), None),
     ("Cevap için", k("02"), "karar"),
     ("Mekke yıllarının", k("03"), "karar"),
     ("Yirmi beş", g(5), "kes"),
     ("Onu Mekke'de", g(6), None),
     ("Kaynaklarda en", kart(ust="NUR YOLU · MİRAÇ ÖZEL", baslik="Miraç Gecesi", alt="hicretten yaklaşık bir yıl önce", seed=7), "karar"),
     ("Mekke'de kapılar", g(7), "karar"),
-    ("İşte o günlerde", g(8), None),
+    ("İşte o günlerde", alinti(8, "başka bir", ["Başka bir kapı açıldı."], ""), None),
     ("Kur'an-ı Kerim bu", kart(baslik="İsrâ Sûresi", arapca="سُورَةُ الْإِسْرَاءِ", alt="ilk ayet", seed=9), "karar"),
     ("Bir gece, kendisine", kod("ayet_gece", dosya="gorsel/gemini/m09.png",
         arapca=["سُبْحَانَ الَّذِي أَسْرَىٰ بِعَبْدِهِ لَيْلًا مِنَ الْمَسْجِدِ الْحَرَامِ إِلَى الْمَسْجِدِ الْأَقْصَى", "الَّذِي بَارَكْنَا حَوْلَهُ لِنُرِيَهُ مِنْ آيَاتِنَا"],
@@ -99,9 +101,9 @@ P = [
     ("Kudüs'e vardılar", k("05"), "karar"),
     ("iki rekât", g(12), None),
     ("Sabah olunca", g(13), None),
-    ("Müslim'deki bir", g(14), None),
+    ("Müslim'deki bir", alinti(14, "o gece peygamberlere", ["O gece peygamberlere imam oldu."], "Müslim, Îmân 278"), None),
     ("Sonra önüne", g(15), None),
-    ("Sütü seçti", g(41), "kes"),
+    ("Sütü seçti", alinti(41, "yaratılışa uygun", ["“Yaratılışa uygun olanı seçtin.”"], "Müslim, Îmân 259"), "kes"),
     ("Yolculuğun ilk", {"tip": "kod", "fonk": "sozluk", "p": {"arapca": "إِسْرَاء", "kelime": "İsrâ", "anlam": "gece yürüyüşü"}}, "karar"),
     ("Şimdi asıl", g(16), None),
     ("uyanıkken, ruh", k("06"), None),
@@ -122,13 +124,13 @@ P = [
     ("O gece bir", g(23), "karar"),
     ("Dönüşte Hz.", kart(baslik="“Rabbin neyi farz kıldı?”", alt="Hz. Mûsâ", alt2="“Elli vakit namaz.”", an2="Elli vakit namaz.", boyut=120, seed=29), None),
     ("Hz. Mûsâ insanları", g(24), None),
-    ("Rabbine dön", g(25), None),
+    ("Rabbine dön", alinti(25, "Rabbine dön", ["“Rabbine dön ve hafifletmesini iste.”"], "Buhârî, Salât 1"), None),
     ("Sayı azaldı", kod("kandil_sayac", adim=[["azaldı", 40], ["azaldı. Böylece", 30], ["Böylece gidip", 20], ["ta ki", 10], ["beş vakit kalana", 5]]), None),
     ("Ve o söz", alinti(26, "Onlar beştir", ["“Onlar beştir ve onlar ellidir.", "Benim katımda söz değişmez.”"], "Buhârî, Salât 1"), None),
     ("Sayısı beş", kart(baslik="Beş vakit", alt="sevabı elli", seed=29), "karar"),
     ("Hz. Mûsâ bir", g(43), None),
     ("Ama Peygamber", kart(baslik="“Artık Rabbimden utandım.”", alt="Buhârî, Salât 1", boyut=115, seed=29), None),
-    ("Beş vakit namaz", g(27), "karar"),
+    ("Beş vakit namaz", alinti(27, "işte o", ["Beş vakit namaz, o gece farz kılındı."], ""), "karar"),
     ("Ve sabah", k("02r"), "karar"),
     ("Bekleyen kalabalık", k("09"), None),
     ("Bize mescidi", g(28), None),
@@ -144,7 +146,7 @@ P = [
     ("O söylediyse", kart(baslik="“O söylediyse, doğrudur.”", alt="Hz. Ebû Bekir", boyut=120, seed=37), "kes"),
     ("Çünkü o", g(47), "karar"),
     ("Bu yüzden", kart(baslik="es-Sıddîk", arapca="الصِّدِّيقُ", alt="tereddütsüz doğrulayan", seed=37), None),
-    ("O geceyi", g(35), "karar"),
+    ("O geceyi", alinti(35, "Görmeden inandı", ["Hz. Ebû Bekir, görmeden inandı."], ""), "karar"),
     ("Miraç'ın tam", kart(baslik="Receb ayı, 27. gece", arapca="رَجَب", alt="tam günü hakkında farklı rivayetler vardır", boyut=125, seed=23), "karar"),
     ("Birçok ülkede", g(36), None),
     ("Ama hediyesi", kod("vakitler"), None),
@@ -152,9 +154,7 @@ P = [
     ("milyonlarca insan", g(37), "kes"),
     ("En zor", g(51), "karar"),
     ("ona bir kapı", g(52), None),
-    ("O geceden", g(38), None),
-    ("Peygamber Efendimiz'in hayatını", kod("bolumler"), "karar"),
-    ("Nur Yolu'na", kart(baslik="Nur Yolu", alt="abone olun, birlikte devam edelim", seed=17), None),
+    ("O geceden", alinti(38, "en büyük", ["O geceden kalan en büyük hediye:", "beş vakit namaz"], ""), None),
     ("Siz bu", g(39), "karar"),
     ("Miraç Kandiliniz", kart(ust="NUR YOLU", baslik="Miraç Kandiliniz", alt="mübarek olsun", boyut=140, seed=7), "karar"),
 ]
