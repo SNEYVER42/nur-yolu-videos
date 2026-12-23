@@ -109,6 +109,20 @@ Bak: senaryo/ozel-mirac-senaryo.md → "v2 NOTLARI".
 
 **Bize sonuç [YORUM]:** Shorts erişim ve abone getirir, uzun videoyu kendiliğinden taşımaz. Her Shorts'ta "ilgili video" bağlantısı uzun bölüme verilir. Shorts'a siyer kesitlerinin yanına "bugün yapabileceğin kısa sünnet/dua" türü denenir (sahih kaynaklı).
 
+## 12. MrBeast'in izletme düzeni (23.12.2026, kullanıcı linki: youtube.com/watch?v=5zu8s38ZwtQ, Aprilynne Alter, 2023; konuşma metni okundu)
+| Kural | Bizde şu an | 3. bölümde uygulanacak [ÖNERİ, onay yok] |
+|---|---|---|
+| İlk cümle = başlık, ilk kare = kapak (ilk 5 sn) | Miraç kare olarak Kâbe önü kalabalığı; kapaklar gökyüzü/kapı | Kapak görseli ilk 2 sn'lik sessiz açılış karesi olur, ilk cümle başlıktaki soruyu söyler |
+| Açılış en çok 20 sn: bağlam + risk + merak, sonra konu | Miraç'ta konu 0:43'te başlıyor (abone çağrısı 0:35) | Olay en geç 20. saniyede; abone çağrısı ilk 2 dakikada DEĞİL, bir cevabın hemen ardından |
+| 2-4 dakikalık döngü: yeni olay (yüksek) → açıklama (düşük) | Olaylar var, araları eşit değil | Her 2-3 dakikada yeni soru/olay; döngüler başta kısa, sonda uzun; duygulu kısım son %20'de |
+| Zıtlık: iki mekân arasında gidip gelme | Miraç'ta gök ↔ Mekke var | En az iki paralel yer (ör. Hira ↔ Mekke) |
+| Büyük cevap sona, bitiş yüksek notada ve ani | Son 10 sn kandil duası | Ana sorunun cevabı son %20'de; veda uzatılmaz |
+| Yayından önce 10 kişiye izlet, telefona uzandığı yeri kes | Yok | 2-3 kişiye izletip sıkıldıkları saniye not edilir |
+- 3-5 saniyede bir kesme önerisi ESKİ: MrBeast 2024'te aşırı hızlı kurguyu bırakmayı önerdi, hikâyeyi yavaşlattı (tubefilter 04.03.2024). Bizim 4-6 sn sahne hedefimiz kalır.
+- Kapak testi: kapağı 1 sn göster, kapat; bakan konuyu söyleyebiliyorsa geçer (netinfluencer, Aralık 2026).
+- El kitabı (2024 sızan PDF, gwern.net): en çok kayıp ilk dakikada; başlık ve kapak söz verir, video o sözü tutar; 3. ve 6. dakikada yeniden bağlayan sahne; son ani biter.
+- Alınmayacak: abartı, ödül ve bağırma tarzı. Siyerde heyecan yalnız gerçek olaydan ve sorudan gelir.
+
 ## Kaynaklar
 a overseeros.com/blog/how-to-edit-faceless-youtube-videos · b opus.pro/blog/does-b-roll-increase-watch-time · c air.io "advanced retention editing" · d overseeros.com/blog/background-music-volume-under-voiceover (yalnız arama özeti) · e overseeros.com/blog/youtube-sound-design · f elevenlabs.io/blog/how-to-add-pauses-in-ai-voiceover · g deepmind.google/models/gemini-image/prompt-guide · h dreamina.capcut.com (satıcı yazısı) · i docs.cloud.google.com video best-practice (arama özeti), flowith.io · j support.google.com/flow/answer/16353334 · k outlierkit.com/resources/youtube-tv-viewers-creator-strategy · l socialmediaexaminer.com, blog.youtube · m dev.to/softhubtools (Chloe VS History)
 
