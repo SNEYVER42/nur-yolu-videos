@@ -316,8 +316,8 @@ AN = {cap: s.get("p", {}) for (cap, *_x), s in zip(P, sahneler)}
 def can(t0, f=659.25, sev=-19):
     f *= 2  # bir oktav ince: konuşmanın arasından seçilsin
     n = int(2.2 * SR); t_ = np.arange(n) / SR
-    x = sum(g_ * np.sin(2 * np.pi * f * k_ * t_) * np.exp(-t_ * z_) for k_, g_, z_ in ((1, 1, 2.2), (2, .35, 3.4), (3.01, .16, 5), (.5, .4, 1.8)))
-    ekle(t0, seviye(x, sev) * np.clip(t_ / 0.02, 0, 1) * np.clip((2.2 - t_) / 0.4, 0, 1))
+    x = sum(g_ * np.sin(2 * np.pi * f * k_ * t_) * np.exp(-t_ * z_) for k_, g_, z_ in ((1, 1, 2.2), (2, .14, 4), (3.01, .03, 6), (.5, .4, 1.8)))
+    ekle(t0, seviye(x, sev) * np.clip(t_ / 0.06, 0, 1) * np.clip((2.2 - t_) / 0.4, 0, 1))
 
 
 def hisirti(t0, sev=-20):
@@ -375,6 +375,7 @@ for iz, alt in ((fon, 18),):
     iz *= np.interp(np.arange(N), np.arange(len(kaz)) * adim, 10 ** (kaz / 20))
 fark = (sv - duzey(fon)[::adim])[konusma]
 print("konuşma-fon farkı dB: en az", round(float(np.percentile(fark, 0.5)), 1), "medyan", round(float(np.median(fark)), 1))
+yazi *= 10 ** (-13 / 20)  # kullanıcı seçimi: "Efekt 1 Az"
 for ad, iz in (("fon", fon), ("efekt", yazi)):
     wav = os.path.join(K, ad + ".wav")
     with wave.open(wav, "wb") as f:
