@@ -16,3 +16,5 @@ Kullanmadan önce: okuyuşu ekrandaki Arapça metinle kelime kelime karşılaşt
 - Pixabay, arunangshubanerjee: Hucurât tamamı 7:46 ve Amme cüzünden kısımlar 8:16. Sitede ücretsiz, atıf gerekmez yazıyor; okuyanın kim olduğu yazmıyor, Content ID riski bilinmiyor.
 - Freesound 101979 "man praying (Istanbul)": CC0, Rahmân Sûresi'nden (yorumcuya göre 2:50'ye kadar). Saha kaydı; okuyan kişinin haberi/izni belli değil.
 - Freesound 28775 "patara-ezan": CC BY 4.0, tilavet değil sabah ezanı; Bilâl/ezan bölümü için aday (isim yazılır).
+
+**23.12.2026 15:35, kullanıcı BEĞENDİ:** Pixabay Hucurât Sûresi (343950, yükleyen arunangshubanerjee). Aynı kişiden yalnız bir kayıt daha bulundu (Amme cüzünden kısımlar, 344966); tam Kur'an yok. Okuyanın adı yazmıyor; yükleyen fotoğraf/video da yükleyen bir yapımcı (Erudition India Productions), okuyan o olmayabilir. Okuyan öğrenilmeden videoda kullanılmaz. Yükleyene sorulacak mesaj kullanıcıya verildi; isim gelince tam kaydı ve izni aranacak.
