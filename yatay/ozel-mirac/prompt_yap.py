@@ -78,7 +78,7 @@ G=[
 STIL="Realistic cinematic oil painting, visible brush strokes, rich detail, warm gold-amber light against deep night blue, epic historical mood."
 F=[
 (1,7,"f1","O sabah Kâbe'nin yanında bir haber yayıldı",
- "The man standing alone at the front right claps his own two hands together slowly, three times, in mockery. He touches nobody. The man on the left keeps both hands at his head and slowly shakes his head in disbelief. Everyone else stays in place. The empty ground in the middle stays empty.",
+ "The man standing alone at the front right claps his own two hands together slowly, three times, in mockery. He touches nobody. The man at the front left keeps both hands raised in the air and slowly lowers them onto his turban in disbelief. Everyone else stays in place. The empty ground in the middle stays empty.",
  "very slow, smooth push-in toward the middle of the group.","morning wind, a few slow hand claps, faint distant crowd hum."),
 (2,7,"f2","Birkaç saat geriye, geceye dönelim",
  "Only the sky changes: the bright morning sky smoothly turns back into deep blue night, the shadows fade and thousands of stars appear. The simple stone cube and the ground keep exactly the same shape and position, only their light changes from morning to night.",
