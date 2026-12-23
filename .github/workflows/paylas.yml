@@ -1,5 +1,6 @@
 name: paylas
 on:
+  schedule: [{cron: '40 18 * * *'}]  # her gün 21:40 TR: Buffer'da yer açıldıkça plan.json'daki sıradaki Instagram gönderisini ekler
   workflow_dispatch:
     inputs:
       mode: {description: 'dry | live | youtube-sil | tiktok-sil', default: 'dry'}
@@ -14,4 +15,4 @@ jobs:
       - run: python3 paylasim/planla.py
         env:
           T: ${{ secrets.BUFFER_NUR_YOLU }}
-          MODE: ${{ inputs.mode }}
+          MODE: ${{ inputs.mode || 'live' }}

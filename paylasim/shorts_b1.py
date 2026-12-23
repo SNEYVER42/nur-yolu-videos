@@ -54,10 +54,11 @@ def yaz(V, bolum, md_ad, ilk, bag, plana=True):
         assert len(baslik) <= 60 and len(yet) <= 500, (ad, len(baslik))
         d = date.fromisoformat(gun)
         if plana: plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "baslik": baslik, "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
-                     "metin": f"{metin}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}",
+                     "metin": f"{metin.replace('Devamı 2. bölümde.', "Devamı YouTube'da: Nur Yolu, 2. bölüm.")}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}",
                      "metin_yt": f"{metin}\n\n{bag}\nKaynak: {kaynak}\n{ORTAK}\n\n{et} #shorts"})
         md += [f"## {i}. {baslik}", "", f"**Gün:** {d.day} {AY[d.month]} {d.year} {GUN[d.weekday()]}, 20:00", "", "Başlık", "```", baslik, "```", "Açıklama", "```", metin, "",
                bag, f"Kaynak: {kaynak}", ORTAK, "", et + " #shorts", "```", "Etiketler", "```", yet, "```", "Sabit yorum", "```", yorum, "```", ""]
+    plan.sort(key=lambda p: p["instagram"])  # Buffer 10 sınırına takılınca en yakın günler önce girsin
     if plana: json.dump(plan, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     open(K + md_ad, "w", encoding="utf-8").write("\n".join(md))
     print(*[(p["dosya"], p["instagram"], p["kapak_ms"], len(p["metin"])) for p in plan], sep="\n")
