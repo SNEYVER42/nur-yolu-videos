@@ -64,7 +64,7 @@ def kod(fonk, **p):
 
 
 def ayet(ar, meal, kaynak, **ek):
-    return {"tip": "param", "sablon": "ayet", "p": {"arapca": ar, "meal": meal, "kaynak": kaynak, **ek}}
+    return {"tip": "kod", "fonk": "ayet_kart", "p": {"arapca": ar, "meal": meal, "kaynak": kaynak, **ek}}
 
 
 P = [
@@ -137,7 +137,7 @@ P = [
     ("Kureyş, onun", g(29), None),
     ("Müslim'deki hadiste", g(44), None),
     ("Sonra olanı", alinti(30, "Kureyş beni", ["“Kureyş beni yalanlayınca", "Hicr'de ayağa kalktım…”"], "Müslim, Îmân 278"), None),
-    ("Allah bana", alinti(31, "Allah bana", ["“…Allah bana Beytülmakdis'i gösterdi. Ona bakarak", "özelliklerini onlara anlatmaya başladım.”"], "Müslim, Îmân 278"), None),
+    ("Allah bana", alinti(31, "Allah bana", ["“…Allah bana Beytülmakdis'i gösterdi.", "Ona bakarak özelliklerini", "onlara anlatmaya başladım.”"], "Müslim, Îmân 278"), None),
     ("Mescidi görmüş", g(32), None),
     ("Ama inanmak", g(45), "kes"),
     ("Bazıları koşup", g(33), None),
@@ -233,9 +233,12 @@ def sfx(ad):
     return x / (np.abs(x).max() + 1e-9)
 
 
+HEDEF = fon
+
+
 def ekle(t0, sig):
     i = int(max(t0, 0) * SR); n = min(len(sig), N - i)
-    fon[i:i + n] += sig[:n]
+    HEDEF[i:i + n] += sig[:n]
 
 
 SEV = {"tas": 0.95, "vurgu": 0.26, "olay": 0.17, "hafif": 0.10}
@@ -282,7 +285,6 @@ koy("deve_suru", T["Kervanların yaklaşık"])
 koy("vurgu_gizem", T["O gece gerçekten"])
 koy("vurgu_huzun", T["Yirmi beş"])
 koy("vurgu_yukselen_darbe", T["Kaynaklarda en"] - 2.6, "olay")
-koy("vurgu_ilahi_isik", T["İşte o günlerde"] + 1.6, "olay")
 koy("vurgu_ilahi_isik", T["Buhârî ve Müslim'deki"] + 1.5)
 koy("vurgu_ilahi_isik", T["Kudüs'e vardılar"])
 koy("vurgu_ilahi_isik", T["Şimdi asıl"] + 1.0, "olay")
@@ -299,12 +301,49 @@ koy("vurgu_darbe_uzun", T["O söylediyse"] + 2.2, "olay")
 koy("vurgu_huzun", T["En zor"])
 koy("vurgu_ilahi_isik", T["ona bir kapı"], "olay")
 
+# ekrana yazı gelirken hafif efekt: kodla üretilen yumuşak çan ve kâğıt hışırtısı. Âyetlerde ve "Onlar beştir"de efekt yok.
+yazi = HEDEF = np.zeros(N)  # fondan ayrı seviye: konuşmanın 13 dB altında kalır (fon 18 dB)
+AN = {cap: s.get("p", {}) for (cap, *_x), s in zip(P, sahneler)}
+
+
+def can(t0, f=659.25, sev=0.10):
+    n = int(2.2 * SR); t_ = np.arange(n) / SR
+    x = sum(g_ * np.sin(2 * np.pi * f * k_ * t_) * np.exp(-t_ * z_) for k_, g_, z_ in ((1, 1, 2.2), (2, .35, 3.4), (3.01, .16, 5), (.5, .4, 1.8)))
+    ekle(t0, x / np.abs(x).max() * sev * np.clip(t_ / 0.02, 0, 1) * np.clip((2.2 - t_) / 0.4, 0, 1))
+
+
+def hisirti(t0, sev=0.09):
+    n = int(0.7 * SR); x = sosfilt(butter(2, [500, 3200], "bp", fs=SR, output="sos"), np.random.default_rng(int(t0 * 10)).normal(size=n))
+    ekle(t0 - 0.15, x / np.abs(x).max() * sev * np.sin(np.pi * np.linspace(0, 1, n)) ** 2)
+
+
+for cap, dt in (("Peygamber Efendimiz'in hayatını", 0.3), ("Peygamber Efendimiz'in hayatını", 1.5), ("Dönüşte Hz.", 0.2), ("Dönüşte Hz.", AN["Dönüşte Hz."]["an2"]),
+                ("Yolculuğun ilk", 0.3), ("Sonra olanı", AN["Sonra olanı"]["an"]), ("Miraç'ın tam", 0.3), ("Kaynaklarda en", 0.2)):
+    hisirti(T[cap] + dt)
+for cap in ("Nur Yolu'na", "Kur'an-ı Kerim bu", "Yolculuğun ilk", "Onun da ötesinde", "Bu yüzden", "Miraç'ın tam", "Miraç Kandiliniz"):
+    can(T[cap] + 0.3)
+for cap in ("Sütü seçti", "Rabbine dön", "O geceyi"):
+    can(T[cap] + AN[cap]["an"])
+for cap in ("İşte o günlerde", "Müslim'deki bir", "Bir nur", "Beş vakit namaz", "O geceden"):
+    koy("vurgu_ilahi_isik", T[cap] + AN[cap]["an"], "olay")
+koy("vurgu_huzun", T["Ama Peygamber"] + 0.2)
+for _s, a, _c, b in AN["Göğün ilk"]["satir"]:
+    hisirti(T["Göğün ilk"] + a); can(T["Göğün ilk"] + b, 493.88, 0.07)
+for (_a, _n, x), f in zip(AN["Birinci gökte"]["kat"], (329.63, 392.0, 440.0, 493.88, 587.33, 659.25, 783.99)):
+    can(T["Birinci gökte"] + x, f)  # her katta bir perde yükselir
+for x, _k in AN["Sayı azaldı"]["adim"]:
+    hisirti(T["Sayı azaldı"] + x, 0.11)
+_d = T["Günde beş"] - T["Ama hediyesi"]
+for v_ in (0.0, 0.34, 0.58, 0.78, 0.95):
+    can(T["Ama hediyesi"] + 0.15 + v_ * (_d - 0.95), 587.33, 0.08)
+
 # üç sessizlik anı: gök kapısı, "Onlar beştir", "O söylediyse, doğrudur"
 for a, b in (("Evet.", "Ve kapı"), ("bildirildi.", "Onlar beştir"), ("geçti.", "O söylediyse")):
     _pos = 0
     b_ = bul(b, False)
     a_ = max(w["end"] for w in W if w["text"] == a and w["end"] < b_)
-    fon *= 1 - np.clip((tt - a_) / 0.25, 0, 1) * np.clip((b_ + 0.1 - tt) / 0.25, 0, 1)
+    sus = 1 - np.clip((tt - a_) / 0.25, 0, 1) * np.clip((b_ + 0.1 - tt) / 0.25, 0, 1)
+    fon *= sus; yazi *= sus
 
 
 def duzey(x, sn=0.05):
@@ -322,9 +361,12 @@ ses = np.zeros(N); x = np.frombuffer(raw, "<i2") / 32768; ses[:min(N, len(x))] =
 adim = SR // 100
 sv = maximum_filter1d(duzey(ses)[::adim], 45)  # ±0,22 sn
 konusma = sv > -40
-kaz = np.where(konusma, np.minimum(0, (sv - 18) - maximum_filter1d(duzey(fon)[::adim], 9)), 0)
-kaz = uniform_filter1d(np.minimum(kaz, uniform_filter1d(kaz, 25)), 13)
-fon *= np.interp(np.arange(N), np.arange(len(kaz)) * adim, 10 ** (kaz / 20))
+yazi *= 2.2
+for iz, alt in ((fon, 18), (yazi, 13)):
+    kaz = np.where(konusma, np.minimum(0, (sv - alt) - maximum_filter1d(duzey(iz)[::adim], 9)), 0)
+    kaz = uniform_filter1d(np.minimum(kaz, uniform_filter1d(kaz, 25)), 13)
+    iz *= np.interp(np.arange(N), np.arange(len(kaz)) * adim, 10 ** (kaz / 20))
+fon += yazi
 fark = (sv - duzey(fon)[::adim])[konusma]
 print("konuşma-fon farkı dB: en az", round(float(np.percentile(fark, 0.5)), 1), "medyan", round(float(np.median(fark)), 1))
 fon = np.clip(fon, -1, 1)

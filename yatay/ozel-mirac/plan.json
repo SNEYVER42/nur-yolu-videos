@@ -390,8 +390,8 @@
    "son": 87.87
   },
   {
-   "tip": "param",
-   "sablon": "ayet",
+   "tip": "kod",
+   "fonk": "ayet_kart",
    "p": {
     "arapca": "إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ",
     "meal": "O, gerçekten her şeyi işitmekte ve görmektedir.",
@@ -1192,8 +1192,9 @@
      ]
     ],
     "satirlar": [
-     "“…Allah bana Beytülmakdis'i gösterdi. Ona bakarak",
-     "özelliklerini onlara anlatmaya başladım.”"
+     "“…Allah bana Beytülmakdis'i gösterdi.",
+     "Ona bakarak özelliklerini",
+     "onlara anlatmaya başladım.”"
     ],
     "kaynak": "Müslim, Îmân 278",
     "ust": false,

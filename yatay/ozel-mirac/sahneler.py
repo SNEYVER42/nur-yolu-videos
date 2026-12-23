@@ -9,8 +9,25 @@ _K = os.path.dirname(os.path.abspath(__file__))
 _s = importlib.util.spec_from_file_location("b02_sahneler", os.path.join(_K, "..", "b02", "sahneler.py"))
 _b2 = importlib.util.module_from_spec(_s); _s.loader.exec_module(_b2)
 sozluk, CX, ALTIN, _zemin = _b2.sozluk, _b2.CX, _b2.ALTIN, _b2._b1._zemin
-KREM = "#f3e2b8"
+KREM, SARI = "#f3e2b8", "#ffd45a"
 _ON = {}
+import param
+_text0, _yazi0 = text, param.yazi
+
+
+def text(c, s, x, y, size, h, italic=False, bold=True, **kw):
+    """İnce eğik krem yazı okunmuyordu: küçük/eğik yazılar kalın, dik, sarı ve bir boy büyük"""
+    if italic:
+        size, h, kw = size * 1.14, SARI, {"stroke": "#120c07", "sw": 8, **kw}
+    return _text0(c, s, x, y, size, h, bold=bold or italic, **kw)
+
+
+_b2.text = _b2._b1.text = param.text = text
+param.yazi = lambda c, s, x, y, size, h, **kw: _yazi0(c, s, x, y, size * 1.2, SARI, **{**kw, "italic": False, "bold": True})
+
+
+def ayet_kart(c, t, d, p):
+    param.ayet(c, t, d, p)
 
 
 def kart(c, t, d, p):
@@ -31,11 +48,12 @@ def _foto(c, dosya, u, z0=1.0, z1=1.0, koyu=0.0):
 def alinti(c, t, d, p):
     """B2 alıntısının büyük yazılı hâli; kaynak yoksa yazı bantta ortalanır"""
     _foto(c, p["dosya"], t / d, *p["kb"][:2])
-    a = ease(seg(t, p["an"], p["an"] + 0.7)); n = len(p["satirlar"]); h = 90 * n + (140 if p["kaynak"] else 90)
-    box(c, 0, H - h, W, h, "#120c07", 0.72 * a)
+    a = ease(seg(t, p["an"], p["an"] + 0.5)); n = len(p["satirlar"]); h = 88 * n + (150 if p["kaynak"] else 96)
+    box(c, 0, H - h, W, h, "#0c0805", 0.82 * a); box(c, 0, H - h, W, 5, ALTIN, a)
     for i, s in enumerate(p["satirlar"]):
-        text(c, s, CX, H - h + 90 + i * 90, 74, "#f6ead0", family="Cardo", italic=True, bold=False, a=a)
-    text(c, p["kaynak"], CX, H - 45, 40, "#d6b25a", family="Cardo", italic=True, bold=False, a=a)
+        text(c, s, CX, H - h + 92 + i * 88, 64, SARI, family="Montserrat", a=a, stroke="#000000", sw=9)
+    if p["kaynak"]:
+        text(c, p["kaynak"], CX, H - 38, 38, "#ffffff", family="Montserrat", a=a, stroke="#000000", sw=6)
 
 
 def ayet_gece(c, t, d, p):
