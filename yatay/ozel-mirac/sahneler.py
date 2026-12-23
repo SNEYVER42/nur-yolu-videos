@@ -102,7 +102,7 @@ def kapi_soru(c, t, d, p):
     for i, (s, a, y_, b) in enumerate(p["satir"]):
         y = 420 + i * 150
         for m, an, x, h_ in ((s, a, 390, KREM), (y_, b, 1530, "#ffd98a")):
-            text(c, m, x, y, 66, h_, family="Cardo", italic=h_ == KREM, a=ease(seg(t, an, an + 0.5)), stroke="#0a1020", sw=10)
+            text(c, m, x, y, 50 if h_ == KREM else 60, h_, family="Cardo", italic=h_ == KREM, a=ease(seg(t, an, an + 0.5)), stroke="#0a1020", sw=10)
 
 
 def yedi_gok(c, t, d, p):
