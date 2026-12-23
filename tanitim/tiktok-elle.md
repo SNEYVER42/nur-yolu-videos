@@ -3,7 +3,7 @@
 23.12.2026, kullanıcı: TikTok'ta planlama YOK (planlanan Ebrehe 0 izlenme). Her akşam elle paylaşılır; 21:00'de hatırlatma o günün videosunu ve metnini getirir. Kapak = videonun son karesi. Herkese açık, yapay zekâ etiketi açık.
 
 ## 2. Ebrehe Kâbe'yi Neden Yıkmak İstedi?
-23 Aralık Çarşamba, 21:15 · final/s02-ebrehe.mp4
+23 Aralık Çarşamba, 21:15 · final/s02-ebrehe.mp4 · paylaşıldı
 ```
 Ebrehe kararını verdi: Kâbe'yi yıkacaktı.
 
