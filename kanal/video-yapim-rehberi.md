@@ -130,6 +130,18 @@ Bak: senaryo/ozel-mirac-senaryo.md → "v2 NOTLARI".
 - Kapak: yakın plan, duygulu yüz + iri, az yazı + sade arka plan; telefon boyuna küçültüp bak. Bizde yüz yalnız Kureyşli/Ebrehe gibi kişilerde (el çırpan Kureyşli, m01/m02).
 - 3 kapaklı test öneriyor: bizde zaten var. Düzeltme: video "en çok tıklanan kazanır" diyor; YouTube Yardım'a göre test izlenme süresine göre karar verir (arastirma-2026-12-22.md kaynak 3).
 
+## 13. Ertan Dönmez söyleşisi (23.12.2026, kullanıcı linki: youtube.com/watch?v=hXT9PDvkJBQ, Umut İlhan, 19 Aralık 2026, 2:16:20)
+Okunan: 0:00–23:32, 30:04–45:30, 53:12–57:43, 1:06:17–1:24:30. Kalanı okunmadı. Hepsi tek kişinin deneyimi; YouTube'un resmî bilgisi değildir. [KAYNAK]
+- Planlama: günde 1 videoda sorun görmüyor; günde 2+ videoyu 10–15 gün önceden dizmeyi spam riski sayıyor, kendisi 2–3 gün planlıyor. YouTube Yardım: yayın saati uzun vadeli performansı etkilemez. Biz günde 1.
+- Shorts: tarih/belgeselde uzun videonun merak uyandıran yerinden kesilip uzun videoya yönlendirilince işe yarıyor (bizim yaptığımız).
+- Yayından 2–3 saat önce yükle, telif/politika taraması bitsin. (Bizimkiler günler önce yüklü.)
+- Tıklanma oranı: %2–2,5 altı zayıf, %5 iyi. Bizim 1. bölüm %1,8 (23.12) → kapak öncelik.
+- Kapak değişince 48 saat dokunma. A/B testinde üç kapak birbirinden çok farklı olsun, başlık sabit kalsın.
+- Hedef: ilk 60 saniyede tutmak, ortalama izlenme %35–40. Bizim 1. bölüm %32.
+- Yapay zekâ beyanını kendin ver; YouTube işaretlerse zarar. (Biz veriyoruz.) Metinde insan eli: kalıp cümleleri kullanıcı kendi diliyle düzeltsin.
+- Facebook'ta kısa kesit + yorumda YouTube bağlantısı dış trafik getiriyor diyor. ADAY, onay yok.
+- ALINMAYACAK: abone paneli, satın alınmış AdSense/kanal, remiksle abone toplayıp videoyu gizleme, proxy, yapay zekâ izini gizleme. Kanalı kapattırabilir.
+
 ## Kaynaklar
 a overseeros.com/blog/how-to-edit-faceless-youtube-videos · b opus.pro/blog/does-b-roll-increase-watch-time · c air.io "advanced retention editing" · d overseeros.com/blog/background-music-volume-under-voiceover (yalnız arama özeti) · e overseeros.com/blog/youtube-sound-design · f elevenlabs.io/blog/how-to-add-pauses-in-ai-voiceover · g deepmind.google/models/gemini-image/prompt-guide · h dreamina.capcut.com (satıcı yazısı) · i docs.cloud.google.com video best-practice (arama özeti), flowith.io · j support.google.com/flow/answer/16353334 · k outlierkit.com/resources/youtube-tv-viewers-creator-strategy · l socialmediaexaminer.com, blog.youtube · m dev.to/softhubtools (Chloe VS History)
 
