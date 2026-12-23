@@ -9,3 +9,5 @@ Lisanslar Wikimedia Commons API'sinden okundu. Hiçbir ses indirilmedi, dinlenme
 
 Kullanma: quranicaudio.com (ticari kullanım yasak), alquran.cloud (yalnız kişisel/ticari olmayan), "copyright free" diyen YouTube kanalları (hak kanıtı yok), Commons'taki Sudeys/Şureym/Gâmidî/Muaykılî dosyaları (başkası yüklemiş, hafızın izni görünmüyor).
 Kullanmadan önce: okuyuşu ekrandaki Arapça metinle kelime kelime karşılaştır, bilen birine dinlet; dosya sayfasının lisans ekran görüntüsünü sakla; önce liste dışı yükleyip telif denetimine bak.
+
+**23.12.2026 15:23, kullanıcı:** Aaqib Azeez ve Minşâvî örneklerini beğenmedi ("kulağa hitap etmiyor"). İkisi de KULLANILMAZ. İzni açık, güzel sesli başka hazır kayıt bulunamadı; "no copyright" yazan YouTube kanalları kanıt değil. Öneri: sevilen bir hafızdan ya da Diyanet'ten yazılı izin. O zamana kadar ayet yalnız ekranda yazılı. Bakılmayan tek aday: pixabay.com/music/search/quran/ (yükleyenin okuyan kişi olduğu belli değil).
