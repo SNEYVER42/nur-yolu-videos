@@ -1,0 +1,48 @@
+# Miraç özel: görsel → metindeki yeri
+
+- f1: klip 1: O sabah Kâbe'nin yanında
+- m01: Kimi alayla el çırptı
+- m02: Kimi hayretle ellerini başına koydu
+- m03: Kervanların yaklaşık bir ayda gittiği yol
+- m04: Şimdi herkes cevabı bekliyordu
+- f2: klip 2: geceye dönelim
+- m05: Hz. Hatice vefat etmişti
+- m06: Ebû Tâlib de artık yoktu
+- m07: Kapılar bir bir kapanıyordu
+- m08: Başka bir kapı açıldı
+- m09: İsrâ 1 ayet kartının zemini
+- m10: Cebrâil geldi
+- m11: Gözün görebildiği en uzak yer
+- f5: klip 5: Kudüs'e vardılar
+- m12: Mescide girdi, iki rekât namaz kıldı
+- m13: Kureyş'in soracağı yer burasıydı
+- m14: Peygamberlere imam olduğu bildirilir
+- m15: İki kap getirildi, sütü seçti
+- m16: Asıl yükseliş başlıyordu, Mi'rac
+- f7: klip 7: Göğün ilk kapısı
+- m17: Her kapıda aynı soru soruldu
+- m18: Göklerde hoş geldin diyerek karşılıyordu
+- m19: Mekke'de kavminin yalanladığı
+- m20: Beytü'l-Ma'mûr
+- m21: Bunu ona Ebû Zer sordu
+- m22: Bir nur. O'nu nasıl görebilirim?
+- m23: Günde elli vakit namaz
+- m24: Ümmetin buna güç yetiremez
+- m25: Döndü, sayı azaldı
+- m26: Onlar beştir
+- m27: Beş vakit namaz o gece farz kılındı
+- f9: klip 9: Bize mescidi anlat
+- m28: Her ayrıntısını hatırlar mıydınız?
+- m29: Aklında tutmadığı şeyleri soruyordu
+- m30: Hicr'de ayağa kalktım
+- m31: Allah bana Beytülmakdis'i gösterdi
+- m32: Tarifin doğru olduğunu söyledi
+- m33: Koşup Hz. Ebû Bekir'e gitti
+- m34: O söylediyse, doğrudur
+- m35: es-Sıddîk, görmeden inandı
+- m36: Receb'in yirmi yedinci gecesi
+- m37: Aynı kıbleye dönen milyonlar
+- m38: En büyük hediye, beş vakit namaz
+- m39: Dua ve Miraç Kandiliniz mübarek olsun
+
+f1, f2, f5, f7, f9 yalnız Flow başlangıç karesi; videoda ayrıca kullanılmaz.
