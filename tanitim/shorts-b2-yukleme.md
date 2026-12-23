@@ -121,7 +121,7 @@ O gün ona karşı olanlar bile "yalan söylemez" dedi. 🤍
 
 ## 13. Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?
 
-**Gün:** 2 Ocak 2027 Cumartesi, 20:00
+**Gün:** 7 Ocak 2027 Perşembe, 20:00
 
 Başlık
 ```

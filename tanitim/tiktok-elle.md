@@ -146,7 +146,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 13. Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?
-2 Ocak Cumartesi
+7 Ocak Perşembe
 ```
 Peygamber Efendimiz, onu ömrü boyunca ziyaret etti: Hz. Ümmü Eymen. Babası vefat etmişti; ona bakan, büyüyene kadar yanında olan oydu.
 

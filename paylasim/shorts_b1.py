@@ -52,11 +52,12 @@ def yaz(V, bolum, md_ad, ilk, bag, plana=True):
           f"Her videoda aynı: İlgili video = {bolum}. bölüm · Kapak = videonun son karesi · Kitle: çocuklara özel değil · Kategori: Eğitim · Yapay zekâ içeriği: Evet", ""]
     for i, (ad, gun, baslik, metin, kaynak, et, yet, yorum) in enumerate(V, ilk):
         assert len(baslik) <= 60 and len(yet) <= 500, (ad, len(baslik))
+        gun, saat = (gun + "T20:00").split("T")[:2]; ig = "20:30" if saat == "20:00" else saat[:3] + "30"  # gün "2027-01-02T10:00" gibi saatli verilebilir
         d = date.fromisoformat(gun)
-        if plana: plan.append({"dosya": ad + ".mp4", "instagram": gun + "T20:30:00+03:00", "baslik": baslik, "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
+        if plana: plan.append({"dosya": ad + ".mp4", "instagram": f"{gun}T{ig}:00+03:00", "baslik": baslik, "kapak_ms": round((kare(ad) - 15) / 30 * 1000),
                      "metin": f"{metin.replace('Devamı 2. bölümde.', "Devamı YouTube'da: Nur Yolu, 2. bölüm.")}\n\nKaynak: {kaynak}\n{ORTAK}\n\n{et}",
                      "metin_yt": f"{metin}\n\n{bag}\nKaynak: {kaynak}\n{ORTAK}\n\n{et} #shorts"})
-        md += [f"## {i}. {baslik}", "", f"**Gün:** {d.day} {AY[d.month]} {d.year} {GUN[d.weekday()]}, 20:00", "", "Başlık", "```", baslik, "```", "Açıklama", "```", metin, "",
+        md += [f"## {i}. {baslik}", "", f"**Gün:** {d.day} {AY[d.month]} {d.year} {GUN[d.weekday()]}, {saat}", "", "Başlık", "```", baslik, "```", "Açıklama", "```", metin, "",
                bag, f"Kaynak: {kaynak}", ORTAK, "", et + " #shorts", "```", "Etiketler", "```", yet, "```", "Sabit yorum", "```", yorum, "```", ""]
     plan.sort(key=lambda p: p["instagram"])  # Buffer 10 sınırına takılınca en yakın günler önce girsin
     if plana: json.dump(plan, open(f, "w", encoding="utf-8"), ensure_ascii=False, indent=2)

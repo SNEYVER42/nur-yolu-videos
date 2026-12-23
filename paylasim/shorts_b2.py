@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """2. bölüm Shorts'larının (s09–s16) paylaşım metinleri. Çalıştırınca yalnız tanitim/shorts-b2-yukleme.md yazar.
 --plan: plan.json'a da ekler (videolar final/ içinde olmalı); KULLANICI ONAYINDAN SONRA, çünkü paylas.yml live plan.json'daki her satırı Buffer'a sokar.
-Takvim (kullanıcı 23.12.2026: her gün bir video): 30 Aralık - 6 Ocak; "pazartesi orucu" pazar akşamı (3 Ocak). """
+Takvim (kullanıcı 23.12.2026: her gün bir video): 30 Aralık - 7 Ocak; 2 Ocak sabahı Miraç Shorts'u (shorts_mirac.py), Ümmü Eymen 7 Ocak'a alındı; "pazartesi orucu" pazar akşamı (3 Ocak). """
 import sys
 from shorts_b1 import yaz
 V = [
@@ -21,7 +21,7 @@ V = [
   "Bizans imparatoru Herakleios, Peygamber Efendimiz'i o gün ona karşı savaşan Ebû Süfyân'a sordu: \"Onu hiç yalancılıkla suçladınız mı?\"\n\nCevap tek kelimeydi: Hayır. İmparatorun buna verdiği karşılık Sahih Buhârî'de anlatılır.",
   "Buhârî, Bed'ü'l-vahy 6", "#nuryolu #bizans #ebusüfyan #peygamberimiz #islamtarihi",
   "herakleios, bizans imparatoru, ebu süfyan, peygamberimizin mektubu, islama davet mektubu, buhari, siyer, nur yolu", "O gün ona karşı olanlar bile \"yalan söylemez\" dedi. 🤍"),
- ("s15-ummu-eymen", "2027-01-02", "Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?",
+ ("s15-ummu-eymen", "2027-01-07", "Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?",
   "Peygamber Efendimiz, onu ömrü boyunca ziyaret etti: Hz. Ümmü Eymen. Babası vefat etmişti; ona bakan, büyüyene kadar yanında olan oydu.\n\nEfendimiz'in vefatından sonra kapısını Hz. Ebû Bekir ile Hz. Ömer çaldı. Onları görünce neden ağladı?",
   "Müslim, Cihâd 70; Müslim, Fezâilü's-sahâbe 103", "#nuryolu #ümmüeymen #peygamberimiz #sahabe #vefa",
   "ümmü eymen, bereke, peygamberimizin dadısı, hz ebubekir, hz ömer, sahabe hanımlar, siyer, nur yolu", "Sizin de unutmadığınız, kapısını çaldığınız biri var mı? 🤍"),
