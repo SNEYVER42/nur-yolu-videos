@@ -1,0 +1,13 @@
+name: deneme-derinlik
+on: {push: {branches: [deneme-derinlik], paths: [deneme/derinlik.py]}}
+permissions: {contents: write}
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip -q install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip -q install transformers pillow opencv-python-headless
+      - run: python deneme/derinlik.py
+      - run: |
+          git config user.name bot && git config user.email bot@users.noreply.github.com
+          git add deneme && git commit -m "deneme: derinlik haritalari" && git push
