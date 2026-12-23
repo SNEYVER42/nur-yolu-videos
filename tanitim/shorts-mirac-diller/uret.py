@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """Miraç Shorts'ları için Studio verisi: tanitim/studio-mirac-shorts.json. Altyazı, mirac-diller/<dil>.txt satırlarından kesim zamanlarıyla çıkar.
 Yeni Short için META'ya 7 dilde (başlık, metin) ekle."""
@@ -78,7 +79,12 @@ def srt(ad, dil):
     for tr, s in zip(oku("tr"), oku(dil)):
         n = len(tr.split()); a, b = W[i]["start"], W[i + n - 1]["end"]; i += n
         ic = [q for q in ks if q[0] - .02 <= a and b <= q[1] + .02]
-        assert ic or not any(x < b and a < y for x, y, _ in ks), ("satır kesimle bölünüyor", tr)
+        if not ic and any(x < b and a < y for x, y, _ in ks):
+            # kesim satırın ilk cümlesinden sonra: her dilde yalnız ilk cümle kalır
+            ilk = lambda m: re.split(r"(?<!Hz\.)(?<=[.।۔])\s", m)[0]
+            b = W[i - n + len(ilk(tr).split()) - 1]["end"]; s = ilk(s)
+            ic = [q for q in ks if q[0] - .02 <= a and b <= q[1] + .02]
+            assert ic, ("satır kesimle bölünüyor", tr)
         if ic: out.append([a + ic[0][2], b + ic[0][2], s])
     for x, y in zip(out, out[1:]): x[1] = min(x[1] + .3, y[0])
     return "\n".join(f"{n}\n{zaman(a)} --> {zaman(b)}\n{s}\n" for n, (a, b, s) in enumerate(out, 1))
