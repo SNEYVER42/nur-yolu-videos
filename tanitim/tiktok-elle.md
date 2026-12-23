@@ -1,9 +1,9 @@
-# Nur Yolu — TikTok elle paylaşım (Shorts 2–16)
+# Nur Yolu — TikTok elle paylaşım (Shorts 2–21)
 
-Önerilen saat 21:15. Kapak = videonun son karesi (ayrıca Kapak.jpg). Herkese açık, yapay zekâ etiketi açık.
+23.12.2026, kullanıcı: TikTok'ta planlama YOK (planlanan Ebrehe 0 izlenme). Her akşam elle paylaşılır; 21:00'de hatırlatma o günün videosunu ve metnini getirir. Kapak = videonun son karesi. Herkese açık, yapay zekâ etiketi açık.
 
 ## 2. Ebrehe Kâbe'yi Neden Yıkmak İstedi?
-23 Aralık Çarşamba
+23 Aralık Çarşamba, 21:15 · final/s02-ebrehe.mp4
 ```
 Ebrehe kararını verdi: Kâbe'yi yıkacaktı.
 
@@ -16,7 +16,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 3. Ebrehe, Abdülmuttalib'e Neden Şaşırdı?
-24 Aralık Perşembe
+24 Aralık Perşembe, 21:15 · final/s03-sahibi.mp4
 ```
 Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyordu. O ise yalnızca develerini istedi.
 
@@ -29,7 +29,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 4. Dev Fil Kâbe'ye Neden Yürümedi?
-25 Aralık Cuma
+25 Aralık Cuma, 21:15 · final/s04-fil.mp4
 ```
 Yemen'e çevirdiler, kalkıp yürüdü. Mekke'ye çevirdiler, yere çöktü.
 
@@ -42,7 +42,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 5. Peygamberimizin Dedesi Neden 100 Deve Kurban Etti?
-26 Aralık Cumartesi
+26 Aralık Cumartesi, 21:15 · final/s05-100-deve.mp4
 ```
 Abdülmuttalib bir oğlunu kurban etmeye söz vermişti. Kura, Abdullah'a çıktı.
 
@@ -55,7 +55,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 6. Zemzem Kuyusu Yüzyıllarca Neden Kayıptı?
-27 Aralık Pazar
+27 Aralık Pazar, 21:15 · final/s06-kayip-zemzem.mp4
 ```
 Zemzem kuyusu kapatıldı ve yeri zamanla unutuldu.
 
@@ -68,7 +68,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 7. 360 Put Vardı: Kâbe Kimin İçin Yapıldı?
-28 Aralık Pazartesi
+28 Aralık Pazartesi, 21:15 · final/s07-360-put.mp4
 ```
 Kâbe'nin çevresinde bir zamanlar üç yüz altmış put vardı.
 
@@ -81,7 +81,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 8. Hz. Hacer Safa ile Merve Arasında Neden Koştu?
-29 Aralık Salı
+29 Aralık Salı, 21:15 · final/s08-zemzem.mp4
 ```
 Bir anne, susuz kalan bebeği için iki tepe arasında yedi kez gidip geldi.
 
@@ -94,7 +94,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 9. Hz. Âmine'nin Gördüğü Nur Nereye Uzandı?
-30 Aralık Çarşamba
+30 Aralık Çarşamba, 21:15 · final/s09-amine.mp4
 ```
 Peygamber Efendimiz, annesi Hz. Âmine'nin gördüğünü yıllar sonra bir cümleyle anlattı: "Annem, kendisinden bir nurun çıktığını ve o nurun Şam saraylarını aydınlattığını görmüştü."
 
@@ -107,7 +107,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 10. Hz. Hamza Neden Peygamberimizin Sütkardeşiydi?
-31 Aralık Perşembe
+31 Aralık Perşembe, 21:15 · final/s16-hamza.mp4
 ```
 Hz. Hamza, Peygamber Efendimiz'in hem amcası hem de sütkardeşiydi.
 
@@ -120,7 +120,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 11. Peygamberimiz Pazartesi Orucunu Neden Önemserdi?
-3 Ocak Pazar
+3 Ocak Pazar, 21:15 · final/s11-pazartesi.mp4
 ```
 Yarın pazartesi. Peygamber Efendimiz'e pazartesi orucu soruldu ve cevabı kendisi verdi: "O gün, benim doğduğum ve bana vahyin indirildiği gündür."
 
@@ -133,7 +133,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 12. Bizans İmparatoru Peygamberimizi Neden Sordu?
-1 Ocak Cuma
+1 Ocak Cuma, 21:15 · final/s10-herakleios.mp4
 ```
 Bizans imparatoru Herakleios, Peygamber Efendimiz'i o gün ona karşı savaşan Ebû Süfyân'a sordu: "Onu hiç yalancılıkla suçladınız mı?"
 
@@ -146,7 +146,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 13. Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?
-7 Ocak Perşembe
+7 Ocak Perşembe, 21:15 · final/s15-ummu-eymen.mp4
 ```
 Peygamber Efendimiz, onu ömrü boyunca ziyaret etti: Hz. Ümmü Eymen. Babası vefat etmişti; ona bakan, büyüyene kadar yanında olan oydu.
 
@@ -159,7 +159,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 14. Peygamberimiz Yetimleri Neden Hiç Unutmadı?
-4 Ocak Pazartesi
+4 Ocak Pazartesi, 21:15 · final/s13-yetim.mp4
 ```
 Peygamber Efendimiz babasını hiç görmedi. Yıllar sonra bir hadisinde, yetimi himaye eden kimsenin cennette yanında olacağını müjdeledi ve iki parmağını yan yana gösterdi.
 
@@ -172,7 +172,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 15. Muhammed İsmini Kim Verdi, Ne Demek?
-5 Ocak Salı
+5 Ocak Salı, 21:15 · final/s12-isim.mp4
 ```
 Mekke'de çok az duyulan bir isimdi. Dedesi Abdülmuttalib, torununa bu ismi verdi: Muhammed, yani çokça övülen.
 
@@ -185,7 +185,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 16. Peygamberimiz Neden Çölde Büyüdü?
-6 Ocak Çarşamba
+6 Ocak Çarşamba, 21:15 · final/s14-col.mp4
 ```
 Peygamber Efendimiz neden annesinin yanında değil, çölde büyüdü? Mekke'nin eski bir geleneği vardı: açık hava ve duru bir Arapça.
 
@@ -200,13 +200,13 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 # Miraç Shorts'ları (17–21)
 
 ## 17. Miraç Gecesinin Sabahında Mekke'de Ne Oldu?
-2 Ocak Cumartesi, 10:00 · final/s17-sabah.mp4
+2 Ocak Cumartesi, 21:15 · final/s17-sabah.mp4
 ```
 O sabah Kâbe'nin yanında bir haber yayıldı: Peygamber Efendimiz bir gecede Mekke'den Kudüs'e götürüldüğünü söylemişti.
 
 Kimi alayla el çırptı, kimi hayretle ellerini başına koydu. Sonra zor bir soru geldi: "Madem gittin, bize orayı anlat."
 
-Devamı bu akşam 20.00'de YouTube'da: Nur Yolu.
+Devamı YouTube'da: Nur Yolu.
 
 Kaynak: İsrâ Sûresi, 1; Müslim, Îmân 278
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
