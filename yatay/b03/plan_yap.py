@@ -7,7 +7,7 @@ from scipy.signal import butter, sosfilt
 K = os.path.dirname(os.path.abspath(__file__))
 W = [w for w in json.load(open(os.path.join(K, "ses.json")))["words"] if w.get("type", "word") == "word"]
 SURE = round(W[-1]["end"] + 3.0, 1)
-YASAK = {2, 36, 40, 57, 60}  # Flow başlangıç kareleri (aynı kare klipte var)
+YASAK = {2, 36, 40, 57, 60, 70}  # 70: ışık top (eski kural)  # Flow başlangıç kareleri (aynı kare klipte var)
 
 
 
@@ -162,11 +162,10 @@ P = [
     ("Efendimiz o sırada", kart(baslik="4–5 yaş", alt="Mekke'ye dönüş", seed=17), None),
     ("Siyer kaynakları Mekke'deki", g(68), "karar"),
     ("Hz. Âmine şaşırdı", g(69), None),
-    ("Halîme önce açık", g(70), None),
     ("Hz. Âmine üsteleyince", g(53), None),
     ("Hz. Âmine sordu", g(71), None),
     ("Hz. Âmine'nin cevabı", g(72), None),
-    ("Şimdi baştaki", kart(baslik="Neden annesinden ayrı büyüdü?", seed=19), "karar"),
+    ("Şimdi baştaki", kart(baslik="Neden annesinden ayrı büyüdü?", boyut=84, seed=19), "karar"),
     ("Peygamber Efendimiz'in annesinden ayrı", kart(baslik="1 · Mekke'nin âdeti", alt="sütanne", seed=19), None),
     ("Bu ayrılığın uzaması", kart(baslik="2 · Halîme'nin isteği", alt="Hz. Âmine'nin izni", seed=19), None),
     ("Göğsünün yarıldığı", kart(baslik="3 · O gün", alt="ayrılık bitti, Efendimiz annesine döndü", seed=19), None),
