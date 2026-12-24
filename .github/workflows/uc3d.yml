@@ -1,0 +1,56 @@
+# uc3/uret.txt'ye sahne adlarını yaz + push → her sahne parçalara bölünüp paralel çizilir → yatay/b03/3d/<sahne>.mp4 (yatay 2560x1440, sessiz)
+name: uc3d
+on:
+  push: {paths: [uc3/uret.txt]}
+  workflow_dispatch:
+permissions: {contents: write}
+env: {BOY: 1920x1080}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {s: "${{ steps.a.outputs.s }}", is: "${{ steps.a.outputs.is }}", n: "${{ steps.a.outputs.n }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: uc3/uret.txt, sparse-checkout-cone-mode: false}
+      - id: a
+        run: |
+          python3 -c "
+          import json;S=open('uc3/uret.txt').read().split();n=max(2,min(8,20//len(S)))
+          print('s='+json.dumps(S));print('n=%d'%n);print('is='+json.dumps([{'s':s,'p':p} for s in S for p in range(n)]))" >> $GITHUB_OUTPUT
+  ciz:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    defaults: {run: {working-directory: uc3}}
+    strategy: {fail-fast: false, matrix: {is: "${{ fromJson(needs.plan.outputs.is) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: uc3, sparse-checkout-cone-mode: false}
+      - name: hızlı çizici (Mesa lavapipe)
+        run: |
+          for i in 1 2 3 4; do sudo timeout 45 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only mesa-vulkan-drivers' >/dev/null && break; done
+          sudo apt-get install -y -qq mesa-vulkan-drivers >/dev/null
+          echo "VK_ICD_FILENAMES=$(ls /usr/share/vulkan/icd.d/lvp_icd*.json | head -1)" >> $GITHUB_ENV
+          npm ci --silent
+      - name: çiz
+        run: |
+          s=${{ matrix.is.s }}; T=$((${{ needs.plan.outputs.n }}*2)); a=${{ matrix.is.p }}
+          node cek.mjs $s $((a*2)) $T & x=$!; node cek.mjs $s $((a*2+1)) $T & y=$!; wait $x; wait $y
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.is.s }}-${{ matrix.is.p }}", path: "uc3/out/${{ matrix.is.s }}", retention-days: 1, compression-level: 0}
+  birlestir:
+    needs: [plan, ciz]
+    if: ${{ !cancelled() && needs.plan.result == 'success' }}
+    runs-on: ubuntu-latest
+    defaults: {run: {working-directory: uc3}}
+    strategy: {fail-fast: false, matrix: {s: "${{ fromJson(needs.plan.outputs.s) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: "uc3\nyatay/b03/3d", sparse-checkout-cone-mode: false}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "${{ matrix.s }}-*", path: "uc3/out/${{ matrix.s }}", merge-multiple: true}
+      - run: |
+          s=${{ matrix.s }}; command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+          n=$(ls out/$s | wc -l); son=$(ls out/$s | tail -1); [ $((10#${son%.jpg}+1)) = $n ] || { echo "eksik kare: $n / $son"; exit 1; }
+          ./sessiz.sh $s; cd ..; git config user.name uc3d; git config user.email actions@github.com; git add --sparse yatay/b03/3d/$s.mp4; git commit -qm "3D: $s"
+          for i in $(seq 20); do git pull -q --rebase && git push -q && exit 0; sleep $((RANDOM % 8 + 2)); done; exit 1
