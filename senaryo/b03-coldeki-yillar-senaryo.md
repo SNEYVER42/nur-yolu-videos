@@ -184,7 +184,7 @@ Kapak A karesi. Rüzgâr, uzakta deve çanı.
 ÇIKARILANLAR: Bakara 2:233 (Halîme'nin süresinin delili değil; Diyanet lafzı raporlarda çelişti) · Buhârî 2262 koyun gütme (Mekke gençliği, 5. bölüm) · Şeymâ'nın Huneyn'de tanınması, ridâ serilmesi (isnadı zayıf) · "Benî Sa'd'da büyüdüm, en fasihiniz" · Şeymâ ninnileri · İnşirâh 1 bağlantısı · "Mekke'nin havası ağır, salgından korkuyorum" doğrudan sözü.
 
 ## GÖRSEL PLAN (onaydan sonra Gemini promptu)
-- Efendimiz hiç çizilmez (kundak, beşik, el dahil); yalnız biçimsiz, ilk bakışta NET seçilen sıcak beyaz-altın ışık, sahnenin en parlak noktası.
+- Efendimiz hiç çizilmez (kundak, beşik, el dahil); yalnız biçimsiz, ilk bakışta NET seçilen sıcak beyaz-altın ışık, sahnenin en parlak noktası. TOP/KÜRE değil: boş yerden yükselen kenarsız, güçlü nur ışıması (24.12 kullanıcı kuralı).
 - Halîme, Hâris, Hz. Âmine, Şeymâ, Üneyse, Abdullah (süt kardeş): yüz yok (arkadan, uzak siluet, gölge). Kadınlar kapalı. Diğer Benî Sa'd kadınları, Mekkeliler, Hevâzin heyeti normal.
 - Şakk-ı sadr ASLA gösterilmez: melek, kalp, kan, leğen yakın planı yok. Koşan çocuklar, boş yamaç, çadıra koşan iki kişi arkadan, gökten inen ışık huzmesi en fazla.
 - Serât vadisi: yüksek, taşlı vadiler, seyrek çalı; kum çölü değil.
