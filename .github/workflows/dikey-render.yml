@@ -34,5 +34,11 @@ jobs:
           P=$(grep -l "\"$(basename "$K")\": dict" shorts/plan_*.py | head -1); if [ -n "$P" ]; then python3 "$P" --kapak "$(basename "$K")"; fi
       - name: Render
         run: python3 tools/dikey.py "$K"
-      - uses: actions/upload-artifact@v4
-        with: {name: deneme, path: "${{ env.K }}/cikti/*.mp4", retention-days: 1}
+      - name: Kıyas
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          A=$(basename "$K"); gh release download "shorts-$A" -p "$A.mp4" -O /tmp/eski.mp4
+          for f in /tmp/eski.mp4 $K/cikti/$A.mp4; do ffprobe -v error -select_streams v -show_entries stream=width,height,pix_fmt,color_space,nb_frames,bit_rate -of csv=p=0 $f; done
+          ffmpeg -hide_banner -i /tmp/eski.mp4 -i $K/cikti/$A.mp4 -lavfi "[0:v]extractplanes=y[a];[1:v]extractplanes=y[b];[a][b]ssim=stats_file=/tmp/ssim.txt" -f null - 2>&1 | grep SSIM
+          sort -t: -k3 -n /tmp/ssim.txt | awk '{print $NF,$0}' | sort -k1.2 | head -3
+          ffmpeg -v error -y -i $K/cikti/$A.mp4 -vf "fps=1/3,scale=200:-1,tile=8x2" -frames:v 1 kiyas.jpg; git config user.name d; git config user.email d@d; git add --sparse kiyas.jpg; git commit -qm kiyas; git push -q
