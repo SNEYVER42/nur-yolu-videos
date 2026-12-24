@@ -204,6 +204,8 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     if efekt:
         cmd += ["-i", os.path.join(klasor, efekt)]
     vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos:out_color_matrix=bt709:out_range=tv,unsharp=5:5:{0.45 if motor_k.OLCEK == 1 else 0.25 if plan.get('kamera') != 2 else 0}"
+    if plan.get("doygunluk"):  # renk doygunluğu (B3: kullanıcı onaylı, canlı görünüm)
+        vf += f",eq=saturation={plan['doygunluk']}"
     if ses and fon:
         db = plan.get("fon_db", -24)
         k, son = "[1:a]apad[a1]", "apad[a]"

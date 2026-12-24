@@ -14,7 +14,17 @@
   },
   {
    "ses": "anlatici",
-   "metin": "O gün ne oldu? Sütannesi Efendimiz'i neden hemen Mekke'ye geri götürdü? Bunun için birkaç yıl geriye gitmemiz gerekiyor.",
+   "metin": "O gün ne oldu? Sütannesi Efendimiz'i neden hemen Mekke'ye geri götürdü?",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu bölümde; sütannelerin almak istemediği yetim bir bebeğin, bir sütanneye nasıl bereket getirdiğini, çölde yaşanan sırlı bir olayı ve süt kardeşliğin İslam'daki yerini göreceğiz.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bunun için birkaç yıl geriye gitmemiz gerekiyor.",
    "bosluk": 1.0
   },
   {
@@ -116,11 +126,6 @@
    "ses": "anlatici",
    "metin": "Halîme \"Evet\" dedi. \"Ta kendisi.\"",
    "bosluk": 0.5
-  },
-  {
-   "ses": "anlatici",
-   "metin": "Siyerin bu kronolojik yolculuğunu takip etmek isterseniz, Nur Yolu'na abone olabilirsiniz.",
-   "bosluk": 1.0
   },
   {
    "ses": "anlatici",
@@ -296,6 +301,11 @@
    "ses": "anlatici",
    "metin": "Efendimiz artık annesinin yanındaydı. Ama bu kavuşma uzun sürmeyecekti.",
    "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu bölümde sizi en çok hangi an etkiledi? Yorumlara yazın.",
+   "bosluk": 0.6
   },
   {
    "ses": "anlatici",
