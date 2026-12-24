@@ -117,3 +117,24 @@ SOUND: only natural sound effects: evening wind, distant donkey steps. No speech
 
 ENDING: The motion slows down and the last half second is calm and still.
 ```
+
+## Klip 7 — 8 sn — başlangıç görseli: c078 (k3'ün yerine; k3'te merkep kafilenin arkasındaydı)
+Metindeki yeri: "…o zayıf merkep, şimdi kafilenin önüne geçmişti."
+
+```
+Animate the attached start image as ONE continuous 8-second shot. Landscape 16:9. Use the image as the exact first frame.
+
+STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
+
+ANIMAL LOCK: The animal under the woman is a SMALL, THIN GREY DONKEY for the whole clip: short legs, big head, very long upright ears, short stiff mane, thin tail with a tuft at the end, small hooves. It must NEVER turn into a horse: no long legs, no long neck, no flowing mane, no tall body. Its size and shape stay exactly as in the first frame.
+
+ACTION: 1) The little donkey trots briskly to the right along the road with short quick steps and moves clearly ahead of the lead camel. 2) The camels keep walking slowly in the SAME direction (to the right) behind it, falling a little behind. Everyone moves left to right; nobody turns around or walks back. The rider keeps looking straight ahead along the road; her face is never visible.
+
+CAMERA: slow smooth sideways tracking to the right that keeps the donkey near the centre of the frame. One single shot, no cuts, no shake, no angle change.
+
+CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape, never a ball or sphere. Women stay fully covered; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
+
+SOUND: only natural sound effects: quick donkey hooves on stones, slow camel steps, wind. No speech, no voices, no singing, no recitation, no music.
+
+ENDING: The motion slows down and the last half second is calm and still.
+```
