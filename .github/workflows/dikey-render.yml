@@ -34,9 +34,5 @@ jobs:
           P=$(grep -l "\"$(basename "$K")\": dict" shorts/plan_*.py | head -1); if [ -n "$P" ]; then python3 "$P" --kapak "$(basename "$K")"; fi
       - name: Render
         run: python3 tools/dikey.py "$K"
-      - name: Release
-        env: {GH_TOKEN: "${{ github.token }}"}
-        run: |
-          A="shorts-$(basename "$K")"
-          gh release view "$A" >/dev/null 2>&1 || gh release create "$A" --title "$A" --notes "dikey shorts"
-          gh release upload "$A" "$K"/cikti/*.mp4 "$K"/kapak.jpg --clobber
+      - uses: actions/upload-artifact@v4
+        with: {name: deneme, path: "${{ env.K }}/cikti/*.mp4", retention-days: 1}
