@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Düşük çözünürlüklü Gemini görsellerini Real-ESRGAN ile netleştirir (CPU). Büyütme oranı modelden gelir: yatay için x2, dikeye kırpılmış Shorts görselleri için x4.
 Kullanım: python3 tools/netlestir.py <klasör/gorsel/gemini> <çıktı klasörü> <model.pth> [parça i/m] [klip_model.pth]
-Genişliği 2000 pikselden küçük g*.png, h*.png, m*.png ve k*.png (klip karesi) dosyaları işlenir; çıktı JPEG q95, aynı adla (.jpg).
+Genişliği 2000 pikselden küçük c*.png, g*.png, h*.png, m*.png ve k*.png (klip karesi) dosyaları işlenir; çıktı JPEG q95, aynı adla (.jpg).
 Çıktı git'e konmaz: Release'e zip olarak yüklenir, render sırasında görsellerin üstüne açılır."""
 import glob, os, sys, time
 import numpy as np, cv2, torch
@@ -33,7 +33,7 @@ def buyut(img, model, S):
     return (res[0].clamp(0, 1).permute(1, 2, 0).numpy()[:, :, ::-1] * 255).round().astype(np.uint8)
 
 
-fs = [f for f in sorted(glob.glob(os.path.join(src, "[ghkm]*.png"))) if cv2.imread(f).shape[1] < 2000]
+fs = [f for f in sorted(glob.glob(os.path.join(src, "[cghkm]*.png"))) if cv2.imread(f).shape[1] < 2000]
 fs = fs[i_::m_]
 print(len(fs), "görsel", flush=True)
 for f in fs:
