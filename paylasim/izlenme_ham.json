@@ -55,5 +55,98 @@
 "t": "2026-12-23T20:00+03:00",
 "v": 208
 }
+],
+"plan_zaman": "2026-12-24T13:06+03:00",
+"plan": [
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyo",
+"f": "s03-sahibi.mp4",
+"t": "2026-12-24T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Yemen'e çevirdiler, kalkıp yürüdü. Mekke'ye çevirdiler, yere çöktü.\n\nOrdunun en ",
+"f": "s04-fil.mp4",
+"t": "2026-12-25T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Abdülmuttalib bir oğlunu kurban etmeye söz vermişti. Kura, Abdullah'a çıktı.\n\nOn",
+"f": "s05-100-deve.mp4",
+"t": "2026-12-26T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Zemzem kuyusu kapatıldı ve yeri zamanla unutuldu.\n\nYüzyıllar sonra Abdülmuttalib",
+"f": "s06-kayip-zemzem.mp4",
+"t": "2026-12-27T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Kâbe'nin çevresinde bir zamanlar üç yüz altmış put vardı.\n\nPeki bu ev en başta k",
+"f": "s07-360-put.mp4",
+"t": "2026-12-28T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Bir anne, susuz kalan bebeği için iki tepe arasında yedi kez gidip geldi.\n\nBugün",
+"f": "s08-zemzem.mp4",
+"t": "2026-12-29T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Peygamber Efendimiz, annesi Hz. Âmine'nin gördüğünü yıllar sonra bir cümleyle an",
+"f": "s09-amine.mp4",
+"t": "2026-12-30T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Hz. Hamza, Peygamber Efendimiz'in hem amcası hem de sütkardeşiydi.\n\nİkisini de S",
+"f": "s16-hamza.mp4",
+"t": "2026-12-31T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Bizans imparatoru Herakleios, Peygamber Efendimiz'i o gün ona karşı savaşan Ebû ",
+"f": "s10-herakleios.mp4",
+"t": "2027-01-01T20:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "O sabah Kâbe'nin yanında bir haber yayıldı: Peygamber Efendimiz bir gecede Mekke",
+"f": "s17-sabah.mp4",
+"t": "2027-01-02T10:30+03:00"
+}
 ]
 }
