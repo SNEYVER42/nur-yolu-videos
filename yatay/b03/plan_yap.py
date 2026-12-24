@@ -7,7 +7,7 @@ from scipy.signal import butter, sosfilt
 K = os.path.dirname(os.path.abspath(__file__))
 W = [w for w in json.load(open(os.path.join(K, "ses.json")))["words"] if w.get("type", "word") == "word"]
 SURE = round(W[-1]["end"] + 3.0, 1)
-YASAK = {2, 34, 36, 40, 57, 60, 68, 70}  # 34, 68, 70: ışık top (eski kural), yeni görsel bekleniyor (duzeltme-8)  # Flow başlangıç kareleri (aynı kare klipte var)
+YASAK = {2, 34, 36, 40, 57, 60, 70, 78}  # 34, 70: ışık top (eski kural); 78: k7 başlangıç karesi  # Flow başlangıç kareleri (aynı kare klipte var)
 
 
 
@@ -114,7 +114,8 @@ P = [
     ("Karı koca", g(31), None),
     ("Sabah Hâris", g(32), None),
     ("Kafile çöle", g(33), "karar"),
-    ("Yol arkadaşları", g(35), None),  # k3 yönü ters (kafilenin önüne geçmiyor), c034 top ışıklı: çıkarıldı
+    ("Gelirken herkesi", k(7), None),  # k7: merkep kafilenin önüne geçiyor (k3 yönü tersti)
+    ("Yol arkadaşları", g(35), None),
     ("Siyerin bu kronolojik", alinti(37, "Siyerin bu", ["Nur Yolu'na abone olun"], "siyerin kronolojik yolculuğu", an_sabit=0.3), "karar"),
     ("Benî Sa'd, Hevâzin", g(38), "karar"),
     ("Kıtlık orada da", g(39), None),
@@ -158,6 +159,7 @@ P = [
     ("Sahih kaynaklara göre Efendimiz'in kalbi", g(65), "karar"),
     ("Halîme ile Hâris çok", g(67), "karar"),
     ("Efendimiz o sırada", kart(baslik="4–5 yaş", alt="Mekke'ye dönüş", seed=17), None),
+    ("Siyer kaynakları Mekke'deki", g(68), None),  # yeni c068 (nur, arkadan)
     ("Hz. Âmine şaşırdı", g(69), None),
     ("Hz. Âmine üsteleyince", g(53), None),
     ("Hz. Âmine sordu", g(71), None),
