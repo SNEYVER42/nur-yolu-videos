@@ -4,7 +4,9 @@ Video: https://github.com/SNEYVER42/nur-yolu-videos/releases/tag/b01 → `nur_yo
 Türkçe altyazı: `yatay/b01/cikti/nur_yolu_b01.tr.srt` · Kapak adayları: `tanitim/b01-thumb/` m1_1280, m2b_1280 (yüzsüz yeni sürüm), m4_1280 (Test ve karşılaştır)
 
 ## Başlık (TR)
-Peygamberimiz Doğmadan Önce: Fil Yılı | Nur Yolu 1. Bölüm
+Ebrehe'nin Dev Fili Kâbe'ye Neden Yürümedi? | Nur Yolu 1. Bölüm
+
+Eski başlık (24.12.2026'ya kadar): Peygamberimiz Doğmadan Önce: Fil Yılı | Nur Yolu 1. Bölüm. Diğer dillerdeki başlıklar değişmedi.
 
 Yedek başlıklar: "Kâbe'yi Yıkmaya Gelen Fil Ordusu | Nur Yolu 1" · "O Evin Bir Sahibi Var: Fil Yılı | Nur Yolu 1"
 
