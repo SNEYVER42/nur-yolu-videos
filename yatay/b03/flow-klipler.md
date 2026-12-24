@@ -16,7 +16,7 @@ CAMERA: very slow, smooth push-in toward the glowing tent door. One single shot,
 
 CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
 
-SOUND: highland wind, light flapping of tent cloth. No speech, no singing, no recitation, no music.
+SOUND: Completely silent clip. No audio at all: no ambience, no effects, no speech, no music.
 
 ENDING: The motion slows down and the last half second is calm and still.
 ```
@@ -35,7 +35,7 @@ CAMERA: slow smooth sideways tracking that follows the running boys. One single 
 
 CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
 
-SOUND: running footsteps on stones, wind. No speech, no singing, no recitation, no music.
+SOUND: Completely silent clip. No audio at all: no ambience, no effects, no speech, no music.
 
 ENDING: The motion slows down and the last half second is calm and still.
 ```
@@ -54,7 +54,7 @@ CAMERA: slow smooth pan following the donkey from the side. One single shot, no 
 
 CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
 
-SOUND: hooves on stones, wind. No speech, no singing, no recitation, no music.
+SOUND: Completely silent clip. No audio at all: no ambience, no effects, no speech, no music.
 
 ENDING: The motion slows down and the last half second is calm and still.
 ```
@@ -73,7 +73,7 @@ CAMERA: very slow, smooth push-in. One single shot, no cuts, no shake, no angle 
 
 CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
 
-SOUND: sheep bleating softly, bells, evening wind. No speech, no singing, no recitation, no music.
+SOUND: Completely silent clip. No audio at all: no ambience, no effects, no speech, no music.
 
 ENDING: The motion slows down and the last half second is calm and still.
 ```
@@ -92,7 +92,7 @@ CAMERA: very slow, smooth push-in toward the light. One single shot, no cuts, no
 
 CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
 
-SOUND: soft deep wind, a low gentle hum. No speech, no singing, no recitation, no music.
+SOUND: Completely silent clip. No audio at all: no ambience, no effects, no speech, no music.
 
 ENDING: The motion slows down and the last half second is calm and still.
 ```
@@ -111,7 +111,7 @@ CAMERA: slow, smooth pull-back that widens the landscape. One single shot, no cu
 
 CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
 
-SOUND: evening wind, distant donkey steps. No speech, no singing, no recitation, no music.
+SOUND: Completely silent clip. No audio at all: no ambience, no effects, no speech, no music.
 
 ENDING: The motion slows down and the last half second is calm and still.
 ```
