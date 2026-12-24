@@ -17,8 +17,8 @@ jobs:
         with: {fetch-depth: 2}
       - name: Kurulum
         run: |
-          for i in 1 2 3; do sudo apt-get update -qq && break; sleep 15; done
-          sudo apt-get install -y -qq ffmpeg libraqm0
+          for i in 1 2 3 4; do sudo timeout 90 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only ffmpeg libraqm0' >/dev/null && break; done  # sunucu takılırsa beklemez
+          sudo apt-get install -y -qq ffmpeg libraqm0 >/dev/null
           pip install -q opencv-python-headless numpy pillow
       - name: Klasör
         run: |

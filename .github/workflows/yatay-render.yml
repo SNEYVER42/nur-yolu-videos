@@ -18,11 +18,11 @@ jobs:
       matrix: {i: [0, 1, 2, 3, 4, 5]}
     steps:
       - uses: actions/checkout@v4
-        with: {fetch-depth: 2}
+        with: {fetch-depth: 2, filter: "blob:none", sparse-checkout: "/*\n!/final/\n!/shorts/", sparse-checkout-cone-mode: false}
       - name: Kurulum
         run: |
-          for i in 1 2 3; do sudo apt-get update -qq && break; sleep 15; done
-          sudo apt-get install -y -qq ffmpeg libraqm0 fonts-freefont-ttf
+          for i in 1 2 3 4; do sudo timeout 90 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only ffmpeg libraqm0 fonts-freefont-ttf' >/dev/null && break; done  # sunucu takılırsa beklemez
+          sudo apt-get install -y -qq ffmpeg libraqm0 fonts-freefont-ttf >/dev/null
           mkdir -p ~/.fonts && cp yatay/fontlar/* ~/.fonts/ && fc-cache -f
           pip install -q cairocffi opencv-python-headless numpy pillow
       - name: Klasör
@@ -61,11 +61,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: {fetch-depth: 2}
+        with: {fetch-depth: 2, filter: "blob:none", sparse-checkout: "/*\n!/final/\n!/shorts/", sparse-checkout-cone-mode: false}
       - name: Kurulum
         run: |
-          for i in 1 2 3; do sudo apt-get update -qq && break; sleep 15; done
-          sudo apt-get install -y -qq ffmpeg libraqm0 fonts-freefont-ttf
+          for i in 1 2 3 4; do sudo timeout 90 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only ffmpeg libraqm0 fonts-freefont-ttf' >/dev/null && break; done  # sunucu takılırsa beklemez
+          sudo apt-get install -y -qq ffmpeg libraqm0 fonts-freefont-ttf >/dev/null
           mkdir -p ~/.fonts && cp yatay/fontlar/* ~/.fonts/ && fc-cache -f
           pip install -q cairocffi opencv-python-headless numpy pillow
       - name: Klasör
