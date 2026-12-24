@@ -34,7 +34,7 @@ def kart(c, t, d, p):
          stroke="#1a120b", sw=6)
     _cizgi(c, 640, ease(seg(t, 0.6, 1.4)))
     if p.get("alt"):
-        text(c, p["alt"], CX, 720, 46, "#e9d7ae", family="Cardo", italic=True, bold=False, a=seg(t, 0.9, 1.7))
+        text(c, p["alt"], CX, 720 + (p.get("alt_boyut", 46) - 46) // 2, p.get("alt_boyut", 46), "#e9d7ae", family="Cardo", italic=True, bold=False, a=seg(t, 0.9, 1.7))
     c.restore()
 
 

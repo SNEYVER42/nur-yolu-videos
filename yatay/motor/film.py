@@ -15,7 +15,7 @@ import ek  # noqa: E402
 import katalog, param, gorsel  # noqa: E402
 
 CIKIS_W, CIKIS_H = 2560, 1440
-GECIS_SN = {"kes": 0.0, "erit": 0.45, "karar": 0.6, "flas": 0.25, "iris": 0.6, "kaydir": 0.45}
+GECIS_SN = {"kes": 0.0, "erit": 0.45, "karar": 0.6, "flas": 0.25, "iris": 0.6, "kaydir": 0.45, "yumusak": 0.8}
 PLAN, KLASOR, CAPS, _CACHE = None, None, [], {}
 
 
@@ -140,7 +140,7 @@ def sahne_kare(i, t):
 
 def gecis(a, b, k, tur):
     """a: önceki sahne, b: yeni sahne, k: 0..1."""
-    if tur == "erit":
+    if tur in ("erit", "yumusak"):
         return cv2.addWeighted(a, 1 - ease(k), b, ease(k), 0)
     if tur == "karar":
         return (a * (1 - min(1, k * 2))).astype(np.uint8) if k < 0.5 else (b * min(1, (k - 0.5) * 2)).astype(np.uint8)

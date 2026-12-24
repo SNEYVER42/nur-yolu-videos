@@ -7,7 +7,7 @@ from scipy.signal import butter, sosfilt
 K = os.path.dirname(os.path.abspath(__file__))
 W = [w for w in json.load(open(os.path.join(K, "ses.json")))["words"] if w.get("type", "word") == "word"]
 SURE = round(W[-1]["end"] + 3.0, 1)
-YASAK = {2, 36, 40, 57, 60, 70}  # 70: ışık top (eski kural)  # Flow başlangıç kareleri (aynı kare klipte var)
+YASAK = {2, 34, 36, 40, 57, 60, 68, 70}  # 34, 68, 70: ışık top (eski kural), yeni görsel bekleniyor (duzeltme-8)  # Flow başlangıç kareleri (aynı kare klipte var)
 
 
 
@@ -62,13 +62,13 @@ def k3d(ad):
 
 
 def kart(**p):
-    return {"tip": "kod", "fonk": "kart", "p": p}
+    return {"tip": "kod", "fonk": "kart", "p": {"alt_boyut": 64, **p}}
 
 
-def alinti(n, capa, satirlar, kaynak, ust=False, an_sabit=None):
+def alinti(n, capa, satirlar, kaynak, ust=False, an_sabit=None, boyut=70):
     z, a, b = _kb()
     return {"tip": "kod", "fonk": "alinti", "_capa": None if an_sabit is not None else capa, "_an": an_sabit,
-            "p": {"dosya": f"gorsel/gemini/c{n:03d}.png", "kb": [*z, a, b], "satirlar": satirlar, "kaynak": kaynak, "ust": ust}}
+            "p": {"dosya": f"gorsel/gemini/c{n:03d}.png", "kb": [*z, a, b], "satirlar": satirlar, "kaynak": kaynak, "ust": ust, "boyut": boyut}}
 
 
 def ayet(ar, meal, kaynak, **ek):
@@ -80,11 +80,11 @@ P = [
     ("Peygamber Efendimiz neden", gz(1, (1.12, 1.18)), "kes"),  # 2,0–5,5: c001 daha yakın kadraj
     ("Bir gün çölde", k(2), "kes"),
     ("Bağırıyorlardı", g(3), "kes"),
-    ("O gün ne oldu", alinti(4, "O gün", ["O gün ne oldu?"], "", an_sabit=0.05), "kes"),
+    ("O gün ne oldu", alinti(4, "O gün", ["O gün ne oldu?"], "", an_sabit=0.05, boyut=96), "kes"),
     ("Sütannesi Efendimiz'i neden", g(5), "kes"),
     ("Bunun için birkaç", g(6), None),
     ("Mekke sıcak", g(7), "karar"),
-    ("Etrafı çıplak", gz(7, (1.1, 1.16)), None),
+    ("Etrafı çıplak", k(3), None)  # aynı görsel iki kez olmasın; k3 burada yön sorunu yok,
     ("Şehre her yıl", g(8), None),
     ("Mekkeli aileler", kart(baslik="Mekke'nin âdeti", alt="çocuklar bir süre çöl kabilelerinin yanında büyürdü", seed=3), "karar"),
     ("Çocuk orada", g(9), None),
@@ -114,9 +114,7 @@ P = [
     ("Karı koca", g(31), None),
     ("Sabah Hâris", g(32), None),
     ("Kafile çöle", g(33), "karar"),
-    ("Gelirken herkesi", k(3), "kes"),
-    ("Yol arkadaşları", g(35), "kes"),
-    ("Halîme \"Evet\" dedi. \"Ta kendisi", g(34), None),
+    ("Yol arkadaşları", g(35), None),  # k3 yönü ters (kafilenin önüne geçmiyor), c034 top ışıklı: çıkarıldı
     ("Siyerin bu kronolojik", alinti(37, "Siyerin bu", ["Nur Yolu'na abone olun"], "siyerin kronolojik yolculuğu", an_sabit=0.3), "karar"),
     ("Benî Sa'd, Hevâzin", g(38), "karar"),
     ("Kıtlık orada da", g(39), None),
@@ -132,7 +130,7 @@ P = [
     ("Size şunlarla", ayet("وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُمْ مِنَ الرَّضَاعَةِ",
                          "“Size şunlarla evlenmek haram kılındı: … sizi emziren sütanneleriniz, süt kız kardeşleriniz…”", "Nisâ Sûresi, 23'ten"), "karar"),
     ("Peygamber Efendimiz de bu bağı", kart(baslik="Süt kardeşliği", alt="nesep bağı gibi", seed=9), "karar"),
-    ("Nesep sebebiyle", ayet("يَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ", "“Nesep sebebiyle haram olan, süt sebebiyle de haram olur.”", "Buhârî, Şehâdât 7"), "karar"),
+    ("Neseb sebebiyle", ayet("يَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ", "“Nesep sebebiyle haram olan, süt sebebiyle de haram olur.”", "Buhârî, Şehâdât 7"), "karar"),
     ("Peki iki yıl", kart(baslik="İki yıl sonra", alt="Benî Sa'd yurdu · Mekke", seed=11), "karar"),
     ("Mekke'de Hz. Âmine", g(49), "karar"),
     ("Eşini kaybetmişti", g(50), None),
@@ -160,7 +158,6 @@ P = [
     ("Sahih kaynaklara göre Efendimiz'in kalbi", g(65), "karar"),
     ("Halîme ile Hâris çok", g(67), "karar"),
     ("Efendimiz o sırada", kart(baslik="4–5 yaş", alt="Mekke'ye dönüş", seed=17), None),
-    ("Siyer kaynakları Mekke'deki", g(68), "karar"),
     ("Hz. Âmine şaşırdı", g(69), None),
     ("Hz. Âmine üsteleyince", g(53), None),
     ("Hz. Âmine sordu", g(71), None),
@@ -189,8 +186,7 @@ for i, (cap, s, gec) in enumerate(P):
         bas = round(max(bul(cap) - 0.15, 0), 2)
     T.setdefault(cap, bas)
     s = dict(s, bas=bas, altyazi=False)
-    if gec:
-        s["gecis"] = gec
+    s["gecis"] = "kes" if i == 0 else "yumusak"  # kullanıcı: kes/karar sert
     if s.get("fonk") == "alinti":
         c_, a_ = s.pop("_capa"), s.pop("_an")
         s["p"]["an"] = a_ if a_ is not None else round(bul(c_, False) - bas - 0.1, 2)
@@ -234,7 +230,7 @@ for f, a in ((82.41, .4), (123.47, .4), (164.81, .3), (196.0, .16), (246.94, .12
     pad += a * np.sin(2 * np.pi * f * tt + 0.25 * np.sin(2 * np.pi * 0.06 * tt + f)) * (0.72 + 0.28 * np.sin(2 * np.pi * 0.04 * tt + f))
 pad = sosfilt(butter(2, 800, "lp", fs=SR, output="sos"), pad)
 pad /= np.abs(pad).max() + 1e-9
-SESSIZ = [("Size şunlarla", "Peygamber Efendimiz de bu bağı"), ("Nesep sebebiyle", "Peki iki yıl"), ("Resûlullah oyun", "Siyer kaynaklarına göre koşarak")]
+SESSIZ = [("Size şunlarla", "Peygamber Efendimiz de bu bağı"), ("Neseb sebebiyle", "Peki iki yıl"), ("Resûlullah oyun", "Siyer kaynaklarına göre koşarak")]
 env = np.ones(N)
 for a, b in SESSIZ:
     env = np.minimum(env, 1 - np.clip((tt - T[a] + 1.5) / 1.5, 0, 1) * np.clip((T[b] + .5 - tt) / 1.5, 0, 1))
@@ -254,7 +250,7 @@ def ekle(t0, sig):
     fon[i:i + n] += sig[:n]
 
 
-SEV = {"vurgu": 0.26, "olay": 0.17, "hafif": 0.10}
+SEV = {"vurgu": 0.26, "olay": 0.17, "hafif": 0.10, "uzak": 0.035}
 
 
 def koy(ad, t0, sev="hafif", fade=0.4):
@@ -277,10 +273,10 @@ def ambiyans(ad, a, b, gen):
 
 R, G = "col_ruzgari", "gece_col"
 ambiyans(R, 0.0, "Mekke sıcak", 0.06)          # sessiz açılış: rüzgâr
-koy("deve_suru", 0.2, "hafif")                  # uzakta deve sürüsü (çan sesi kütüphanede yok)
+koy("deve_suru", 0.2, "uzak")                   # uzakta deve sürüsü, kısık (kullanıcı: çok yüksekti)
 koy("kalabalik", T["Bir gün çölde"] + 1.0)
 koy("vurgu_gizem", T["O gün ne oldu"])
-koy("deve_suru", T["Sütannesi Efendimiz'i neden"])
+koy("deve_suru", T["Sütannesi Efendimiz'i neden"], "uzak")
 koy("vurgu_yukselen_darbe", T["Mekke sıcak"] - 2.6, "olay")
 ambiyans(R, "Mekke sıcak", "Kadınlar Mekke'ye varınca", 0.035)
 koy("kalabalik", T["Şehre her yıl"])
@@ -293,7 +289,6 @@ koy("vurgu_gizem", T["Peki o gece"])
 koy("vurgu_ilahi_isik", T["başlayınca sütü"] + 2.5)
 ambiyans(R, "Kafile çöle", "Size şunlarla", 0.035)
 koy("deve_suru", T["Kafile çöle"])
-koy("vurgu_darbe", T["Gelirken herkesi"] + 1.0, "olay")
 koy("vurgu_huzun", T["Kıtlık orada da"])
 koy("vurgu_gizem", T["Peki iki yıl"])
 ambiyans(R, "Mekke'de Hz. Âmine", "Size şunlarla" if False else "Bir gün olan şeyi", 0.03)
