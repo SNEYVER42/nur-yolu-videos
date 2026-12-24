@@ -1,0 +1,1802 @@
+{
+ "ad": "nur_yolu_b03",
+ "ses": "ses.mp3",
+ "kelimeler": "ses.json",
+ "fon": "fon.mp3",
+ "fon_db": 5,
+ "ses_db": 11.5,
+ "olcek": 1.3333333333333333,
+ "kamera": 2,
+ "altyazi": {
+  "acik": false
+ },
+ "sure": 489.2,
+ "sahneler": [
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k1.mp4",
+   "ofset": 0,
+   "bas": 0.0,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 1.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c001.png",
+   "kb": [
+    1.12,
+    1.18
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "yakin": true,
+   "bas": 1.85,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 5.39
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k2.mp4",
+   "ofset": 0,
+   "bas": 5.39,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 9.43
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c003.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 9.43,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 12.53
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c004.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "O gün ne oldu?"
+    ],
+    "kaynak": "",
+    "ust": false,
+    "an": 0.05
+   },
+   "bas": 12.53,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 13.97
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c005.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 13.97,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 17.65
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c006.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 17.65,
+   "altyazi": false,
+   "son": 21.45
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c007.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 21.45,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 23.77
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c007.png",
+   "kb": [
+    1.1,
+    1.16
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "yakin": true,
+   "bas": 23.77,
+   "altyazi": false,
+   "son": 26.37
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c008.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 26.37,
+   "altyazi": false,
+   "son": 30.19
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Mekke'nin âdeti",
+    "alt": "çocuklar bir süre çöl kabilelerinin yanında büyürdü",
+    "seed": 3
+   },
+   "bas": 30.19,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 35.55
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c009.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 35.55,
+   "altyazi": false,
+   "son": 40.67
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c011.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 40.67,
+   "altyazi": false,
+   "son": 43.09
+  },
+  {
+   "tip": "klip",
+   "dosya": "3d/serat.mp4",
+   "ofset": 0,
+   "bas": 43.09,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 51.51
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c012.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 51.51,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 58.41
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Halîme'nin anlatımı",
+    "alt": "İbn Hişâm, es-Sîre",
+    "seed": 5
+   },
+   "bas": 58.41,
+   "altyazi": false,
+   "son": 62.97
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c013.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 62.97,
+   "altyazi": false,
+   "son": 65.69
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c014.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 65.69,
+   "altyazi": false,
+   "son": 69.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c015.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 69.85,
+   "altyazi": false,
+   "son": 72.83
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c016.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 72.83,
+   "altyazi": false,
+   "son": 79.67
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c017.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 79.67,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 83.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c019.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 83.85,
+   "altyazi": false,
+   "son": 88.53
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c018.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 88.53,
+   "altyazi": false,
+   "son": 95.47
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c021.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 95.47,
+   "altyazi": false,
+   "son": 99.23
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c020.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 99.23,
+   "altyazi": false,
+   "son": 105.25
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c022.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 105.25,
+   "altyazi": false,
+   "son": 111.59
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c023.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 111.59,
+   "altyazi": false,
+   "son": 117.37
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c024.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 117.37,
+   "altyazi": false,
+   "son": 120.17
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c025.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 120.17,
+   "altyazi": false,
+   "son": 122.41
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c026.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 122.41,
+   "altyazi": false,
+   "son": 126.53
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c027.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 126.53,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 133.43
+  },
+  {
+   "tip": "klip",
+   "dosya": "3d/cadir.mp4",
+   "ofset": 0,
+   "bas": 133.43,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 138.71
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c028.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 138.71,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 142.97
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c029.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 142.97,
+   "altyazi": false,
+   "son": 145.21
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c030.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 145.21,
+   "altyazi": false,
+   "son": 148.81
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c031.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 148.81,
+   "altyazi": false,
+   "son": 151.47
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c032.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 151.47,
+   "altyazi": false,
+   "son": 158.63
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c033.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 158.63,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 161.61
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k3.mp4",
+   "ofset": 0,
+   "bas": 161.61,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 167.31
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c035.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 167.31,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 173.73
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c034.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 173.73,
+   "altyazi": false,
+   "son": 177.67
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c037.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "Nur Yolu'na abone olun"
+    ],
+    "kaynak": "siyerin kronolojik yolculuğu",
+    "ust": false,
+    "an": 0.3
+   },
+   "bas": 177.67,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 184.11
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c038.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 184.11,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 192.67
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c039.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 192.67,
+   "altyazi": false,
+   "son": 197.81
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k4.mp4",
+   "ofset": 0,
+   "bas": 197.81,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 200.61
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c041.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 200.61,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 203.11
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c042.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 203.11,
+   "altyazi": false,
+   "son": 208.55
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c043.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 208.55,
+   "altyazi": false,
+   "son": 211.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c046.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 211.85,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 215.29
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c045.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 215.29,
+   "altyazi": false,
+   "son": 220.29
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c044.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 220.29,
+   "altyazi": false,
+   "son": 224.83
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c047.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 224.83,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 228.51
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c048.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 228.51,
+   "altyazi": false,
+   "son": 232.78
+  },
+  {
+   "tip": "param",
+   "sablon": "ayet",
+   "p": {
+    "arapca": "وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُمْ مِنَ الرَّضَاعَةِ",
+    "meal": "“Size şunlarla evlenmek haram kılındı: … sizi emziren sütanneleriniz, süt kız kardeşleriniz…”",
+    "kaynak": "Nisâ Sûresi, 23'ten"
+   },
+   "bas": 232.78,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 240.82
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Süt kardeşliği",
+    "alt": "nesep bağı gibi",
+    "seed": 9
+   },
+   "bas": 240.82,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 244.21
+  },
+  {
+   "tip": "param",
+   "sablon": "ayet",
+   "p": {
+    "arapca": "يَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ",
+    "meal": "“Nesep sebebiyle haram olan, süt sebebiyle de haram olur.”",
+    "kaynak": "Buhârî, Şehâdât 7"
+   },
+   "bas": 244.21,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 249.13
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "İki yıl sonra",
+    "alt": "Benî Sa'd yurdu · Mekke",
+    "seed": 11
+   },
+   "bas": 249.13,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 253.71
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c049.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 253.71,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 256.35
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c050.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 256.35,
+   "altyazi": false,
+   "son": 262.29
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c051.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 262.29,
+   "altyazi": false,
+   "son": 270.07
+  },
+  {
+   "tip": "klip",
+   "dosya": "3d/serat2.mp4",
+   "ofset": 0,
+   "bas": 270.07,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 274.01
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c052.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 274.01,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 279.05
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c055.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 279.05,
+   "altyazi": false,
+   "son": 283.37
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c054.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 283.37,
+   "altyazi": false,
+   "son": 287.23
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c056.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 287.23,
+   "altyazi": false,
+   "son": 289.95
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k6.mp4",
+   "ofset": 0,
+   "bas": 289.95,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 295.41
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Ama bu kez…",
+    "alt": "Serât vadisi",
+    "seed": 11
+   },
+   "bas": 295.41,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 300.65
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c058.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 300.65,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 308.27
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Sahîh-i Müslim",
+    "alt": "Enes bin Mâlik anlatıyor",
+    "seed": 13
+   },
+   "bas": 308.27,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 312.94
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c059.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.5,
+      0.52
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "satirlar": [
+     "“Resûlullah oyun arkadaşlarıyla birlikteyken",
+     "Cebrâil geldi…”"
+    ],
+    "kaynak": "Müslim, Îmân 261",
+    "ust": false,
+    "an": 0.3
+   },
+   "bas": 312.94,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 317.58
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k5.mp4",
+   "ofset": 0,
+   "bas": 317.58,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 321.18
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "“…Bu, şeytanın senden payıdır…”",
+    "alt": "Müslim, Îmân 261",
+    "boyut": 84,
+    "seed": 13
+   },
+   "bas": 321.18,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 328.86
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c061.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "“…kalbi altın bir leğende Zemzem suyuyla yıkadı,",
+     "birleştirip yerine koydu.”"
+    ],
+    "kaynak": "Müslim, Îmân 261",
+    "ust": false,
+    "an": 0.3
+   },
+   "bas": 328.86,
+   "altyazi": false,
+   "gecis": "kes",
+   "son": 335.74
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c062.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.48,
+      0.5
+     ],
+     [
+      0.52,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "“Çocuklar koşarak sütannesine gittiler",
+     "ve ‘Muhammed öldürüldü!’ dediler.”"
+    ],
+    "kaynak": "Müslim, Îmân 261",
+    "ust": false,
+    "an": 0.3
+   },
+   "bas": 335.74,
+   "altyazi": false,
+   "son": 344.41
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Enes bin Mâlik",
+    "alt": "Peygamber Efendimiz'e on yıl hizmet eden sahabi",
+    "seed": 13
+   },
+   "bas": 344.41,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 346.84
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "“Ben o iğnenin izini göğsünde görürdüm.”",
+    "alt": "Enes bin Mâlik · Müslim, Îmân 261",
+    "boyut": 84,
+    "seed": 13
+   },
+   "bas": 346.84,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 350.31
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c063.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 350.31,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 355.11
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c064.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 355.11,
+   "altyazi": false,
+   "son": 357.53
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c066.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 357.53,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 365.37
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "“Şeytanın payı”",
+    "alt": "âlimlerin açıklaması",
+    "seed": 15
+   },
+   "bas": 365.37,
+   "altyazi": false,
+   "son": 370.11
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c065.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 370.11,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 377.75
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c067.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 377.75,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 386.81
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "4–5 yaş",
+    "alt": "Mekke'ye dönüş",
+    "seed": 17
+   },
+   "bas": 386.81,
+   "altyazi": false,
+   "son": 390.51
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c068.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 390.51,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 394.03
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c069.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 394.03,
+   "altyazi": false,
+   "son": 400.61
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c070.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 400.61,
+   "altyazi": false,
+   "son": 403.01
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c053.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 403.01,
+   "altyazi": false,
+   "son": 406.31
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c071.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 406.31,
+   "altyazi": false,
+   "son": 413.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c072.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 413.85,
+   "altyazi": false,
+   "son": 423.25
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Neden annesinden ayrı büyüdü?",
+    "seed": 19
+   },
+   "bas": 423.25,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 425.75
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "1 · Mekke'nin âdeti",
+    "alt": "sütanne",
+    "seed": 19
+   },
+   "bas": 425.75,
+   "altyazi": false,
+   "son": 431.59
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "2 · Halîme'nin isteği",
+    "alt": "Hz. Âmine'nin izni",
+    "seed": 19
+   },
+   "bas": 431.59,
+   "altyazi": false,
+   "son": 437.27
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "3 · O gün",
+    "alt": "ayrılık bitti, Efendimiz annesine döndü",
+    "seed": 19
+   },
+   "bas": 437.27,
+   "altyazi": false,
+   "son": 443.29
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c010.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 443.29,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 446.67
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c073.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 446.67,
+   "altyazi": false,
+   "son": 454.51
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c074.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 454.51,
+   "altyazi": false,
+   "son": 457.23
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Süt bağı",
+    "alt": "heyet bu bağı hatırlattı",
+    "seed": 21
+   },
+   "bas": 457.23,
+   "altyazi": false,
+   "son": 462.53
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "baslik": "Esirler geri verildi",
+    "alt": "Buhârî, Vekâlet 7",
+    "seed": 21
+   },
+   "bas": 462.53,
+   "altyazi": false,
+   "son": 471.65
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c075.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 471.65,
+   "altyazi": false,
+   "son": 474.07
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c076.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 474.07,
+   "altyazi": false,
+   "gecis": "karar",
+   "son": 479.77
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c077.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 479.77,
+   "altyazi": false,
+   "son": 489.2
+  }
+ ]
+}
