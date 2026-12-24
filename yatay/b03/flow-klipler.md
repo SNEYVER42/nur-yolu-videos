@@ -48,9 +48,11 @@ Animate the attached start image as ONE continuous 8-second shot. Landscape 16:9
 
 STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
 
-ACTION: The small thin donkey trots quickly ahead along the stony highland road, leaving a long dust trail. The caravan of camels stays far behind and does not catch up. The rider stays seen only from behind.
+ANIMAL LOCK: The animal is a SMALL, THIN GREY DONKEY for the whole clip: short legs, big head, very long upright ears, short stiff mane, thin tail with a tuft at the end, small hooves. It must NEVER turn into a horse: no long legs, no long neck, no flowing mane, no tall body. Its size and shape stay exactly as in the first frame.
 
-CAMERA: slow smooth pan following the donkey from the side. One single shot, no cuts, no shake, no angle change.
+ACTION: The little donkey trots briskly forward along the stony highland road with short quick steps, raising dust, steadily closing the distance to the camels walking ahead. The rider stays seen only from behind.
+
+CAMERA: slow smooth follow from behind, keeping the donkey the same size in frame. One single shot, no cuts, no shake, no angle change.
 
 CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
 
@@ -97,7 +99,7 @@ SOUND: only natural sound effects: soft deep wind, a low gentle hum. No speech, 
 ENDING: The motion slows down and the last half second is calm and still.
 ```
 
-## Klip 6 — 10 sn — başlangıç görseli: c057
+## Klip 6 — 10 sn — başlangıç görseli: c057 (YENİ c057 gelince üretilecek)
 Metindeki yeri: "Hz. Âmine izin verdi. Efendimiz yeniden Serât vadisine döndü."
 
 ```
@@ -105,7 +107,7 @@ Animate the attached start image as ONE continuous 10-second shot. Landscape 16:
 
 STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
 
-ACTION: The small caravan with the donkey walks slowly away into the evening desert. The small golden light on the donkey stays bright. Far behind, the woman in dark blue stands still at her doorway, seen only from behind.
+ACTION: The small caravan with the donkey walks slowly away into the evening desert. The soft golden glow rising from the donkey's saddle stays strong and keeps its edgeless, misty shape; it never becomes a ball, sphere or disc. Far behind, the woman in dark blue stands still at her doorway, seen only from behind.
 
 CAMERA: slow, smooth pull-back that widens the landscape. One single shot, no cuts, no shake, no angle change.
 
