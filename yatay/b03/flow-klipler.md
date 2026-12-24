@@ -1,0 +1,117 @@
+# B3 Flow klipleri (Omni 1.2 Flash) — önce 360p, tutarsa 720p
+
+KURAL: Bu 6 başlangıç görseli (c001, c002, c036, c040, c057, c060) videoda ayrıca durağan görsel olarak KULLANILMAZ.
+
+## Klip 1 — 8 sn — başlangıç görseli: c001
+Metindeki yeri: Sessiz açılış (konuşmadan önce 2 sn) + "Peygamber Efendimiz neden annesinden ayrı büyüdü?"
+
+```
+Animate the attached start image as ONE continuous 8-second shot. Landscape 16:9. Use the image as the exact first frame.
+
+STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
+
+ACTION: The black goat-hair tent cloth and the woman's long veil sway slowly in the highland wind. The warm golden light inside the open tent glows and breathes softly. A little dust drifts over the stony ground. The woman stays still, seen only from behind.
+
+CAMERA: very slow, smooth push-in toward the glowing tent door. One single shot, no cuts, no shake, no angle change.
+
+CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
+
+SOUND: highland wind, light flapping of tent cloth. No speech, no singing, no recitation, no music.
+
+ENDING: The motion slows down and the last half second is calm and still.
+```
+
+## Klip 2 — 8 sn — başlangıç görseli: c002
+Metindeki yeri: "Bir gün çölde oynayan çocuklar, çadırlara doğru koşarak geldi."
+
+```
+Animate the attached start image as ONE continuous 8-second shot. Landscape 16:9. Use the image as the exact first frame.
+
+STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
+
+ACTION: The four Bedouin boys keep running across the stony slope toward the tents. Dust rises from their feet and drifts behind them.
+
+CAMERA: slow smooth sideways tracking that follows the running boys. One single shot, no cuts, no shake, no angle change.
+
+CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
+
+SOUND: running footsteps on stones, wind. No speech, no singing, no recitation, no music.
+
+ENDING: The motion slows down and the last half second is calm and still.
+```
+
+## Klip 3 — 8 sn — başlangıç görseli: c036
+Metindeki yeri: "…o zayıf merkep, şimdi kafilenin önüne geçmişti."
+
+```
+Animate the attached start image as ONE continuous 8-second shot. Landscape 16:9. Use the image as the exact first frame.
+
+STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
+
+ACTION: The small thin donkey trots quickly ahead along the stony highland road, leaving a long dust trail. The caravan of camels stays far behind and does not catch up. The rider stays seen only from behind.
+
+CAMERA: slow smooth pan following the donkey from the side. One single shot, no cuts, no shake, no angle change.
+
+CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
+
+SOUND: hooves on stones, wind. No speech, no singing, no recitation, no music.
+
+ENDING: The motion slows down and the last half second is calm and still.
+```
+
+## Klip 4 — 8 sn — başlangıç görseli: c040
+Metindeki yeri: "…onun koyunları tok ve sütlü dönerdi."
+
+```
+Animate the attached start image as ONE continuous 8-second shot. Landscape 16:9. Use the image as the exact first frame.
+
+STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
+
+ACTION: The well-fed sheep flock walks calmly toward the tents in the warm sunset light. Dust glows in the low sun.
+
+CAMERA: very slow, smooth push-in. One single shot, no cuts, no shake, no angle change.
+
+CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
+
+SOUND: sheep bleating softly, bells, evening wind. No speech, no singing, no recitation, no music.
+
+ENDING: The motion slows down and the last half second is calm and still.
+```
+
+## Klip 5 — 8 sn — başlangıç görseli: c060
+Metindeki yeri: "…göğsünü yardı…" (Müslim alıntısı sırasında)
+
+```
+Animate the attached start image as ONE continuous 8-second shot. Landscape 16:9. Use the image as the exact first frame.
+
+STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
+
+ACTION: The bright golden column of light stays on the empty stony slope and glows a little stronger. Dust swirls slowly inside the light. Nothing else appears.
+
+CAMERA: very slow, smooth push-in toward the light. One single shot, no cuts, no shake, no angle change.
+
+CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
+
+SOUND: soft deep wind, a low gentle hum. No speech, no singing, no recitation, no music.
+
+ENDING: The motion slows down and the last half second is calm and still.
+```
+
+## Klip 6 — 10 sn — başlangıç görseli: c057
+Metindeki yeri: "Hz. Âmine izin verdi. Efendimiz yeniden Serât vadisine döndü."
+
+```
+Animate the attached start image as ONE continuous 10-second shot. Landscape 16:9. Use the image as the exact first frame.
+
+STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
+
+ACTION: The small caravan with the donkey walks slowly away into the evening desert. The small golden light on the donkey stays bright. Far behind, the woman in dark blue stands still at her doorway, seen only from behind.
+
+CAMERA: slow, smooth pull-back that widens the landscape. One single shot, no cuts, no shake, no angle change.
+
+CONTENT LOCK: Do not add any new person, animal, building or object. No baby, infant, cradle or swaddled cloth. The golden light stays a shapeless soft light with no human shape. Women stay fully covered and seen only from behind; their faces never become visible. No angels or supernatural beings. No minaret, dome, crescent moon, glass lantern or modern object. No text, letters, logo or watermark.
+
+SOUND: evening wind, distant donkey steps. No speech, no singing, no recitation, no music.
+
+ENDING: The motion slows down and the last half second is calm and still.
+```

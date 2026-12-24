@@ -1,0 +1,37 @@
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri, zengin ayrıntı. Yatay 16:9. Sıcak altın-amber güneş ışığı, tozlu hava, derin ama okunur gölgeler. Altıncı yüzyıl Arabistan'ı. İki mekân var: (1) Mekke: çıplak kayalık kahverengi dağlarla çevrili sıcak vadi, taş ağırlıklı alçak, düz damlı sade evler; (2) Benî Sa'd yurdu, Serât vadisi: yüksek, taşlı, serin yayla vadisi; siyah keçe bedevi çadırları, seyrek akasya ve çalılar, kuru dere yatakları, koyun ve keçi sürüleri. Kum tepeli çöl DEĞİL, taşlı yayla. Ana öğe net ve büyük, kadrajın ortasına yakın; sahne çok karanlık olmasın. Görselde hiçbir yazı, harf, rakam, logo veya filigran olmasın. Kan, yara, ceset yok.
+
+EN ÖNEMLİ KURAL: Peygamber Efendimiz hiçbir şekilde çizilmez. Hiçbir görselde bebek, çocuk bedeni, kundak, beşik, bebek eli veya bebeğe benzeyen sarılı kumaş YOK. Varlığı yalnız biçimsiz, sıcak beyaz-altın bir ışıkla gösterilir: ilk bakışta NET seçilen, sahnenin en parlak noktası, çevresine ışık yayan, insan ya da beden biçimi olmayan yumuşak bir ışık topu. Maddede "ışık" yazıyorsa bu kuraldır.
+
+KİŞİ KURALI: Halîme (sütanne): orta yaşlı bedevi kadın; koyu toprak-kahverengi bol uzun elbise ve aynı renk geniş baş örtüsüyle tamamen kapalı; her karede ARKADAN ya da uzaktan, yüzü ASLA görünmez. Hâris (sütbaba): zayıf, orta yaşlı bedevi erkek; koyu kahverengi aba, krem sarık; her karede arkadan ya da yüzü gölgede. Hz. Âmine: koyu lacivert uzun, bol elbise ve baş örtüsüyle tamamen kapalı genç kadın; her karede arkadan. Süt kardeşler (Şeymâ: 9-10 yaşında, bordo elbiseli başörtülü kız; Üneyse: 6-7 yaşında, açık kahve elbiseli başörtülü kız; Abdullah: 6-7 yaşında, bej entarili oğlan): yalnız arkadan, yüzleri görünmez. Diğer bütün kadınlar tamamen kapalı, bol ve sade kıyafetli, arkadan veya uzaktan. Diğer bedevi erkekler ve çocuklar normal çizilebilir.
+
+KÂBE KURALI (görünürse): Kaba yontulmuş koyu gri taşlardan sade küp yapı; örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; HİÇBİR şerit, kuşak, altın bant, yazı, desen yok; kapısı küçük, süssüz, eski ahşap. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
+
+YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, kemerli revak, mermer, camlı pencere, camlı fener, mum, modern eşya, melek, cin, kanatlı varlık, kalp, ameliyat, leğen yakın planı. Aydınlatma yalnız kil kandil, ateş, meşale, güneş, yıldız veya ay.
+
+ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
+
+GÖRSELLER:
+
+c031) Ateş başında, iki ahşap kapta köpüklü süt; Halîme ve Hâris arkadan oturmuş, birlikte içiyorlar.
+
+c032) Şafak: çadırın önünde Hâris arkadan Halîme'ye dönmüş konuşuyor; ufukta doğan güneş, uzun gölgeler.
+
+c033) Sabah, kafile yola çıkıyor: taşlı yolda uzun bir çizgi hâlinde develer ve merkepler, geniş açı.
+
+c034) Kafilenin en önünde hızla ilerleyen zayıf dişi merkep, üstünde Halîme arkadan, kollarından sıcak ışık taşıyor; arkadaki develer geride kalmış.
+
+c035) Kafilenin arkasındaki tamamen kapalı kadınlar şaşkınlıkla ellerini kaldırmış, öndeki merkebe sesleniyor; uzaktan, yüzleri seçilmiyor.
+
+c036) Yandan çok geniş açı: taşlı yayla yolunda kafileden ayrılıp öne fırlayan küçük merkep ve arkasında uzanan toz izi.
+
+c037) Gündüz, yayla yolunda uzaklaşan kafile, geniş ve sakin manzara; görüntünün sol yarısı sade gökyüzü (üstüne sonradan yazı konacak).
+
+c038) Serât vadisi, çok geniş açı: yüksek taşlı vadi, kuru dere yatağı boyunca dizili siyah keçe çadırlar, seyrek akasyalar, uzak sıradağlar.
+
+c039) Kuraklık sürüyor: kurumuş otlakta başını yere eğmiş zayıf keçiler, toz, solgun ışık.
+
+c040) Akşam: Halîme'nin koyun sürüsü tok ve dolgun, memeleri dolu, çadırlara doğru dönüyor; sıcak gün batımı ışığı.
+
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.
