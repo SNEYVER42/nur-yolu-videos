@@ -2,7 +2,7 @@
 import{T,V,W,H,cl,ss,lerp,fbm,M,add,kur,gunes,yaz,etiket,bas,ver,g2,rng}from'./ortak.js';import feature from'/node_modules/topojson-client/src/feature.js';
 export{ver};export const SURE=10;
 const E=kur({fov:34,bloom:.18,esik:1,env:.15,poz:.95}),{sc,cam}=E;sc.background=new T.Color(0x0a0c12);sc.fog=new T.Fog(0x0a0c12,45,130);
-const L0=37.2,L1=43.4,B0=18.8,B1=24.8,S=8,KX=Math.cos(21.7*Math.PI/180),X=l=>(l-40.3)*S*KX,Z=b=>-(b-21.8)*S,NX=760,NZ=Math.round(NX*(B1-B0)/((L1-L0)*KX));
+const L0=37.2,L1=44.6,B0=18.2,B1=25.8,S=8,KX=Math.cos(21.7*Math.PI/180),X=l=>(l-40.3)*S*KX,Z=b=>-(b-21.8)*S,NX=760,NZ=Math.round(NX*(B1-B0)/((L1-L0)*KX));
 // kara maskesi (Natural Earth, kamu malı)
 const top=await(await fetch('/node_modules/world-atlas/land-50m.json')).json(),geo=feature(top,top.objects.land);
 const cm=document.createElement('canvas');cm.width=NX;cm.height=NZ;const c=cm.getContext('2d',{willReadFrequently:true});c.fillStyle='#000';c.fillRect(0,0,NX,NZ);c.fillStyle='#fff';
@@ -40,7 +40,7 @@ export function kare(t){const u=ilerle(t),p=alt.getPoint(u);tg.setDrawRange(0,Ma
   const mid=V().lerpVectors(MP,SP,.5),a=ss(0,3,t),b=ss(6.5,10,t);
   const C0=V(mid.x-3,26,mid.z+26),C1=V(mid.x-2,11,mid.z+11.5),C2=V(SP.x-3.5,7,SP.z+7.5);
   const H0=V(mid.x,0,mid.z-3),H1=V(mid.x,.4,mid.z-1),H2=V(SP.x,.6,SP.z);
-  cam.position.copy(C0.clone().lerp(C1,a).lerp(C2,b));cam.lookAt(H0.clone().lerp(H1,a).lerp(H2,b));cam.fov=34;cam.updateProjectionMatrix();cam.updateMatrixWorld();
+  cam.position.copy(C0.clone().lerp(C1,a).lerp(C2,b));cam.lookAt(H0.clone().lerp(H1,a).lerp(H2,b));cam.fov=34;sc.fog.near=lerp(22,45,a);sc.fog.far=lerp(55,130,a);cam.updateProjectionMatrix();cam.updateMatrixWorld();
   bas(E,.55);
   etiket('MEKKE',pin[0].position.clone().add(V(0,1.3,0)),cam,ss(1.4,2,t),{z:40,dy:-50});
   etiket('SERÂT VADİSİ',pin[1].position.clone().add(V(0,1.3,0)),cam,ss(7.3,7.9,t),{z:40,dy:-50});
