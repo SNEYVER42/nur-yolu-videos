@@ -203,7 +203,7 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     efekt = plan.get("efekt") if ses and fon else None  # konuşma altında kısılmayan ayrı efekt kanalı
     if efekt:
         cmd += ["-i", os.path.join(klasor, efekt)]
-    vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos,unsharp=5:5:{0.45 if motor_k.OLCEK == 1 else 0.25 if plan.get('kamera') != 2 else 0}"
+    vf = f"scale={CIKIS_W}:{CIKIS_H}:flags=lanczos:out_color_matrix=bt709:out_range=tv,unsharp=5:5:{0.45 if motor_k.OLCEK == 1 else 0.25 if plan.get('kamera') != 2 else 0}"
     if ses and fon:
         db = plan.get("fon_db", -24)
         k, son = "[1:a]apad[a1]", "apad[a]"
@@ -222,7 +222,8 @@ def render(klasor, plan, caps, parca=None, girdi=None):
     else:
         cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "16", "-maxrate", "20M", "-bufsize", "40M",
                 # B kare kapalı: B/P kareler farklı netlikte kodlanıp 7,5 Hz titreme yapıyordu (netlik nabzı %5 → %0,2)
-                "-x264-params", "bframes=0:ipratio=1.0:mbtree=0", "-pix_fmt", "yuv420p", "-r", str(FPS)]
+                "-x264-params", "bframes=0:ipratio=1.0:mbtree=0", "-pix_fmt", "yuv420p",
+                "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", "-r", str(FPS)]
     if ses:
         cmd += ["-c:a", "aac", "-b:a", "192k", "-t", f"{n / FPS:.3f}"]  # ses kısa kalırsa sessizlikle uzar
     cmd += ["-movflags", "+faststart", out]
