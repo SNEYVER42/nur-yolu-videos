@@ -130,7 +130,7 @@ P = [
     ("Size şunlarla", ayet("وَأُمَّهَاتُكُمُ اللَّاتِي أَرْضَعْنَكُمْ وَأَخَوَاتُكُمْ مِنَ الرَّضَاعَةِ",
                          "“Size şunlarla evlenmek haram kılındı: … sizi emziren sütanneleriniz, süt kız kardeşleriniz…”", "Nisâ Sûresi, 23'ten"), "karar"),
     ("Peygamber Efendimiz de bu bağı", kart(baslik="Süt kardeşliği", alt="nesep bağı gibi", seed=9), "karar"),
-    ("Neseb sebebiyle", ayet("يَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ", "“Nesep sebebiyle haram olan, süt sebebiyle de haram olur.”", "Buhârî, Şehâdât 7"), "karar"),
+    ("Nesep sebebiyle", ayet("يَحْرُمُ مِنَ الرَّضَاعِ مَا يَحْرُمُ مِنَ النَّسَبِ", "“Nesep sebebiyle haram olan, süt sebebiyle de haram olur.”", "Buhârî, Şehâdât 7"), "karar"),
     ("Peki iki yıl", kart(baslik="İki yıl sonra", alt="Benî Sa'd yurdu · Mekke", seed=11), "karar"),
     ("Mekke'de Hz. Âmine", g(49), "karar"),
     ("Eşini kaybetmişti", g(50), None),
@@ -230,7 +230,7 @@ for f, a in ((82.41, .4), (123.47, .4), (164.81, .3), (196.0, .16), (246.94, .12
     pad += a * np.sin(2 * np.pi * f * tt + 0.25 * np.sin(2 * np.pi * 0.06 * tt + f)) * (0.72 + 0.28 * np.sin(2 * np.pi * 0.04 * tt + f))
 pad = sosfilt(butter(2, 800, "lp", fs=SR, output="sos"), pad)
 pad /= np.abs(pad).max() + 1e-9
-SESSIZ = [("Size şunlarla", "Peygamber Efendimiz de bu bağı"), ("Neseb sebebiyle", "Peki iki yıl"), ("Resûlullah oyun", "Siyer kaynaklarına göre koşarak")]
+SESSIZ = [("Size şunlarla", "Peygamber Efendimiz de bu bağı"), ("Nesep sebebiyle", "Peki iki yıl"), ("Resûlullah oyun", "Siyer kaynaklarına göre koşarak")]
 env = np.ones(N)
 for a, b in SESSIZ:
     env = np.minimum(env, 1 - np.clip((tt - T[a] + 1.5) / 1.5, 0, 1) * np.clip((T[b] + .5 - tt) / 1.5, 0, 1))
