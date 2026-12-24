@@ -18,3 +18,7 @@
 
 ## Sahne → görsel sırası
 Gemini c001–c077 metin sırasıyla yazıldı (gemini-01…08.txt). Flow: flow-klipler.md.
+
+## Klip notları (24.12, 1080p kontrol)
+- k1–k3, k5, k6: tam kullanılır.
+- k4: SON 1,5 SN KULLANILMAZ (7. sn civarı Halîme başını çevirip yüzü yandan görünüyor). Kullanılan aralık 0–6,4 sn.
