@@ -1,0 +1,306 @@
+{
+ "ad": "b03",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz neden annesinden ayrı büyüdü?",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir gün çölde oynayan çocuklar, çadırlara doğru koşarak geldi. Bağırıyorlardı: \"Muhammed öldürüldü!\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O gün ne oldu? Sütannesi Efendimiz'i neden hemen Mekke'ye geri götürdü? Bunun için birkaç yıl geriye gitmemiz gerekiyor.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekke sıcak bir vadideydi. Etrafı çıplak dağlarla çevriliydi. Şehre her yıl her yerden tüccar ve hacı gelirdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekkeli aileler çocuklarını bir süreliğine çöldeki kabilelerin yanına gönderirdi. Çocuk orada temiz havada büyüsün, düzgün Arapça konuşmayı öğrensin isterlerdi. Bunun için sütanne tutulurdu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sütanneler de belli zamanlarda çölden Mekke'ye inerdi. Bir gün Benî Sa'd kabilesinden bir grup kadın yola çıktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Aralarında Halîme adında bir kadın vardı. Yanında kocası Hâris ile kucağında kendi oğlu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu yolculuğu siyer kaynakları, Halîme'nin kendi ağzından aktarır. Anlattığına göre o yıl kıtlık vardı. Bindiği merkep o kadar zayıftı ki, kafileden geri kalıyordu. Yanlarındaki devenin bir damla sütü yoktu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme'nin kendi sütü de azdı. Oğlu açlıktan geceleri ağlıyor, kimseyi uyutmuyordu.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kadınlar Mekke'ye varınca evleri tek tek dolaştı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz'in babası Abdullah, o doğmadan önce vefat etmişti. Sütanneler ücreti çoğunlukla babadan beklerdi. Bu yüzden kadınlar Efendimiz'i almakta tereddüt etti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme de önce istemedi. Ama günler geçti. Yanındaki kadınların her biri emzireceği birini bulmuştu. Bir tek Halîme boş kalmıştı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kocasına şöyle dedi: \"Arkadaşlarımın arasından boş dönmek istemiyorum. Gidip onu alacağım.\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hâris de \"Al\" dedi. \"Belki Allah onun sayesinde bize bereket verir.\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme, Hz. Âmine'nin evine döndü ve Efendimiz'i kucağına aldı. Kime sütannelik yapacağını o gün henüz bilmiyordu.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki o gece, Halîme'nin çadırında ne değişti?",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme'nin anlattığına göre Efendimiz'i emzirmeye başlayınca sütü çoğaldı. Efendimiz doydu. Halîme'nin oğlu da doydu. Haftalardır ağlayan oğlu o gece sabaha kadar uyudu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hâris kalkıp deveye baktı. Sütü kurumuş devenin memeleri dolmuştu. Sağdı. Karı koca doyana kadar içtiler.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sabah Hâris, Halîme'ye şöyle dedi: \"Bil ki Halîme, vallahi mübarek bir can aldın.\"",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kafile çöle dönmek için yola çıktı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Gelirken herkesi bekleten o zayıf merkep, şimdi kafilenin önüne geçmişti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yol arkadaşları seslendi: \"Ebû Züeyb'in kızı! Bu, gelirken bindiğin merkep değil mi?\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme \"Evet\" dedi. \"Ta kendisi.\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyerin bu kronolojik yolculuğunu takip etmek isterseniz, Nur Yolu'na abone olabilirsiniz.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Benî Sa'd, Hevâzin kabilesinin bir koluydu. Mekke'nin doğusunda, Evtâs yakınlarındaki Serât vadisinde yaşıyordu. Kıtlık orada da sürüyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme'nin anlattığına göre akşam olunca onun koyunları tok ve sütlü dönerdi. Komşuların koyunları aç gelirdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Komşular çobanlarına kızdı: \"Siz de Halîme'nin koyunlarının otladığı yerde otlatın!\" Aynı yerde otlayan koyunlar yine aç döndü.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz bu çadırlarda süt kardeşleriyle büyüdü. Kaynaklar üç ad verir: Abdullah, Üneyse ve Şeymâ. Şeymâ'nın, Efendimiz'in bakımında annesine yardım ettiği anlatılır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Süt bağı, İslam'da geçici bir yakınlık değildir. Kur'an onu, evlenmenin haram olduğu yakınlar arasında sayar.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Size şunlarla evlenmek haram kılındı: sizi emziren sütanneleriniz, süt kız kardeşleriniz.",
+   "bosluk": 0.6
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz de bu bağı şöyle anlatmıştır:.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Nesep sebebiyle haram olan, süt sebebiyle de haram olur.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki iki yıl dolunca, Efendimiz annesine kavuşabildi mi?",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mekke'de Hz. Âmine bekliyordu. Eşini kaybetmişti. Tek evladı ise günlerce uzaktaki bir vadide büyüyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme, Efendimiz'i iki yıl emzirdi. Sonra sütten kesti. Artık onu annesine götürme zamanı gelmişti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme ve Hâris, Efendimiz'i alıp Mekke'ye geldi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ama Halîme, o iki yılda gördüklerinden sonra ayrılmak istemiyordu. Siyer kaynaklarına göre Mekke'deki hastalıktan çekindiğini söyledi. Efendimiz'in bir süre daha yanlarında kalmasını rica etti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir anne için kolay bir karar değildi. Hz. Âmine izin verdi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz yeniden Serât vadisine döndü. Ama bu kez yaşanacak bir olay, Halîme'nin kararını değiştirecekti.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz artık yürüyor, koşuyordu. Süt kardeşiyle birlikte çadırların arkasında kuzuların yanında olurdu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir gün olan şeyi, Sahîh-i Müslim'de Enes bin Mâlik anlatır:.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Resûlullah oyun arkadaşlarıyla birlikteyken Cebrâil geldi. Onu tutup yere yatırdı ve göğsünü yardı. Kalbini çıkardı, kalpten bir kan pıhtısı aldı ve 'Bu, şeytanın senden payıdır' dedi. Sonra kalbi altın bir leğende Zemzem suyuyla yıkadı, birleştirip yerine koydu. Çocuklar koşarak sütannesine gittiler ve 'Muhammed öldürüldü!' dediler. Yanına geldiklerinde rengi değişmişti.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Enes bin Mâlik şunu da ekler:.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ben o iğnenin izini göğsünde görürdüm.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyer kaynaklarına göre koşarak gelenler Halîme ile Hâris'ti. Efendimiz'i ayakta buldular.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Âlimler hadisteki \"şeytanın payı\" sözünü şöyle açıklar: Her insanda kötülüğe meyleden bir yer vardır. Allah bu yeri, Efendimiz'in kalbinden küçük yaşta çıkarmıştır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sahih kaynaklara göre Efendimiz'in kalbi, yıllar sonra Mi'rac gecesinden önce de bir kez yıkanacaktı.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme ile Hâris çok korktu. Efendimiz'in başına bir şey gelmesinden endişe ettiler ve onu ailesine teslim etmeye karar verdiler.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz o sırada dört ya da beş yaşındaydı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Siyer kaynakları Mekke'deki konuşmayı da aktarır. Hz. Âmine şaşırdı: \"Onu yanında tutmak için o kadar istekliydin. Şimdi neden getirdin?\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Halîme önce açık konuşmadı. Hz. Âmine üsteleyince olanı anlattı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. Âmine sordu: \"Ona şeytanın bir şey yapmasından mı korktunuz?\" Halîme \"Evet\" dedi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. Âmine'nin cevabı kısaydı: \"Hayır. Vallahi şeytanın ona bir yolu yoktur. Benim oğlumun büyük bir şanı olacak.\"",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Şimdi baştaki soruya dönelim.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peygamber Efendimiz'in annesinden ayrı büyümesinin sebebi, Mekke'nin sütanne âdetiydi. Bu ayrılığın uzaması ise Halîme'nin isteği ve Hz. Âmine'nin izniyle oldu. Göğsünün yarıldığı o gün ise ayrılığı bitirdi. Efendimiz annesine geri döndü.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz, büyüdüğü o kabileyi unutmadı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yıllar sonra Huneyn Savaşı'ndan sonra Benî Sa'd'ın da içinde bulunduğu Hevâzin'den bir heyet, Müslüman olarak geldi. Esirlerinin geri verilmesini istediler. Siyer kaynaklarına göre heyettekiler, Efendimiz'e bu süt bağını hatırlattı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sahîh-i Buhârî'ye göre Efendimiz, ashabına konuştu ve esirleri geri vermeyi önerdi. Ashap da gönül rızasıyla kabul etti. Esirler ailelerine döndü.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz artık annesinin yanındaydı. Ama bu kavuşma uzun sürmeyecekti.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir sonraki bölümde Hz. Âmine ile birlikte Medine yoluna çıkacağız. Nur Yolu'nda buluşmak üzere.",
+   "bosluk": 1.0
+  }
+ ]
+}
