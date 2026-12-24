@@ -107,7 +107,7 @@ Animate the attached start image as ONE continuous 10-second shot. Landscape 16:
 
 STYLE LOCK: Keep the realistic cinematic oil-painting look, colors, lighting and composition of the start image for the whole clip. No style change, no flicker, no morphing.
 
-ACTION: The small caravan with the donkey walks slowly away into the evening desert. The soft golden glow rising from the donkey's saddle stays strong and keeps its edgeless, misty shape; it never becomes a ball, sphere or disc. Far behind, the woman in dark blue stands still at her doorway, seen only from behind.
+ACTION: The small caravan with the donkey walks slowly away into the evening desert. The soft golden glow rising from the donkey's saddle stays strong and keeps its edgeless, misty shape; it never becomes a ball, sphere or disc. In the foreground only the hand in a dark blue sleeve rests still on the stone door frame; her head and face stay out of frame for the whole clip.
 
 CAMERA: slow, smooth pull-back that widens the landscape. One single shot, no cuts, no shake, no angle change.
 
