@@ -1,19 +1,21 @@
 {
-"zaman": "2026-12-24T10:28+03:00",
+"zaman": "2026-12-24T21:39+03:00",
 "gonderi": [
 {
 "id": "6b2aa0b9779486aad1eae32a",
 "k": "6b2aa0b701be4a856cb420cf",
 "s": "youtube",
+"h": "NUR YOLU",
 "m": "Peygamber Efendimiz dünyaya gelmeden önce Mekke'de neler yaşandı? Hz. İbrahim ve Hz. İsmail'in Kâbe'yi inşası, Hz. Hacer ve Zemzem, Abdülmuttalib'in kaybolan Zemzem'i yeniden bulması, oğlu Abdullah iç",
 "f": "",
 "t": "2026-12-21T19:35+03:00",
-"v": 115
+"v": 121
 },
 {
 "id": "6b2aa0b9779486aad1eae32b",
 "k": "6b2aa0b701be4a856cb420cf",
 "s": "youtube",
+"h": "NUR YOLU",
 "m": "Bizans Perslere yenildiğinde Rûm Sûresi indi: \"Birkaç yıl içinde galip gelecekler.\" Hz. Ebû Bekir'in bahsi, geçen altı yıl ve yedinci yıldaki zafer.\n\nKaynak: Rûm 30:2–4; Tirmizî, Tefsîr (Rûm) — Niyâr ",
 "f": "",
 "t": "2026-12-22T10:09+03:00",
@@ -23,15 +25,17 @@
 "id": "6b2a696e25c10d342ee999db",
 "k": "6b2a66a801be4a856cb03d63",
 "s": "instagram",
+"h": "nuryolutr",
 "m": "Kur'an bu zaferi yıllar önce haber verdi.\n\nBizans Perslere yenildiğinde Rûm Sûresi indi: \"Birkaç yıl içinde galip gelecekler.\" Hz. Ebû Bekir'in bahsi, geçen altı yıl ve yedinci yıldaki zafer.\n\nKaynak:",
 "f": "s01-rum-kapakli.mp4",
 "t": "2026-12-22T20:32+03:00",
-"v": 1263
+"v": 1283
 },
 {
 "id": "6b2a696f7e85aa5318d1e624",
 "k": "6b2a66c401be4a856cb04123",
 "s": "tiktok",
+"h": "nuryolutr",
 "m": "Kur'an bu zaferi yıllar önce haber verdi.\n\nBizans Perslere yenildiğinde Rûm Sûresi indi: \"Birkaç yıl içinde galip gelecekler.\" Hz. Ebû Bekir'in bahsi, geçen altı yıl ve yedinci yıldaki zafer.\n\nKaynak:",
 "f": "6b2a696f7e85aa5318d1e624_video.mp4",
 "t": "2026-12-22T21:16+03:00",
@@ -41,25 +45,56 @@
 "id": "6b2af27f026f714171c8c376",
 "k": "6b2a66c401be4a856cb04123",
 "s": "tiktok",
+"h": "nuryolutr",
 "m": "Kur'an bu zaferi yıllar önce haber verdi. Bizans Perslere yenildiğinde Rûm Sûresi indi: \"Birkaç yıl içinde galip gelecekler.\" Hz. Ebû Bekir'in bahsi, geçen altı yıl ve yedinci yıldaki zafer. Kaynak: R",
 "f": "",
 "t": "2026-12-23T00:15+03:00",
-"v": 701
+"v": 793
 },
 {
 "id": "6b2bfeacabb0280e7158641a",
 "k": "6b2aa0b701be4a856cb420cf",
 "s": "youtube",
+"h": "NUR YOLU",
 "m": "Ebrehe kararını verdi: Kâbe'yi yıkacaktı.\n\nSan'a'da görkemli bir kilise yaptırdı, Arapların Kâbe yerine oraya gitmesini istedi. Olmayınca önünde dev bir fil, büyük bir orduyla Mekke'ye yürüdü. Peki şe",
 "f": "",
 "t": "2026-12-23T20:00+03:00",
 "v": 208
+},
+{
+"id": "6b2aac2870c81ad57d542399",
+"k": "6b2a66a801be4a856cb03d63",
+"s": "instagram",
+"h": "nuryolutr",
+"m": "Ebrehe kararını verdi: Kâbe'yi yıkacaktı.\n\nSan'a'da görkemli bir kilise yaptırdı, Arapların Kâbe yerine oraya gitmesini istedi. Olmayınca önünde dev bir fil, büyük bir orduyla Mekke'ye yürüdü. Peki şe",
+"f": "s02-ebrehe.mp4",
+"t": "2026-12-23T20:35+03:00",
+"v": 2841
+},
+{
+"id": "6b2d50227f84ca9cf2c671e8",
+"k": "6b2aa0b701be4a856cb420cf",
+"s": "youtube",
+"h": "NUR YOLU",
+"m": "Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyordu. O ise yalnızca develerini istedi.\n\nVe yüzyıllardır anlatılan cevabı verdi: \"Ben develerin sahibiyim. O evin de bir ",
+"f": "",
+"t": "2026-12-24T20:00+03:00",
+"v": 1
 }
 ],
-"plan_zaman": "2026-12-24T14:24+03:00",
+"plan_zaman": "2026-12-24T21:39+03:00",
 "plan": [
 {
-"d": "scheduled",
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyo",
+"f": "_MS9I7mU-pI",
+"t": "2026-12-24T20:00+03:00"
+},
+{
+"d": "sent",
 "s": "instagram",
 "h": "nuryolutr",
 "k": "6b2a66a801be4a856cb03d63",
