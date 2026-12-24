@@ -1,0 +1,38 @@
+Bir YouTube belgeseli için 9 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında epik tarih resmi; görünür fırça darbeleri, zengin ayrıntı. Yatay 16:9. Sıcak altın-amber güneş ışığı, tozlu hava, derin ama okunur gölgeler. Altıncı yüzyıl Arabistan'ı. İki mekân var: (1) Mekke: çıplak kayalık kahverengi dağlarla çevrili sıcak vadi, taş ağırlıklı alçak, düz damlı sade evler; (2) Benî Sa'd yurdu, Serât vadisi: yüksek, taşlı, serin yayla vadisi; siyah keçe bedevi çadırları, seyrek akasya ve çalılar, kuru dere yatakları, koyun ve keçi sürüleri. Kum tepeli çöl DEĞİL, taşlı yayla. Ana öğe net ve büyük, kadrajın ortasına yakın; sahne çok karanlık olmasın. Görselde hiçbir yazı, harf, rakam, logo veya filigran olmasın. Kan, yara, ceset yok.
+
+EN ÖNEMLİ KURAL: Peygamber Efendimiz hiçbir şekilde çizilmez. Hiçbir görselde bebek, çocuk bedeni, kundak, beşik, bebek eli veya bebeğe benzeyen sarılı kumaş YOK. Varlığı yalnız biçimsiz, sıcak beyaz-altın bir ışıkla gösterilir: ilk bakışta NET seçilen, sahnenin en parlak noktası, çevresine ışık yayan, insan ya da beden biçimi olmayan yumuşak bir ışık topu. Maddede "ışık" yazıyorsa bu kuraldır.
+
+KİŞİ KURALI: Halîme (sütanne): orta yaşlı bedevi kadın; koyu toprak-kahverengi bol uzun elbise ve aynı renk geniş baş örtüsüyle tamamen kapalı; her karede ARKADAN ya da uzaktan, yüzü ASLA görünmez. Hâris (sütbaba): zayıf, orta yaşlı bedevi erkek; koyu kahverengi aba, krem sarık; her karede arkadan ya da yüzü gölgede. Hz. Âmine: koyu lacivert uzun, bol elbise ve baş örtüsüyle tamamen kapalı genç kadın; her karede arkadan. Süt kardeşler (Şeymâ: 9-10 yaşında, bordo elbiseli başörtülü kız; Üneyse: 6-7 yaşında, açık kahve elbiseli başörtülü kız; Abdullah: 6-7 yaşında, bej entarili oğlan): yalnız arkadan, yüzleri görünmez. Diğer bütün kadınlar tamamen kapalı, bol ve sade kıyafetli, arkadan veya uzaktan. Diğer bedevi erkekler ve çocuklar normal çizilebilir.
+
+KÂBE KURALI (görünürse): Kaba yontulmuş koyu gri taşlardan sade küp yapı; örtüsü tek renk, düz, mat koyu kahverengi-siyah kumaş; HİÇBİR şerit, kuşak, altın bant, yazı, desen yok; kapısı küçük, süssüz, eski ahşap. Bugünkü Kâbe'ye benzemesin. Put çizilmez.
+
+YASAK: Minare, kule, kubbe, hilal, ay-yıldız, cami benzeri yapı, kemerli revak, mermer, camlı pencere, camlı fener, mum, modern eşya, melek, cin, kanatlı varlık, kalp, ameliyat, leğen yakın planı. Aydınlatma yalnız kil kandil, ateş, meşale, güneş, yıldız veya ay.
+
+ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
+
+DÜZELTME TURU — ÖNCEKİ DENEMEDE YANLIŞ OLAN: Halîme, Hâris, Hz. Âmine ve süt kardeşlerin yüzü yandan (profil) göründü; bir karede ışık insan biçimine girdi; bir karede ışık bezle sarılı bebek gibi göründü; bir karede gökte hilal ay vardı.
+BU YÜZDEN: Bu kişiler TAM ARKADAN çizilir; kameraya sırtları döner, yalnız başlarının ARKASI görünür; burun, yanak, sakal, çene, göz HİÇ görünmez; yandan profil de YASAK. Işık her zaman yuvarlak, biçimsiz bir ışık topudur; insan, beden ya da siluet biçimi YOK; altında bez, yorgan, örtü YOK, doğrudan hasır ya da toprak üstünde durur. Gökyüzünde ay hiç olmasın.
+
+GÖRSELLER:
+
+c023) Yakın plan, arkadan: ateşin yanında oturan bir erkeğin omzu ve yukarıya hafifçe açılmış nasırlı elleri; kamera adamın arkasında, başı kadrajın dışında; yalnız eller, kol ve ateş görünür.
+
+c025) Taş evin içi, kil kandil: Hz. Âmine (lacivert, arkadan) ile Halîme (kahverengi, arkadan) karşı karşıya; aralarında havada yumuşak, parlak altın ışık topu. Halîme'nin kolları ışığa doğru uzanmış. Kişiler TAM ARKADAN, sırtları kameraya dönük; hiçbir yüz, profil, sakal görünmez.
+
+c028) Çadırın içi: Halîme arkadan yere oturmuş; kucağında yalnız sıcak, parlak altın ışık; yanında düzgün serilmiş yünlü yer yatağı. Huzur. Kişiler TAM ARKADAN, sırtları kameraya dönük; hiçbir yüz, profil, sakal görünmez.
+
+c031) Ateş başında, iki ahşap kapta köpüklü süt; Halîme ve Hâris arkadan oturmuş, birlikte içiyorlar. Kişiler TAM ARKADAN, sırtları kameraya dönük; hiçbir yüz, profil, sakal görünmez.
+
+c032) Şafak: çadırın önünde Hâris arkadan Halîme'ye dönmüş konuşuyor; ufukta doğan güneş, uzun gölgeler. Kişiler TAM ARKADAN, sırtları kameraya dönük; hiçbir yüz, profil, sakal görünmez.
+
+c035) Kafilenin arkasındaki tamamen kapalı kadınlar, ARKADAN ve uzaktan: hepsi sırtı kameraya dönük, ellerini havaya kaldırmış, öndeki küçük merkebe sesleniyor; hiçbir yüz görünmüyor.
+
+c045) Çadırın önünde üç süt kardeş arkadan (Şeymâ, Üneyse, Abdullah) yere oturmuş; aralarında yere yakın, parlak altın ışık topu. Sıcak gündüz ışığı. Kişiler TAM ARKADAN, sırtları kameraya dönük; hiçbir yüz, profil, sakal görünmez.
+
+c050) Hz. Âmine'nin odası, kil kandil: duvar nişinde katlanmış küçük bir yün örtü; Hz. Âmine arkadan, örtüye dokunuyor. Özlem. Kişiler TAM ARKADAN, sırtları kameraya dönük; hiçbir yüz, profil, sakal görünmez.
+
+c053) Hz. Âmine'nin evi içinde: Hz. Âmine, Halîme ve Hâris arkadan ya da silüet; ortada yerde parlak altın ışık topu; kil kandil. Kişiler TAM ARKADAN, sırtları kameraya dönük; hiçbir yüz, profil, sakal görünmez.
+
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.
