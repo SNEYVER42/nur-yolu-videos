@@ -84,7 +84,7 @@ P = [
     ("Sütannesi Efendimiz'i neden", g(5), "kes"),
     ("Bunun için birkaç", g(6), None),
     ("Mekke sıcak", g(7), "karar"),
-    ("Etrafı çıplak", k(3), None)  # aynı görsel iki kez olmasın; k3 burada yön sorunu yok,
+    ("Etrafı çıplak", k(3), None),  # aynı görsel iki kez olmasın; k3 burada yön sorunu yok
     ("Şehre her yıl", g(8), None),
     ("Mekkeli aileler", kart(baslik="Mekke'nin âdeti", alt="çocuklar bir süre çöl kabilelerinin yanında büyürdü", seed=3), "karar"),
     ("Çocuk orada", g(9), None),
