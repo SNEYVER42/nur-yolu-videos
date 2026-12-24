@@ -3,7 +3,7 @@
 Durum: TASLAK. Kullanıcı onayı yok. Onaydan önce görsel promptu, ses ve render YOK. "başla" gelmeden üretim yok.
 İki ses: **ANLATICI**; yalnız ayet/hadis mealleri için **ALINTI**.
 Uygulanan kurallar: açılış sessiz 2 sn (konuşmasız) · ilk cümle başlıktaki soru · olay 20. sn'den önce · abone çağrısı bir cevabın ardından · 3. dk'da şaşırtan olay (bereket) · 2–3 dk'da bir yeni soru · iki mekân (Benî Sa'd çadırları ↔ Mekke'de bekleyen Hz. Âmine) · ana cevap son %20'de · ani, kısa bitiş · hep "Hz. Âmine", Efendimiz'e "çocuk" denmez · zayıf rivayet yok, siyer rivayetleri "rivayete göre / siyer kaynaklarında" diye verilir.
-Tahmini: ~1.180 kelime, ~10:30.
+Tahmini: ~790 kelime, ~7 dk (B2: 1.372 kelime, 12 dk).
 
 ## Başlık adayları (kanal/baslik-bankasi.md'den)
 1. Peygamberimiz Neden Annesinden Ayrı Büyüdü? | Nur Yolu 3. Bölüm  ← önerim (ilk cümle buna göre)
