@@ -5,12 +5,13 @@
  "fon": "fon.mp3",
  "fon_db": 5,
  "ses_db": 11.5,
+ "doygunluk": 1.1,
  "olcek": 1.3333333333333333,
  "kamera": 2,
  "altyazi": {
   "acik": false
  },
- "sure": 489.3,
+ "sure": 499.9,
  "sahneler": [
   {
    "tip": "klip",
@@ -52,20 +53,30 @@
    "son": 9.43
   },
   {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c003.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.5,
-    0.52
-   ],
-   "f1": [
-    0.5,
-    0.48
-   ],
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c003.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.5,
+      0.52
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "satirlar": [
+     "“Muhammed öldürüldü!”"
+    ],
+    "kaynak": "",
+    "ust": false,
+    "boyut": 96,
+    "an": 0.9
+   },
    "bas": 9.43,
    "altyazi": false,
    "gecis": "yumusak",
@@ -99,7 +110,7 @@
    "bas": 12.53,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 13.97
+   "son": 13.89
   },
   {
    "tip": "gorsel",
@@ -116,634 +127,10 @@
     0.52,
     0.5
    ],
-   "bas": 13.97,
+   "bas": 13.89,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 17.65
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c006.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 17.65,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 21.45
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c007.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.5,
-    0.52
-   ],
-   "f1": [
-    0.5,
-    0.48
-   ],
-   "bas": 21.45,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 23.77
-  },
-  {
-   "tip": "klip",
-   "dosya": "klip-30/k3.mp4",
-   "ofset": 0,
-   "bas": 23.77,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 26.37
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c008.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 26.37,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 30.19
-  },
-  {
-   "tip": "kod",
-   "fonk": "kart",
-   "p": {
-    "alt_boyut": 64,
-    "baslik": "Mekke'nin âdeti",
-    "alt": "çocuklar bir süre çöl kabilelerinin yanında büyürdü",
-    "seed": 3
-   },
-   "bas": 30.19,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 35.55
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c009.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 35.55,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 40.67
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c011.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 40.67,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 43.09
-  },
-  {
-   "tip": "klip",
-   "dosya": "3d/serat.mp4",
-   "ofset": 0,
-   "bas": 43.09,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 51.51
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c012.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.5,
-    0.52
-   ],
-   "f1": [
-    0.5,
-    0.48
-   ],
-   "bas": 51.51,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 58.41
-  },
-  {
-   "tip": "kod",
-   "fonk": "kart",
-   "p": {
-    "alt_boyut": 64,
-    "baslik": "Halîme'nin anlatımı",
-    "alt": "İbn Hişâm, es-Sîre",
-    "seed": 5
-   },
-   "bas": 58.41,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 62.97
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c013.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 62.97,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 65.69
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c014.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 65.69,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 69.85
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c015.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 69.85,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 72.83
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c016.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.5,
-    0.52
-   ],
-   "f1": [
-    0.5,
-    0.48
-   ],
-   "bas": 72.83,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 79.67
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c017.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 79.67,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 83.85
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c019.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 83.85,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 88.53
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c018.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 88.53,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 95.47
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c021.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.5,
-    0.52
-   ],
-   "f1": [
-    0.5,
-    0.48
-   ],
-   "bas": 95.47,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 99.23
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c020.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 99.23,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 105.25
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c022.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 105.25,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 111.59
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c023.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 111.59,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 117.37
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c024.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.5,
-    0.52
-   ],
-   "f1": [
-    0.5,
-    0.48
-   ],
-   "bas": 117.37,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 120.17
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c025.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 120.17,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 122.41
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c026.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 122.41,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 126.53
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c027.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 126.53,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 133.43
-  },
-  {
-   "tip": "klip",
-   "dosya": "3d/cadir.mp4",
-   "ofset": 0,
-   "bas": 133.43,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 138.71
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c028.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.5,
-    0.52
-   ],
-   "f1": [
-    0.5,
-    0.48
-   ],
-   "bas": 138.71,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 142.97
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c029.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 142.97,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 145.21
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c030.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 145.21,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 148.81
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c031.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 148.81,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 151.47
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c032.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.5,
-    0.52
-   ],
-   "f1": [
-    0.5,
-    0.48
-   ],
-   "bas": 151.47,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 158.63
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c033.png",
-   "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 158.63,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 161.61
-  },
-  {
-   "tip": "klip",
-   "dosya": "klip-30/k7.mp4",
-   "ofset": 0,
-   "bas": 161.61,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 167.31
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c035.png",
-   "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 167.31,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 177.67
+   "son": 17.83
   },
   {
    "tip": "kod",
@@ -763,17 +150,765 @@
      ]
     ],
     "satirlar": [
-     "Nur Yolu'na abone olun"
+     "Bu bölümde"
     ],
-    "kaynak": "siyerin kronolojik yolculuğu",
+    "kaynak": "",
     "ust": false,
-    "boyut": 70,
-    "an": 0.3
+    "boyut": 96,
+    "an": 0.2
    },
-   "bas": 177.67,
+   "bas": 17.83,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 184.11
+   "son": 19.99
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c028.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.5,
+      0.52
+     ],
+     [
+      0.5,
+      0.48
+     ]
+    ],
+    "satirlar": [
+     "Yetim bir bebek"
+    ],
+    "kaynak": "",
+    "ust": false,
+    "boyut": 96,
+    "an": 0.1
+   },
+   "yakin": true,
+   "bas": 19.99,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 21.91
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c040.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.5,
+      0.48
+     ],
+     [
+      0.5,
+      0.52
+     ]
+    ],
+    "satirlar": [
+     "Bereket"
+    ],
+    "kaynak": "",
+    "ust": false,
+    "boyut": 96,
+    "an": 0.1
+   },
+   "yakin": true,
+   "bas": 21.91,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 24.51
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c059.png",
+    "kb": [
+     1.05,
+     1.0,
+     [
+      0.48,
+      0.5
+     ],
+     [
+      0.52,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "Sırlı bir olay"
+    ],
+    "kaynak": "",
+    "ust": false,
+    "boyut": 96,
+    "an": 0.1
+   },
+   "yakin": true,
+   "bas": 24.51,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 26.87
+  },
+  {
+   "tip": "kod",
+   "fonk": "alinti",
+   "p": {
+    "dosya": "gorsel/gemini/c045.png",
+    "kb": [
+     1.0,
+     1.05,
+     [
+      0.52,
+      0.5
+     ],
+     [
+      0.48,
+      0.5
+     ]
+    ],
+    "satirlar": [
+     "Süt kardeşlik"
+    ],
+    "kaynak": "",
+    "ust": false,
+    "boyut": 96,
+    "an": 0.1
+   },
+   "yakin": true,
+   "bas": 26.87,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 30.11
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c006.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 30.11,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 33.99
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c007.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 33.99,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 36.31
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k3.mp4",
+   "ofset": 0,
+   "bas": 36.31,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 38.91
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c008.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 38.91,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 42.73
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "alt_boyut": 64,
+    "baslik": "Mekke'nin âdeti",
+    "alt": "çocuklar bir süre çöl kabilelerinin yanında büyürdü",
+    "seed": 3
+   },
+   "bas": 42.73,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 48.09
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c009.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 48.09,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 53.21
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c011.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 53.21,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 55.63
+  },
+  {
+   "tip": "klip",
+   "dosya": "3d/serat.mp4",
+   "ofset": 0,
+   "bas": 55.63,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 64.05
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c012.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 64.05,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 70.95
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "alt_boyut": 64,
+    "baslik": "Halîme'nin anlatımı",
+    "alt": "İbn Hişâm, es-Sîre",
+    "seed": 5
+   },
+   "bas": 70.95,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 75.51
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c013.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 75.51,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 78.23
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c014.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 78.23,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 82.39
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c015.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 82.39,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 85.37
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c016.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 85.37,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 92.21
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c017.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 92.21,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 96.39
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c019.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 96.39,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 101.07
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c018.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 101.07,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 108.01
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c021.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 108.01,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 111.77
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c020.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 111.77,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 117.79
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c022.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 117.79,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 124.13
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c023.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 124.13,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 129.91
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c024.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 129.91,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 132.71
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c025.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 132.71,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 134.95
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c026.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 134.95,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 139.07
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c027.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 139.07,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 145.97
+  },
+  {
+   "tip": "klip",
+   "dosya": "3d/cadir.mp4",
+   "ofset": 0,
+   "bas": 145.97,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 151.25
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c028.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 151.25,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 155.51
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c029.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 155.51,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 157.75
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c030.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 157.75,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 161.35
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c031.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "bas": 161.35,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 164.01
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c032.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "bas": 164.01,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 171.17
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c033.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
+   ],
+   "bas": 171.17,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 174.15
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k7.mp4",
+   "ofset": 0,
+   "bas": 174.15,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 179.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c035.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
+    0.5
+   ],
+   "bas": 179.85,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 190.21
   },
   {
    "tip": "gorsel",
@@ -790,10 +925,10 @@
     0.5,
     0.48
    ],
-   "bas": 184.11,
+   "bas": 190.21,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 192.67
+   "son": 198.77
   },
   {
    "tip": "gorsel",
@@ -810,19 +945,19 @@
     0.5,
     0.52
    ],
-   "bas": 192.67,
+   "bas": 198.77,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 197.81
+   "son": 203.91
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k4.mp4",
    "ofset": 0,
-   "bas": 197.81,
+   "bas": 203.91,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 200.61
+   "son": 206.71
   },
   {
    "tip": "gorsel",
@@ -839,10 +974,10 @@
     0.52,
     0.5
    ],
-   "bas": 200.61,
+   "bas": 206.71,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 203.11
+   "son": 209.21
   },
   {
    "tip": "gorsel",
@@ -859,10 +994,10 @@
     0.48,
     0.5
    ],
-   "bas": 203.11,
+   "bas": 209.21,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 208.55
+   "son": 214.65
   },
   {
    "tip": "gorsel",
@@ -879,10 +1014,10 @@
     0.5,
     0.48
    ],
-   "bas": 208.55,
+   "bas": 214.65,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 211.85
+   "son": 217.95
   },
   {
    "tip": "gorsel",
@@ -899,10 +1034,10 @@
     0.5,
     0.52
    ],
-   "bas": 211.85,
+   "bas": 217.95,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 215.29
+   "son": 221.39
   },
   {
    "tip": "gorsel",
@@ -919,10 +1054,10 @@
     0.52,
     0.5
    ],
-   "bas": 215.29,
+   "bas": 221.39,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 220.29
+   "son": 226.39
   },
   {
    "tip": "gorsel",
@@ -939,10 +1074,10 @@
     0.48,
     0.5
    ],
-   "bas": 220.29,
+   "bas": 226.39,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 224.83
+   "son": 230.93
   },
   {
    "tip": "gorsel",
@@ -959,10 +1094,10 @@
     0.5,
     0.48
    ],
-   "bas": 224.83,
+   "bas": 230.93,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 228.51
+   "son": 234.61
   },
   {
    "tip": "gorsel",
@@ -979,10 +1114,10 @@
     0.5,
     0.52
    ],
-   "bas": 228.51,
+   "bas": 234.61,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 232.78
+   "son": 238.88
   },
   {
    "tip": "param",
@@ -992,10 +1127,10 @@
     "meal": "“Size şunlarla evlenmek haram kılındı: … sizi emziren sütanneleriniz, süt kız kardeşleriniz…”",
     "kaynak": "Nisâ Sûresi, 23'ten"
    },
-   "bas": 232.78,
+   "bas": 238.88,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 240.82
+   "son": 246.92
   },
   {
    "tip": "kod",
@@ -1006,10 +1141,10 @@
     "alt": "nesep bağı gibi",
     "seed": 9
    },
-   "bas": 240.82,
+   "bas": 246.92,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 244.21
+   "son": 250.31
   },
   {
    "tip": "param",
@@ -1019,10 +1154,10 @@
     "meal": "“Nesep sebebiyle haram olan, süt sebebiyle de haram olur.”",
     "kaynak": "Buhârî, Şehâdât 7"
    },
-   "bas": 244.21,
+   "bas": 250.31,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 249.21
+   "son": 255.31
   },
   {
    "tip": "kod",
@@ -1033,10 +1168,10 @@
     "alt": "Benî Sa'd yurdu · Mekke",
     "seed": 11
    },
-   "bas": 249.21,
+   "bas": 255.31,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 253.79
+   "son": 259.89
   },
   {
    "tip": "gorsel",
@@ -1053,10 +1188,10 @@
     0.52,
     0.5
    ],
-   "bas": 253.79,
+   "bas": 259.89,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 256.43
+   "son": 262.53
   },
   {
    "tip": "gorsel",
@@ -1073,10 +1208,10 @@
     0.48,
     0.5
    ],
-   "bas": 256.43,
+   "bas": 262.53,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 262.37
+   "son": 268.47
   },
   {
    "tip": "gorsel",
@@ -1093,19 +1228,19 @@
     0.5,
     0.48
    ],
-   "bas": 262.37,
+   "bas": 268.47,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 270.15
+   "son": 276.25
   },
   {
    "tip": "klip",
    "dosya": "3d/serat2.mp4",
    "ofset": 0,
-   "bas": 270.15,
+   "bas": 276.25,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 274.09
+   "son": 280.19
   },
   {
    "tip": "gorsel",
@@ -1122,10 +1257,10 @@
     0.5,
     0.52
    ],
-   "bas": 274.09,
+   "bas": 280.19,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 279.13
+   "son": 285.23
   },
   {
    "tip": "gorsel",
@@ -1142,10 +1277,10 @@
     0.52,
     0.5
    ],
-   "bas": 279.13,
+   "bas": 285.23,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 283.45
+   "son": 289.55
   },
   {
    "tip": "gorsel",
@@ -1162,10 +1297,10 @@
     0.48,
     0.5
    ],
-   "bas": 283.45,
+   "bas": 289.55,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 287.31
+   "son": 293.41
   },
   {
    "tip": "gorsel",
@@ -1182,19 +1317,19 @@
     0.5,
     0.48
    ],
-   "bas": 287.31,
+   "bas": 293.41,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 290.03
+   "son": 296.13
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k6.mp4",
    "ofset": 0,
-   "bas": 290.03,
+   "bas": 296.13,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 295.49
+   "son": 301.59
   },
   {
    "tip": "kod",
@@ -1205,10 +1340,10 @@
     "alt": "Serât vadisi",
     "seed": 11
    },
-   "bas": 295.49,
+   "bas": 301.59,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 300.73
+   "son": 306.83
   },
   {
    "tip": "gorsel",
@@ -1225,10 +1360,10 @@
     0.5,
     0.52
    ],
-   "bas": 300.73,
+   "bas": 306.83,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 308.35
+   "son": 314.45
   },
   {
    "tip": "kod",
@@ -1239,10 +1374,10 @@
     "alt": "Enes bin Mâlik anlatıyor",
     "seed": 13
    },
-   "bas": 308.35,
+   "bas": 314.45,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 313.02
+   "son": 319.12
   },
   {
    "tip": "kod",
@@ -1270,19 +1405,19 @@
     "boyut": 70,
     "an": 0.3
    },
-   "bas": 313.02,
+   "bas": 319.12,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 317.66
+   "son": 323.76
   },
   {
    "tip": "klip",
    "dosya": "klip-30/k5.mp4",
    "ofset": 0,
-   "bas": 317.66,
+   "bas": 323.76,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 321.26
+   "son": 327.36
   },
   {
    "tip": "kod",
@@ -1294,10 +1429,10 @@
     "boyut": 84,
     "seed": 13
    },
-   "bas": 321.26,
+   "bas": 327.36,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 328.94
+   "son": 335.04
   },
   {
    "tip": "kod",
@@ -1325,10 +1460,10 @@
     "boyut": 70,
     "an": 0.3
    },
-   "bas": 328.94,
+   "bas": 335.04,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 335.82
+   "son": 341.92
   },
   {
    "tip": "kod",
@@ -1356,10 +1491,10 @@
     "boyut": 70,
     "an": 0.3
    },
-   "bas": 335.82,
+   "bas": 341.92,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 344.49
+   "son": 350.59
   },
   {
    "tip": "kod",
@@ -1370,10 +1505,10 @@
     "alt": "Peygamber Efendimiz'e on yıl hizmet eden sahabi",
     "seed": 13
    },
-   "bas": 344.49,
+   "bas": 350.59,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 346.92
+   "son": 353.02
   },
   {
    "tip": "kod",
@@ -1385,10 +1520,10 @@
     "boyut": 84,
     "seed": 13
    },
-   "bas": 346.92,
+   "bas": 353.02,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 350.39
+   "son": 356.49
   },
   {
    "tip": "gorsel",
@@ -1405,10 +1540,10 @@
     0.5,
     0.52
    ],
-   "bas": 350.39,
+   "bas": 356.49,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 355.19
+   "son": 361.29
   },
   {
    "tip": "gorsel",
@@ -1425,10 +1560,10 @@
     0.52,
     0.5
    ],
-   "bas": 355.19,
+   "bas": 361.29,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 357.61
+   "son": 363.71
   },
   {
    "tip": "gorsel",
@@ -1445,10 +1580,10 @@
     0.48,
     0.5
    ],
-   "bas": 357.61,
+   "bas": 363.71,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 365.45
+   "son": 371.55
   },
   {
    "tip": "kod",
@@ -1459,10 +1594,10 @@
     "alt": "âlimlerin açıklaması",
     "seed": 15
    },
-   "bas": 365.45,
+   "bas": 371.55,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 370.19
+   "son": 376.29
   },
   {
    "tip": "gorsel",
@@ -1479,10 +1614,10 @@
     0.5,
     0.48
    ],
-   "bas": 370.19,
+   "bas": 376.29,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 377.83
+   "son": 383.93
   },
   {
    "tip": "gorsel",
@@ -1499,10 +1634,10 @@
     0.5,
     0.52
    ],
-   "bas": 377.83,
+   "bas": 383.93,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 386.89
+   "son": 392.99
   },
   {
    "tip": "kod",
@@ -1513,10 +1648,10 @@
     "alt": "Mekke'ye dönüş",
     "seed": 17
    },
-   "bas": 386.89,
+   "bas": 392.99,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 390.59
+   "son": 396.69
   },
   {
    "tip": "gorsel",
@@ -1533,10 +1668,10 @@
     0.52,
     0.5
    ],
-   "bas": 390.59,
+   "bas": 396.69,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 394.11
+   "son": 400.21
   },
   {
    "tip": "gorsel",
@@ -1553,10 +1688,10 @@
     0.48,
     0.5
    ],
-   "bas": 394.11,
+   "bas": 400.21,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 403.09
+   "son": 409.19
   },
   {
    "tip": "gorsel",
@@ -1573,10 +1708,10 @@
     0.5,
     0.48
    ],
-   "bas": 403.09,
+   "bas": 409.19,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 406.39
+   "son": 412.49
   },
   {
    "tip": "gorsel",
@@ -1593,10 +1728,10 @@
     0.5,
     0.52
    ],
-   "bas": 406.39,
+   "bas": 412.49,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 413.93
+   "son": 420.03
   },
   {
    "tip": "gorsel",
@@ -1613,10 +1748,10 @@
     0.52,
     0.5
    ],
-   "bas": 413.93,
+   "bas": 420.03,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 423.33
+   "son": 429.43
   },
   {
    "tip": "kod",
@@ -1627,10 +1762,10 @@
     "boyut": 84,
     "seed": 19
    },
-   "bas": 423.33,
+   "bas": 429.43,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 425.83
+   "son": 431.93
   },
   {
    "tip": "kod",
@@ -1641,10 +1776,10 @@
     "alt": "sütanne",
     "seed": 19
    },
-   "bas": 425.83,
+   "bas": 431.93,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 431.67
+   "son": 437.77
   },
   {
    "tip": "kod",
@@ -1655,10 +1790,10 @@
     "alt": "Hz. Âmine'nin izni",
     "seed": 19
    },
-   "bas": 431.67,
+   "bas": 437.77,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 437.35
+   "son": 443.45
   },
   {
    "tip": "kod",
@@ -1669,10 +1804,10 @@
     "alt": "ayrılık bitti, Efendimiz annesine döndü",
     "seed": 19
    },
-   "bas": 437.35,
+   "bas": 443.45,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 443.37
+   "son": 449.47
   },
   {
    "tip": "gorsel",
@@ -1689,10 +1824,10 @@
     0.48,
     0.5
    ],
-   "bas": 443.37,
+   "bas": 449.47,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 446.75
+   "son": 452.85
   },
   {
    "tip": "gorsel",
@@ -1709,10 +1844,10 @@
     0.5,
     0.48
    ],
-   "bas": 446.75,
+   "bas": 452.85,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 454.59
+   "son": 460.69
   },
   {
    "tip": "gorsel",
@@ -1729,10 +1864,10 @@
     0.5,
     0.52
    ],
-   "bas": 454.59,
+   "bas": 460.69,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 457.31
+   "son": 463.41
   },
   {
    "tip": "kod",
@@ -1743,10 +1878,10 @@
     "alt": "heyet bu bağı hatırlattı",
     "seed": 21
    },
-   "bas": 457.31,
+   "bas": 463.41,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 462.61
+   "son": 468.71
   },
   {
    "tip": "kod",
@@ -1757,10 +1892,10 @@
     "alt": "Buhârî, Vekâlet 7",
     "seed": 21
    },
-   "bas": 462.61,
+   "bas": 468.71,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 471.73
+   "son": 477.83
   },
   {
    "tip": "gorsel",
@@ -1777,10 +1912,10 @@
     0.52,
     0.5
    ],
-   "bas": 471.73,
+   "bas": 477.83,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 474.15
+   "son": 480.25
   },
   {
    "tip": "gorsel",
@@ -1797,10 +1932,25 @@
     0.48,
     0.5
    ],
-   "bas": 474.15,
+   "bas": 480.25,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 479.85
+   "son": 485.95
+  },
+  {
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "alt_boyut": 64,
+    "baslik": "Sizi en çok hangi an etkiledi?",
+    "alt": "yorumlara yazın",
+    "seed": 31,
+    "boyut": 84
+   },
+   "bas": 485.95,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 490.39
   },
   {
    "tip": "gorsel",
@@ -1817,10 +1967,10 @@
     0.5,
     0.48
    ],
-   "bas": 479.85,
+   "bas": 490.39,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 489.3
+   "son": 499.9
   }
  ]
 }

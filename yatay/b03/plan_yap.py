@@ -79,9 +79,15 @@ P = [
     (None, k(1), "kes"),  # 0–2 sn sessiz açılış: c001 klibi geniş
     ("Peygamber Efendimiz neden", gz(1, (1.12, 1.18)), "kes"),  # 2,0–5,5: c001 daha yakın kadraj
     ("Bir gün çölde", k(2), "kes"),
-    ("Bağırıyorlardı", g(3), "kes"),
+    ("Bağırıyorlardı", alinti(3, "Bağırıyorlardı", ["“Muhammed öldürüldü!”"], "", an_sabit=0.9, boyut=96), "kes"),  # ilk 30 sn yazı vurgusu
     ("O gün ne oldu", alinti(4, "O gün", ["O gün ne oldu?"], "", an_sabit=0.05, boyut=96), "kes"),
     ("Sütannesi Efendimiz'i neden", g(5), "kes"),
+    # fragman (Onur Naci/MrBeast kuralı: ilk 30 sn'de bölümde ne olacağı); sonraki görsellerin tekrarı bilerek (yakin=True)
+    ("Bu bölümde sütannelerin", alinti(37, "Bu bölümde", ["Bu bölümde"], "", an_sabit=0.2, boyut=96), None),
+    ("istemediği yetim", dict(alinti(28, "istemediği", ["Yetim bir bebek"], "", an_sabit=0.1, boyut=96), yakin=True), None),
+    ("bir sütanneye nasıl", dict(alinti(40, "bir sütanneye", ["Bereket"], "", an_sabit=0.1, boyut=96), yakin=True), None),
+    ("çölde yaşanan sırlı", dict(alinti(59, "çölde yaşanan", ["Sırlı bir olay"], "", an_sabit=0.1, boyut=96), yakin=True), None),
+    ("süt kardeşliğin", dict(alinti(45, "süt kardeşliğin", ["Süt kardeşlik"], "", an_sabit=0.1, boyut=96), yakin=True), None),
     ("Bunun için birkaç", g(6), None),
     ("Mekke sıcak", g(7), "karar"),
     ("Etrafı çıplak", k(3), None),  # aynı görsel iki kez olmasın; k3 burada yön sorunu yok
@@ -116,7 +122,6 @@ P = [
     ("Kafile çöle", g(33), "karar"),
     ("Gelirken herkesi", k(7), None),  # k7: merkep kafilenin önüne geçiyor (k3 yönü tersti)
     ("Yol arkadaşları", g(35), None),
-    ("Siyerin bu kronolojik", alinti(37, "Siyerin bu", ["Nur Yolu'na abone olun"], "siyerin kronolojik yolculuğu", an_sabit=0.3), "karar"),
     ("Benî Sa'd, Hevâzin", g(38), "karar"),
     ("Kıtlık orada da", g(39), None),
     ("onun koyunları tok", k(4), "kes"),
@@ -175,6 +180,7 @@ P = [
     ("Sahîh-i Buhârî'ye göre", kart(baslik="Esirler geri verildi", alt="Buhârî, Vekâlet 7", seed=21), None),
     ("Esirler ailelerine", g(75), None),
     ("Efendimiz artık annesinin", g(76), "karar"),
+    ("Bu bölümde sizi", kart(baslik="Sizi en çok hangi an etkiledi?", alt="yorumlara yazın", seed=31, boyut=84), None),
     ("Bir sonraki bölümde", g(77), None),
 ]
 
@@ -335,6 +341,6 @@ with wave.open(wav, "wb") as f:
     f.writeframes((fon * 32767).astype("<i2").tobytes())
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-b:a", "160k", os.path.join(K, "fon.mp3")], check=True)
 os.remove(wav)
-json.dump({"ad": "nur_yolu_b03", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "fon_db": 5, "ses_db": 11.5, "olcek": 4 / 3, "kamera": 2,
+json.dump({"ad": "nur_yolu_b03", "ses": "ses.mp3", "kelimeler": "ses.json", "fon": "fon.mp3", "fon_db": 5, "ses_db": 11.5, "doygunluk": 1.1, "olcek": 4 / 3, "kamera": 2,
            "altyazi": {"acik": False}, "sure": SURE, "sahneler": sahneler}, open(os.path.join(K, "plan.json"), "w"), ensure_ascii=False, indent=1)
 print(len(sahneler), "sahne;", len(no), "görsel;", sum(s["tip"] == "klip" for s in sahneler), "klip")
