@@ -56,7 +56,7 @@
 "v": 208
 }
 ],
-"plan_zaman": "2026-12-24T13:24+03:00",
+"plan_zaman": "2026-12-24T13:25+03:00",
 "plan": [
 {
 "d": "scheduled",
@@ -148,5 +148,22 @@
 "f": "s17-sabah.mp4",
 "t": "2027-01-02T10:30+03:00"
 }
-]
+],
+"profil": {
+"6b2aa0b701be4a856cb420cf": {
+"s": "youtube",
+"h": "NUR YOLU",
+"u": "https://yt3.ggpht.com/bBMfxRdpaMtN6cnQPn_YSGz5wH5CthqZYAVWdlhP9ULLLZHd5FQiTupLi3JjIGXijSRYnqfBPA=s88-c-k-c0x00ffffff-no-rj"
+},
+"6b2a66c401be4a856cb04123": {
+"s": "tiktok",
+"h": "nuryolutr",
+"u": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b2a66c401be4a856cb04123_1797940933096"
+},
+"6b2a66a801be4a856cb03d63": {
+"s": "instagram",
+"h": "nuryolutr",
+"u": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b2a66a801be4a856cb03d63_1797940905121"
+}
+}
 }
