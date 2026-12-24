@@ -714,6 +714,15 @@
    "bas": 158.63,
    "altyazi": false,
    "gecis": "yumusak",
+   "son": 161.61
+  },
+  {
+   "tip": "klip",
+   "dosya": "klip-30/k7.mp4",
+   "ofset": 0,
+   "bas": 161.61,
+   "altyazi": false,
+   "gecis": "yumusak",
    "son": 167.31
   },
   {
@@ -1507,11 +1516,11 @@
    "bas": 386.89,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 394.11
+   "son": 390.59
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/c069.png",
+   "dosya": "gorsel/gemini/c068.png",
    "kb": [
     1.05,
     1.0
@@ -1522,6 +1531,26 @@
    ],
    "f1": [
     0.52,
+    0.5
+   ],
+   "bas": 390.59,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 394.11
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c069.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.52,
+    0.5
+   ],
+   "f1": [
+    0.48,
     0.5
    ],
    "bas": 394.11,
@@ -1533,26 +1562,6 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/c053.png",
    "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.52,
-    0.5
-   ],
-   "f1": [
-    0.48,
-    0.5
-   ],
-   "bas": 403.09,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 406.39
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c071.png",
-   "kb": [
     1.05,
     1.0
    ],
@@ -1564,14 +1573,14 @@
     0.5,
     0.48
    ],
-   "bas": 406.39,
+   "bas": 403.09,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 413.93
+   "son": 406.39
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/c072.png",
+   "dosya": "gorsel/gemini/c071.png",
    "kb": [
     1.0,
     1.05
@@ -1583,6 +1592,26 @@
    "f1": [
     0.5,
     0.52
+   ],
+   "bas": 406.39,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 413.93
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c072.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.48,
+    0.5
+   ],
+   "f1": [
+    0.52,
+    0.5
    ],
    "bas": 413.93,
    "altyazi": false,
@@ -1649,26 +1678,6 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/c010.png",
    "kb": [
-    1.05,
-    1.0
-   ],
-   "f0": [
-    0.48,
-    0.5
-   ],
-   "f1": [
-    0.52,
-    0.5
-   ],
-   "bas": 443.37,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 446.75
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c073.png",
-   "kb": [
     1.0,
     1.05
    ],
@@ -1680,14 +1689,14 @@
     0.48,
     0.5
    ],
-   "bas": 446.75,
+   "bas": 443.37,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 454.59
+   "son": 446.75
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/c074.png",
+   "dosya": "gorsel/gemini/c073.png",
    "kb": [
     1.05,
     1.0
@@ -1699,6 +1708,26 @@
    "f1": [
     0.5,
     0.48
+   ],
+   "bas": 446.75,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 454.59
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c074.png",
+   "kb": [
+    1.0,
+    1.05
+   ],
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.52
    ],
    "bas": 454.59,
    "altyazi": false,
@@ -1737,26 +1766,6 @@
    "tip": "gorsel",
    "dosya": "gorsel/gemini/c075.png",
    "kb": [
-    1.0,
-    1.05
-   ],
-   "f0": [
-    0.5,
-    0.48
-   ],
-   "f1": [
-    0.5,
-    0.52
-   ],
-   "bas": 471.73,
-   "altyazi": false,
-   "gecis": "yumusak",
-   "son": 474.15
-  },
-  {
-   "tip": "gorsel",
-   "dosya": "gorsel/gemini/c076.png",
-   "kb": [
     1.05,
     1.0
    ],
@@ -1768,14 +1777,14 @@
     0.52,
     0.5
    ],
-   "bas": 474.15,
+   "bas": 471.73,
    "altyazi": false,
    "gecis": "yumusak",
-   "son": 479.85
+   "son": 474.15
   },
   {
    "tip": "gorsel",
-   "dosya": "gorsel/gemini/c077.png",
+   "dosya": "gorsel/gemini/c076.png",
    "kb": [
     1.0,
     1.05
@@ -1787,6 +1796,26 @@
    "f1": [
     0.48,
     0.5
+   ],
+   "bas": 474.15,
+   "altyazi": false,
+   "gecis": "yumusak",
+   "son": 479.85
+  },
+  {
+   "tip": "gorsel",
+   "dosya": "gorsel/gemini/c077.png",
+   "kb": [
+    1.05,
+    1.0
+   ],
+   "f0": [
+    0.5,
+    0.52
+   ],
+   "f1": [
+    0.5,
+    0.48
    ],
    "bas": 479.85,
    "altyazi": false,
