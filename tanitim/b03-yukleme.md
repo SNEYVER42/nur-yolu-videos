@@ -1,6 +1,6 @@
 # Nur Yolu 3. Bölüm "Çöldeki Yıllar" — YouTube başlık ve açıklamalar
 
-Video: https://github.com/SNEYVER42/nur-yolu-videos/releases/tag/b03 → `nur_yolu_b03.mp4` (2560x1440, ~8:17)
+Video: https://github.com/SNEYVER42/nur-yolu-videos/releases/tag/b03 → `nur_yolu_b03.mp4` (2560x1440, ~8:18)
 Kapaklar (Studio "Test ve karşılaştır"): `tanitim/b03-thumb/k1.jpg` (Neden ayrı büyüdü?), `k2.jpg` ("Muhammed öldürüldü!"), `k3.jpg` (Onunla bereket geldi).
 Kural (Onur Naci/MrBeast analizi, kanal/onur-naci-analiz-2026-12-25.md): başlık ≤50 karakter, kapak ≤4 kelime, kapaktaki vaat ilk 10 sn'de.
 
@@ -23,18 +23,18 @@ Bu bölümde yalnız Kur'an-ı Kerim'e, sahih hadis kaynaklarına ve temel siyer
 
 📖 Bölümler
 0:00 Çocukların çığlığı
-0:34 Mekke'nin sütanne âdeti
-0:55 Benî Sa'd kadınları yola çıkıyor
-1:32 Kimsenin almadığı yetim
-2:19 Halîme'nin çadırında o gece
-2:51 Zayıf merkep kafilenin önünde
-3:10 Serât vadisi ve tok dönen koyunlar
-3:38 Süt kardeşler ve süt bağı
-4:15 İki yıl sonra Mekke
-5:06 Göğsünün yarıldığı gün
-6:24 Annesine dönüş
-7:09 Neden annesinden ayrı büyüdü?
-7:29 Hevâzin esirleri
+0:32 Mekke'nin sütanne âdeti
+0:53 Benî Sa'd kadınları yola çıkıyor
+1:30 Kimsenin almadığı yetim
+2:17 Halîme'nin çadırında o gece
+2:49 Zayıf merkep kafilenin önünde
+3:08 Serât vadisi ve tok dönen koyunlar
+3:36 Süt kardeşler ve süt bağı
+4:13 İki yıl sonra Mekke
+5:04 Göğsünün yarıldığı gün
+6:22 Annesine dönüş
+7:07 Neden annesinden ayrı büyüdü?
+7:27 Hevâzin esirleri
 
 📚 Kaynaklar: Kur'an-ı Kerim (Nisâ 23); Buhârî (Şehâdât 7, Megâzî – Hevâzin heyeti); Müslim (Îmân 261); İbn Hişâm, es-Sîre; TDV İslâm Ansiklopedisi ("Halîme", "Şakk-ı Sadr").
 ℹ️ Görseller ve seslendirme yapay zekâ yardımıyla üretilmiştir. Peygamberler tasvir edilmez; nur ile temsil edilir.
