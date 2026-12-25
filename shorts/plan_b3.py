@@ -37,15 +37,19 @@ L = {  # ad: (baş sn, son sn, soru, kapak)
  "s28-sut-bagi": (216.5, 253.1, ("SÜT KARDEŞLİK", "NE KADAR ÖNEMLİ?")),
  "s29-koyunlar": (197.3, 229.3, ("KOYUNLAR NEDEN", "TOK DÖNERDİ?")),
 }
+ILK = {"s22-cebrail": "c003"}  # ilk kare = başlıktaki an (koşan çocuklar), ses kapalı da anlaşılsın
 EF = [["col_ruzgari", 0, -1, "ortam"], ["vurgu_gizem", 1, 0, "hafif"]]
 o.P, o.KADRAJ = {}, {}
 for ad, (a, b, sr) in L.items():
     cs = [c for c in CUM if c[0] >= a and c[1] <= b]
-    kul, sahne = [], []
+    kul, sahne = ([ILK[ad]] if ad in ILK else []), []
     for i, (t0, t1, m) in enumerate(cs):
         orta = (t0 + t1) / 2
         aday = sorted(GOR, key=lambda g: 0 if g[0] <= orta < g[1] else min(abs(g[0] - orta), abs(g[1] - orta)))
-        g = next(x[2] for x in aday if x[2] not in kul); kul.append(g)
+        if i == 0 and ad in ILK:
+            g = ILK[ad]
+        else:
+            g = next(x[2] for x in aday if x[2] not in kul); kul.append(g)
         ek = soru(*sr) if i == 0 else {}
         for k, (kaynak, j) in KAY.items():
             if m.startswith(k) and i:
