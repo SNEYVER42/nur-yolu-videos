@@ -31,7 +31,7 @@ jobs:
           if gh release download "shorts-$(basename "$K")" -p gorsel_x4.zip -D /tmp 2>/dev/null; then unzip -oq /tmp/gorsel_x4.zip -d "$K/gorsel/x4"; ls "$K/gorsel/x4" | wc -l; fi
       - name: Net görselden kapak
         run: |
-          P=$(grep -l "\"$(basename "$K")\": dict" shorts/plan_*.py | head -1); if [ -n "$P" ]; then python3 "$P" --kapak "$(basename "$K")"; fi
+          P=$(grep -l "\"$(basename "$K")\"" shorts/plan_*.py | head -1); if [ -n "$P" ]; then python3 "$P" --kapak "$(basename "$K")"; fi
       - name: Render
         run: python3 tools/dikey.py "$K"
       - name: Release
