@@ -1,5 +1,5 @@
 {
-"zaman": "2026-12-25T08:14+03:00",
+"zaman": "2026-12-25T20:24+03:00",
 "gonderi": [
 {
 "id": "6b2aa0b9779486aad1eae32a",
@@ -57,9 +57,9 @@
 "m": "Kur'an bu zaferi yıllar önce haber verdi. Bizans Perslere yenildiğinde Rûm Sûresi indi: \"Birkaç yıl içinde galip gelecekler.\" Hz. Ebû Bekir'in bahsi, geçen altı yıl ve yedinci yıldaki zafer. Kaynak: R",
 "f": "",
 "t": "2026-12-23T00:15+03:00",
-"v": 793,
+"v": 806,
 "l": "https://www.tiktok.com/@nuryolutr/video/7722239887642021121?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
-"u": "2026-12-24T10:06:38.445Z"
+"u": "2026-12-25T09:08:36.197Z"
 },
 {
 "id": "6b2bfeacabb0280e7158641a",
@@ -108,10 +108,31 @@
 "v": 0,
 "l": "https://www.instagram.com/reel/DhVv4j1OutL/",
 "u": "2026-12-22T16:58:18.956Z"
+},
+{
+"id": "6b2ea25c52ba22cd62508047",
+"k": "6b2aa0b701be4a856cb420cf",
+"s": "youtube",
+"h": "NUR YOLU",
+"m": "Yemen'e çevirdiler, kalkıp yürüdü. Mekke'ye çevirdiler, yere çöktü.\n\nOrdunun en büyük gücü tek bir adım atamazken gökyüzünde kuşlar belirdi. Kur'an-ı Kerim bu olayı Fîl Sûresi'nde anlatır.\n\nHikâyenin ",
+"f": "",
+"t": "2026-12-25T20:00+03:00",
+"v": 43,
+"l": "https://www.youtube.com/shorts/TdZWEEz9Xbw",
+"u": "2026-12-25T17:05:32.887Z"
 }
 ],
-"plan_zaman": "2026-12-25T08:14+03:00",
+"plan_zaman": "2026-12-25T20:24+03:00",
 "plan": [
+{
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Yemen'e çevirdiler, kalkıp yürüdü. Mekke'ye çevirdiler, yere çöktü.\n\nOrdunun en ",
+"f": "TdZWEEz9Xbw",
+"t": "2026-12-25T20:00+03:00"
+},
 {
 "d": "scheduled",
 "s": "instagram",
