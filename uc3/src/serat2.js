@@ -42,7 +42,7 @@ export function kare(t){const u=ilerle(t),p=alt.getPoint(u);tg.setDrawRange(0,Ma
   const H0=V(mid.x,0,mid.z-3),H1=V(mid.x,.4,mid.z-1),H2=V(SP.x,.6,SP.z);
   cam.position.copy(C0.clone().lerp(C1,a).lerp(C2,b));cam.lookAt(H0.clone().lerp(H1,a).lerp(H2,b));cam.fov=34;sc.fog.near=lerp(60,90,a);sc.fog.far=lerp(160,220,a);cam.updateProjectionMatrix();cam.updateMatrixWorld();
   bas(E,.3);
-  etiket('SERÂT VADİSİ',pin[0].position.clone().add(V(0,1.3,0)),cam,ss(.5,1,t),{z:52,dy:-60});
+  etiket('SERÂT VADİSİ',pin[0].position.clone().add(V(0,1.3,0)),cam,ss(2.5,3,t),{z:52,dy:-60});
   etiket('MEKKE',pin[1].position.clone().add(V(0,1.3,0)),cam,ss(4.6,5.1,t),{z:52,dy:-60});
   etiket('KIZILDENİZ',KIZ,cam,0,{z:40,dy:-10,c:'#d7e8f5'});
   etiket('Tâif',TAI,cam,ss(.8,1.5,t)*.75,{z:30,dy:-24,c:'#f3e6cc'});etiket('Cidde',CID,cam,ss(.8,1.5,t)*(1-ss(3,4,t))*.75,{z:30,dy:-24,c:'#f3e6cc'});
