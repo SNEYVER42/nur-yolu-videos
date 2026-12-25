@@ -1,0 +1,109 @@
+{
+ "tts": "shorts/s27-vermedi/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c051.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "HALÎME NEDEN",
+     "y": 320,
+     "boy": 138,
+     "an": -0.3
+    },
+    {
+     "metin": "GERİ VERMEDİ?",
+     "y": 492,
+     "boy": 138,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c052.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c055.jpg",
+   "z": [
+    1.0,
+    1.052
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c054.jpg",
+   "z": [
+    1.0,
+    1.046
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c056.jpg",
+   "z": [
+    1.033,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c058.jpg",
+   "z": [
+    1.0,
+    1.029
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c050.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c049.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "col_ruzgari",
+   0,
+   -1,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   1,
+   0,
+   "hafif"
+  ]
+ ]
+}

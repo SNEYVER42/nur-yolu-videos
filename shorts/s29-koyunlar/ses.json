@@ -1,0 +1,346 @@
+{
+"words": [
+{
+"text": "Kıtlık",
+"start": 1.04,
+"end": 1.44,
+"type": "word"
+},
+{
+"text": "orada",
+"start": 1.68,
+"end": 2.0,
+"type": "word"
+},
+{
+"text": "da",
+"start": 2.04,
+"end": 2.08,
+"type": "word"
+},
+{
+"text": "sürüyordu.",
+"start": 2.16,
+"end": 3.04,
+"type": "word"
+},
+{
+"text": "Halîme'nin",
+"start": 3.46,
+"end": 4.02,
+"type": "word"
+},
+{
+"text": "anlattığına",
+"start": 4.1,
+"end": 4.66,
+"type": "word"
+},
+{
+"text": "göre",
+"start": 4.687,
+"end": 4.98,
+"type": "word"
+},
+{
+"text": "akşam",
+"start": 5.22,
+"end": 5.54,
+"type": "word"
+},
+{
+"text": "olunca",
+"start": 5.58,
+"end": 6.02,
+"type": "word"
+},
+{
+"text": "onun",
+"start": 6.18,
+"end": 6.42,
+"type": "word"
+},
+{
+"text": "koyunları",
+"start": 6.5,
+"end": 6.98,
+"type": "word"
+},
+{
+"text": "tok",
+"start": 7.14,
+"end": 7.38,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 7.46,
+"end": 7.54,
+"type": "word"
+},
+{
+"text": "sütlü",
+"start": 7.62,
+"end": 7.94,
+"type": "word"
+},
+{
+"text": "dönerdi.",
+"start": 7.98,
+"end": 8.9,
+"type": "word"
+},
+{
+"text": "Komşuların",
+"start": 8.98,
+"end": 9.46,
+"type": "word"
+},
+{
+"text": "koyunları",
+"start": 9.54,
+"end": 10.02,
+"type": "word"
+},
+{
+"text": "aç",
+"start": 10.1,
+"end": 10.26,
+"type": "word"
+},
+{
+"text": "gelirdi.",
+"start": 10.34,
+"end": 11.06,
+"type": "word"
+},
+{
+"text": "Komşular",
+"start": 11.48,
+"end": 12.04,
+"type": "word"
+},
+{
+"text": "çobanlarına",
+"start": 12.08,
+"end": 12.68,
+"type": "word"
+},
+{
+"text": "kızdı:",
+"start": 12.76,
+"end": 13.56,
+"type": "word"
+},
+{
+"text": "\"Siz",
+"start": 13.64,
+"end": 13.8,
+"type": "word"
+},
+{
+"text": "de",
+"start": 13.88,
+"end": 13.96,
+"type": "word"
+},
+{
+"text": "Halîme'nin",
+"start": 14.04,
+"end": 14.44,
+"type": "word"
+},
+{
+"text": "koyunlarının",
+"start": 14.52,
+"end": 15.08,
+"type": "word"
+},
+{
+"text": "otladığı",
+"start": 15.16,
+"end": 15.56,
+"type": "word"
+},
+{
+"text": "yerde",
+"start": 15.64,
+"end": 15.8,
+"type": "word"
+},
+{
+"text": "otlatın!\"",
+"start": 15.88,
+"end": 16.36,
+"type": "word"
+},
+{
+"text": "Aynı",
+"start": 16.92,
+"end": 17.16,
+"type": "word"
+},
+{
+"text": "yerde",
+"start": 17.28,
+"end": 17.48,
+"type": "word"
+},
+{
+"text": "otlayan",
+"start": 17.56,
+"end": 17.88,
+"type": "word"
+},
+{
+"text": "koyunlar",
+"start": 17.96,
+"end": 18.44,
+"type": "word"
+},
+{
+"text": "yine",
+"start": 18.68,
+"end": 18.92,
+"type": "word"
+},
+{
+"text": "aç",
+"start": 19.0,
+"end": 19.16,
+"type": "word"
+},
+{
+"text": "döndü.",
+"start": 19.2,
+"end": 19.8,
+"type": "word"
+},
+{
+"text": "Efendimiz",
+"start": 20.22,
+"end": 20.86,
+"type": "word"
+},
+{
+"text": "bu",
+"start": 21.02,
+"end": 21.1,
+"type": "word"
+},
+{
+"text": "çadırlarda",
+"start": 21.18,
+"end": 21.74,
+"type": "word"
+},
+{
+"text": "süt",
+"start": 21.82,
+"end": 21.98,
+"type": "word"
+},
+{
+"text": "kardeşleriyle",
+"start": 22.06,
+"end": 22.78,
+"type": "word"
+},
+{
+"text": "büyüdü.",
+"start": 22.82,
+"end": 23.18,
+"type": "word"
+},
+{
+"text": "Kaynaklar",
+"start": 23.66,
+"end": 24.22,
+"type": "word"
+},
+{
+"text": "üç",
+"start": 24.38,
+"end": 24.54,
+"type": "word"
+},
+{
+"text": "ad",
+"start": 24.62,
+"end": 24.7,
+"type": "word"
+},
+{
+"text": "verir:",
+"start": 24.78,
+"end": 25.58,
+"type": "word"
+},
+{
+"text": "Abdullah,",
+"start": 25.66,
+"end": 26.38,
+"type": "word"
+},
+{
+"text": "Üneyse",
+"start": 26.54,
+"end": 27.1,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 27.34,
+"end": 27.5,
+"type": "word"
+},
+{
+"text": "Şeymâ.",
+"start": 27.58,
+"end": 28.62,
+"type": "word"
+},
+{
+"text": "Şeymâ'nın,",
+"start": 28.66,
+"end": 29.26,
+"type": "word"
+},
+{
+"text": "Efendimiz'in",
+"start": 29.5,
+"end": 30.06,
+"type": "word"
+},
+{
+"text": "bakımında",
+"start": 30.14,
+"end": 30.7,
+"type": "word"
+},
+{
+"text": "annesine",
+"start": 30.78,
+"end": 31.26,
+"type": "word"
+},
+{
+"text": "yardım",
+"start": 31.38,
+"end": 31.58,
+"type": "word"
+},
+{
+"text": "ettiği",
+"start": 31.66,
+"end": 31.9,
+"type": "word"
+},
+{
+"text": "anlatılır.",
+"start": 31.98,
+"end": 32.78,
+"type": "word"
+}
+]
+}

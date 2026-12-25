@@ -1,0 +1,127 @@
+{
+ "tts": "shorts/s29-koyunlar/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c039.jpg",
+   "z": [
+    1.0,
+    1.042
+   ],
+   "yazi": [
+    {
+     "metin": "KOYUNLAR NEDEN",
+     "y": 320,
+     "boy": 116,
+     "an": -0.3
+    },
+    {
+     "metin": "TOK DÖNERDİ?",
+     "y": 465,
+     "boy": 116,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c041.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c042.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c043.jpg",
+   "z": [
+    1.0,
+    1.026
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c046.jpg",
+   "z": [
+    1.039,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c045.jpg",
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c044.jpg",
+   "z": [
+    1.0,
+    1.041
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c047.jpg",
+   "z": [
+    1.024,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c048.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c080.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "col_ruzgari",
+   0,
+   -1,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   1,
+   0,
+   "hafif"
+  ]
+ ]
+}

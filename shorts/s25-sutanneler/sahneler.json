@@ -1,0 +1,145 @@
+{
+ "tts": "shorts/s25-sutanneler/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c018.jpg",
+   "z": [
+    1.0,
+    1.052
+   ],
+   "yazi": [
+    {
+     "metin": "NEDEN KİMSE",
+     "y": 320,
+     "boy": 118,
+     "an": -0.3
+    },
+    {
+     "metin": "ALMAK İSTEMEDİ?",
+     "y": 468,
+     "boy": 118,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c021.jpg",
+   "z": [
+    1.044,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c020.jpg",
+   "z": [
+    1.0,
+    1.024
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c022.jpg",
+   "z": [
+    1.0,
+    1.021
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c023.jpg",
+   "z": [
+    1.044,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c024.jpg",
+   "z": [
+    1.0,
+    1.028
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c025.jpg",
+   "z": [
+    1.0,
+    1.021
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c026.jpg",
+   "z": [
+    1.035,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c027.jpg",
+   "z": [
+    1.0,
+    1.02
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c019.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c028.jpg",
+   "z": [
+    1.04,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c029.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "col_ruzgari",
+   0,
+   -1,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   1,
+   0,
+   "hafif"
+  ]
+ ]
+}

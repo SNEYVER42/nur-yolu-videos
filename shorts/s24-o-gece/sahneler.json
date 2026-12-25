@@ -1,0 +1,154 @@
+{
+ "tts": "shorts/s24-o-gece/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c028.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "O GECE",
+     "y": 320,
+     "boy": 172,
+     "an": -0.3
+    },
+    {
+     "metin": "NE DEĞİŞTİ?",
+     "y": 535,
+     "boy": 172,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c029.jpg",
+   "z": [
+    1.027,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c030.jpg",
+   "z": [
+    1.0,
+    1.033
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c031.jpg",
+   "z": [
+    1.0,
+    1.042
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c032.jpg",
+   "z": [
+    1.034,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c033.jpg",
+   "z": [
+    1.0,
+    1.052
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c035.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c079.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c038.jpg",
+   "z": [
+    1.0,
+    1.023
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c080.jpg",
+   "z": [
+    1.0,
+    1.018
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c039.jpg",
+   "z": [
+    1.036,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c041.jpg",
+   "z": [
+    1.0,
+    1.028
+   ]
+  },
+  {
+   "parca": 12,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c042.jpg",
+   "z": [
+    1.0,
+    1.024
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "col_ruzgari",
+   0,
+   -1,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   1,
+   0,
+   "hafif"
+  ]
+ ]
+}

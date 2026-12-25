@@ -1,0 +1,370 @@
+{
+"words": [
+{
+"text": "Resûlullah",
+"start": 1.04,
+"end": 1.68,
+"type": "word"
+},
+{
+"text": "oyun",
+"start": 1.84,
+"end": 2.08,
+"type": "word"
+},
+{
+"text": "arkadaşlarıyla",
+"start": 2.16,
+"end": 2.88,
+"type": "word"
+},
+{
+"text": "birlikteyken",
+"start": 2.96,
+"end": 3.68,
+"type": "word"
+},
+{
+"text": "Cebrâil",
+"start": 4.0,
+"end": 4.56,
+"type": "word"
+},
+{
+"text": "geldi.",
+"start": 4.6,
+"end": 5.04,
+"type": "word"
+},
+{
+"text": "Onu",
+"start": 5.68,
+"end": 5.84,
+"type": "word"
+},
+{
+"text": "tutup",
+"start": 5.92,
+"end": 6.16,
+"type": "word"
+},
+{
+"text": "yere",
+"start": 6.32,
+"end": 6.48,
+"type": "word"
+},
+{
+"text": "yatırdı",
+"start": 6.56,
+"end": 7.04,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 7.2,
+"end": 7.36,
+"type": "word"
+},
+{
+"text": "göğsünü",
+"start": 7.6,
+"end": 8.08,
+"type": "word"
+},
+{
+"text": "yardı.",
+"start": 8.24,
+"end": 8.56,
+"type": "word"
+},
+{
+"text": "Kalbini",
+"start": 9.28,
+"end": 9.6,
+"type": "word"
+},
+{
+"text": "çıkardı,",
+"start": 9.68,
+"end": 10.72,
+"type": "word"
+},
+{
+"text": "kalpten",
+"start": 10.8,
+"end": 11.12,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 11.2,
+"end": 11.28,
+"type": "word"
+},
+{
+"text": "kan",
+"start": 11.44,
+"end": 11.6,
+"type": "word"
+},
+{
+"text": "pıhtısı",
+"start": 11.68,
+"end": 12.08,
+"type": "word"
+},
+{
+"text": "aldı",
+"start": 12.16,
+"end": 12.4,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 12.96,
+"end": 13.12,
+"type": "word"
+},
+{
+"text": "'Bu,",
+"start": 13.76,
+"end": 14.12,
+"type": "word"
+},
+{
+"text": "şeytanın",
+"start": 14.24,
+"end": 14.64,
+"type": "word"
+},
+{
+"text": "senden",
+"start": 14.8,
+"end": 15.12,
+"type": "word"
+},
+{
+"text": "payıdır'",
+"start": 15.28,
+"end": 15.64,
+"type": "word"
+},
+{
+"text": "dedi.",
+"start": 15.68,
+"end": 16.0,
+"type": "word"
+},
+{
+"text": "Sonra",
+"start": 16.96,
+"end": 17.2,
+"type": "word"
+},
+{
+"text": "kalbi",
+"start": 17.28,
+"end": 17.68,
+"type": "word"
+},
+{
+"text": "altın",
+"start": 17.92,
+"end": 18.24,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 18.32,
+"end": 18.48,
+"type": "word"
+},
+{
+"text": "leğende",
+"start": 18.56,
+"end": 19.12,
+"type": "word"
+},
+{
+"text": "Zemzem",
+"start": 19.52,
+"end": 19.92,
+"type": "word"
+},
+{
+"text": "suyuyla",
+"start": 20.0,
+"end": 20.4,
+"type": "word"
+},
+{
+"text": "yıkadı,",
+"start": 20.44,
+"end": 20.96,
+"type": "word"
+},
+{
+"text": "birleştirip",
+"start": 21.28,
+"end": 21.92,
+"type": "word"
+},
+{
+"text": "yerine",
+"start": 22.16,
+"end": 22.48,
+"type": "word"
+},
+{
+"text": "koydu.",
+"start": 22.56,
+"end": 22.96,
+"type": "word"
+},
+{
+"text": "Çocuklar",
+"start": 23.84,
+"end": 24.24,
+"type": "word"
+},
+{
+"text": "koşarak",
+"start": 24.32,
+"end": 24.8,
+"type": "word"
+},
+{
+"text": "sütannesine",
+"start": 24.84,
+"end": 25.52,
+"type": "word"
+},
+{
+"text": "gittiler",
+"start": 25.573,
+"end": 26.0,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 26.08,
+"end": 26.24,
+"type": "word"
+},
+{
+"text": "'Muhammed",
+"start": 26.72,
+"end": 27.2,
+"type": "word"
+},
+{
+"text": "öldürüldü!'",
+"start": 27.28,
+"end": 28.0,
+"type": "word"
+},
+{
+"text": "dediler.",
+"start": 28.08,
+"end": 28.56,
+"type": "word"
+},
+{
+"text": "Yanına",
+"start": 29.36,
+"end": 29.68,
+"type": "word"
+},
+{
+"text": "geldiklerinde",
+"start": 29.76,
+"end": 30.56,
+"type": "word"
+},
+{
+"text": "rengi",
+"start": 30.88,
+"end": 31.16,
+"type": "word"
+},
+{
+"text": "değişmişti.",
+"start": 31.2,
+"end": 32.24,
+"type": "word"
+},
+{
+"text": "Enes",
+"start": 32.51,
+"end": 32.75,
+"type": "word"
+},
+{
+"text": "bin",
+"start": 32.83,
+"end": 32.99,
+"type": "word"
+},
+{
+"text": "Mâlik",
+"start": 33.03,
+"end": 33.47,
+"type": "word"
+},
+{
+"text": "şunu",
+"start": 33.63,
+"end": 33.87,
+"type": "word"
+},
+{
+"text": "da",
+"start": 33.91,
+"end": 33.95,
+"type": "word"
+},
+{
+"text": "ekler:.",
+"start": 34.03,
+"end": 34.59,
+"type": "word"
+},
+{
+"text": "Ben",
+"start": 34.94,
+"end": 35.26,
+"type": "word"
+},
+{
+"text": "o",
+"start": 35.42,
+"end": 35.5,
+"type": "word"
+},
+{
+"text": "iğnenin",
+"start": 35.58,
+"end": 36.06,
+"type": "word"
+},
+{
+"text": "izini",
+"start": 36.14,
+"end": 36.54,
+"type": "word"
+},
+{
+"text": "göğsünde",
+"start": 36.78,
+"end": 37.26,
+"type": "word"
+},
+{
+"text": "görürdüm.",
+"start": 37.34,
+"end": 38.14,
+"type": "word"
+}
+]
+}

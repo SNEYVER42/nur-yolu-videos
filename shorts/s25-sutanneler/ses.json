@@ -1,0 +1,376 @@
+{
+"words": [
+{
+"text": "Sütanneler",
+"start": 1.04,
+"end": 1.64,
+"type": "word"
+},
+{
+"text": "ücreti",
+"start": 1.72,
+"end": 2.12,
+"type": "word"
+},
+{
+"text": "çoğunlukla",
+"start": 2.28,
+"end": 2.84,
+"type": "word"
+},
+{
+"text": "babadan",
+"start": 2.92,
+"end": 3.24,
+"type": "word"
+},
+{
+"text": "beklerdi.",
+"start": 3.36,
+"end": 4.28,
+"type": "word"
+},
+{
+"text": "Bu",
+"start": 4.32,
+"end": 4.36,
+"type": "word"
+},
+{
+"text": "yüzden",
+"start": 4.44,
+"end": 4.84,
+"type": "word"
+},
+{
+"text": "kadınlar",
+"start": 4.92,
+"end": 5.4,
+"type": "word"
+},
+{
+"text": "Efendimiz'i",
+"start": 5.48,
+"end": 6.04,
+"type": "word"
+},
+{
+"text": "almakta",
+"start": 6.16,
+"end": 6.52,
+"type": "word"
+},
+{
+"text": "tereddüt",
+"start": 6.68,
+"end": 6.92,
+"type": "word"
+},
+{
+"text": "etti.",
+"start": 7.0,
+"end": 7.56,
+"type": "word"
+},
+{
+"text": "Halîme",
+"start": 7.98,
+"end": 8.38,
+"type": "word"
+},
+{
+"text": "de",
+"start": 8.46,
+"end": 8.62,
+"type": "word"
+},
+{
+"text": "önce",
+"start": 8.7,
+"end": 8.94,
+"type": "word"
+},
+{
+"text": "istemedi.",
+"start": 9.06,
+"end": 9.58,
+"type": "word"
+},
+{
+"text": "Ama",
+"start": 9.98,
+"end": 10.22,
+"type": "word"
+},
+{
+"text": "günler",
+"start": 10.38,
+"end": 10.7,
+"type": "word"
+},
+{
+"text": "geçti.",
+"start": 10.78,
+"end": 11.26,
+"type": "word"
+},
+{
+"text": "Yanındaki",
+"start": 11.74,
+"end": 12.14,
+"type": "word"
+},
+{
+"text": "kadınların",
+"start": 12.22,
+"end": 12.7,
+"type": "word"
+},
+{
+"text": "her",
+"start": 12.78,
+"end": 13.02,
+"type": "word"
+},
+{
+"text": "biri",
+"start": 13.1,
+"end": 13.34,
+"type": "word"
+},
+{
+"text": "emzireceği",
+"start": 13.42,
+"end": 13.98,
+"type": "word"
+},
+{
+"text": "birini",
+"start": 14.06,
+"end": 14.3,
+"type": "word"
+},
+{
+"text": "bulmuştu.",
+"start": 14.38,
+"end": 15.14,
+"type": "word"
+},
+{
+"text": "Bir",
+"start": 15.42,
+"end": 15.58,
+"type": "word"
+},
+{
+"text": "tek",
+"start": 15.7,
+"end": 15.82,
+"type": "word"
+},
+{
+"text": "Halîme",
+"start": 15.9,
+"end": 16.22,
+"type": "word"
+},
+{
+"text": "boş",
+"start": 16.3,
+"end": 16.46,
+"type": "word"
+},
+{
+"text": "kalmıştı.",
+"start": 16.54,
+"end": 17.34,
+"type": "word"
+},
+{
+"text": "Kocasına",
+"start": 17.76,
+"end": 18.32,
+"type": "word"
+},
+{
+"text": "şöyle",
+"start": 18.36,
+"end": 18.64,
+"type": "word"
+},
+{
+"text": "dedi:",
+"start": 18.72,
+"end": 18.96,
+"type": "word"
+},
+{
+"text": "\"Arkadaşlarımın",
+"start": 19.52,
+"end": 20.24,
+"type": "word"
+},
+{
+"text": "arasından",
+"start": 20.32,
+"end": 20.8,
+"type": "word"
+},
+{
+"text": "boş",
+"start": 20.88,
+"end": 21.04,
+"type": "word"
+},
+{
+"text": "dönmek",
+"start": 21.12,
+"end": 21.36,
+"type": "word"
+},
+{
+"text": "istemiyorum.",
+"start": 21.44,
+"end": 22.4,
+"type": "word"
+},
+{
+"text": "Gidip",
+"start": 22.44,
+"end": 22.72,
+"type": "word"
+},
+{
+"text": "onu",
+"start": 22.8,
+"end": 22.92,
+"type": "word"
+},
+{
+"text": "alacağım.\"",
+"start": 22.96,
+"end": 23.68,
+"type": "word"
+},
+{
+"text": "Hâris",
+"start": 24.1,
+"end": 24.5,
+"type": "word"
+},
+{
+"text": "de",
+"start": 24.58,
+"end": 24.66,
+"type": "word"
+},
+{
+"text": "\"Al\"",
+"start": 25.06,
+"end": 25.62,
+"type": "word"
+},
+{
+"text": "dedi.",
+"start": 25.7,
+"end": 26.5,
+"type": "word"
+},
+{
+"text": "\"Belki",
+"start": 26.58,
+"end": 26.9,
+"type": "word"
+},
+{
+"text": "Allah",
+"start": 26.98,
+"end": 27.22,
+"type": "word"
+},
+{
+"text": "onun",
+"start": 27.3,
+"end": 27.54,
+"type": "word"
+},
+{
+"text": "sayesinde",
+"start": 27.62,
+"end": 28.18,
+"type": "word"
+},
+{
+"text": "bize",
+"start": 28.26,
+"end": 28.42,
+"type": "word"
+},
+{
+"text": "bereket",
+"start": 28.54,
+"end": 28.82,
+"type": "word"
+},
+{
+"text": "verir.\"",
+"start": 28.9,
+"end": 29.38,
+"type": "word"
+},
+{
+"text": "Halîme,",
+"start": 29.88,
+"end": 30.6,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 30.72,
+"end": 31.04,
+"type": "word"
+},
+{
+"text": "Âmine'nin",
+"start": 31.08,
+"end": 31.64,
+"type": "word"
+},
+{
+"text": "evine",
+"start": 31.72,
+"end": 31.96,
+"type": "word"
+},
+{
+"text": "döndü",
+"start": 32.04,
+"end": 32.36,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 32.68,
+"end": 32.84,
+"type": "word"
+},
+{
+"text": "Efendimiz'i",
+"start": 32.92,
+"end": 33.48,
+"type": "word"
+},
+{
+"text": "kucağına",
+"start": 33.56,
+"end": 33.96,
+"type": "word"
+},
+{
+"text": "aldı.",
+"start": 34.08,
+"end": 34.36,
+"type": "word"
+}
+]
+}

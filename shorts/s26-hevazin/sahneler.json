@@ -1,0 +1,110 @@
+{
+ "tts": "shorts/s26-hevazin/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c010.jpg",
+   "z": [
+    1.0,
+    1.053
+   ],
+   "yazi": [
+    {
+     "metin": "SÜT KARDEŞLERİNİ",
+     "y": 320,
+     "boy": 110,
+     "an": -0.3
+    },
+    {
+     "metin": "UNUTTU MU?",
+     "y": 458,
+     "boy": 110,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c073.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c074.jpg",
+   "z": [
+    1.0,
+    1.033
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c075.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c076.jpg",
+   "z": [
+    1.055,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Buhârî",
+     "y": 250,
+     "boy": 62,
+     "renk": "sari",
+     "font": "Montserrat",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c077.jpg",
+   "z": [
+    1.0,
+    1.034
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c084.jpg",
+   "z": [
+    1.0,
+    1.034
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "col_ruzgari",
+   0,
+   -1,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   1,
+   0,
+   "hafif"
+  ]
+ ]
+}
