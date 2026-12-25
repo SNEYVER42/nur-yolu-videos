@@ -1,5 +1,6 @@
 # Nur Yolu 3. Bölüm "Çöldeki Yıllar" — YouTube başlık ve açıklamalar
 
+YouTube: https://youtu.be/azojzwvnuUA — 7 Ocak 2027 20:00 planlı (25.12.2026, Studio'da yüklendi)
 Video: https://github.com/SNEYVER42/nur-yolu-videos/releases/tag/b03 → `nur_yolu_b03.mp4` (2560x1440, ~8:18)
 Kapaklar (Studio "Test ve karşılaştır"): `tanitim/b03-thumb/k1.jpg` (Neden ayrı büyüdü?), `k2.jpg` ("Muhammed öldürüldü!"), `k3.jpg` (Onunla bereket geldi).
 Kural (Onur Naci/MrBeast analizi, kanal/onur-naci-analiz-2026-12-25.md): başlık ≤50 karakter, kapak ≤4 kelime, kapaktaki vaat ilk 10 sn'de.
