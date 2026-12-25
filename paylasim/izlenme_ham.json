@@ -82,26 +82,8 @@
 "v": 1
 }
 ],
-"plan_zaman": "2026-12-24T21:51+03:00",
+"plan_zaman": "2026-12-25T04:25+03:00",
 "plan": [
-{
-"d": "sent",
-"s": "youtube",
-"h": "NUR YOLU",
-"k": "6b2aa0b701be4a856cb420cf",
-"m": "Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyo",
-"f": "_MS9I7mU-pI",
-"t": "2026-12-24T20:00+03:00"
-},
-{
-"d": "sent",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyo",
-"f": "s03-sahibi.mp4",
-"t": "2026-12-24T20:30+03:00"
-},
 {
 "d": "scheduled",
 "s": "instagram",
@@ -182,6 +164,15 @@
 "m": "O sabah Kâbe'nin yanında bir haber yayıldı: Peygamber Efendimiz bir gecede Mekke",
 "f": "s17-sabah.mp4",
 "t": "2027-01-02T10:30+03:00"
+},
+{
+"d": "scheduled",
+"s": "instagram",
+"h": "nuryolutr",
+"k": "6b2a66a801be4a856cb03d63",
+"m": "Yarın pazartesi. Peygamber Efendimiz'e pazartesi orucu soruldu ve cevabı kendisi",
+"f": "s11-pazartesi.mp4",
+"t": "2027-01-03T20:30+03:00"
 }
 ],
 "profil": {
