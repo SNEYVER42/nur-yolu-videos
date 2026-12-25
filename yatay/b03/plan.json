@@ -84,7 +84,7 @@
     "kaynak": "",
     "ust": false,
     "boyut": 96,
-    "an": 0.05
+    "an": 0.85
    },
    "bas": 11.03,
    "altyazi": false,
@@ -164,7 +164,7 @@
     "kaynak": "",
     "ust": false,
     "boyut": 96,
-    "an": 0.1
+    "an": 0.85
    },
    "yakin": true,
    "bas": 18.49,
@@ -195,7 +195,7 @@
     "kaynak": "",
     "ust": false,
     "boyut": 96,
-    "an": 0.1
+    "an": 0.85
    },
    "yakin": true,
    "bas": 20.41,
@@ -226,7 +226,7 @@
     "kaynak": "",
     "ust": false,
     "boyut": 96,
-    "an": 0.1
+    "an": 0.85
    },
    "yakin": true,
    "bas": 23.01,
@@ -257,7 +257,7 @@
     "kaynak": "",
     "ust": false,
     "boyut": 96,
-    "an": 0.1
+    "an": 0.85
    },
    "yakin": true,
    "bas": 25.37,
@@ -1158,7 +1158,8 @@
     "alt_boyut": 64,
     "baslik": "Süt kardeşliği",
     "alt": "nesep bağı gibi",
-    "seed": 9
+    "seed": 9,
+    "gec": 0.8
    },
    "bas": 245.42,
    "altyazi": false,
@@ -1185,7 +1186,8 @@
     "alt_boyut": 64,
     "baslik": "İki yıl sonra",
     "alt": "Benî Sa'd yurdu · Mekke",
-    "seed": 11
+    "seed": 11,
+    "gec": 0.8
    },
    "bas": 253.81,
    "altyazi": false,
@@ -1422,7 +1424,7 @@
     "kaynak": "Müslim, Îmân 261",
     "ust": false,
     "boyut": 70,
-    "an": 0.3
+    "an": 0.85
    },
    "bas": 317.62,
    "altyazi": false,
@@ -1477,7 +1479,7 @@
     "kaynak": "Müslim, Îmân 261",
     "ust": false,
     "boyut": 70,
-    "an": 0.3
+    "an": 0.85
    },
    "bas": 333.54,
    "altyazi": false,
@@ -1508,7 +1510,7 @@
     "kaynak": "Müslim, Îmân 261",
     "ust": false,
     "boyut": 70,
-    "an": 0.3
+    "an": 0.85
    },
    "bas": 340.42,
    "altyazi": false,
@@ -1522,7 +1524,8 @@
     "alt_boyut": 64,
     "baslik": "Enes bin Mâlik",
     "alt": "Peygamber Efendimiz'e on yıl hizmet eden sahabi",
-    "seed": 13
+    "seed": 13,
+    "gec": 0.8
    },
    "bas": 349.09,
    "altyazi": false,
@@ -1537,7 +1540,8 @@
     "baslik": "“Ben o iğnenin izini göğsünde görürdüm.”",
     "alt": "Enes bin Mâlik · Müslim, Îmân 261",
     "boyut": 84,
-    "seed": 13
+    "seed": 13,
+    "gec": 0.8
    },
    "bas": 351.52,
    "altyazi": false,
@@ -1853,7 +1857,8 @@
     "alt_boyut": 64,
     "baslik": "1 · Mekke'nin âdeti",
     "alt": "sütanne",
-    "seed": 19
+    "seed": 19,
+    "gec": 0.8
    },
    "bas": 430.43,
    "altyazi": false,
@@ -1867,7 +1872,8 @@
     "alt_boyut": 64,
     "baslik": "2 · Halîme'nin isteği",
     "alt": "Hz. Âmine'nin izni",
-    "seed": 19
+    "seed": 19,
+    "gec": 0.8
    },
    "bas": 436.27,
    "altyazi": false,
@@ -1881,7 +1887,8 @@
     "alt_boyut": 64,
     "baslik": "3 · O gün",
     "alt": "ayrılık bitti, Efendimiz annesine döndü",
-    "seed": 19
+    "seed": 19,
+    "gec": 0.8
    },
    "bas": 441.95,
    "altyazi": false,
@@ -1969,7 +1976,8 @@
     "alt_boyut": 64,
     "baslik": "Esirler geri verildi",
     "alt": "Buhârî, Vekâlet 7",
-    "seed": 21
+    "seed": 21,
+    "gec": 0.8
    },
    "bas": 467.21,
    "altyazi": false,

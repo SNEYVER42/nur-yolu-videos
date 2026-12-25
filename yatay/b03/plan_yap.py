@@ -206,6 +206,14 @@ for i, (cap, s, gec) in enumerate(P):
     sahneler.append(s)
 for a, b in zip(sahneler, sahneler[1:]):
     a["son"] = b["bas"]
+# iki yazılı sahne arka arkaya: yeni yazı geçiş (0,8 sn) bitince çıksın (kullanıcı 25.12: yazılar üst üste biniyordu)
+yazili = lambda s: s.get("fonk") in ("alinti", "kart") or s.get("tip") == "param"
+for a, b in zip(sahneler, sahneler[1:]):
+    if yazili(a) and b.get("gecis") == "yumusak":
+        if b.get("fonk") == "alinti":
+            b["p"]["an"] = max(b["p"]["an"], 0.85)
+        elif b.get("fonk") == "kart":
+            b["p"]["gec"] = 0.8
 sahneler[-1]["son"] = SURE
 
 # denetim: süre, tekrar, yasaklı görsel, klip uzunluğu, girişte en çok 4 sn'de bir kare değişimi

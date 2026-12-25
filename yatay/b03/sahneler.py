@@ -6,7 +6,12 @@ import gorsel
 _K = os.path.dirname(os.path.abspath(__file__))
 _s = importlib.util.spec_from_file_location("b01_sahneler", os.path.join(_K, "..", "b01", "sahneler.py"))
 _b1 = importlib.util.module_from_spec(_s); _s.loader.exec_module(_b1)
-kart, CX = _b1.kart, _b1.CX
+CX = _b1.CX
+
+
+def kart(c, t, d, p):
+    """B1 kartı; p["gec"]: yazı gecikmesi (önceki sahnenin yazısıyla geçişte üst üste binmesin)"""
+    _b1.kart(c, max(t - p.get("gec", 0), 0), d, p)
 _G = {}
 
 
