@@ -10,7 +10,7 @@
    "dosya": "gorsel/x4/c046.jpg",
    "z": [
     1.0,
-    1.054
+    1.048
    ],
    "yazi": [
     {
@@ -126,6 +126,19 @@
      "renk": "sari",
      "font": "Montserrat",
      "an": 0.4
+    },
+    {
+     "metin": "TAMAMI",
+     "y": 330,
+     "boy": 150,
+     "an": 1
+    },
+    {
+     "metin": "3. BÖLÜMDE",
+     "y": 518,
+     "boy": 140,
+     "an": 1,
+     "renk": "sari"
     }
    ]
   }

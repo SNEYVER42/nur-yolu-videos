@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """3. bölümden (Çöldeki Yıllar) kesilen Shorts'lar s22–s29. Kullanım: python3 shorts/plan_b3.py [--kapak] [ad ...]
 Yeni ses yok. Her cümleye, B3 planında o anda ekranda olan Gemini görseli verilir (görsel olmayan anlarda en yakın kullanılmamış görsel).
-Kurallar: 30–50 sn, ilk cümle kısa ve olayla başlar, 1 sn görüntü + ortam sesiyle açılır (25.12.2026)."""
+Kurallar: 30–50 sn, ilk cümle kısa ve olayla başlar, 0,5 sn görüntü + ortam sesiyle açılır, ilk kare = kapak, soru ilk kareden ekranda, sonda TAMAMI 3. BÖLÜMDE (25.12.2026, shorts-izlenme-kurallari.md)."""
 import json, os, re, sys
 import plan_b1 as o
 from plan_b2 import soru, kay, PLAN
@@ -50,9 +50,11 @@ for ad, (a, b, sr) in L.items():
         for k, (kaynak, j) in KAY.items():
             if m.startswith(k) and i:
                 ek = kay(kaynak)
+        if i == len(cs) - 1:  # MrBeast kuralı: sonda tek kısa çağrı (bölüme yönlendirme)
+            ek = {"yazi": ek.get("yazi", []) + [{"metin": "TAMAMI", "y": 330, "boy": 150, "an": 1}, {"metin": "3. BÖLÜMDE", "y": 518, "boy": 140, "an": 1, "renk": "sari"}]}
         sahne.append((m, g, ek))
     o.KADRAJ[ad] = {g: (.5, 1, .5) for g in kul}
-    o.P[ad] = dict(kesim=[[cs[0][0], cs[-1][1]]], sahne=sahne, efekt=EF, kapak=(kul[0], list(sr)), plan=PLAN, bas=1.0)
+    o.P[ad] = dict(kesim=[[cs[0][0], cs[-1][1]]], sahne=sahne, efekt=EF, kapak=(kul[0], list(sr)), plan=PLAN, bas=0.5)
     sure = cs[-1][1] - cs[0][0] + 1
     assert 28 <= sure <= 52, (ad, sure)
 
