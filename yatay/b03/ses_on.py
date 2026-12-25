@@ -1,6 +1,6 @@
-"""Seslendirmenin başına 2,0 sn sessizlik ekler (videolar doğrudan sesle başlamaz). Bir kez çalışır: ses.mp3 + ses.json yerinde değişir."""
+"""Seslendirmenin başına 0,5 sn sessizlik ekler (videolar doğrudan sesle başlamaz). Bir kez çalışır: ses.mp3 + ses.json yerinde değişir."""
 import json, os, subprocess
-K = os.path.dirname(os.path.abspath(__file__)); ON = 2.0
+K = os.path.dirname(os.path.abspath(__file__)); ON = 0.5
 d = json.load(open(f"{K}/ses.json"))
 assert d["words"][0]["start"] < 0.5, "zaten kaydırılmış"
 for w in d["words"]:

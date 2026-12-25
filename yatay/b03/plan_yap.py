@@ -1,4 +1,4 @@
-"""B3 plan.json + fon.mp3 üretir. Sahne sınırları seslendirmedeki kelime başlarına bağlanır (ses.json başta 2,0 sn sessiz).
+"""B3 plan.json + fon.mp3 üretir. Sahne sınırları seslendirmedeki kelime başlarına bağlanır (ses.json başta 0,5 sn sessiz).
 Kullanım: python3 yatay/b03/plan_yap.py"""
 import json, os, re, subprocess, wave
 import numpy as np
@@ -76,8 +76,7 @@ def ayet(ar, meal, kaynak, **ek):
 
 
 P = [
-    (None, k(1), "kes"),  # 0–2 sn sessiz açılış: c001 klibi geniş
-    ("Peygamber Efendimiz neden", gz(1, (1.12, 1.18)), "kes"),  # 2,0–5,5: c001 daha yakın kadraj
+    (None, k(1), "kes"),  # 0,5 sn sessiz açılış + başlık sorusu k1 üstünde (kullanıcı 25.12: 2 sn çok uzun)
     ("Bir gün çölde", k(2), "kes"),
     ("Bağırıyorlardı", alinti(3, "Bağırıyorlardı", ["“Muhammed öldürüldü!”"], "", an_sabit=0.9, boyut=96), "kes"),  # ilk 30 sn yazı vurgusu
     ("O gün ne oldu", alinti(4, "O gün", ["O gün ne oldu?"], "", an_sabit=0.05, boyut=96), "kes"),
@@ -122,7 +121,9 @@ P = [
     ("Kafile çöle", g(33), "karar"),
     ("Gelirken herkesi", k(7), None),  # k7: merkep kafilenin önüne geçiyor (k3 yönü tersti)
     ("Yol arkadaşları", g(35), None),
+    ("Halîme Evet dedi", g(79), None),  # 8 sn+ sahneler yeni görselle bölündü (25.12)
     ("Benî Sa'd, Hevâzin", g(38), "karar"),
+    ("Mekke'nin doğusunda, Evtâs", g(80), None),
     ("Kıtlık orada da", g(39), None),
     ("onun koyunları tok", k(4), "kes"),
     ("Komşuların koyunları", g(41), "kes"),
@@ -163,12 +164,15 @@ P = [
     ("Allah bu yeri", kart(baslik="“Şeytanın payı”", alt="âlimlerin açıklaması", seed=15), None),
     ("Sahih kaynaklara göre Efendimiz'in kalbi", g(65), "karar"),
     ("Halîme ile Hâris çok", g(67), "karar"),
+    ("Efendimiz'in başına bir şey", g(81), None),
     ("Efendimiz o sırada", kart(baslik="4–5 yaş", alt="Mekke'ye dönüş", seed=17), None),
     ("Siyer kaynakları Mekke'deki", g(68), None),  # yeni c068 (nur, arkadan)
     ("Hz. Âmine şaşırdı", g(69), None),
+    ("Halîme önce açık", g(82), None),
     ("Hz. Âmine üsteleyince", g(53), None),
     ("Hz. Âmine sordu", g(71), None),
     ("Hz. Âmine'nin cevabı", g(72), None),
+    ("Benim oğlumun büyük", g(83), None),
     ("Şimdi baştaki", kart(baslik="Neden annesinden ayrı büyüdü?", boyut=84, seed=19), "karar"),
     ("Peygamber Efendimiz'in annesinden ayrı", kart(baslik="1 · Mekke'nin âdeti", alt="sütanne", seed=19), None),
     ("Bu ayrılığın uzaması", kart(baslik="2 · Halîme'nin isteği", alt="Hz. Âmine'nin izni", seed=19), None),
@@ -182,6 +186,7 @@ P = [
     ("Efendimiz artık annesinin", g(76), "karar"),
     ("Bu bölümde sizi", kart(baslik="Sizi en çok hangi an etkiledi?", alt="yorumlara yazın", seed=31, boyut=84), None),
     ("Bir sonraki bölümde", g(77), None),
+    ("Nur Yolu'nda buluşmak", g(84), None),
 ]
 
 sahneler, T = [], {}
