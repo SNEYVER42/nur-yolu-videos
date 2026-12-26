@@ -170,7 +170,7 @@
 "u": "2026-12-26T16:47:01.003Z"
 }
 ],
-"plan_zaman": "2026-12-26T20:00+03:00",
+"plan_zaman": "2026-12-26T20:37+03:00",
 "plan": [
 {
 "d": "error",
@@ -192,11 +192,21 @@
 "t": "2026-12-26T19:34+03:00"
 },
 {
-"d": "scheduled",
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Abdülmuttalib bir oğlunu kurban etmeye söz vermişti. Kura, Abdullah'a çıktı.\n\nOn",
+"f": "EBsY28hRTBA",
+"t": "2026-12-26T20:00+03:00"
+},
+{
+"d": "error",
 "s": "instagram",
 "h": "nuryolutr",
 "k": "6b2a66a801be4a856cb03d63",
 "m": "Abdülmuttalib bir oğlunu kurban etmeye söz vermişti. Kura, Abdullah'a çıktı.\n\nOn",
+"n": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
 "f": "s05-100-deve.mp4",
 "t": "2026-12-26T20:30+03:00"
 },
