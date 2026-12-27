@@ -1,5 +1,5 @@
 {
-"zaman": "2026-12-26T20:00+03:00",
+"zaman": "2026-12-27T07:00+03:00",
 "gonderi": [
 {
 "id": "6b2aa0b9779486aad1eae32a",
@@ -110,18 +110,6 @@
 "u": "2026-12-26T04:49:16.834Z"
 },
 {
-"id": "6b2aac2ace5e57795044cb52",
-"k": "6b2a66a801be4a856cb03d63",
-"s": "instagram",
-"h": "nuryolutr",
-"m": "Kâbe'yi yıkmaya gelen Ebrehe, Abdülmuttalib'in Kâbe hakkında konuşmasını bekliyordu. O ise yalnızca develerini istedi.\n\nVe yüzyıllardır anlatılan cevabı verdi: \"Ben develerin sahibiyim. O evin de bir ",
-"f": "s03-sahibi.mp4",
-"t": "2026-12-24T20:35+03:00",
-"v": 0,
-"l": "https://www.instagram.com/reel/DhVv4j1OutL/",
-"u": "2026-12-22T16:58:18.956Z"
-},
-{
 "id": "6b2fef84a1cd7b509e1001e2",
 "k": "6b2a66c401be4a856cb04123",
 "s": "tiktok",
@@ -168,9 +156,21 @@
 "v": 15,
 "l": "https://www.tiktok.com/@nuryolutr/video/7723651998750346514?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
 "u": "2026-12-26T16:47:01.003Z"
+},
+{
+"id": "6b2ff33d9f18dac905dbc0c5",
+"k": "6b2aa0b701be4a856cb420cf",
+"s": "youtube",
+"h": "NUR YOLU",
+"m": "Abdülmuttalib bir oğlunu kurban etmeye söz vermişti. Kura, Abdullah'a çıktı.\n\nOn deveyle başladılar, onar onar artırdılar. Kura her defasında yine Abdullah'ı gösterdi. Peki yüz deve yetecek miydi?\n\nHi",
+"f": "",
+"t": "2026-12-26T20:00+03:00",
+"v": 0,
+"l": "https://www.youtube.com/shorts/EBsY28hRTBA",
+"u": "2026-12-26T17:02:53.699Z"
 }
 ],
-"plan_zaman": "2026-12-27T00:58+03:00",
+"plan_zaman": "2026-12-27T07:00+03:00",
 "plan": [
 {
 "d": "error",
