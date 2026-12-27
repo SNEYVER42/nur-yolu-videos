@@ -59,7 +59,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 Zemzem kuyusu kapatıldı ve yeri zamanla unutuldu.
 
-Yüzyıllar sonra Abdülmuttalib bir rüya gördü, kazmayı eline aldı. Kureyş itiraz etti, o vazgeçmedi. Ve bir gün kazmanın ucu eski taşlara çarptı.
+Yüzyıllar sonra Abdülmuttalib bir rüya gördü, kazmayı eline aldı. Kureyş itiraz etti, o vazgeçmedi. Sonunda kazması kuyunun eski taşlarına değdi.
 
 Kaynak: İbn Hişâm, es-Sîre
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
@@ -85,7 +85,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 Bir anne, susuz kalan bebeği için iki tepe arasında yedi kez gidip geldi.
 
-Bugün hac ve umrede yapılan sa'y, Hz. Hacer'in tevekkül ve gayretle dolu bu koşusunun hatırasıdır. Ve o vadide Zemzem fışkırdı.
+Bugün hac ve umrede yapılan sa'y, Hz. Hacer'in bu koşusundan kaldı. Zemzem de o vadide çıktı.
 
 Kaynak: Buhârî, 3364
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
@@ -137,7 +137,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 Bizans imparatoru Herakleios, Peygamber Efendimiz'i o gün ona karşı savaşan Ebû Süfyân'a sordu: "Onu hiç yalancılıkla suçladınız mı?"
 
-Cevap tek kelimeydi: Hayır. İmparatorun buna verdiği karşılık Sahih Buhârî'de anlatılır.
+Ebû Süfyân "Hayır" dedi. İmparatorun buna verdiği karşılık Sahih Buhârî'de anlatılır.
 
 Kaynak: Buhârî, Bed'ü'l-vahy 6
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
@@ -189,7 +189,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 Peygamber Efendimiz neden annesinin yanında değil, çölde büyüdü? Mekke'nin eski bir geleneği vardı: açık hava ve duru bir Arapça.
 
-Bu bir terk ediş değildi; bir annenin, evladının iyiliği için kabul ettiği bir ayrılıktı.
+Hz. Âmine, evladının iyiliği için bu ayrılığa razı oldu.
 
 Kaynak: İbn Hişâm, es-Sîre
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
@@ -258,7 +258,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 Bazıları koşup Hz. Ebû Bekir'e gitti: "Arkadaşın bir gecede Kudüs'e gidip döndüğünü söylüyor."
 
-Cevabı tarihe geçti: "O söylediyse, doğrudur." Bu yüzden es-Sıddîk, yani tereddütsüz doğrulayan diye anıldı.
+Cevabı şu oldu: "O söylediyse, doğrudur." Bu yüzden es-Sıddîk, yani tereddütsüz doğrulayan diye anıldı.
 
 Kaynak: İbn Hişâm, es-Sîre; Hâkim, Müstedrek 4407
 Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
