@@ -399,391 +399,379 @@
 {
 "text": "Lalu",
 "start": 30.52,
-"end": 30.92,
-"type": "word"
-},
-{
-"text": "ia",
-"start": 31.08,
-"end": 31.24,
-"type": "word"
-},
-{
-"text": "berlari",
-"start": 31.36,
-"end": 31.72,
+"end": 30.84,
 "type": "word"
 },
 {
 "text": "ke",
-"start": 31.8,
-"end": 31.88,
+"start": 30.92,
+"end": 31.0,
 "type": "word"
 },
 {
 "text": "Marwah.",
-"start": 32.0,
-"end": 32.44,
+"start": 31.12,
+"end": 31.64,
 "type": "word"
 },
 {
 "text": "Tetap",
-"start": 32.84,
-"end": 33.24,
+"start": 32.04,
+"end": 32.52,
 "type": "word"
 },
 {
 "text": "tak",
-"start": 33.28,
-"end": 33.4,
+"start": 32.56,
+"end": 32.68,
 "type": "word"
 },
 {
 "text": "ada",
-"start": 33.48,
-"end": 33.56,
+"start": 32.8,
+"end": 32.92,
 "type": "word"
 },
 {
 "text": "siapa",
-"start": 33.64,
-"end": 33.96,
+"start": 32.96,
+"end": 33.24,
 "type": "word"
 },
 {
 "text": "pun.",
-"start": 34.12,
-"end": 34.6,
+"start": 33.32,
+"end": 33.88,
 "type": "word"
 },
 {
 "text": "Berharap",
-"start": 34.82,
-"end": 35.3,
+"start": 34.18,
+"end": 34.66,
 "type": "word"
 },
 {
 "text": "menemukan",
-"start": 35.34,
-"end": 35.78,
+"start": 34.7,
+"end": 35.14,
 "type": "word"
 },
 {
 "text": "air,",
-"start": 35.86,
-"end": 36.5,
+"start": 35.22,
+"end": 35.86,
 "type": "word"
 },
 {
 "text": "ia",
-"start": 36.58,
-"end": 36.74,
+"start": 35.94,
+"end": 36.1,
 "type": "word"
 },
 {
 "text": "bolak-balik",
-"start": 36.82,
-"end": 37.46,
+"start": 36.18,
+"end": 36.82,
 "type": "word"
 },
 {
 "text": "di",
-"start": 37.5,
-"end": 37.54,
+"start": 36.86,
+"end": 36.9,
 "type": "word"
 },
 {
 "text": "antara",
-"start": 37.62,
-"end": 37.94,
+"start": 36.98,
+"end": 37.3,
 "type": "word"
 },
 {
 "text": "dua",
-"start": 38.1,
-"end": 38.26,
+"start": 37.46,
+"end": 37.62,
 "type": "word"
 },
 {
 "text": "bukit",
-"start": 38.34,
-"end": 38.58,
+"start": 37.7,
+"end": 37.94,
 "type": "word"
 },
 {
 "text": "itu",
-"start": 38.66,
-"end": 38.98,
+"start": 38.02,
+"end": 38.34,
 "type": "word"
 },
 {
 "text": "tujuh",
-"start": 39.22,
-"end": 39.54,
+"start": 38.58,
+"end": 38.9,
 "type": "word"
 },
 {
 "text": "kali.",
-"start": 39.62,
-"end": 40.26,
+"start": 38.98,
+"end": 39.62,
 "type": "word"
 },
 {
 "text": "Sa'i",
-"start": 40.48,
-"end": 40.96,
+"start": 39.84,
+"end": 40.32,
 "type": "word"
 },
 {
 "text": "yang",
-"start": 41.04,
-"end": 41.12,
+"start": 40.4,
+"end": 40.48,
 "type": "word"
 },
 {
 "text": "dilakukan",
-"start": 41.16,
-"end": 41.68,
+"start": 40.52,
+"end": 41.04,
 "type": "word"
 },
 {
 "text": "dalam",
-"start": 41.72,
-"end": 41.92,
+"start": 41.08,
+"end": 41.28,
 "type": "word"
 },
 {
 "text": "haji",
-"start": 42.08,
-"end": 42.4,
+"start": 41.44,
+"end": 41.76,
 "type": "word"
 },
 {
 "text": "dan",
-"start": 42.48,
-"end": 42.56,
+"start": 41.84,
+"end": 41.92,
 "type": "word"
 },
 {
 "text": "umrah",
-"start": 42.72,
-"end": 43.12,
+"start": 42.08,
+"end": 42.48,
 "type": "word"
 },
 {
 "text": "hari",
-"start": 43.2,
-"end": 43.44,
+"start": 42.56,
+"end": 42.8,
 "type": "word"
 },
 {
 "text": "ini",
-"start": 43.6,
-"end": 44.0,
+"start": 42.96,
+"end": 43.36,
 "type": "word"
 },
 {
 "text": "adalah",
-"start": 44.22,
-"end": 44.62,
+"start": 43.58,
+"end": 43.98,
 "type": "word"
 },
 {
 "text": "kenangan",
-"start": 44.7,
-"end": 45.02,
+"start": 44.06,
+"end": 44.38,
 "type": "word"
 },
 {
 "text": "lari",
-"start": 45.1,
-"end": 45.34,
+"start": 44.46,
+"end": 44.7,
 "type": "word"
 },
 {
 "text": "sang",
-"start": 45.38,
-"end": 45.58,
+"start": 44.74,
+"end": 44.94,
 "type": "word"
 },
 {
 "text": "ibu",
-"start": 45.66,
-"end": 46.06,
+"start": 45.02,
+"end": 45.42,
 "type": "word"
 },
 {
 "text": "yang",
-"start": 46.22,
-"end": 46.38,
+"start": 45.58,
+"end": 45.74,
 "type": "word"
 },
 {
 "text": "penuh",
-"start": 46.54,
-"end": 46.86,
+"start": 45.9,
+"end": 46.22,
 "type": "word"
 },
 {
 "text": "tawakal.",
-"start": 46.94,
-"end": 47.9,
+"start": 46.3,
+"end": 47.26,
 "type": "word"
 },
 {
 "text": "Saat",
-"start": 48.12,
-"end": 48.44,
+"start": 47.48,
+"end": 47.8,
 "type": "word"
 },
 {
 "text": "berada",
-"start": 48.52,
-"end": 48.84,
+"start": 47.88,
+"end": 48.2,
 "type": "word"
 },
 {
 "text": "di",
-"start": 48.92,
-"end": 49.0,
+"start": 48.28,
+"end": 48.36,
 "type": "word"
 },
 {
 "text": "Marwah,",
-"start": 49.12,
-"end": 49.88,
+"start": 48.48,
+"end": 49.24,
 "type": "word"
 },
 {
 "text": "Hajar",
-"start": 49.96,
-"end": 50.28,
+"start": 49.32,
+"end": 49.64,
 "type": "word"
 },
 {
 "text": "mendengar",
-"start": 50.36,
-"end": 50.76,
+"start": 49.72,
+"end": 50.12,
 "type": "word"
 },
 {
 "text": "sebuah",
-"start": 50.84,
-"end": 51.16,
+"start": 50.2,
+"end": 50.52,
 "type": "word"
 },
 {
 "text": "suara.",
-"start": 51.24,
-"end": 52.04,
+"start": 50.6,
+"end": 51.4,
 "type": "word"
 },
 {
 "text": "Saat",
-"start": 52.26,
-"end": 52.58,
+"start": 51.62,
+"end": 51.94,
 "type": "word"
 },
 {
 "text": "kembali",
-"start": 52.62,
-"end": 52.98,
+"start": 51.98,
+"end": 52.34,
 "type": "word"
 },
 {
 "text": "ke",
-"start": 53.02,
-"end": 53.06,
+"start": 52.38,
+"end": 52.42,
 "type": "word"
 },
 {
 "text": "bayinya,",
-"start": 53.14,
-"end": 54.1,
+"start": 52.5,
+"end": 53.46,
 "type": "word"
 },
 {
 "text": "dari",
-"start": 54.18,
-"end": 54.34,
+"start": 53.54,
+"end": 53.7,
 "type": "word"
 },
 {
 "text": "tanah",
-"start": 54.5,
-"end": 54.74,
+"start": 53.86,
+"end": 54.1,
 "type": "word"
 },
 {
 "text": "yang",
-"start": 54.82,
-"end": 54.9,
+"start": 54.18,
+"end": 54.26,
 "type": "word"
 },
 {
 "text": "digali",
-"start": 54.98,
-"end": 55.54,
+"start": 54.34,
+"end": 54.9,
 "type": "word"
 },
 {
 "text": "malaikat",
-"start": 55.62,
-"end": 56.1,
+"start": 54.98,
+"end": 55.46,
 "type": "word"
 },
 {
 "text": "Allah,",
-"start": 56.18,
-"end": 56.9,
+"start": 55.54,
+"end": 56.26,
 "type": "word"
 },
 {
 "text": "ia",
-"start": 57.2,
-"end": 57.44,
+"start": 56.56,
+"end": 56.8,
 "type": "word"
 },
 {
 "text": "melihat",
-"start": 57.52,
-"end": 57.84,
+"start": 56.88,
+"end": 57.2,
 "type": "word"
 },
 {
 "text": "air",
-"start": 58.0,
-"end": 58.24,
+"start": 57.36,
+"end": 57.6,
 "type": "word"
 },
 {
 "text": "memancar.",
-"start": 58.32,
-"end": 59.28,
+"start": 57.68,
+"end": 58.64,
 "type": "word"
 },
 {
 "text": "Air",
-"start": 59.58,
-"end": 59.82,
+"start": 58.94,
+"end": 59.18,
 "type": "word"
 },
 {
 "text": "itu",
-"start": 59.9,
-"end": 60.3,
+"start": 59.26,
+"end": 59.66,
 "type": "word"
 },
 {
 "text": "adalah",
-"start": 60.38,
-"end": 60.78,
+"start": 59.74,
+"end": 60.14,
 "type": "word"
 },
 {
 "text": "Zamzam.",
-"start": 60.94,
-"end": 61.82,
+"start": 60.3,
+"end": 61.18,
 "type": "word"
 }
 ]

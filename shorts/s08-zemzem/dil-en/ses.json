@@ -435,355 +435,331 @@
 {
 "text": "Hoping",
 "start": 30.1,
-"end": 30.42,
+"end": 30.5,
 "type": "word"
 },
 {
-"text": "to",
-"start": 30.5,
-"end": 30.58,
-"type": "word"
-},
-{
-"text": "find",
-"start": 30.66,
-"end": 30.9,
+"text": "for",
+"start": 30.58,
+"end": 30.66,
 "type": "word"
 },
 {
 "text": "water,",
-"start": 30.98,
+"start": 30.74,
+"end": 31.38,
+"type": "word"
+},
+{
+"text": "she",
+"start": 31.46,
 "end": 31.62,
 "type": "word"
 },
 {
-"text": "she",
-"start": 31.7,
+"text": "ran",
+"start": 31.74,
 "end": 31.86,
 "type": "word"
 },
 {
-"text": "went",
-"start": 31.98,
-"end": 32.1,
-"type": "word"
-},
-{
-"text": "back",
-"start": 32.18,
-"end": 32.34,
-"type": "word"
-},
-{
-"text": "and",
-"start": 32.42,
-"end": 32.58,
-"type": "word"
-},
-{
-"text": "forth",
-"start": 32.74,
-"end": 32.9,
-"type": "word"
-},
-{
 "text": "between",
-"start": 32.98,
-"end": 33.3,
+"start": 31.94,
+"end": 32.26,
 "type": "word"
 },
 {
 "text": "the",
-"start": 33.38,
-"end": 33.46,
+"start": 32.34,
+"end": 32.42,
 "type": "word"
 },
 {
 "text": "two",
-"start": 33.54,
-"end": 33.7,
+"start": 32.5,
+"end": 32.66,
 "type": "word"
 },
 {
 "text": "hills",
-"start": 33.78,
-"end": 34.26,
+"start": 32.74,
+"end": 33.22,
 "type": "word"
 },
 {
 "text": "seven",
-"start": 34.42,
-"end": 34.74,
+"start": 33.3,
+"end": 33.62,
 "type": "word"
 },
 {
 "text": "times.",
-"start": 34.82,
-"end": 35.7,
+"start": 33.7,
+"end": 34.58,
 "type": "word"
 },
 {
 "text": "The",
-"start": 35.92,
-"end": 36.08,
+"start": 34.8,
+"end": 34.96,
 "type": "word"
 },
 {
 "text": "sa'y",
-"start": 36.16,
-"end": 36.48,
+"start": 35.04,
+"end": 35.36,
 "type": "word"
 },
 {
 "text": "performed",
-"start": 36.56,
-"end": 36.96,
+"start": 35.44,
+"end": 35.84,
 "type": "word"
 },
 {
 "text": "today",
-"start": 37.2,
-"end": 37.44,
+"start": 36.08,
+"end": 36.32,
 "type": "word"
 },
 {
 "text": "in",
-"start": 37.52,
-"end": 37.6,
+"start": 36.4,
+"end": 36.48,
 "type": "word"
 },
 {
 "text": "Hajj",
-"start": 37.76,
-"end": 38.16,
+"start": 36.64,
+"end": 37.04,
 "type": "word"
 },
 {
 "text": "and",
-"start": 38.24,
-"end": 38.32,
+"start": 37.12,
+"end": 37.2,
 "type": "word"
 },
 {
 "text": "Umrah",
-"start": 38.4,
-"end": 39.12,
+"start": 37.28,
+"end": 38.0,
 "type": "word"
 },
 {
 "text": "recalls",
-"start": 39.34,
-"end": 39.9,
+"start": 38.22,
+"end": 38.78,
 "type": "word"
 },
 {
 "text": "this",
-"start": 39.98,
-"end": 40.14,
+"start": 38.86,
+"end": 39.02,
 "type": "word"
 },
 {
 "text": "mother's",
-"start": 40.22,
-"end": 40.62,
+"start": 39.1,
+"end": 39.5,
 "type": "word"
 },
 {
 "text": "run",
-"start": 40.7,
-"end": 40.94,
+"start": 39.58,
+"end": 39.82,
 "type": "word"
 },
 {
 "text": "of",
-"start": 41.02,
-"end": 41.1,
+"start": 39.9,
+"end": 39.98,
 "type": "word"
 },
 {
 "text": "trust",
-"start": 41.18,
-"end": 41.66,
+"start": 40.06,
+"end": 40.54,
 "type": "word"
 },
 {
 "text": "and",
-"start": 41.74,
-"end": 41.9,
+"start": 40.62,
+"end": 40.78,
 "type": "word"
 },
 {
 "text": "effort.",
-"start": 41.98,
-"end": 42.62,
+"start": 40.86,
+"end": 41.5,
 "type": "word"
 },
 {
 "text": "While",
-"start": 42.84,
-"end": 43.16,
+"start": 41.72,
+"end": 42.04,
 "type": "word"
 },
 {
 "text": "at",
-"start": 43.24,
-"end": 43.32,
+"start": 42.12,
+"end": 42.2,
 "type": "word"
 },
 {
 "text": "Marwa,",
-"start": 43.4,
-"end": 44.2,
+"start": 42.28,
+"end": 43.08,
 "type": "word"
 },
 {
 "text": "Hagar",
-"start": 44.28,
-"end": 44.76,
+"start": 43.16,
+"end": 43.64,
 "type": "word"
 },
 {
 "text": "heard",
-"start": 44.84,
-"end": 45.0,
+"start": 43.72,
+"end": 43.88,
 "type": "word"
 },
 {
 "text": "a",
-"start": 45.08,
-"end": 45.12,
+"start": 43.96,
+"end": 44.0,
 "type": "word"
 },
 {
 "text": "voice.",
-"start": 45.16,
-"end": 45.96,
+"start": 44.04,
+"end": 44.84,
 "type": "word"
 },
 {
 "text": "Back",
-"start": 46.18,
-"end": 46.42,
+"start": 45.06,
+"end": 45.3,
 "type": "word"
 },
 {
 "text": "at",
-"start": 46.5,
-"end": 46.58,
+"start": 45.38,
+"end": 45.46,
 "type": "word"
 },
 {
 "text": "her",
-"start": 46.66,
-"end": 46.74,
+"start": 45.54,
+"end": 45.62,
 "type": "word"
 },
 {
 "text": "baby's",
-"start": 46.9,
-"end": 47.22,
+"start": 45.78,
+"end": 46.1,
 "type": "word"
 },
 {
 "text": "side,",
-"start": 47.42,
-"end": 47.86,
+"start": 46.3,
+"end": 46.74,
 "type": "word"
 },
 {
 "text": "where",
-"start": 47.98,
-"end": 48.1,
+"start": 46.86,
+"end": 46.98,
 "type": "word"
 },
 {
 "text": "Allah's",
-"start": 48.18,
-"end": 48.58,
+"start": 47.06,
+"end": 47.46,
 "type": "word"
 },
 {
 "text": "angel",
-"start": 48.74,
-"end": 49.06,
+"start": 47.62,
+"end": 47.94,
 "type": "word"
 },
 {
 "text": "had",
-"start": 49.14,
-"end": 49.3,
+"start": 48.02,
+"end": 48.18,
 "type": "word"
 },
 {
 "text": "dug",
-"start": 49.38,
-"end": 49.54,
+"start": 48.26,
+"end": 48.42,
 "type": "word"
 },
 {
 "text": "the",
-"start": 49.62,
-"end": 49.66,
+"start": 48.5,
+"end": 48.54,
 "type": "word"
 },
 {
 "text": "ground,",
-"start": 49.7,
-"end": 50.5,
+"start": 48.58,
+"end": 49.38,
 "type": "word"
 },
 {
 "text": "she",
-"start": 50.72,
-"end": 50.96,
+"start": 49.6,
+"end": 49.84,
 "type": "word"
 },
 {
 "text": "saw",
-"start": 51.0,
-"end": 51.28,
+"start": 49.88,
+"end": 50.16,
 "type": "word"
 },
 {
 "text": "water",
-"start": 51.52,
-"end": 51.76,
+"start": 50.4,
+"end": 50.64,
 "type": "word"
 },
 {
 "text": "gushing",
-"start": 51.92,
-"end": 52.32,
+"start": 50.8,
+"end": 51.2,
 "type": "word"
 },
 {
 "text": "out.",
-"start": 52.4,
-"end": 52.96,
+"start": 51.28,
+"end": 51.84,
 "type": "word"
 },
 {
 "text": "This",
-"start": 53.18,
-"end": 53.5,
+"start": 52.06,
+"end": 52.38,
 "type": "word"
 },
 {
 "text": "water",
-"start": 53.58,
-"end": 53.98,
+"start": 52.46,
+"end": 52.86,
 "type": "word"
 },
 {
 "text": "was",
-"start": 54.14,
-"end": 54.38,
+"start": 53.02,
+"end": 53.26,
 "type": "word"
 },
 {
 "text": "Zamzam.",
-"start": 54.46,
-"end": 55.26,
+"start": 53.34,
+"end": 54.14,
 "type": "word"
 }
 ]
