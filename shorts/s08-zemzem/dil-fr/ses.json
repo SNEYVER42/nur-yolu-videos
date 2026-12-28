@@ -1,0 +1,760 @@
+{
+"words": [
+{
+"text": "Une",
+"start": 0.0,
+"end": 0.24,
+"type": "word"
+},
+{
+"text": "mère",
+"start": 0.32,
+"end": 0.48,
+"type": "word"
+},
+{
+"text": "a",
+"start": 0.56,
+"end": 0.64,
+"type": "word"
+},
+{
+"text": "couru",
+"start": 0.76,
+"end": 1.04,
+"type": "word"
+},
+{
+"text": "sept",
+"start": 1.12,
+"end": 1.28,
+"type": "word"
+},
+{
+"text": "fois",
+"start": 1.44,
+"end": 1.68,
+"type": "word"
+},
+{
+"text": "pour",
+"start": 1.76,
+"end": 1.84,
+"type": "word"
+},
+{
+"text": "son",
+"start": 1.92,
+"end": 2.0,
+"type": "word"
+},
+{
+"text": "bébé",
+"start": 2.08,
+"end": 2.32,
+"type": "word"
+},
+{
+"text": "assoiffé.",
+"start": 2.4,
+"end": 3.28,
+"type": "word"
+},
+{
+"text": "Sur",
+"start": 3.5,
+"end": 3.74,
+"type": "word"
+},
+{
+"text": "l'ordre",
+"start": 3.78,
+"end": 4.06,
+"type": "word"
+},
+{
+"text": "d'Allah,",
+"start": 4.1,
+"end": 5.02,
+"type": "word"
+},
+{
+"text": "Abraham",
+"start": 5.1,
+"end": 5.5,
+"type": "word"
+},
+{
+"text": "laissa",
+"start": 5.54,
+"end": 5.82,
+"type": "word"
+},
+{
+"text": "son",
+"start": 5.9,
+"end": 5.98,
+"type": "word"
+},
+{
+"text": "épouse",
+"start": 6.06,
+"end": 6.38,
+"type": "word"
+},
+{
+"text": "Agar",
+"start": 6.46,
+"end": 6.94,
+"type": "word"
+},
+{
+"text": "et",
+"start": 7.02,
+"end": 7.1,
+"type": "word"
+},
+{
+"text": "leur",
+"start": 7.18,
+"end": 7.26,
+"type": "word"
+},
+{
+"text": "bébé",
+"start": 7.34,
+"end": 7.58,
+"type": "word"
+},
+{
+"text": "Ismaël",
+"start": 7.66,
+"end": 8.3,
+"type": "word"
+},
+{
+"text": "dans",
+"start": 8.38,
+"end": 8.54,
+"type": "word"
+},
+{
+"text": "une",
+"start": 8.62,
+"end": 8.7,
+"type": "word"
+},
+{
+"text": "vallée",
+"start": 8.74,
+"end": 8.94,
+"type": "word"
+},
+{
+"text": "déserte.",
+"start": 8.98,
+"end": 9.74,
+"type": "word"
+},
+{
+"text": "Personne",
+"start": 9.96,
+"end": 10.44,
+"type": "word"
+},
+{
+"text": "n'y",
+"start": 10.467,
+"end": 10.52,
+"type": "word"
+},
+{
+"text": "vivait",
+"start": 10.6,
+"end": 10.92,
+"type": "word"
+},
+{
+"text": "alors,",
+"start": 11.0,
+"end": 11.56,
+"type": "word"
+},
+{
+"text": "et",
+"start": 11.68,
+"end": 11.8,
+"type": "word"
+},
+{
+"text": "aucune",
+"start": 11.92,
+"end": 12.2,
+"type": "word"
+},
+{
+"text": "eau",
+"start": 12.253,
+"end": 12.36,
+"type": "word"
+},
+{
+"text": "n'était",
+"start": 12.44,
+"end": 12.6,
+"type": "word"
+},
+{
+"text": "à",
+"start": 12.68,
+"end": 12.76,
+"type": "word"
+},
+{
+"text": "portée.",
+"start": 12.88,
+"end": 13.48,
+"type": "word"
+},
+{
+"text": "Le",
+"start": 13.7,
+"end": 13.86,
+"type": "word"
+},
+{
+"text": "peu",
+"start": 13.94,
+"end": 14.06,
+"type": "word"
+},
+{
+"text": "d'eau",
+"start": 14.1,
+"end": 14.26,
+"type": "word"
+},
+{
+"text": "qu'ils",
+"start": 14.3,
+"end": 14.5,
+"type": "word"
+},
+{
+"text": "avaient",
+"start": 14.58,
+"end": 14.9,
+"type": "word"
+},
+{
+"text": "s'épuisa",
+"start": 15.06,
+"end": 15.54,
+"type": "word"
+},
+{
+"text": "vite.",
+"start": 15.58,
+"end": 16.26,
+"type": "word"
+},
+{
+"text": "Ismaël",
+"start": 16.48,
+"end": 17.04,
+"type": "word"
+},
+{
+"text": "se",
+"start": 17.12,
+"end": 17.2,
+"type": "word"
+},
+{
+"text": "mit",
+"start": 17.28,
+"end": 17.36,
+"type": "word"
+},
+{
+"text": "à",
+"start": 17.44,
+"end": 17.6,
+"type": "word"
+},
+{
+"text": "pleurer",
+"start": 17.68,
+"end": 18.0,
+"type": "word"
+},
+{
+"text": "de",
+"start": 18.08,
+"end": 18.16,
+"type": "word"
+},
+{
+"text": "soif.",
+"start": 18.24,
+"end": 18.88,
+"type": "word"
+},
+{
+"text": "Agar",
+"start": 19.1,
+"end": 19.5,
+"type": "word"
+},
+{
+"text": "gravit",
+"start": 19.58,
+"end": 19.82,
+"type": "word"
+},
+{
+"text": "d'abord",
+"start": 19.86,
+"end": 20.14,
+"type": "word"
+},
+{
+"text": "la",
+"start": 20.22,
+"end": 20.3,
+"type": "word"
+},
+{
+"text": "colline",
+"start": 20.38,
+"end": 20.62,
+"type": "word"
+},
+{
+"text": "de",
+"start": 20.66,
+"end": 20.7,
+"type": "word"
+},
+{
+"text": "Safa",
+"start": 20.78,
+"end": 21.26,
+"type": "word"
+},
+{
+"text": "et",
+"start": 21.42,
+"end": 21.5,
+"type": "word"
+},
+{
+"text": "regarda",
+"start": 21.58,
+"end": 21.98,
+"type": "word"
+},
+{
+"text": "autour",
+"start": 22.06,
+"end": 22.22,
+"type": "word"
+},
+{
+"text": "d'elle.",
+"start": 22.3,
+"end": 22.62,
+"type": "word"
+},
+{
+"text": "Personne.",
+"start": 23.1,
+"end": 23.9,
+"type": "word"
+},
+{
+"text": "Puis",
+"start": 24.12,
+"end": 24.36,
+"type": "word"
+},
+{
+"text": "elle",
+"start": 24.44,
+"end": 24.6,
+"type": "word"
+},
+{
+"text": "courut",
+"start": 24.68,
+"end": 24.92,
+"type": "word"
+},
+{
+"text": "vers",
+"start": 25.0,
+"end": 25.08,
+"type": "word"
+},
+{
+"text": "Marwa.",
+"start": 25.16,
+"end": 25.56,
+"type": "word"
+},
+{
+"text": "Toujours",
+"start": 25.96,
+"end": 26.28,
+"type": "word"
+},
+{
+"text": "personne.",
+"start": 26.44,
+"end": 27.08,
+"type": "word"
+},
+{
+"text": "Dans",
+"start": 27.3,
+"end": 27.46,
+"type": "word"
+},
+{
+"text": "l'espoir",
+"start": 27.513,
+"end": 27.86,
+"type": "word"
+},
+{
+"text": "de",
+"start": 27.9,
+"end": 27.94,
+"type": "word"
+},
+{
+"text": "trouver",
+"start": 27.98,
+"end": 28.26,
+"type": "word"
+},
+{
+"text": "de",
+"start": 28.3,
+"end": 28.34,
+"type": "word"
+},
+{
+"text": "l'eau,",
+"start": 28.42,
+"end": 28.9,
+"type": "word"
+},
+{
+"text": "elle",
+"start": 28.98,
+"end": 29.06,
+"type": "word"
+},
+{
+"text": "fit",
+"start": 29.14,
+"end": 29.38,
+"type": "word"
+},
+{
+"text": "sept",
+"start": 29.46,
+"end": 29.7,
+"type": "word"
+},
+{
+"text": "allers-retours",
+"start": 29.74,
+"end": 30.26,
+"type": "word"
+},
+{
+"text": "entre",
+"start": 30.34,
+"end": 30.5,
+"type": "word"
+},
+{
+"text": "les",
+"start": 30.58,
+"end": 30.66,
+"type": "word"
+},
+{
+"text": "deux",
+"start": 30.7,
+"end": 30.78,
+"type": "word"
+},
+{
+"text": "collines.",
+"start": 30.82,
+"end": 31.54,
+"type": "word"
+},
+{
+"text": "Le",
+"start": 31.76,
+"end": 31.92,
+"type": "word"
+},
+{
+"text": "sa'y",
+"start": 32.0,
+"end": 32.24,
+"type": "word"
+},
+{
+"text": "accompli",
+"start": 32.4,
+"end": 32.72,
+"type": "word"
+},
+{
+"text": "aujourd'hui",
+"start": 32.8,
+"end": 33.2,
+"type": "word"
+},
+{
+"text": "pendant",
+"start": 33.28,
+"end": 33.52,
+"type": "word"
+},
+{
+"text": "le",
+"start": 33.56,
+"end": 33.6,
+"type": "word"
+},
+{
+"text": "Hajj",
+"start": 33.68,
+"end": 34.08,
+"type": "word"
+},
+{
+"text": "et",
+"start": 34.16,
+"end": 34.24,
+"type": "word"
+},
+{
+"text": "la",
+"start": 34.28,
+"end": 34.32,
+"type": "word"
+},
+{
+"text": "Omra",
+"start": 34.4,
+"end": 34.96,
+"type": "word"
+},
+{
+"text": "rappelle",
+"start": 35.18,
+"end": 35.58,
+"type": "word"
+},
+{
+"text": "la",
+"start": 35.66,
+"end": 35.74,
+"type": "word"
+},
+{
+"text": "course",
+"start": 35.82,
+"end": 36.06,
+"type": "word"
+},
+{
+"text": "confiante",
+"start": 36.14,
+"end": 36.7,
+"type": "word"
+},
+{
+"text": "de",
+"start": 36.74,
+"end": 36.78,
+"type": "word"
+},
+{
+"text": "cette",
+"start": 36.86,
+"end": 37.02,
+"type": "word"
+},
+{
+"text": "mère.",
+"start": 37.1,
+"end": 37.66,
+"type": "word"
+},
+{
+"text": "À",
+"start": 37.88,
+"end": 38.04,
+"type": "word"
+},
+{
+"text": "Marwa,",
+"start": 38.16,
+"end": 38.84,
+"type": "word"
+},
+{
+"text": "Agar",
+"start": 38.96,
+"end": 39.24,
+"type": "word"
+},
+{
+"text": "entendit",
+"start": 39.32,
+"end": 39.72,
+"type": "word"
+},
+{
+"text": "une",
+"start": 39.8,
+"end": 39.88,
+"type": "word"
+},
+{
+"text": "voix.",
+"start": 39.96,
+"end": 40.44,
+"type": "word"
+},
+{
+"text": "De",
+"start": 40.66,
+"end": 40.82,
+"type": "word"
+},
+{
+"text": "retour",
+"start": 40.9,
+"end": 41.22,
+"type": "word"
+},
+{
+"text": "près",
+"start": 41.3,
+"end": 41.42,
+"type": "word"
+},
+{
+"text": "de",
+"start": 41.46,
+"end": 41.54,
+"type": "word"
+},
+{
+"text": "son",
+"start": 41.62,
+"end": 41.7,
+"type": "word"
+},
+{
+"text": "bébé,",
+"start": 41.78,
+"end": 42.5,
+"type": "word"
+},
+{
+"text": "là",
+"start": 42.58,
+"end": 42.66,
+"type": "word"
+},
+{
+"text": "où",
+"start": 42.7,
+"end": 42.78,
+"type": "word"
+},
+{
+"text": "l'ange",
+"start": 42.82,
+"end": 43.06,
+"type": "word"
+},
+{
+"text": "d'Allah",
+"start": 43.087,
+"end": 43.46,
+"type": "word"
+},
+{
+"text": "avait",
+"start": 43.54,
+"end": 43.7,
+"type": "word"
+},
+{
+"text": "creusé,",
+"start": 43.78,
+"end": 44.42,
+"type": "word"
+},
+{
+"text": "elle",
+"start": 44.64,
+"end": 44.88,
+"type": "word"
+},
+{
+"text": "vit",
+"start": 44.96,
+"end": 45.12,
+"type": "word"
+},
+{
+"text": "l'eau",
+"start": 45.2,
+"end": 45.44,
+"type": "word"
+},
+{
+"text": "jaillir.",
+"start": 45.52,
+"end": 46.4,
+"type": "word"
+},
+{
+"text": "Cette",
+"start": 46.62,
+"end": 46.94,
+"type": "word"
+},
+{
+"text": "eau,",
+"start": 46.993,
+"end": 47.42,
+"type": "word"
+},
+{
+"text": "c'était",
+"start": 47.46,
+"end": 47.82,
+"type": "word"
+},
+{
+"text": "Zamzam.",
+"start": 47.98,
+"end": 48.7,
+"type": "word"
+}
+]
+}

@@ -1,0 +1,394 @@
+{
+"words": [
+{
+"text": "Around",
+"start": 0.0,
+"end": 0.4,
+"type": "word"
+},
+{
+"text": "the",
+"start": 0.48,
+"end": 0.56,
+"type": "word"
+},
+{
+"text": "Kaaba,",
+"start": 0.64,
+"end": 1.28,
+"type": "word"
+},
+{
+"text": "there",
+"start": 1.36,
+"end": 1.44,
+"type": "word"
+},
+{
+"text": "were",
+"start": 1.52,
+"end": 1.6,
+"type": "word"
+},
+{
+"text": "once",
+"start": 1.76,
+"end": 1.92,
+"type": "word"
+},
+{
+"text": "three",
+"start": 2.08,
+"end": 2.32,
+"type": "word"
+},
+{
+"text": "hundred",
+"start": 2.4,
+"end": 2.64,
+"type": "word"
+},
+{
+"text": "and",
+"start": 2.76,
+"end": 2.88,
+"type": "word"
+},
+{
+"text": "sixty",
+"start": 3.04,
+"end": 3.28,
+"type": "word"
+},
+{
+"text": "idols.",
+"start": 3.44,
+"end": 4.24,
+"type": "word"
+},
+{
+"text": "The",
+"start": 4.46,
+"end": 4.62,
+"type": "word"
+},
+{
+"text": "idolaters",
+"start": 4.74,
+"end": 5.26,
+"type": "word"
+},
+{
+"text": "of",
+"start": 5.34,
+"end": 5.42,
+"type": "word"
+},
+{
+"text": "Mecca",
+"start": 5.5,
+"end": 5.98,
+"type": "word"
+},
+{
+"text": "offered",
+"start": 6.06,
+"end": 6.38,
+"type": "word"
+},
+{
+"text": "sacrifices",
+"start": 6.42,
+"end": 7.18,
+"type": "word"
+},
+{
+"text": "to",
+"start": 7.26,
+"end": 7.34,
+"type": "word"
+},
+{
+"text": "them,",
+"start": 7.42,
+"end": 7.82,
+"type": "word"
+},
+{
+"text": "believing",
+"start": 8.12,
+"end": 8.68,
+"type": "word"
+},
+{
+"text": "they",
+"start": 8.76,
+"end": 8.84,
+"type": "word"
+},
+{
+"text": "would",
+"start": 8.92,
+"end": 9.0,
+"type": "word"
+},
+{
+"text": "bring",
+"start": 9.08,
+"end": 9.24,
+"type": "word"
+},
+{
+"text": "them",
+"start": 9.36,
+"end": 9.48,
+"type": "word"
+},
+{
+"text": "closer",
+"start": 9.56,
+"end": 9.96,
+"type": "word"
+},
+{
+"text": "to",
+"start": 10.04,
+"end": 10.12,
+"type": "word"
+},
+{
+"text": "Allah.",
+"start": 10.2,
+"end": 11.0,
+"type": "word"
+},
+{
+"text": "But",
+"start": 11.22,
+"end": 11.46,
+"type": "word"
+},
+{
+"text": "who",
+"start": 11.54,
+"end": 11.7,
+"type": "word"
+},
+{
+"text": "was",
+"start": 11.78,
+"end": 11.86,
+"type": "word"
+},
+{
+"text": "this",
+"start": 11.94,
+"end": 12.1,
+"type": "word"
+},
+{
+"text": "house",
+"start": 12.26,
+"end": 12.42,
+"type": "word"
+},
+{
+"text": "built",
+"start": 12.5,
+"end": 12.74,
+"type": "word"
+},
+{
+"text": "for",
+"start": 12.82,
+"end": 12.98,
+"type": "word"
+},
+{
+"text": "in",
+"start": 13.06,
+"end": 13.14,
+"type": "word"
+},
+{
+"text": "the",
+"start": 13.18,
+"end": 13.22,
+"type": "word"
+},
+{
+"text": "first",
+"start": 13.3,
+"end": 13.54,
+"type": "word"
+},
+{
+"text": "place?",
+"start": 13.62,
+"end": 14.26,
+"type": "word"
+},
+{
+"text": "Prophet",
+"start": 14.48,
+"end": 14.88,
+"type": "word"
+},
+{
+"text": "Abraham",
+"start": 14.96,
+"end": 15.6,
+"type": "word"
+},
+{
+"text": "and",
+"start": 15.68,
+"end": 15.76,
+"type": "word"
+},
+{
+"text": "his",
+"start": 15.84,
+"end": 16.0,
+"type": "word"
+},
+{
+"text": "son",
+"start": 16.12,
+"end": 16.24,
+"type": "word"
+},
+{
+"text": "Ishmael,",
+"start": 16.4,
+"end": 17.2,
+"type": "word"
+},
+{
+"text": "as",
+"start": 17.42,
+"end": 17.58,
+"type": "word"
+},
+{
+"text": "they",
+"start": 17.7,
+"end": 17.82,
+"type": "word"
+},
+{
+"text": "raised",
+"start": 18.02,
+"end": 18.22,
+"type": "word"
+},
+{
+"text": "this",
+"start": 18.34,
+"end": 18.46,
+"type": "word"
+},
+{
+"text": "house",
+"start": 18.54,
+"end": 18.86,
+"type": "word"
+},
+{
+"text": "to",
+"start": 18.94,
+"end": 19.02,
+"type": "word"
+},
+{
+"text": "worship",
+"start": 19.1,
+"end": 19.5,
+"type": "word"
+},
+{
+"text": "Allah,",
+"start": 19.58,
+"end": 20.46,
+"type": "word"
+},
+{
+"text": "prayed:",
+"start": 20.54,
+"end": 21.34,
+"type": "word"
+},
+{
+"text": "Our",
+"start": 21.64,
+"end": 21.88,
+"type": "word"
+},
+{
+"text": "Lord,",
+"start": 21.96,
+"end": 22.6,
+"type": "word"
+},
+{
+"text": "accept",
+"start": 22.68,
+"end": 23.16,
+"type": "word"
+},
+{
+"text": "this",
+"start": 23.28,
+"end": 23.4,
+"type": "word"
+},
+{
+"text": "from",
+"start": 23.48,
+"end": 23.56,
+"type": "word"
+},
+{
+"text": "us.",
+"start": 23.64,
+"end": 24.16,
+"type": "word"
+},
+{
+"text": "You",
+"start": 24.44,
+"end": 24.68,
+"type": "word"
+},
+{
+"text": "are",
+"start": 24.76,
+"end": 24.92,
+"type": "word"
+},
+{
+"text": "the",
+"start": 24.96,
+"end": 25.0,
+"type": "word"
+},
+{
+"text": "All-Hearing,",
+"start": 25.16,
+"end": 26.2,
+"type": "word"
+},
+{
+"text": "the",
+"start": 26.28,
+"end": 26.36,
+"type": "word"
+},
+{
+"text": "All-Knowing.",
+"start": 26.52,
+"end": 27.48,
+"type": "word"
+}
+]
+}

@@ -1,0 +1,400 @@
+{
+"words": [
+{
+"text": "Autour",
+"start": 0.0,
+"end": 0.32,
+"type": "word"
+},
+{
+"text": "de",
+"start": 0.4,
+"end": 0.44,
+"type": "word"
+},
+{
+"text": "la",
+"start": 0.48,
+"end": 0.56,
+"type": "word"
+},
+{
+"text": "Kaaba,",
+"start": 0.64,
+"end": 1.28,
+"type": "word"
+},
+{
+"text": "il",
+"start": 1.36,
+"end": 1.44,
+"type": "word"
+},
+{
+"text": "y",
+"start": 1.467,
+"end": 1.493,
+"type": "word"
+},
+{
+"text": "avait",
+"start": 1.52,
+"end": 1.68,
+"type": "word"
+},
+{
+"text": "autrefois",
+"start": 1.76,
+"end": 2.24,
+"type": "word"
+},
+{
+"text": "trois",
+"start": 2.4,
+"end": 2.64,
+"type": "word"
+},
+{
+"text": "cent",
+"start": 2.72,
+"end": 2.8,
+"type": "word"
+},
+{
+"text": "soixante",
+"start": 2.88,
+"end": 3.28,
+"type": "word"
+},
+{
+"text": "idoles.",
+"start": 3.36,
+"end": 4.0,
+"type": "word"
+},
+{
+"text": "Les",
+"start": 4.22,
+"end": 4.46,
+"type": "word"
+},
+{
+"text": "polythéistes",
+"start": 4.58,
+"end": 5.18,
+"type": "word"
+},
+{
+"text": "de",
+"start": 5.22,
+"end": 5.26,
+"type": "word"
+},
+{
+"text": "La",
+"start": 5.3,
+"end": 5.34,
+"type": "word"
+},
+{
+"text": "Mecque",
+"start": 5.42,
+"end": 5.82,
+"type": "word"
+},
+{
+"text": "leur",
+"start": 5.9,
+"end": 6.06,
+"type": "word"
+},
+{
+"text": "offraient",
+"start": 6.14,
+"end": 6.38,
+"type": "word"
+},
+{
+"text": "des",
+"start": 6.42,
+"end": 6.46,
+"type": "word"
+},
+{
+"text": "sacrifices,",
+"start": 6.5,
+"end": 7.5,
+"type": "word"
+},
+{
+"text": "croyant",
+"start": 7.72,
+"end": 8.12,
+"type": "word"
+},
+{
+"text": "qu'elles",
+"start": 8.16,
+"end": 8.36,
+"type": "word"
+},
+{
+"text": "les",
+"start": 8.4,
+"end": 8.44,
+"type": "word"
+},
+{
+"text": "rapprocheraient",
+"start": 8.52,
+"end": 9.08,
+"type": "word"
+},
+{
+"text": "d'Allah.",
+"start": 9.107,
+"end": 9.8,
+"type": "word"
+},
+{
+"text": "Mais",
+"start": 10.02,
+"end": 10.26,
+"type": "word"
+},
+{
+"text": "pour",
+"start": 10.34,
+"end": 10.5,
+"type": "word"
+},
+{
+"text": "qui",
+"start": 10.58,
+"end": 10.74,
+"type": "word"
+},
+{
+"text": "cette",
+"start": 10.78,
+"end": 10.98,
+"type": "word"
+},
+{
+"text": "maison",
+"start": 11.06,
+"end": 11.3,
+"type": "word"
+},
+{
+"text": "avait-elle",
+"start": 11.34,
+"end": 11.7,
+"type": "word"
+},
+{
+"text": "été",
+"start": 11.78,
+"end": 11.86,
+"type": "word"
+},
+{
+"text": "bâtie",
+"start": 11.9,
+"end": 12.26,
+"type": "word"
+},
+{
+"text": "?",
+"start": 12.34,
+"end": 12.58,
+"type": "word"
+},
+{
+"text": "Le",
+"start": 12.8,
+"end": 12.96,
+"type": "word"
+},
+{
+"text": "prophète",
+"start": 13.04,
+"end": 13.36,
+"type": "word"
+},
+{
+"text": "Abraham",
+"start": 13.44,
+"end": 14.08,
+"type": "word"
+},
+{
+"text": "et",
+"start": 14.16,
+"end": 14.24,
+"type": "word"
+},
+{
+"text": "son",
+"start": 14.32,
+"end": 14.48,
+"type": "word"
+},
+{
+"text": "fils",
+"start": 14.52,
+"end": 14.72,
+"type": "word"
+},
+{
+"text": "Ismaël,",
+"start": 14.8,
+"end": 15.68,
+"type": "word"
+},
+{
+"text": "en",
+"start": 15.9,
+"end": 16.06,
+"type": "word"
+},
+{
+"text": "élevant",
+"start": 16.1,
+"end": 16.38,
+"type": "word"
+},
+{
+"text": "cette",
+"start": 16.46,
+"end": 16.62,
+"type": "word"
+},
+{
+"text": "maison",
+"start": 16.7,
+"end": 17.02,
+"type": "word"
+},
+{
+"text": "pour",
+"start": 17.14,
+"end": 17.26,
+"type": "word"
+},
+{
+"text": "adorer",
+"start": 17.42,
+"end": 17.66,
+"type": "word"
+},
+{
+"text": "Allah,",
+"start": 17.74,
+"end": 18.46,
+"type": "word"
+},
+{
+"text": "prièrent",
+"start": 18.58,
+"end": 19.1,
+"type": "word"
+},
+{
+"text": ":",
+"start": 19.18,
+"end": 19.26,
+"type": "word"
+},
+{
+"text": "Seigneur,",
+"start": 19.56,
+"end": 20.44,
+"type": "word"
+},
+{
+"text": "accepte",
+"start": 20.52,
+"end": 21.0,
+"type": "word"
+},
+{
+"text": "cela",
+"start": 21.08,
+"end": 21.32,
+"type": "word"
+},
+{
+"text": "de",
+"start": 21.36,
+"end": 21.4,
+"type": "word"
+},
+{
+"text": "notre",
+"start": 21.48,
+"end": 21.72,
+"type": "word"
+},
+{
+"text": "part.",
+"start": 21.8,
+"end": 22.2,
+"type": "word"
+},
+{
+"text": "Tu",
+"start": 22.6,
+"end": 22.68,
+"type": "word"
+},
+{
+"text": "es",
+"start": 22.76,
+"end": 22.84,
+"type": "word"
+},
+{
+"text": "Celui",
+"start": 22.92,
+"end": 23.08,
+"type": "word"
+},
+{
+"text": "qui",
+"start": 23.16,
+"end": 23.24,
+"type": "word"
+},
+{
+"text": "entend",
+"start": 23.32,
+"end": 23.72,
+"type": "word"
+},
+{
+"text": "tout",
+"start": 23.84,
+"end": 23.96,
+"type": "word"
+},
+{
+"text": "et",
+"start": 24.2,
+"end": 24.36,
+"type": "word"
+},
+{
+"text": "sait",
+"start": 24.4,
+"end": 24.6,
+"type": "word"
+},
+{
+"text": "tout.",
+"start": 24.68,
+"end": 25.16,
+"type": "word"
+}
+]
+}

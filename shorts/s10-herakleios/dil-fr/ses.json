@@ -1,0 +1,502 @@
+{
+"words": [
+{
+"text": "L'empereur",
+"start": 0.0,
+"end": 0.48,
+"type": "word"
+},
+{
+"text": "byzantin",
+"start": 0.56,
+"end": 1.2,
+"type": "word"
+},
+{
+"text": "interrogea",
+"start": 1.28,
+"end": 1.76,
+"type": "word"
+},
+{
+"text": "l'ennemi",
+"start": 1.84,
+"end": 2.24,
+"type": "word"
+},
+{
+"text": "même",
+"start": 2.4,
+"end": 2.56,
+"type": "word"
+},
+{
+"text": "du",
+"start": 2.6,
+"end": 2.64,
+"type": "word"
+},
+{
+"text": "Prophète",
+"start": 2.72,
+"end": 3.12,
+"type": "word"
+},
+{
+"text": "à",
+"start": 3.16,
+"end": 3.2,
+"type": "word"
+},
+{
+"text": "son",
+"start": 3.28,
+"end": 3.36,
+"type": "word"
+},
+{
+"text": "sujet.",
+"start": 3.44,
+"end": 4.0,
+"type": "word"
+},
+{
+"text": "Une",
+"start": 4.22,
+"end": 4.38,
+"type": "word"
+},
+{
+"text": "lettre",
+"start": 4.46,
+"end": 4.7,
+"type": "word"
+},
+{
+"text": "du",
+"start": 4.74,
+"end": 4.78,
+"type": "word"
+},
+{
+"text": "Prophète",
+"start": 4.86,
+"end": 5.34,
+"type": "word"
+},
+{
+"text": "était",
+"start": 5.42,
+"end": 5.66,
+"type": "word"
+},
+{
+"text": "parvenue",
+"start": 5.78,
+"end": 6.14,
+"type": "word"
+},
+{
+"text": "à",
+"start": 6.18,
+"end": 6.22,
+"type": "word"
+},
+{
+"text": "l'empereur",
+"start": 6.247,
+"end": 6.62,
+"type": "word"
+},
+{
+"text": "Héraclius.",
+"start": 6.78,
+"end": 7.82,
+"type": "word"
+},
+{
+"text": "Héraclius",
+"start": 8.04,
+"end": 8.76,
+"type": "word"
+},
+{
+"text": "chercha",
+"start": 8.84,
+"end": 9.16,
+"type": "word"
+},
+{
+"text": "quelqu'un",
+"start": 9.24,
+"end": 9.56,
+"type": "word"
+},
+{
+"text": "qui",
+"start": 9.68,
+"end": 9.8,
+"type": "word"
+},
+{
+"text": "connaissait",
+"start": 9.88,
+"end": 10.28,
+"type": "word"
+},
+{
+"text": "ce",
+"start": 10.36,
+"end": 10.44,
+"type": "word"
+},
+{
+"text": "prophète.",
+"start": 10.52,
+"end": 11.24,
+"type": "word"
+},
+{
+"text": "Il",
+"start": 11.46,
+"end": 11.62,
+"type": "word"
+},
+{
+"text": "fit",
+"start": 11.7,
+"end": 11.78,
+"type": "word"
+},
+{
+"text": "venir",
+"start": 11.94,
+"end": 12.1,
+"type": "word"
+},
+{
+"text": "Abou",
+"start": 12.18,
+"end": 12.34,
+"type": "word"
+},
+{
+"text": "Soufyane,",
+"start": 12.42,
+"end": 13.22,
+"type": "word"
+},
+{
+"text": "alors",
+"start": 13.3,
+"end": 13.54,
+"type": "word"
+},
+{
+"text": "à",
+"start": 13.62,
+"end": 13.66,
+"type": "word"
+},
+{
+"text": "Damas",
+"start": 13.7,
+"end": 14.18,
+"type": "word"
+},
+{
+"text": "pour",
+"start": 14.22,
+"end": 14.26,
+"type": "word"
+},
+{
+"text": "le",
+"start": 14.34,
+"end": 14.38,
+"type": "word"
+},
+{
+"text": "commerce.",
+"start": 14.42,
+"end": 15.22,
+"type": "word"
+},
+{
+"text": "Abou",
+"start": 15.44,
+"end": 15.68,
+"type": "word"
+},
+{
+"text": "Soufyane",
+"start": 15.76,
+"end": 16.24,
+"type": "word"
+},
+{
+"text": "n'était",
+"start": 16.32,
+"end": 16.64,
+"type": "word"
+},
+{
+"text": "pas",
+"start": 16.72,
+"end": 16.8,
+"type": "word"
+},
+{
+"text": "encore",
+"start": 16.88,
+"end": 17.12,
+"type": "word"
+},
+{
+"text": "musulman.",
+"start": 17.2,
+"end": 17.92,
+"type": "word"
+},
+{
+"text": "Et",
+"start": 18.14,
+"end": 18.3,
+"type": "word"
+},
+{
+"text": "il",
+"start": 18.38,
+"end": 18.46,
+"type": "word"
+},
+{
+"text": "lui",
+"start": 18.5,
+"end": 18.62,
+"type": "word"
+},
+{
+"text": "demanda",
+"start": 18.7,
+"end": 19.1,
+"type": "word"
+},
+{
+"text": ":",
+"start": 19.18,
+"end": 19.5,
+"type": "word"
+},
+{
+"text": "Avant",
+"start": 19.8,
+"end": 20.12,
+"type": "word"
+},
+{
+"text": "qu'il",
+"start": 20.16,
+"end": 20.28,
+"type": "word"
+},
+{
+"text": "ne",
+"start": 20.32,
+"end": 20.36,
+"type": "word"
+},
+{
+"text": "se",
+"start": 20.44,
+"end": 20.52,
+"type": "word"
+},
+{
+"text": "dise",
+"start": 20.56,
+"end": 20.76,
+"type": "word"
+},
+{
+"text": "prophète,",
+"start": 20.88,
+"end": 21.72,
+"type": "word"
+},
+{
+"text": "l'avez-vous",
+"start": 21.8,
+"end": 22.2,
+"type": "word"
+},
+{
+"text": "jamais",
+"start": 22.28,
+"end": 22.52,
+"type": "word"
+},
+{
+"text": "accusé",
+"start": 22.6,
+"end": 22.88,
+"type": "word"
+},
+{
+"text": "de",
+"start": 22.92,
+"end": 23.0,
+"type": "word"
+},
+{
+"text": "mentir",
+"start": 23.12,
+"end": 23.48,
+"type": "word"
+},
+{
+"text": "?",
+"start": 23.56,
+"end": 23.72,
+"type": "word"
+},
+{
+"text": "La",
+"start": 23.94,
+"end": 24.1,
+"type": "word"
+},
+{
+"text": "réponse",
+"start": 24.18,
+"end": 24.58,
+"type": "word"
+},
+{
+"text": "tenait",
+"start": 24.66,
+"end": 24.9,
+"type": "word"
+},
+{
+"text": "en",
+"start": 24.98,
+"end": 25.06,
+"type": "word"
+},
+{
+"text": "un",
+"start": 25.14,
+"end": 25.22,
+"type": "word"
+},
+{
+"text": "mot.",
+"start": 25.3,
+"end": 26.02,
+"type": "word"
+},
+{
+"text": "Non.",
+"start": 26.1,
+"end": 26.58,
+"type": "word"
+},
+{
+"text": "Alors",
+"start": 26.8,
+"end": 27.2,
+"type": "word"
+},
+{
+"text": "Héraclius",
+"start": 27.36,
+"end": 28.0,
+"type": "word"
+},
+{
+"text": "dit",
+"start": 28.12,
+"end": 28.24,
+"type": "word"
+},
+{
+"text": ":",
+"start": 28.32,
+"end": 28.64,
+"type": "word"
+},
+{
+"text": "Celui",
+"start": 28.94,
+"end": 29.26,
+"type": "word"
+},
+{
+"text": "qui",
+"start": 29.34,
+"end": 29.42,
+"type": "word"
+},
+{
+"text": "ne",
+"start": 29.46,
+"end": 29.5,
+"type": "word"
+},
+{
+"text": "ment",
+"start": 29.58,
+"end": 29.82,
+"type": "word"
+},
+{
+"text": "pas",
+"start": 29.9,
+"end": 29.98,
+"type": "word"
+},
+{
+"text": "aux",
+"start": 30.06,
+"end": 30.14,
+"type": "word"
+},
+{
+"text": "hommes",
+"start": 30.22,
+"end": 30.7,
+"type": "word"
+},
+{
+"text": "ne",
+"start": 30.78,
+"end": 30.86,
+"type": "word"
+},
+{
+"text": "mentira",
+"start": 30.94,
+"end": 31.34,
+"type": "word"
+},
+{
+"text": "pas",
+"start": 31.42,
+"end": 31.5,
+"type": "word"
+},
+{
+"text": "sur",
+"start": 31.58,
+"end": 31.74,
+"type": "word"
+},
+{
+"text": "Allah.",
+"start": 31.82,
+"end": 32.46,
+"type": "word"
+}
+]
+}

@@ -1,0 +1,790 @@
+{
+"words": [
+{
+"text": "Seorang",
+"start": 0.0,
+"end": 0.4,
+"type": "word"
+},
+{
+"text": "ibu",
+"start": 0.48,
+"end": 0.72,
+"type": "word"
+},
+{
+"text": "berlari",
+"start": 0.8,
+"end": 1.28,
+"type": "word"
+},
+{
+"text": "tujuh",
+"start": 1.44,
+"end": 1.76,
+"type": "word"
+},
+{
+"text": "kali",
+"start": 1.92,
+"end": 2.24,
+"type": "word"
+},
+{
+"text": "demi",
+"start": 2.4,
+"end": 2.56,
+"type": "word"
+},
+{
+"text": "bayinya",
+"start": 2.64,
+"end": 3.12,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 3.2,
+"end": 3.28,
+"type": "word"
+},
+{
+"text": "kehausan.",
+"start": 3.36,
+"end": 4.32,
+"type": "word"
+},
+{
+"text": "Atas",
+"start": 4.54,
+"end": 4.86,
+"type": "word"
+},
+{
+"text": "perintah",
+"start": 4.94,
+"end": 5.26,
+"type": "word"
+},
+{
+"text": "Allah,",
+"start": 5.34,
+"end": 6.06,
+"type": "word"
+},
+{
+"text": "Nabi",
+"start": 6.14,
+"end": 6.3,
+"type": "word"
+},
+{
+"text": "Ibrahim",
+"start": 6.38,
+"end": 6.86,
+"type": "word"
+},
+{
+"text": "meninggalkan",
+"start": 6.94,
+"end": 7.42,
+"type": "word"
+},
+{
+"text": "istrinya,",
+"start": 7.5,
+"end": 8.3,
+"type": "word"
+},
+{
+"text": "Hajar,",
+"start": 8.34,
+"end": 9.02,
+"type": "word"
+},
+{
+"text": "dan",
+"start": 9.1,
+"end": 9.26,
+"type": "word"
+},
+{
+"text": "bayi",
+"start": 9.34,
+"end": 9.58,
+"type": "word"
+},
+{
+"text": "mereka,",
+"start": 9.66,
+"end": 10.3,
+"type": "word"
+},
+{
+"text": "Ismail,",
+"start": 10.34,
+"end": 11.18,
+"type": "word"
+},
+{
+"text": "di",
+"start": 11.22,
+"end": 11.26,
+"type": "word"
+},
+{
+"text": "sebuah",
+"start": 11.34,
+"end": 11.66,
+"type": "word"
+},
+{
+"text": "lembah",
+"start": 11.74,
+"end": 12.14,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 12.22,
+"end": 12.38,
+"type": "word"
+},
+{
+"text": "sunyi.",
+"start": 12.46,
+"end": 13.18,
+"type": "word"
+},
+{
+"text": "Saat",
+"start": 13.4,
+"end": 13.64,
+"type": "word"
+},
+{
+"text": "itu",
+"start": 13.72,
+"end": 14.04,
+"type": "word"
+},
+{
+"text": "tak",
+"start": 14.12,
+"end": 14.28,
+"type": "word"
+},
+{
+"text": "ada",
+"start": 14.36,
+"end": 14.44,
+"type": "word"
+},
+{
+"text": "penduduk",
+"start": 14.56,
+"end": 14.92,
+"type": "word"
+},
+{
+"text": "di",
+"start": 15.0,
+"end": 15.08,
+"type": "word"
+},
+{
+"text": "sana,",
+"start": 15.12,
+"end": 15.8,
+"type": "word"
+},
+{
+"text": "dan",
+"start": 15.92,
+"end": 16.04,
+"type": "word"
+},
+{
+"text": "tak",
+"start": 16.12,
+"end": 16.2,
+"type": "word"
+},
+{
+"text": "ada",
+"start": 16.28,
+"end": 16.44,
+"type": "word"
+},
+{
+"text": "air",
+"start": 16.52,
+"end": 16.84,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 16.92,
+"end": 17.0,
+"type": "word"
+},
+{
+"text": "bisa",
+"start": 17.053,
+"end": 17.16,
+"type": "word"
+},
+{
+"text": "dijangkau.",
+"start": 17.24,
+"end": 18.12,
+"type": "word"
+},
+{
+"text": "Sedikit",
+"start": 18.34,
+"end": 18.74,
+"type": "word"
+},
+{
+"text": "air",
+"start": 18.82,
+"end": 19.06,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 19.14,
+"end": 19.22,
+"type": "word"
+},
+{
+"text": "mereka",
+"start": 19.3,
+"end": 19.54,
+"type": "word"
+},
+{
+"text": "bawa",
+"start": 19.62,
+"end": 20.1,
+"type": "word"
+},
+{
+"text": "segera",
+"start": 20.18,
+"end": 20.5,
+"type": "word"
+},
+{
+"text": "habis.",
+"start": 20.58,
+"end": 21.54,
+"type": "word"
+},
+{
+"text": "Ismail",
+"start": 21.76,
+"end": 22.32,
+"type": "word"
+},
+{
+"text": "mulai",
+"start": 22.4,
+"end": 22.56,
+"type": "word"
+},
+{
+"text": "menangis",
+"start": 22.64,
+"end": 23.36,
+"type": "word"
+},
+{
+"text": "karena",
+"start": 23.52,
+"end": 23.76,
+"type": "word"
+},
+{
+"text": "haus.",
+"start": 23.84,
+"end": 24.72,
+"type": "word"
+},
+{
+"text": "Hajar",
+"start": 24.94,
+"end": 25.34,
+"type": "word"
+},
+{
+"text": "lebih",
+"start": 25.42,
+"end": 25.58,
+"type": "word"
+},
+{
+"text": "dulu",
+"start": 25.66,
+"end": 25.9,
+"type": "word"
+},
+{
+"text": "naik",
+"start": 25.98,
+"end": 26.14,
+"type": "word"
+},
+{
+"text": "ke",
+"start": 26.22,
+"end": 26.3,
+"type": "word"
+},
+{
+"text": "bukit",
+"start": 26.353,
+"end": 26.54,
+"type": "word"
+},
+{
+"text": "Shafa",
+"start": 26.62,
+"end": 27.1,
+"type": "word"
+},
+{
+"text": "dan",
+"start": 27.18,
+"end": 27.34,
+"type": "word"
+},
+{
+"text": "melihat",
+"start": 27.42,
+"end": 27.74,
+"type": "word"
+},
+{
+"text": "sekeliling.",
+"start": 27.82,
+"end": 28.62,
+"type": "word"
+},
+{
+"text": "Tak",
+"start": 28.86,
+"end": 29.02,
+"type": "word"
+},
+{
+"text": "ada",
+"start": 29.14,
+"end": 29.26,
+"type": "word"
+},
+{
+"text": "siapa",
+"start": 29.34,
+"end": 29.66,
+"type": "word"
+},
+{
+"text": "pun.",
+"start": 29.74,
+"end": 30.22,
+"type": "word"
+},
+{
+"text": "Lalu",
+"start": 30.52,
+"end": 30.92,
+"type": "word"
+},
+{
+"text": "ia",
+"start": 31.08,
+"end": 31.24,
+"type": "word"
+},
+{
+"text": "berlari",
+"start": 31.36,
+"end": 31.72,
+"type": "word"
+},
+{
+"text": "ke",
+"start": 31.8,
+"end": 31.88,
+"type": "word"
+},
+{
+"text": "Marwah.",
+"start": 32.0,
+"end": 32.44,
+"type": "word"
+},
+{
+"text": "Tetap",
+"start": 32.84,
+"end": 33.24,
+"type": "word"
+},
+{
+"text": "tak",
+"start": 33.28,
+"end": 33.4,
+"type": "word"
+},
+{
+"text": "ada",
+"start": 33.48,
+"end": 33.56,
+"type": "word"
+},
+{
+"text": "siapa",
+"start": 33.64,
+"end": 33.96,
+"type": "word"
+},
+{
+"text": "pun.",
+"start": 34.12,
+"end": 34.6,
+"type": "word"
+},
+{
+"text": "Berharap",
+"start": 34.82,
+"end": 35.3,
+"type": "word"
+},
+{
+"text": "menemukan",
+"start": 35.34,
+"end": 35.78,
+"type": "word"
+},
+{
+"text": "air,",
+"start": 35.86,
+"end": 36.5,
+"type": "word"
+},
+{
+"text": "ia",
+"start": 36.58,
+"end": 36.74,
+"type": "word"
+},
+{
+"text": "bolak-balik",
+"start": 36.82,
+"end": 37.46,
+"type": "word"
+},
+{
+"text": "di",
+"start": 37.5,
+"end": 37.54,
+"type": "word"
+},
+{
+"text": "antara",
+"start": 37.62,
+"end": 37.94,
+"type": "word"
+},
+{
+"text": "dua",
+"start": 38.1,
+"end": 38.26,
+"type": "word"
+},
+{
+"text": "bukit",
+"start": 38.34,
+"end": 38.58,
+"type": "word"
+},
+{
+"text": "itu",
+"start": 38.66,
+"end": 38.98,
+"type": "word"
+},
+{
+"text": "tujuh",
+"start": 39.22,
+"end": 39.54,
+"type": "word"
+},
+{
+"text": "kali.",
+"start": 39.62,
+"end": 40.26,
+"type": "word"
+},
+{
+"text": "Sa'i",
+"start": 40.48,
+"end": 40.96,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 41.04,
+"end": 41.12,
+"type": "word"
+},
+{
+"text": "dilakukan",
+"start": 41.16,
+"end": 41.68,
+"type": "word"
+},
+{
+"text": "dalam",
+"start": 41.72,
+"end": 41.92,
+"type": "word"
+},
+{
+"text": "haji",
+"start": 42.08,
+"end": 42.4,
+"type": "word"
+},
+{
+"text": "dan",
+"start": 42.48,
+"end": 42.56,
+"type": "word"
+},
+{
+"text": "umrah",
+"start": 42.72,
+"end": 43.12,
+"type": "word"
+},
+{
+"text": "hari",
+"start": 43.2,
+"end": 43.44,
+"type": "word"
+},
+{
+"text": "ini",
+"start": 43.6,
+"end": 44.0,
+"type": "word"
+},
+{
+"text": "adalah",
+"start": 44.22,
+"end": 44.62,
+"type": "word"
+},
+{
+"text": "kenangan",
+"start": 44.7,
+"end": 45.02,
+"type": "word"
+},
+{
+"text": "lari",
+"start": 45.1,
+"end": 45.34,
+"type": "word"
+},
+{
+"text": "sang",
+"start": 45.38,
+"end": 45.58,
+"type": "word"
+},
+{
+"text": "ibu",
+"start": 45.66,
+"end": 46.06,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 46.22,
+"end": 46.38,
+"type": "word"
+},
+{
+"text": "penuh",
+"start": 46.54,
+"end": 46.86,
+"type": "word"
+},
+{
+"text": "tawakal.",
+"start": 46.94,
+"end": 47.9,
+"type": "word"
+},
+{
+"text": "Saat",
+"start": 48.12,
+"end": 48.44,
+"type": "word"
+},
+{
+"text": "berada",
+"start": 48.52,
+"end": 48.84,
+"type": "word"
+},
+{
+"text": "di",
+"start": 48.92,
+"end": 49.0,
+"type": "word"
+},
+{
+"text": "Marwah,",
+"start": 49.12,
+"end": 49.88,
+"type": "word"
+},
+{
+"text": "Hajar",
+"start": 49.96,
+"end": 50.28,
+"type": "word"
+},
+{
+"text": "mendengar",
+"start": 50.36,
+"end": 50.76,
+"type": "word"
+},
+{
+"text": "sebuah",
+"start": 50.84,
+"end": 51.16,
+"type": "word"
+},
+{
+"text": "suara.",
+"start": 51.24,
+"end": 52.04,
+"type": "word"
+},
+{
+"text": "Saat",
+"start": 52.26,
+"end": 52.58,
+"type": "word"
+},
+{
+"text": "kembali",
+"start": 52.62,
+"end": 52.98,
+"type": "word"
+},
+{
+"text": "ke",
+"start": 53.02,
+"end": 53.06,
+"type": "word"
+},
+{
+"text": "bayinya,",
+"start": 53.14,
+"end": 54.1,
+"type": "word"
+},
+{
+"text": "dari",
+"start": 54.18,
+"end": 54.34,
+"type": "word"
+},
+{
+"text": "tanah",
+"start": 54.5,
+"end": 54.74,
+"type": "word"
+},
+{
+"text": "yang",
+"start": 54.82,
+"end": 54.9,
+"type": "word"
+},
+{
+"text": "digali",
+"start": 54.98,
+"end": 55.54,
+"type": "word"
+},
+{
+"text": "malaikat",
+"start": 55.62,
+"end": 56.1,
+"type": "word"
+},
+{
+"text": "Allah,",
+"start": 56.18,
+"end": 56.9,
+"type": "word"
+},
+{
+"text": "ia",
+"start": 57.2,
+"end": 57.44,
+"type": "word"
+},
+{
+"text": "melihat",
+"start": 57.52,
+"end": 57.84,
+"type": "word"
+},
+{
+"text": "air",
+"start": 58.0,
+"end": 58.24,
+"type": "word"
+},
+{
+"text": "memancar.",
+"start": 58.32,
+"end": 59.28,
+"type": "word"
+},
+{
+"text": "Air",
+"start": 59.58,
+"end": 59.82,
+"type": "word"
+},
+{
+"text": "itu",
+"start": 59.9,
+"end": 60.3,
+"type": "word"
+},
+{
+"text": "adalah",
+"start": 60.38,
+"end": 60.78,
+"type": "word"
+},
+{
+"text": "Zamzam.",
+"start": 60.94,
+"end": 61.82,
+"type": "word"
+}
+]
+}
