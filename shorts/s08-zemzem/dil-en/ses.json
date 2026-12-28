@@ -709,57 +709,45 @@
 "type": "word"
 },
 {
-"text": "she",
-"start": 49.6,
-"end": 49.84,
-"type": "word"
-},
-{
-"text": "saw",
-"start": 49.88,
-"end": 50.16,
-"type": "word"
-},
-{
 "text": "water",
-"start": 50.4,
+"start": 49.6,
+"end": 50.08,
+"type": "word"
+},
+{
+"text": "gushed",
+"start": 50.32,
 "end": 50.64,
 "type": "word"
 },
 {
-"text": "gushing",
-"start": 50.8,
-"end": 51.2,
-"type": "word"
-},
-{
 "text": "out.",
-"start": 51.28,
-"end": 51.84,
+"start": 50.8,
+"end": 51.36,
 "type": "word"
 },
 {
 "text": "This",
-"start": 52.06,
-"end": 52.38,
+"start": 51.58,
+"end": 51.9,
 "type": "word"
 },
 {
 "text": "water",
-"start": 52.46,
-"end": 52.86,
+"start": 51.98,
+"end": 52.38,
 "type": "word"
 },
 {
 "text": "was",
-"start": 53.02,
-"end": 53.26,
+"start": 52.54,
+"end": 52.78,
 "type": "word"
 },
 {
 "text": "Zamzam.",
-"start": 53.34,
-"end": 54.14,
+"start": 52.86,
+"end": 53.66,
 "type": "word"
 }
 ]
