@@ -223,273 +223,261 @@
 "type": "word"
 },
 {
-"text": "At",
+"text": "Abu",
 "start": 15.2,
-"end": 15.36,
-"type": "word"
-},
-{
-"text": "the",
-"start": 15.44,
 "end": 15.52,
 "type": "word"
 },
 {
-"text": "time,",
+"text": "Sufyan",
 "start": 15.6,
 "end": 16.16,
 "type": "word"
 },
 {
-"text": "Abu",
-"start": 16.24,
+"text": "was",
+"start": 16.32,
 "end": 16.48,
 "type": "word"
 },
 {
-"text": "Sufyan",
-"start": 16.56,
-"end": 17.04,
-"type": "word"
-},
-{
-"text": "was",
-"start": 17.2,
-"end": 17.36,
-"type": "word"
-},
-{
 "text": "not",
-"start": 17.44,
-"end": 17.6,
+"start": 16.56,
+"end": 16.72,
+"type": "word"
+},
+{
+"text": "yet",
+"start": 16.8,
+"end": 16.96,
 "type": "word"
 },
 {
 "text": "a",
-"start": 17.68,
-"end": 17.72,
+"start": 17.04,
+"end": 17.12,
 "type": "word"
 },
 {
 "text": "Muslim.",
-"start": 17.76,
-"end": 18.48,
+"start": 17.36,
+"end": 17.92,
 "type": "word"
 },
 {
 "text": "And",
-"start": 18.7,
-"end": 18.86,
+"start": 18.14,
+"end": 18.3,
 "type": "word"
 },
 {
 "text": "he",
-"start": 18.94,
-"end": 19.02,
+"start": 18.38,
+"end": 18.46,
 "type": "word"
 },
 {
 "text": "asked",
-"start": 19.1,
-"end": 19.42,
+"start": 18.54,
+"end": 18.86,
 "type": "word"
 },
 {
 "text": "him:",
-"start": 19.54,
-"end": 20.06,
+"start": 18.98,
+"end": 19.5,
 "type": "word"
 },
 {
 "text": "Before",
-"start": 20.36,
-"end": 20.76,
+"start": 19.8,
+"end": 20.2,
 "type": "word"
 },
 {
 "text": "he",
-"start": 20.84,
-"end": 20.92,
+"start": 20.28,
+"end": 20.36,
 "type": "word"
 },
 {
 "text": "claimed",
-"start": 21.0,
-"end": 21.32,
+"start": 20.44,
+"end": 20.76,
 "type": "word"
 },
 {
 "text": "prophethood,",
-"start": 21.4,
-"end": 22.36,
+"start": 20.84,
+"end": 21.8,
 "type": "word"
 },
 {
 "text": "did",
-"start": 22.44,
-"end": 22.52,
+"start": 21.88,
+"end": 21.96,
 "type": "word"
 },
 {
 "text": "you",
-"start": 22.6,
-"end": 22.76,
+"start": 22.04,
+"end": 22.2,
 "type": "word"
 },
 {
 "text": "ever",
-"start": 22.88,
-"end": 23.0,
+"start": 22.32,
+"end": 22.44,
 "type": "word"
 },
 {
 "text": "accuse",
-"start": 23.12,
-"end": 23.4,
+"start": 22.56,
+"end": 22.84,
 "type": "word"
 },
 {
 "text": "him",
-"start": 23.48,
-"end": 23.56,
+"start": 22.92,
+"end": 23.0,
 "type": "word"
 },
 {
 "text": "of",
-"start": 23.64,
-"end": 23.72,
+"start": 23.08,
+"end": 23.16,
 "type": "word"
 },
 {
 "text": "lying?",
-"start": 23.8,
-"end": 24.52,
+"start": 23.24,
+"end": 23.96,
 "type": "word"
 },
 {
 "text": "The",
-"start": 24.74,
-"end": 24.9,
+"start": 24.18,
+"end": 24.34,
 "type": "word"
 },
 {
 "text": "answer",
-"start": 24.98,
-"end": 25.38,
+"start": 24.42,
+"end": 24.82,
 "type": "word"
 },
 {
 "text": "was",
-"start": 25.54,
-"end": 25.7,
+"start": 24.98,
+"end": 25.14,
 "type": "word"
 },
 {
 "text": "one",
-"start": 25.86,
-"end": 26.02,
+"start": 25.3,
+"end": 25.46,
 "type": "word"
 },
 {
 "text": "word.",
-"start": 26.1,
-"end": 26.82,
+"start": 25.54,
+"end": 26.26,
 "type": "word"
 },
 {
 "text": "No.",
-"start": 27.14,
-"end": 27.78,
+"start": 26.58,
+"end": 27.22,
 "type": "word"
 },
 {
 "text": "Then",
-"start": 28.0,
-"end": 28.32,
+"start": 27.44,
+"end": 27.76,
 "type": "word"
 },
 {
 "text": "Heraclius",
-"start": 28.48,
-"end": 29.12,
+"start": 27.92,
+"end": 28.56,
 "type": "word"
 },
 {
 "text": "said:",
-"start": 29.28,
-"end": 29.84,
+"start": 28.72,
+"end": 29.28,
 "type": "word"
 },
 {
 "text": "One",
-"start": 30.14,
-"end": 30.38,
+"start": 29.58,
+"end": 29.82,
 "type": "word"
 },
 {
 "text": "who",
-"start": 30.46,
-"end": 30.54,
+"start": 29.9,
+"end": 29.98,
 "type": "word"
 },
 {
 "text": "does",
-"start": 30.62,
+"start": 30.06,
+"end": 30.22,
+"type": "word"
+},
+{
+"text": "not",
+"start": 30.3,
+"end": 30.46,
+"type": "word"
+},
+{
+"text": "lie",
+"start": 30.54,
 "end": 30.78,
 "type": "word"
 },
 {
-"text": "not",
-"start": 30.86,
-"end": 31.02,
-"type": "word"
-},
-{
-"text": "lie",
-"start": 31.1,
-"end": 31.34,
-"type": "word"
-},
-{
 "text": "to",
-"start": 31.42,
-"end": 31.5,
+"start": 30.86,
+"end": 30.94,
 "type": "word"
 },
 {
 "text": "people",
-"start": 31.58,
-"end": 31.98,
+"start": 31.02,
+"end": 31.42,
 "type": "word"
 },
 {
 "text": "would",
-"start": 32.22,
-"end": 32.38,
+"start": 31.66,
+"end": 31.82,
 "type": "word"
 },
 {
 "text": "not",
-"start": 32.46,
-"end": 32.7,
+"start": 31.9,
+"end": 32.14,
 "type": "word"
 },
 {
 "text": "lie",
-"start": 32.78,
-"end": 33.02,
+"start": 32.22,
+"end": 32.46,
 "type": "word"
 },
 {
 "text": "about",
-"start": 33.1,
-"end": 33.34,
+"start": 32.54,
+"end": 32.78,
 "type": "word"
 },
 {
 "text": "Allah.",
-"start": 33.42,
-"end": 34.22,
+"start": 32.86,
+"end": 33.66,
 "type": "word"
 }
 ]

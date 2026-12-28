@@ -147,439 +147,415 @@
 {
 "text": "ہرقل",
 "start": 8.6,
-"end": 9.0,
+"end": 9.08,
 "type": "word"
 },
 {
 "text": "نے",
-"start": 9.04,
-"end": 9.24,
-"type": "word"
-},
-{
-"text": "کسی",
-"start": 9.28,
-"end": 9.64,
-"type": "word"
-},
-{
-"text": "ایسے",
-"start": 9.72,
-"end": 10.04,
-"type": "word"
-},
-{
-"text": "شخص",
-"start": 10.16,
-"end": 10.28,
-"type": "word"
-},
-{
-"text": "کو",
-"start": 10.36,
-"end": 10.44,
-"type": "word"
-},
-{
-"text": "تلاش",
-"start": 10.48,
-"end": 10.76,
-"type": "word"
-},
-{
-"text": "کیا",
-"start": 10.84,
-"end": 11.16,
-"type": "word"
-},
-{
-"text": "جو",
-"start": 11.32,
-"end": 11.4,
+"start": 9.12,
+"end": 9.4,
 "type": "word"
 },
 {
 "text": "اس",
+"start": 9.52,
+"end": 9.64,
+"type": "word"
+},
+{
+"text": "نبی",
+"start": 9.72,
+"end": 9.96,
+"type": "word"
+},
+{
+"text": "کو",
+"start": 10.04,
+"end": 10.2,
+"type": "word"
+},
+{
+"text": "جاننے",
+"start": 10.32,
+"end": 10.6,
+"type": "word"
+},
+{
+"text": "والا",
+"start": 10.72,
+"end": 11.0,
+"type": "word"
+},
+{
+"text": "کوئی",
+"start": 11.08,
+"end": 11.32,
+"type": "word"
+},
+{
+"text": "شخص",
 "start": 11.48,
 "end": 11.64,
 "type": "word"
 },
 {
-"text": "نبی",
-"start": 11.72,
-"end": 11.96,
-"type": "word"
-},
-{
-"text": "کو",
-"start": 12.04,
-"end": 12.2,
-"type": "word"
-},
-{
-"text": "جانتا",
-"start": 12.24,
-"end": 12.6,
-"type": "word"
-},
-{
-"text": "ہو۔",
-"start": 12.68,
-"end": 13.08,
+"text": "ڈھونڈا۔",
+"start": 11.68,
+"end": 12.44,
 "type": "word"
 },
 {
 "text": "اس",
-"start": 13.3,
-"end": 13.46,
+"start": 12.66,
+"end": 12.82,
 "type": "word"
 },
 {
 "text": "نے",
-"start": 13.5,
-"end": 13.62,
+"start": 12.86,
+"end": 12.98,
 "type": "word"
 },
 {
 "text": "تجارت",
-"start": 13.82,
-"end": 14.1,
+"start": 13.18,
+"end": 13.46,
 "type": "word"
 },
 {
 "text": "کے",
-"start": 14.18,
-"end": 14.26,
+"start": 13.54,
+"end": 13.62,
 "type": "word"
 },
 {
 "text": "لیے",
-"start": 14.3,
-"end": 14.5,
+"start": 13.66,
+"end": 13.86,
 "type": "word"
 },
 {
 "text": "شام",
-"start": 14.66,
-"end": 14.98,
+"start": 14.02,
+"end": 14.34,
 "type": "word"
 },
 {
 "text": "آئے",
-"start": 15.06,
-"end": 15.38,
+"start": 14.42,
+"end": 14.74,
 "type": "word"
 },
 {
 "text": "ابو",
-"start": 15.46,
-"end": 15.62,
+"start": 14.82,
+"end": 14.98,
 "type": "word"
 },
 {
 "text": "سفیان",
-"start": 15.7,
-"end": 16.1,
+"start": 15.06,
+"end": 15.46,
 "type": "word"
 },
 {
 "text": "کو",
-"start": 16.18,
-"end": 16.26,
+"start": 15.54,
+"end": 15.62,
 "type": "word"
 },
 {
 "text": "بلوایا۔",
-"start": 16.34,
-"end": 17.06,
+"start": 15.7,
+"end": 16.42,
 "type": "word"
 },
 {
 "text": "ابو",
-"start": 17.28,
-"end": 17.52,
+"start": 16.64,
+"end": 16.88,
 "type": "word"
 },
 {
 "text": "سفیان",
-"start": 17.64,
-"end": 18.08,
+"start": 17.0,
+"end": 17.44,
 "type": "word"
 },
 {
 "text": "اس",
-"start": 18.16,
-"end": 18.32,
+"start": 17.52,
+"end": 17.68,
 "type": "word"
 },
 {
 "text": "وقت",
-"start": 18.4,
-"end": 18.64,
+"start": 17.76,
+"end": 18.0,
 "type": "word"
 },
 {
 "text": "مسلمان",
-"start": 18.84,
-"end": 19.2,
+"start": 18.2,
+"end": 18.56,
 "type": "word"
 },
 {
 "text": "نہیں",
-"start": 19.24,
-"end": 19.48,
+"start": 18.6,
+"end": 18.84,
 "type": "word"
 },
 {
 "text": "تھے۔",
-"start": 19.52,
-"end": 20.0,
+"start": 18.88,
+"end": 19.36,
 "type": "word"
 },
 {
 "text": "اور",
-"start": 20.22,
-"end": 20.46,
+"start": 19.58,
+"end": 19.82,
 "type": "word"
 },
 {
 "text": "ان",
-"start": 20.54,
-"end": 20.62,
+"start": 19.9,
+"end": 19.98,
 "type": "word"
 },
 {
 "text": "سے",
-"start": 20.66,
-"end": 20.78,
+"start": 20.02,
+"end": 20.14,
 "type": "word"
 },
 {
 "text": "پوچھا:",
-"start": 20.86,
-"end": 21.58,
+"start": 20.22,
+"end": 20.94,
 "type": "word"
 },
 {
 "text": "کیا",
-"start": 21.88,
-"end": 22.12,
+"start": 21.24,
+"end": 21.48,
 "type": "word"
 },
 {
 "text": "دعوائے",
-"start": 22.36,
-"end": 22.76,
+"start": 21.72,
+"end": 22.12,
 "type": "word"
 },
 {
 "text": "نبوت",
-"start": 22.84,
-"end": 23.16,
+"start": 22.2,
+"end": 22.52,
 "type": "word"
 },
 {
 "text": "سے",
+"start": 22.6,
+"end": 22.76,
+"type": "word"
+},
+{
+"text": "پہلے",
+"start": 22.8,
+"end": 23.08,
+"type": "word"
+},
+{
+"text": "تم",
 "start": 23.24,
 "end": 23.4,
 "type": "word"
 },
 {
-"text": "پہلے",
+"text": "نے",
 "start": 23.44,
-"end": 23.72,
+"end": 23.56,
 "type": "word"
 },
 {
-"text": "تم",
+"text": "کبھی",
+"start": 23.6,
+"end": 23.84,
+"type": "word"
+},
+{
+"text": "ان",
 "start": 23.88,
 "end": 24.04,
 "type": "word"
 },
 {
-"text": "نے",
-"start": 24.08,
-"end": 24.2,
-"type": "word"
-},
-{
-"text": "کبھی",
-"start": 24.24,
-"end": 24.48,
-"type": "word"
-},
-{
-"text": "ان",
-"start": 24.52,
-"end": 24.68,
-"type": "word"
-},
-{
 "text": "پر",
-"start": 24.76,
-"end": 25.0,
+"start": 24.12,
+"end": 24.36,
 "type": "word"
 },
 {
 "text": "جھوٹ",
-"start": 25.04,
-"end": 25.32,
+"start": 24.4,
+"end": 24.68,
 "type": "word"
 },
 {
 "text": "کا",
-"start": 25.36,
-"end": 25.44,
+"start": 24.72,
+"end": 24.8,
 "type": "word"
 },
 {
 "text": "الزام",
-"start": 25.48,
-"end": 25.72,
+"start": 24.84,
+"end": 25.08,
 "type": "word"
 },
 {
 "text": "لگایا؟",
-"start": 25.8,
-"end": 26.6,
+"start": 25.16,
+"end": 25.96,
 "type": "word"
 },
 {
 "text": "جواب",
-"start": 26.82,
-"end": 27.38,
+"start": 26.18,
+"end": 26.74,
 "type": "word"
 },
 {
 "text": "ایک",
-"start": 27.62,
-"end": 27.86,
+"start": 26.98,
+"end": 27.22,
 "type": "word"
 },
 {
 "text": "لفظ",
-"start": 27.94,
-"end": 28.18,
+"start": 27.3,
+"end": 27.54,
 "type": "word"
 },
 {
 "text": "تھا۔",
-"start": 28.22,
-"end": 28.98,
+"start": 27.58,
+"end": 28.34,
 "type": "word"
 },
 {
 "text": "نہیں۔",
-"start": 29.06,
-"end": 29.78,
+"start": 28.42,
+"end": 29.14,
 "type": "word"
 },
 {
 "text": "اس",
-"start": 30.0,
-"end": 30.16,
+"start": 29.36,
+"end": 29.52,
 "type": "word"
 },
 {
 "text": "پر",
-"start": 30.24,
-"end": 30.4,
+"start": 29.6,
+"end": 29.76,
 "type": "word"
 },
 {
 "text": "ہرقل",
-"start": 30.48,
-"end": 30.88,
+"start": 29.84,
+"end": 30.24,
 "type": "word"
 },
 {
 "text": "نے",
-"start": 30.907,
-"end": 30.96,
+"start": 30.267,
+"end": 30.32,
 "type": "word"
 },
 {
 "text": "کہا:",
-"start": 31.04,
-"end": 31.68,
+"start": 30.4,
+"end": 31.04,
 "type": "word"
 },
 {
 "text": "جو",
+"start": 31.34,
+"end": 31.5,
+"type": "word"
+},
+{
+"text": "لوگوں",
+"start": 31.58,
+"end": 31.9,
+"type": "word"
+},
+{
+"text": "سے",
 "start": 31.98,
 "end": 32.14,
 "type": "word"
 },
 {
-"text": "لوگوں",
+"text": "جھوٹ",
 "start": 32.22,
 "end": 32.54,
 "type": "word"
 },
 {
-"text": "سے",
-"start": 32.62,
-"end": 32.78,
-"type": "word"
-},
-{
-"text": "جھوٹ",
-"start": 32.86,
-"end": 33.18,
-"type": "word"
-},
-{
 "text": "نہیں",
-"start": 33.26,
-"end": 33.46,
+"start": 32.62,
+"end": 32.82,
 "type": "word"
 },
 {
 "text": "بولتا،",
-"start": 33.5,
-"end": 34.22,
+"start": 32.86,
+"end": 33.58,
 "type": "word"
 },
 {
 "text": "وہ",
-"start": 34.26,
-"end": 34.46,
+"start": 33.62,
+"end": 33.82,
 "type": "word"
 },
 {
 "text": "اللہ",
-"start": 34.54,
-"end": 34.78,
+"start": 33.9,
+"end": 34.14,
 "type": "word"
 },
 {
 "text": "پر",
-"start": 34.86,
-"end": 35.02,
+"start": 34.22,
+"end": 34.38,
 "type": "word"
 },
 {
 "text": "بھی",
-"start": 35.047,
-"end": 35.18,
+"start": 34.407,
+"end": 34.54,
 "type": "word"
 },
 {
 "text": "جھوٹ",
-"start": 35.22,
-"end": 35.42,
+"start": 34.58,
+"end": 34.78,
 "type": "word"
 },
 {
 "text": "نہیں",
-"start": 35.5,
-"end": 35.7,
+"start": 34.86,
+"end": 35.06,
 "type": "word"
 },
 {
 "text": "باندھتا۔",
-"start": 35.74,
-"end": 36.46,
+"start": 35.1,
+"end": 35.82,
 "type": "word"
 }
 ]
