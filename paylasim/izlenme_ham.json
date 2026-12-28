@@ -182,7 +182,7 @@
 "u": "2026-12-27T17:04:13.028Z"
 }
 ],
-"plan_zaman": "2026-12-28T14:45+03:00",
+"plan_zaman": "2026-12-29T00:17+03:00",
 "plan": [
 {
 "d": "error",
@@ -215,11 +215,12 @@
 "t": "2026-12-27T20:30+03:00"
 },
 {
-"d": "scheduled",
+"d": "error",
 "s": "instagram",
 "h": "nuryolutr",
 "k": "6b2a66a801be4a856cb03d63",
 "m": "Kâbe'nin çevresinde bir zamanlar üç yüz altmış put vardı.\n\nPeki bu ev en başta k",
+"n": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
 "f": "s07-360-put.mp4",
 "t": "2026-12-28T20:30+03:00"
 },
