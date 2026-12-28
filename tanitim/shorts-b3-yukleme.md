@@ -13,9 +13,9 @@ Başlık
 ```
 Açıklama
 ```
-Resûlullah oyun arkadaşlarıyla birlikteyken Cebrâil geldi, göğsünü yardı ve kalbini Zemzem suyuyla yıkadı.
+Efendimiz oyun arkadaşlarıyla oynarken oldu bu. Cebrâil geldi, göğsünü yardı, kalbini Zemzem suyuyla yıkadı.
 
-Çocuklar koşarak sütannesine gitti. Enes bin Mâlik o izi yıllar sonra göğsünde gördüğünü anlatır.
+Çocuklar korkuyla Halîme'ye koştu. Enes bin Mâlik, yıllar sonra o dikiş izini Efendimiz'in göğsünde gördüğünü söyler.
 
 Hikâyenin tamamı 3. bölümde: https://youtu.be/azojzwvnuUA
 Kaynak: Müslim, Îmân 261
@@ -29,7 +29,7 @@ Etiketler
 ```
 Sabit yorum
 ```
-Bu olayı daha önce duymuş muydunuz? 🤍
+Enes'in bu sözünü ilk kez mi duyuyorsunuz?
 ```
 
 ## 23. Hz. Âmine Halîme'ye Ne Cevap Verdi?
@@ -42,9 +42,9 @@ Hz. Âmine Halîme'ye Ne Cevap Verdi?
 ```
 Açıklama
 ```
-Halîme ile Hâris korkup Efendimiz'i Mekke'ye, annesine getirdi. Hz. Âmine şaşırdı: "Onu yanında tutmak için o kadar istekliydin."
+Halîme ile Hâris korkmuştu. Çocuğu alıp Mekke'ye, annesinin yanına götürdüler.
 
-Olanı duyunca verdiği cevap kısaydı ve kesindi.
+Hz. Âmine önce şaşırdı, sonra ne olduğunu sordu. Halîme anlatınca verdiği cevap tek cümleydi ve içinde hiç tereddüt yoktu.
 
 Hikâyenin tamamı 3. bölümde: https://youtu.be/azojzwvnuUA
 Kaynak: İbn Hişâm, es-Sîre
@@ -58,7 +58,7 @@ hz amine, halime, haris, peygamberimizin annesi, sütanne, mekke, siyer, islam t
 ```
 Sabit yorum
 ```
-Hz. Âmine'nin bu sözü size ne hissettirdi? 🤍
+Bir anne ancak bu kadar emin konuşur.
 ```
 
 ## 24. O Gece Halîme'nin Çadırında Ne Değişti?
@@ -71,9 +71,9 @@ O Gece Halîme'nin Çadırında Ne Değişti?
 ```
 Açıklama
 ```
-Haftalardır ağlayan oğlu o gece sabaha kadar uyudu. Sütü kurumuş deve sağıldı, karı koca doyana kadar içti.
+Halîme'nin oğlu haftalardır açlıktan ağlıyor, uyuyamıyordu. O gece sabaha kadar uyudu.
 
-Sabah Hâris şöyle dedi: "Bil ki Halîme, vallahi mübarek bir can aldın."
+Hâris kalkıp yaşlı deveye baktı, memeleri dolmuştu. İkisi de doyana kadar içti. Sabah Hâris tek bir şey söyledi: "Mübarek bir can aldın Halîme."
 
 Hikâyenin tamamı 3. bölümde: https://youtu.be/azojzwvnuUA
 Kaynak: İbn Hişâm, es-Sîre
@@ -87,7 +87,7 @@ halime, haris, sütanne, bereket, peygamberimizin çocukluğu, beni sad, siyer, 
 ```
 Sabit yorum
 ```
-Sizin hayatınıza bereket getiren biri var mı? 🤍
+Hâris'in o sabahki sözü bütün hikâyeyi özetliyor.
 ```
 
 ## 25. Sütanneler Peygamberimizi Neden Almak İstemedi?
@@ -100,9 +100,9 @@ Sütanneler Peygamberimizi Neden Almak İstemedi?
 ```
 Açıklama
 ```
-Sütanneler ücreti çoğunlukla babadan beklerdi, Efendimiz ise yetimdi. Halîme de önce istemedi.
+O yıl Benî Sa'd'dan gelen sütanneler Mekke'de emzirecek çocuk arıyordu. Babası olmayan bir yetimi almak kimsenin işine gelmedi, Halîme de önce yüz çevirdi.
 
-Günler geçti, yanındaki kadınların hepsi bir çocuk buldu. Boş dönmek istemeyen Halîme geri döndü.
+Dönüş günü elleri boştu. Kocasına "Arkadaşlarımın yanında eli boş dönmeyeyim" dedi ve geri gitti.
 
 Hikâyenin tamamı 3. bölümde: https://youtu.be/azojzwvnuUA
 Kaynak: İbn Hişâm, es-Sîre
@@ -116,7 +116,7 @@ sütanne, halime, peygamberimiz yetim, hz amine, beni sad, siyer, islam tarihi, 
 ```
 Sabit yorum
 ```
-Halîme'nin yerinde siz ne yapardınız? 🤍
+Halîme'nin geri dönmesi hayatının en hayırlı kararı oldu.
 ```
 
 ## 26. Peygamberimiz Süt Kardeşlerini Unuttu mu?
@@ -129,9 +129,9 @@ Peygamberimiz Süt Kardeşlerini Unuttu mu?
 ```
 Açıklama
 ```
-Yıllar sonra Huneyn'den sonra, Benî Sa'd'ın da içinde olduğu Hevâzin'den bir heyet Müslüman olarak geldi ve esirlerini istedi.
+Hevâzin Huneyn'de yenilmiş, kadınları ve çocukları esir düşmüştü. Bir süre sonra heyetleri Müslüman olarak geldi.
 
-Efendimiz ashabıyla konuştu, esirler gönül rızasıyla ailelerine döndü.
+Aralarında Efendimiz'i çocukken emziren Benî Sa'd'dan insanlar da vardı. Esirler ailelerine geri verildi.
 
 Hikâyenin tamamı 3. bölümde: https://youtu.be/azojzwvnuUA
 Kaynak: Buhârî, Meğâzî 54; İbn Hişâm, es-Sîre
@@ -145,7 +145,7 @@ hevazin, huneyn, beni sad, süt kardeş, vefa, esirler, peygamberimizin ahlakı,
 ```
 Sabit yorum
 ```
-Vefa deyince aklınıza kim geliyor? 🤍
+Yıllar geçmişti ama süt bağı unutulmamıştı.
 ```
 
 ## 27. Halîme Peygamberimizi Neden Geri Vermedi?
@@ -158,9 +158,9 @@ Halîme Peygamberimizi Neden Geri Vermedi?
 ```
 Açıklama
 ```
-İki yıl dolunca Halîme ve Hâris, Efendimiz'i Mekke'ye getirdi. Ama Halîme ayrılmak istemiyordu ve bir süre daha yanlarında kalmasını rica etti.
+İki yıl dolmuştu. Halîme çocuğu annesine teslim etmek için Mekke'ye geldi ama içinden gelmiyordu.
 
-Hz. Âmine izin verdi. Bu kez yaşanacak bir olay her şeyi değiştirecekti.
+Mekke'deki salgından çekindiğini söyleyip bir süre daha yanlarında kalmasını istedi. Hz. Âmine razı oldu, Efendimiz çöle geri döndü.
 
 Hikâyenin tamamı 3. bölümde: https://youtu.be/azojzwvnuUA
 Kaynak: İbn Hişâm, es-Sîre
@@ -174,7 +174,7 @@ halime, hz amine, sütanne, mekke, peygamberimizin çocukluğu, beni sad, siyer,
 ```
 Sabit yorum
 ```
-Bir anne için ne zor bir karar. Siz olsanız izin verir miydiniz? 🤍
+Bir anne için kolay bir izin değildi.
 ```
 
 ## 28. Süt Kardeşlik İslam'da Ne Kadar Önemli?
@@ -187,9 +187,9 @@ Süt Kardeşlik İslam'da Ne Kadar Önemli?
 ```
 Açıklama
 ```
-Efendimiz çölde süt kardeşleri Abdullah, Üneyse ve Şeymâ ile büyüdü.
+Efendimiz çölde Abdullah, Üneyse ve Şeymâ ile aynı çadırda büyüdü. Şeymâ ona ablalık yaptı.
 
-Kur'an süt bağını, evlenmenin haram olduğu yakınlar arasında sayar. Efendimiz de şöyle buyurdu: "Neseb sebebiyle haram olan, süt sebebiyle de haram olur."
+İslam'da süt kardeşlik, kan bağı gibi evlenme engeli sayılır. Nisâ Sûresi'nin 23. ayeti ve Buhârî'deki hadis bunu açıkça söyler.
 
 Hikâyenin tamamı 3. bölümde: https://youtu.be/azojzwvnuUA
 Kaynak: Nisâ 4:23; Buhârî, Şehâdât 7
@@ -203,7 +203,7 @@ süt kardeş, süt kardeşlik, sütanne, nisa 23, hadis, şeyma, halime, siyer, 
 ```
 Sabit yorum
 ```
-Süt kardeşliği bilen var mı aranızda? 🤍
+Aranızda süt kardeşi olan var mı?
 ```
 
 ## 29. Halîme'nin Koyunları Neden Tok Dönerdi?
@@ -216,9 +216,9 @@ Halîme'nin Koyunları Neden Tok Dönerdi?
 ```
 Açıklama
 ```
-Kıtlık sürüyordu. Akşam olunca Halîme'nin koyunları tok ve sütlü, komşuların koyunları aç dönerdi.
+Kıtlık yılıydı. Akşam sürüler dönünce Halîme'nin koyunları tok ve sütlü, komşularınki aç gelirdi.
 
-Komşular çobanlarını aynı yerde otlatmaya gönderdi. Koyunlar yine aç döndü.
+Komşular çobanlarına kızdı: "Halîme'nin koyunları nerede otluyorsa siz de orada otlatın." Yine olmadı.
 
 Hikâyenin tamamı 3. bölümde: https://youtu.be/azojzwvnuUA
 Kaynak: İbn Hişâm, es-Sîre
@@ -232,5 +232,5 @@ halime, bereket, koyunlar, kıtlık, beni sad, peygamberimizin çocukluğu, siye
 ```
 Sabit yorum
 ```
-Bereketin sırrı sizce ne? 🤍
+Halîme bu bereketin nereden geldiğini çok iyi biliyordu.
 ```
