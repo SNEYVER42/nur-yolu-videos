@@ -124,6 +124,11 @@ def main():
         liste.append((wav, bos))
         t += d + bos
 
+    gecerli = {f"{i:03d}_{karma(p, model)}{u}" for i, p in enumerate(parcalar) for u in (".mp3", ".json")}
+    for f in os.listdir(pdir):  # metni değişen parçanın eski sesi kalırsa parça sayısı kayar
+        if f not in gecerli:
+            os.remove(os.path.join(pdir, f))
+
     # birleştir: her parça + ardından sessizlik
     girdi, filtre = [], []
     for k, (wav, bos) in enumerate(liste):
