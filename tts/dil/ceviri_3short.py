@@ -60,7 +60,7 @@ M = {
        "recalls this mother's run of trust and effort.",
        "While at Marwa, Hagar heard a voice.",
        "Back at her baby's side, where Allah's angel had dug the ground,",
-       "she saw water gushing out.",
+       "water gushed out.",
        "This water was Zamzam."],
 "ar": ["ركضت أمٌّ سبعَ مرات من أجل رضيعها العطشان.",
        "بأمر الله، ترك إبراهيمُ زوجتَه هاجرَ وابنَه الرضيع إسماعيلَ في وادٍ غيرِ ذي زرع.",
