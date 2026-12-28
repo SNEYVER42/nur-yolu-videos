@@ -1,0 +1,78 @@
+{
+ "ad": "s08-zemzem-ar",
+ "klasor": "shorts/s08-zemzem/dil-ar",
+ "model": "eleven_v4",
+ "hesap": 2,
+ "parcalar": [
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "ركضت أمٌّ سبعَ مرات من أجل رضيعها العطشان.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "بأمر الله، ترك إبراهيمُ زوجتَه هاجرَ وابنَه الرضيع إسماعيلَ في وادٍ غيرِ ذي زرع.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "لم يكن فيه يومئذٍ أحد، ولا ماءٌ قريب.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "ونفد الماءُ القليل الذي كان معهما سريعًا.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "وبدأ إسماعيلُ يبكي من العطش.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "صعدت هاجرُ أولًا جبلَ الصفا ونظرت حولها. لا أحد.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "ثم أسرعت إلى المروة. لا أحد أيضًا.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "وسعت بين الجبلين سبعَ مرات، ترجو أن تجد ماءً.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "والسعيُ الذي يؤدَّى اليومَ في الحج والعمرة",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "هو ذكرى سعي هذه الأم المتوكلة.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "وبينما هي على المروة، سمعت صوتًا.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "ولما عادت إلى رضيعها، من حيث حفر ملَكُ الله",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "رأت الماءَ يتفجّر.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "كان ذلك الماءُ زمزم.",
+   "bosluk": 0.3
+  }
+ ]
+}

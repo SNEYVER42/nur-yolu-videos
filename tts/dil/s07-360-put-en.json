@@ -1,0 +1,43 @@
+{
+ "ad": "s07-360-put-en",
+ "klasor": "shorts/s07-360-put/dil-en",
+ "model": "eleven_v4",
+ "hesap": 2,
+ "parcalar": [
+  {
+   "ses": "JBFqnCBsd6RMkjVDRZzb",
+   "metin": "Around the Kaaba, there were once three hundred and sixty idols.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "JBFqnCBsd6RMkjVDRZzb",
+   "metin": "The idolaters of Mecca offered sacrifices to them,",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "JBFqnCBsd6RMkjVDRZzb",
+   "metin": "believing they would bring them closer to Allah.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "JBFqnCBsd6RMkjVDRZzb",
+   "metin": "But who was this house built for in the first place?",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "JBFqnCBsd6RMkjVDRZzb",
+   "metin": "Prophet Abraham and his son Ishmael,",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "JBFqnCBsd6RMkjVDRZzb",
+   "metin": "as they raised this house to worship Allah, prayed:",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "JBFqnCBsd6RMkjVDRZzb",
+   "metin": "Our Lord, accept this from us. You are the All-Hearing, the All-Knowing.",
+   "bosluk": 0.3
+  }
+ ]
+}

@@ -85,7 +85,7 @@ def main():
     ad, model = is_["ad"], is_.get("model", "eleven_v4")
     parcalar = is_["parcalar"]
     for i, p in enumerate(parcalar):
-        assert p.get("ses") in SESLER, f"parça {i}: ses 'anlatici' ya da 'alinti' olmalı"
+        assert p.get("ses") in SESLER or len(p.get("ses", "")) == 20, f"parça {i}: ses 'anlatici', 'alinti' ya da ElevenLabs ses kimliği olmalı"
         assert p.get("metin", "").strip(), f"parça {i}: metin boş"
     toplam = sum(len(p["metin"]) for p in parcalar)
     print(f"{ad}: {len(parcalar)} parça, {toplam} karakter (≈ {toplam} kredi, model {model})")
@@ -95,7 +95,8 @@ def main():
     if "--kuru" in sys.argv:
         return
 
-    anahtar = os.environ.get("ELEVEN_API_KEY") or sys.exit("ELEVEN_API_KEY yok")
+    ak = "ELEVEN_API_KEY2" if is_.get("hesap") == 2 else "ELEVEN_API_KEY"  # 2: yabancı dil dublajı hesabı
+    anahtar = os.environ.get(ak) or sys.exit(f"{ak} yok")
     klasor = is_.get("klasor", os.path.join("yatay", ad))  # Shorts: "shorts/<ad>"
     pdir = os.path.join(klasor, "ses_parca")
     os.makedirs(pdir, exist_ok=True)
@@ -111,7 +112,7 @@ def main():
                 shutil.copy(eski[0], yol)
         if not (os.path.exists(mp3) and os.path.exists(js)):
             print(f"  üret {i:03d} [{p['ses']}] {p['metin'][:50]}…")
-            r = iste(SESLER[p["ses"]], p["metin"], model, p.get("ayar") or is_.get("ayar"), anahtar)
+            r = iste(SESLER.get(p["ses"], p["ses"]), p["metin"], model, p.get("ayar") or is_.get("ayar"), anahtar)
             open(mp3, "wb").write(base64.b64decode(r["audio_base64"]))
             json.dump(r.get("alignment") or r.get("normalized_alignment"), open(js, "w"), ensure_ascii=False)
         else:

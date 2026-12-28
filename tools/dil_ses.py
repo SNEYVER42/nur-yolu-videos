@@ -12,13 +12,17 @@ plan = json.load(open(os.path.join(kl, "sahneler.json"), encoding="utf-8"))
 _, pbas = dikey.zamanla(kl, plan); sure = sn(vid)
 mp = sorted(glob.glob(os.path.join(dk, "ses_parca", "*.mp3")))
 assert len(mp) == len(pbas), (len(mp), len(pbas))
-fon = os.path.join(dk, "fon.wav"); dikey.fon_yap(plan, pbas, sure, fon)
-gir, fl = ["-i", fon], []
+hizlar, ws = [], []
 for i, f in enumerate(mp):
     yer = (pbas[i + 1] if i + 1 < len(pbas) else sure) - pbas[i] - 0.15
-    d = sn(f); hiz = max(1.0, d / yer)
+    d = sn(f); hiz = max(1.0, d / yer); hizlar.append(hiz)
+    ws.append({"start": pbas[i], "end": pbas[i] + d / hiz})  # fon bu aralıkta kısılır
     print(f"{i:2d} ses {d:5.2f} yer {yer:5.2f} hız {hiz:.2f}")
     assert hiz <= 1.25, f"parça {i} sığmıyor: metni kısalt"
+fon = os.path.join(dk, "fon.wav"); dikey.fon_yap(plan, pbas, sure, fon, ws)
+gir, fl = ["-i", fon], []
+for i, f in enumerate(mp):
+    hiz = hizlar[i]
     gir += ["-i", f]
     fl.append(f"[{i+1}:a]aresample=44100,atempo={hiz:.4f},adelay={int(pbas[i]*1000)}:all=1[p{i}]")
 fl.append("".join(f"[p{i}]" for i in range(len(mp))) + f"[0:a]amix=inputs={len(mp)+1}:duration=longest:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,apad[a]")

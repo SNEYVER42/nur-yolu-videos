@@ -1,0 +1,43 @@
+{
+ "ad": "s07-360-put-ar",
+ "klasor": "shorts/s07-360-put/dil-ar",
+ "model": "eleven_v4",
+ "hesap": 2,
+ "parcalar": [
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "كان حولَ الكعبة يومًا ثلاثُمئةٍ وستون صنمًا.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "وكان مشركو مكةَ يقدّمون لها القرابين،",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "ظانّين أنها تقرّبهم إلى الله.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "فلمن بُني هذا البيتُ في الأصل؟",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "إبراهيمُ عليه السلام وابنُه إسماعيل،",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "وهما يرفعان البيتَ لعبادة الله، دَعَوا:",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "رَبَّنَا تَقَبَّلْ مِنَّا، إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ.",
+   "bosluk": 0.3
+  }
+ ]
+}

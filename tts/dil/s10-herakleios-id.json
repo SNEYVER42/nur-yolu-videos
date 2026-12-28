@@ -1,0 +1,58 @@
+{
+ "ad": "s10-herakleios-id",
+ "klasor": "shorts/s10-herakleios/dil-id",
+ "model": "eleven_v4",
+ "hesap": 2,
+ "parcalar": [
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Kaisar Bizantium bertanya tentang Nabi kepada musuhnya sendiri.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Surat dari Nabi telah sampai kepada Kaisar Heraklius.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Heraklius mencari orang yang mengenal nabi ini.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Ia memanggil Abu Sufyan, yang sedang berdagang di Syam.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Saat itu Abu Sufyan belum Muslim.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Ia bertanya kepadanya:",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Sebelum ia mengaku nabi, pernahkah kalian menuduhnya berdusta?",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Jawabannya satu kata. Tidak.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Lalu Heraklius berkata:",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "X8n8hOy3e8VLQnHTUcc5",
+   "metin": "Orang yang tak berdusta kepada manusia, tak akan berdusta atas nama Allah.",
+   "bosluk": 0.3
+  }
+ ]
+}

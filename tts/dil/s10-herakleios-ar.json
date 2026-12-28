@@ -1,0 +1,58 @@
+{
+ "ad": "s10-herakleios-ar",
+ "klasor": "shorts/s10-herakleios/dil-ar",
+ "model": "eleven_v4",
+ "hesap": 2,
+ "parcalar": [
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "سأل إمبراطورُ الروم عدوَّ النبيّ نفسَه عنه.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "وصلت رسالةُ النبيّ إلى الإمبراطور هرقل.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "فبحث هرقلُ عمّن يعرف هذا النبيّ.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "فاستدعى أبا سفيان، وكان في الشام للتجارة.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "ولم يكن أبو سفيان مسلمًا يومئذ.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "فسأله:",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "هل كنتم تتهمونه بالكذب قبل أن يقول ما قال؟",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "الجوابُ كلمةٌ واحدة: لا.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "فقال هرقل:",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "XdoLPWNt7ytn6BtU4FBf",
+   "metin": "لم يكن ليذرَ الكذبَ على الناس ويكذبَ على الله.",
+   "bosluk": 0.3
+  }
+ ]
+}

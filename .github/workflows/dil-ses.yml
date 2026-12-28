@@ -1,0 +1,44 @@
+name: dil-ses
+# Shorts yabancı dil dublajı: tts/dil/<ad>-<dil>.json -> ses (hesap 2) -> tools/dil_ses.py -> Release shorts-<ad>/<ad>.<dil>.mp3
+on:
+  workflow_dispatch:
+    inputs:
+      adlar: {description: "boşlukla: s07-360-put s08-zemzem", required: true}
+      diller: {description: "boşlukla: en ar id ur fr", required: true, default: "en ar id ur fr"}
+permissions:
+  contents: write
+concurrency: {group: tts, cancel-in-progress: false}
+jobs:
+  dublaj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ELEVEN_API_KEY2: ${{ secrets.NUR_YOLU_ELEVEN2 }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kurulum
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q opencv-python-headless numpy pillow
+      - name: Dublaj
+        run: |
+          hata=""
+          for A in ${{ github.event.inputs.adlar }}; do
+            gh release download "shorts-$A" -p "$A.mp4" -D /tmp/v --clobber
+            for D in ${{ github.event.inputs.diller }}; do
+              echo "::group::$A $D"
+              if python3 tools/tts.py "tts/dil/$A-$D.json" && python3 tools/dil_ses.py "shorts/$A" "$D" "/tmp/v/$A.mp4"; then
+                gh release upload "shorts-$A" "shorts/$A/dil-$D/$A.$D.mp3" --clobber
+              else hata="$hata $A-$D"; fi
+              echo "::endgroup::"
+            done
+          done
+          echo "HATA=$hata" >> $GITHUB_ENV
+      - name: Gönder
+        if: always()
+        run: |
+          git config user.name "tts-bot"; git config user.email "tts-bot@users.noreply.github.com"
+          git add shorts/*/dil-*/ses_parca shorts/*/dil-*/ses.json 2>/dev/null || true
+          git commit -m "dil-ses: ${{ github.event.inputs.adlar }}" && (git push || (git pull --rebase && git push)) || true
+          [ -z "$HATA" ] || { echo "sığmayan/başarısız:$HATA"; exit 1; }

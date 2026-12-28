@@ -1,0 +1,58 @@
+{
+ "ad": "s10-herakleios-ur",
+ "klasor": "shorts/s10-herakleios/dil-ur",
+ "model": "eleven_v4",
+ "hesap": 2,
+ "parcalar": [
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "بازنطینی بادشاہ نے نبی کریم کے بارے میں ان کے دشمن ہی سے پوچھا۔",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "قیصر ہرقل کو نبی کریم کا خط پہنچ چکا تھا۔",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "ہرقل نے کسی ایسے شخص کو تلاش کیا جو اس نبی کو جانتا ہو۔",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "اس نے تجارت کے لیے شام آئے ابو سفیان کو بلوایا۔",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "ابو سفیان اس وقت مسلمان نہیں تھے۔",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "اور ان سے پوچھا:",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "کیا دعوائے نبوت سے پہلے تم نے کبھی ان پر جھوٹ کا الزام لگایا؟",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "جواب ایک لفظ تھا۔ نہیں۔",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "اس پر ہرقل نے کہا:",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "vH5LP38dcYJ3CIbC2rKX",
+   "metin": "جو لوگوں سے جھوٹ نہیں بولتا، وہ اللہ پر بھی جھوٹ نہیں باندھتا۔",
+   "bosluk": 0.3
+  }
+ ]
+}

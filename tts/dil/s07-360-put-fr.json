@@ -1,0 +1,43 @@
+{
+ "ad": "s07-360-put-fr",
+ "klasor": "shorts/s07-360-put/dil-fr",
+ "model": "eleven_v4",
+ "hesap": 2,
+ "parcalar": [
+  {
+   "ses": "ohItIVrXTBI80RrUECOD",
+   "metin": "Autour de la Kaaba, il y avait autrefois trois cent soixante idoles.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "ohItIVrXTBI80RrUECOD",
+   "metin": "Les polythéistes de La Mecque leur offraient des sacrifices,",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "ohItIVrXTBI80RrUECOD",
+   "metin": "croyant qu'elles les rapprocheraient d'Allah.",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "ohItIVrXTBI80RrUECOD",
+   "metin": "Mais pour qui cette maison avait-elle été bâtie ?",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "ohItIVrXTBI80RrUECOD",
+   "metin": "Le prophète Abraham et son fils Ismaël,",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "ohItIVrXTBI80RrUECOD",
+   "metin": "en élevant cette maison pour adorer Allah, prièrent :",
+   "bosluk": 0.3
+  },
+  {
+   "ses": "ohItIVrXTBI80RrUECOD",
+   "metin": "Seigneur, accepte cela de notre part. Tu es Celui qui entend tout et sait tout.",
+   "bosluk": 0.3
+  }
+ ]
+}
