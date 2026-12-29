@@ -1,0 +1,502 @@
+{
+"words": [
+{
+"text": "Bu",
+"type": "word",
+"start": 0.0,
+"end": 0.16
+},
+{
+"text": "gece",
+"type": "word",
+"start": 0.24,
+"end": 0.48
+},
+{
+"text": "sabaha",
+"type": "word",
+"start": 0.72,
+"end": 1.04
+},
+{
+"text": "kadar",
+"type": "word",
+"start": 1.12,
+"end": 1.36
+},
+{
+"text": "başında",
+"type": "word",
+"start": 1.44,
+"end": 1.76
+},
+{
+"text": "bir",
+"type": "word",
+"start": 1.84,
+"end": 1.92
+},
+{
+"text": "bekçi",
+"type": "word",
+"start": 2.04,
+"end": 2.24
+},
+{
+"text": "durabilir.",
+"type": "word",
+"start": 2.32,
+"end": 3.0
+},
+{
+"text": "Ama",
+"type": "word",
+"start": 3.2,
+"end": 3.44
+},
+{
+"text": "önce",
+"type": "word",
+"start": 3.52,
+"end": 3.92
+},
+{
+"text": "bir",
+"type": "word",
+"start": 4.16,
+"end": 4.24
+},
+{
+"text": "hırsızı",
+"type": "word",
+"start": 4.32,
+"end": 4.72
+},
+{
+"text": "dinlemen",
+"type": "word",
+"start": 4.8,
+"end": 5.2
+},
+{
+"text": "gerek.",
+"type": "word",
+"start": 5.24,
+"end": 6.04
+},
+{
+"text": "Ebû",
+"type": "word",
+"start": 6.48,
+"end": 6.72
+},
+{
+"text": "Hüreyre",
+"type": "word",
+"start": 6.8,
+"end": 7.2
+},
+{
+"text": "zekât",
+"type": "word",
+"start": 7.44,
+"end": 7.76
+},
+{
+"text": "hurmalarını",
+"type": "word",
+"start": 7.813,
+"end": 8.24
+},
+{
+"text": "bekliyordu.",
+"type": "word",
+"start": 8.32,
+"end": 9.36
+},
+{
+"text": "Üç",
+"type": "word",
+"start": 9.52,
+"end": 9.68
+},
+{
+"text": "gece",
+"type": "word",
+"start": 9.76,
+"end": 10.0
+},
+{
+"text": "üst",
+"type": "word",
+"start": 10.08,
+"end": 10.24
+},
+{
+"text": "üste",
+"type": "word",
+"start": 10.32,
+"end": 10.56
+},
+{
+"text": "bir",
+"type": "word",
+"start": 10.64,
+"end": 10.72
+},
+{
+"text": "hırsız",
+"type": "word",
+"start": 10.76,
+"end": 11.12
+},
+{
+"text": "yakaladı.",
+"type": "word",
+"start": 11.173,
+"end": 12.08
+},
+{
+"text": "Üçüncü",
+"type": "word",
+"start": 12.24,
+"end": 12.56
+},
+{
+"text": "gece",
+"type": "word",
+"start": 12.64,
+"end": 12.88
+},
+{
+"text": "hırsız",
+"type": "word",
+"start": 13.04,
+"end": 13.36
+},
+{
+"text": "dedi",
+"type": "word",
+"start": 13.44,
+"end": 13.6
+},
+{
+"text": "ki:",
+"type": "word",
+"start": 13.68,
+"end": 13.84
+},
+{
+"text": "Bırak",
+"type": "word",
+"start": 14.32,
+"end": 14.56
+},
+{
+"text": "beni,",
+"type": "word",
+"start": 14.64,
+"end": 15.12
+},
+{
+"text": "sana",
+"type": "word",
+"start": 15.2,
+"end": 15.36
+},
+{
+"text": "bir",
+"type": "word",
+"start": 15.44,
+"end": 15.52
+},
+{
+"text": "şey",
+"type": "word",
+"start": 15.573,
+"end": 15.68
+},
+{
+"text": "öğreteyim.",
+"type": "word",
+"start": 15.72,
+"end": 16.4
+},
+{
+"text": "Yatağına",
+"type": "word",
+"start": 16.64,
+"end": 17.12
+},
+{
+"text": "girince",
+"type": "word",
+"start": 17.16,
+"end": 17.6
+},
+{
+"text": "Âyetelkürsî'yi",
+"type": "word",
+"start": 17.76,
+"end": 18.64
+},
+{
+"text": "oku.",
+"type": "word",
+"start": 18.72,
+"end": 19.2
+},
+{
+"text": "Sabaha",
+"type": "word",
+"start": 19.44,
+"end": 19.84
+},
+{
+"text": "kadar",
+"type": "word",
+"start": 19.92,
+"end": 20.16
+},
+{
+"text": "Allah'tan",
+"type": "word",
+"start": 20.32,
+"end": 20.8
+},
+{
+"text": "bir",
+"type": "word",
+"start": 20.88,
+"end": 20.96
+},
+{
+"text": "bekçi",
+"type": "word",
+"start": 21.08,
+"end": 21.28
+},
+{
+"text": "başında",
+"type": "word",
+"start": 21.36,
+"end": 21.68
+},
+{
+"text": "durur.",
+"type": "word",
+"start": 21.76,
+"end": 22.08
+},
+{
+"text": "Efendimiz",
+"type": "word",
+"start": 22.72,
+"end": 23.2
+},
+{
+"text": "bunu",
+"type": "word",
+"start": 23.28,
+"end": 23.44
+},
+{
+"text": "duyunca",
+"type": "word",
+"start": 23.52,
+"end": 23.92
+},
+{
+"text": "buyurdu:",
+"type": "word",
+"start": 24.0,
+"end": 24.68
+},
+{
+"text": "Kendisi",
+"type": "word",
+"start": 24.96,
+"end": 25.44
+},
+{
+"text": "yalancı,",
+"type": "word",
+"start": 25.52,
+"end": 26.0
+},
+{
+"text": "ama",
+"type": "word",
+"start": 26.32,
+"end": 26.56
+},
+{
+"text": "sana",
+"type": "word",
+"start": 26.72,
+"end": 26.88
+},
+{
+"text": "doğru",
+"type": "word",
+"start": 26.96,
+"end": 27.2
+},
+{
+"text": "söylemiş.",
+"type": "word",
+"start": 27.24,
+"end": 28.0
+},
+{
+"text": "O",
+"type": "word",
+"start": 28.24,
+"end": 28.32
+},
+{
+"text": "şeytandı.",
+"type": "word",
+"start": 28.36,
+"end": 29.28
+},
+{
+"text": "Peki",
+"type": "word",
+"start": 29.6,
+"end": 29.92
+},
+{
+"text": "sen",
+"type": "word",
+"start": 30.16,
+"end": 30.32
+},
+{
+"text": "bu",
+"type": "word",
+"start": 30.4,
+"end": 30.48
+},
+{
+"text": "gece",
+"type": "word",
+"start": 30.52,
+"end": 30.72
+},
+{
+"text": "başına",
+"type": "word",
+"start": 30.8,
+"end": 31.04
+},
+{
+"text": "kimi",
+"type": "word",
+"start": 31.12,
+"end": 31.28
+},
+{
+"text": "bırakacaksın?",
+"type": "word",
+"start": 31.32,
+"end": 32.28
+},
+{
+"text": "Yatmadan",
+"type": "word",
+"start": 32.56,
+"end": 33.12
+},
+{
+"text": "Âyetelkürsî'yi",
+"type": "word",
+"start": 33.2,
+"end": 34.16
+},
+{
+"text": "oku.",
+"type": "word",
+"start": 34.32,
+"end": 34.72
+},
+{
+"text": "En",
+"type": "word",
+"start": 34.96,
+"end": 35.12
+},
+{
+"text": "doğrusunu",
+"type": "word",
+"start": 35.2,
+"end": 35.84
+},
+{
+"text": "Allah",
+"type": "word",
+"start": 35.96,
+"end": 36.16
+},
+{
+"text": "celle",
+"type": "word",
+"start": 36.24,
+"end": 36.48
+},
+{
+"text": "celâlühû",
+"type": "word",
+"start": 36.56,
+"end": 37.12
+},
+{
+"text": "bilir.",
+"type": "word",
+"start": 37.2,
+"end": 37.68
+},
+{
+"text": "Yoruma",
+"type": "word",
+"start": 37.92,
+"end": 38.4
+},
+{
+"text": "Âmin",
+"type": "word",
+"start": 38.56,
+"end": 38.96
+},
+{
+"text": "yaz.",
+"type": "word",
+"start": 39.0,
+"end": 39.48
+},
+{
+"text": "Çünkü",
+"type": "word",
+"start": 39.68,
+"end": 40.0
+},
+{
+"text": "bu",
+"type": "word",
+"start": 40.08,
+"end": 40.16
+},
+{
+"text": "gece",
+"type": "word",
+"start": 40.24,
+"end": 40.4
+},
+{
+"text": "de...",
+"type": "word",
+"start": 40.48,
+"end": 40.96
+}
+]
+}

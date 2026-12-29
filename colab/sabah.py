@@ -7,7 +7,7 @@ from spandrel import ModelLoader
 
 ADLAR = sorted(os.path.basename(d) for d in glob.glob("shorts/sabah-s[0-9][0-9]-*"))
 assert len(ADLAR) == 10, ADLAR
-TOK = os.environ["GH_TOKEN"]
+TOK = os.environ["GH_TOKEN"]  # ELEVEN_API_KEY yalnız ses_url.txt yoksa gerekir
 DEPO = "SNEYVER42/nur-yolu-videos"
 sh = lambda c: subprocess.run(c, shell=True, check=True)
 
@@ -26,12 +26,17 @@ for f in sorted(glob.glob("shorts/sabah-s*/gorsel/s*.png")):
 
 # 2) Ses + 3) render
 for ad in ADLAR:
-    if not os.path.exists(f"shorts/{ad}/ses.mp3"): sh(f"python3 tools/tts.py tts/{ad}.json")
+    k = f"shorts/{ad}"
+    if not os.path.exists(f"{k}/ses.mp3"):
+        if os.path.exists(f"{k}/ses_url.txt"):  # ses Claude'un ElevenLabs bağlantısında üretildi, ses.json hazır
+            u1, u2 = open(f"{k}/ses_url.txt").read().split()[:2]
+            sh(f"curl -sSfL -o {k}/ses.mp3 '{u1}' || curl -sSfL -o {k}/ses.mp3 '{u2}'")
+        else: sh(f"python3 tools/tts.py tts/{ad}.json")
     sh(f"python3 tools/dikey.py shorts/{ad}")
 
 # 4) Sesleri dala gönder (yeniden üretilmesin, kredi gitmesin) [skip ci]: GitHub işleri tetiklenmez
 sh('git config user.name colab-bot; git config user.email colab-bot@users.noreply.github.com')
-sh('git add shorts/sabah-s*/ses* shorts/sabah-s*/ses_parca && git commit -qm "sabah ses (Colab) [skip ci]" && git push -q origin colab-sabah || true')
+sh('git add shorts/sabah-s*/ses.mp3 shorts/sabah-s*/ses.json && git commit -qm "sabah ses (Colab) [skip ci]" && git push -q origin colab-sabah || true')
 
 # 5) Videoları Release'e yükle: shorts-<ad>/<ad>.mp4
 def api(url, data=None, ctype="application/json", method=None):

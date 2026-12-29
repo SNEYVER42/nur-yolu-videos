@@ -1,0 +1,406 @@
+{
+"words": [
+{
+"text": "Cenazende",
+"type": "word",
+"start": 0.0,
+"end": 0.72
+},
+{
+"text": "üç",
+"type": "word",
+"start": 0.88,
+"end": 1.04
+},
+{
+"text": "şey",
+"type": "word",
+"start": 1.08,
+"end": 1.2
+},
+{
+"text": "arkandan",
+"type": "word",
+"start": 1.28,
+"end": 1.84
+},
+{
+"text": "gelecek.",
+"type": "word",
+"start": 1.88,
+"end": 2.6
+},
+{
+"text": "İkisi",
+"type": "word",
+"start": 2.8,
+"end": 3.2
+},
+{
+"text": "geri",
+"type": "word",
+"start": 3.28,
+"end": 3.48
+},
+{
+"text": "dönecek.",
+"type": "word",
+"start": 3.52,
+"end": 4.08
+},
+{
+"text": "Efendimiz",
+"type": "word",
+"start": 4.56,
+"end": 5.12
+},
+{
+"text": "buyurdu:",
+"type": "word",
+"start": 5.2,
+"end": 5.88
+},
+{
+"text": "Ölünün",
+"type": "word",
+"start": 6.16,
+"end": 6.48
+},
+{
+"text": "ardından",
+"type": "word",
+"start": 6.56,
+"end": 7.04
+},
+{
+"text": "üç",
+"type": "word",
+"start": 7.2,
+"end": 7.36
+},
+{
+"text": "şey",
+"type": "word",
+"start": 7.4,
+"end": 7.52
+},
+{
+"text": "gider:",
+"type": "word",
+"start": 7.6,
+"end": 8.4
+},
+{
+"text": "ailesi,",
+"type": "word",
+"start": 8.48,
+"end": 9.44
+},
+{
+"text": "malı",
+"type": "word",
+"start": 9.52,
+"end": 9.84
+},
+{
+"text": "ve",
+"type": "word",
+"start": 10.08,
+"end": 10.16
+},
+{
+"text": "ameli.",
+"type": "word",
+"start": 10.24,
+"end": 10.72
+},
+{
+"text": "Ailen",
+"type": "word",
+"start": 11.36,
+"end": 11.76
+},
+{
+"text": "mezarın",
+"type": "word",
+"start": 11.84,
+"end": 12.16
+},
+{
+"text": "başında",
+"type": "word",
+"start": 12.24,
+"end": 12.56
+},
+{
+"text": "durur,",
+"type": "word",
+"start": 12.64,
+"end": 13.2
+},
+{
+"text": "sonra",
+"type": "word",
+"start": 13.28,
+"end": 13.6
+},
+{
+"text": "eve",
+"type": "word",
+"start": 13.72,
+"end": 13.84
+},
+{
+"text": "döner.",
+"type": "word",
+"start": 13.88,
+"end": 14.48
+},
+{
+"text": "Malın",
+"type": "word",
+"start": 14.72,
+"end": 15.04
+},
+{
+"text": "zaten",
+"type": "word",
+"start": 15.08,
+"end": 15.44
+},
+{
+"text": "evden",
+"type": "word",
+"start": 15.48,
+"end": 15.68
+},
+{
+"text": "çıkmaz,",
+"type": "word",
+"start": 15.76,
+"end": 16.4
+},
+{
+"text": "başkasının",
+"type": "word",
+"start": 16.48,
+"end": 17.04
+},
+{
+"text": "olur.",
+"type": "word",
+"start": 17.08,
+"end": 17.36
+},
+{
+"text": "Peki",
+"type": "word",
+"start": 17.84,
+"end": 18.16
+},
+{
+"text": "kim",
+"type": "word",
+"start": 18.32,
+"end": 18.48
+},
+{
+"text": "kalır?",
+"type": "word",
+"start": 18.56,
+"end": 19.16
+},
+{
+"text": "Sadece",
+"type": "word",
+"start": 19.44,
+"end": 20.0
+},
+{
+"text": "amelin.",
+"type": "word",
+"start": 20.08,
+"end": 20.72
+},
+{
+"text": "Toprak",
+"type": "word",
+"start": 20.96,
+"end": 21.28
+},
+{
+"text": "kapandığında",
+"type": "word",
+"start": 21.36,
+"end": 22.16
+},
+{
+"text": "yanında",
+"type": "word",
+"start": 22.4,
+"end": 22.8
+},
+{
+"text": "o",
+"type": "word",
+"start": 22.88,
+"end": 22.96
+},
+{
+"text": "olacak.",
+"type": "word",
+"start": 23.04,
+"end": 23.52
+},
+{
+"text": "Bugün",
+"type": "word",
+"start": 24.16,
+"end": 24.4
+},
+{
+"text": "kimsenin",
+"type": "word",
+"start": 24.56,
+"end": 25.04
+},
+{
+"text": "görmediği",
+"type": "word",
+"start": 25.08,
+"end": 25.68
+},
+{
+"text": "tek",
+"type": "word",
+"start": 25.76,
+"end": 25.92
+},
+{
+"text": "bir",
+"type": "word",
+"start": 26.0,
+"end": 26.08
+},
+{
+"text": "iyilik",
+"type": "word",
+"start": 26.16,
+"end": 26.48
+},
+{
+"text": "yap.",
+"type": "word",
+"start": 26.52,
+"end": 27.2
+},
+{
+"text": "En",
+"type": "word",
+"start": 27.28,
+"end": 27.36
+},
+{
+"text": "doğrusunu",
+"type": "word",
+"start": 27.44,
+"end": 28.08
+},
+{
+"text": "Allah",
+"type": "word",
+"start": 28.2,
+"end": 28.4
+},
+{
+"text": "celle",
+"type": "word",
+"start": 28.48,
+"end": 28.76
+},
+{
+"text": "celâlühû",
+"type": "word",
+"start": 28.8,
+"end": 29.36
+},
+{
+"text": "bilir.",
+"type": "word",
+"start": 29.44,
+"end": 29.96
+},
+{
+"text": "Yoruma,",
+"type": "word",
+"start": 30.24,
+"end": 30.88
+},
+{
+"text": "Allah'ım",
+"type": "word",
+"start": 31.12,
+"end": 31.6
+},
+{
+"text": "amelimi",
+"type": "word",
+"start": 31.84,
+"end": 32.24
+},
+{
+"text": "güzel",
+"type": "word",
+"start": 32.32,
+"end": 32.56
+},
+{
+"text": "eyle,",
+"type": "word",
+"start": 32.64,
+"end": 33.04
+},
+{
+"text": "yaz.",
+"type": "word",
+"start": 33.08,
+"end": 33.92
+},
+{
+"text": "Çünkü",
+"type": "word",
+"start": 33.96,
+"end": 34.24
+},
+{
+"text": "bir",
+"type": "word",
+"start": 34.32,
+"end": 34.4
+},
+{
+"text": "gün,",
+"type": "word",
+"start": 34.48,
+"end": 35.04
+},
+{
+"text": "o",
+"type": "word",
+"start": 35.08,
+"end": 35.12
+},
+{
+"text": "kapıdan",
+"type": "word",
+"start": 35.2,
+"end": 35.52
+},
+{
+"text": "çıkarken...",
+"type": "word",
+"start": 35.6,
+"end": 36.4
+}
+]
+}
