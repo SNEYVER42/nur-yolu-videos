@@ -32,9 +32,12 @@ def kes(k):
     if not c: return
     i = c[-1]
     if not os.path.exists(f"{k}/ses_ham.mp3"): shutil.copy(f"{k}/ses.mp3", f"{k}/ses_ham.mp3")
-    BOS = 0.2  # kullanıcı: "Çünkü"den sonra kısa boşluk, sonra başa sarar
-    kes_ = w[i]["end"] + 0.08
-    sh(f"ffmpeg -v error -y -t {kes_:.2f} -i {k}/ses_ham.mp3 -af afade=t=out:st={kes_-0.12:.2f}:d=0.12,apad=pad_dur={BOS} {k}/ses.mp3")
+    BOS = 0.06  # Gemini denetimi: 200 ms "bitti" sinyali veriyor, 60 ms akıyor
+    kes_ = w[i]["end"] + 0.04
+    # sabit, çok kısık oda sesi: geçişte ölü sessizlik olmasın (müzik değil)
+    sh(f"ffmpeg -v error -y -t {kes_:.2f} -i {k}/ses_ham.mp3 -f lavfi -i anoisesrc=c=pink:a=0.006:r=44100 "
+       f"-filter_complex \"[0:a]aresample=44100,afade=t=in:d=0.01,afade=t=out:st={kes_-0.03:.2f}:d=0.03,apad=pad_dur={BOS}[v];"
+       f"[1:a]lowpass=f=3000[n];[v][n]amix=inputs=2:duration=first:normalize=0\" {k}/ses.mp3")
     w[i]["text"] = "Çünkü..."; j["words"] = w[:i + 1]
     json.dump(j, open(f"{k}/ses.json", "w"), ensure_ascii=False, indent=0)
     son = kes_ + BOS
@@ -44,7 +47,7 @@ def kes(k):
                  "z": [ilk.get("z", [1, 1.05])[1], ilk.get("z", [1, 1.05])[0]]})  # açılış hareketinin tersi: son kare = ilk kare
     y0 = [x for x in p["sahneler"] if x["parca"] == sonr["parca"]]
     yoruma = max(x["start"] for x in j["words"] if x["text"].startswith("Yoruma"))
-    an = son - (yoruma - 0.1) - 0.5
+    an = son - (yoruma - 0.1) - 1.2  # başlık geçişten önce tam görünür olsun
     sonr["yazi"] = [dict(y, an=round(an, 2)) for y in ilk.get("yazi", [])]  # açılış başlığı son yarım saniyede belirir
     json.dump(p, open(f"{k}/sahneler.json", "w"), ensure_ascii=False, indent=1)
     print("döngü", k, round(son, 2), flush=True)
