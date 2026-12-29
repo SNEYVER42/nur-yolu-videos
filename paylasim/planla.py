@@ -53,6 +53,7 @@ if MODE in ("youtube-sil", "tiktok-sil"):  # kullanıcı bunları elle paylaşı
     sys.exit()
 
 for v in json.load(open("paylasim/plan.json", encoding="utf-8")):
+    if v.get("elle"): continue  # kullanıcı Paylaşım Merkezi'nden elle paylaşır, Buffer'a girmez
     for svc in META:
         if svc not in v: continue
         c, zaman = kanal[svc], datetime.fromisoformat(v[svc])
