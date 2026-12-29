@@ -32,11 +32,11 @@ def kes(k):
     if not c: return
     i = c[-1]
     if not os.path.exists(f"{k}/ses_ham.mp3"): shutil.copy(f"{k}/ses.mp3", f"{k}/ses_ham.mp3")
-    BOS = 0.06  # Gemini denetimi: 200 ms "bitti" sinyali veriyor, 60 ms akıyor
-    kes_ = w[i]["end"] + 0.04
+    BOS = 0.10  # Gemini denetimi: 200 ms "bitti" sinyali veriyor, 60 ms akıyor
+    kes_ = w[i]["end"] + 0.07  # "ü"nün kuyruğu kesilmesin; sonraki kelime ~0.08 sn sonra başlıyor
     # sabit, çok kısık oda sesi: geçişte ölü sessizlik olmasın (müzik değil)
     sh(f"ffmpeg -v error -y -t {kes_:.2f} -i {k}/ses_ham.mp3 -f lavfi -i anoisesrc=c=pink:a=0.006:r=44100 "
-       f"-filter_complex \"[0:a]aresample=44100,afade=t=in:d=0.01,afade=t=out:st={kes_-0.03:.2f}:d=0.03,apad=pad_dur={BOS}[v];"
+       f"-filter_complex \"[0:a]aresample=44100,afade=t=in:d=0.02,afade=t=out:st={kes_-0.025:.3f}:d=0.025,apad=pad_dur={BOS}[v];"
        f"[1:a]lowpass=f=3000[n];[v][n]amix=inputs=2:duration=first:normalize=0\" {k}/ses.mp3")
     w[i]["text"] = "Çünkü..."; j["words"] = w[:i + 1]
     json.dump(j, open(f"{k}/ses.json", "w"), ensure_ascii=False, indent=0)
