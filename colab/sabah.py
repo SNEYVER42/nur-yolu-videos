@@ -25,6 +25,18 @@ for f in sorted(glob.glob("shorts/sabah-s*/gorsel/s*.png")):
     cv2.imwrite(f, (o[0].clamp(0, 1).permute(1, 2, 0).cpu().numpy()[:, :, ::-1] * 255).round().astype(np.uint8))
     print("net", f, flush=True)
 
+def kes(k):
+    """döngü kancası: son 'Çünkü' sonrası açılışı tekrar ediyordu, ses 'Çünkü'de biter (bir kez)"""
+    j = json.load(open(f"{k}/ses.json")); w = j["words"]
+    i = max(n for n, x in enumerate(w) if x["text"].startswith("Çünkü"))
+    if i == len(w) - 1 or "s04-" in k: return
+    son = w[i]["end"] + 0.6
+    sh(f"ffmpeg -v error -y -i {k}/ses.mp3 -t {son:.2f} -af afade=t=out:st={son-0.25:.2f}:d=0.25 {k}/ses_k.mp3 && mv {k}/ses_k.mp3 {k}/ses.mp3")
+    w[i]["text"] = "Çünkü..."; j["words"] = w[:i + 1]
+    json.dump(j, open(f"{k}/ses.json", "w"), ensure_ascii=False, indent=0)
+    print("kesildi", k, round(son, 2), flush=True)
+
+
 # 2) Ses + 3) render
 for ad in ADLAR:
     k = f"shorts/{ad}"
@@ -33,6 +45,7 @@ for ad in ADLAR:
             u1, u2 = open(f"{k}/ses_url.txt").read().split()[:2]
             sh(f"curl -sSfL -o {k}/ses.mp3 '{u1}' || curl -sSfL -o {k}/ses.mp3 '{u2}'")
         else: sh(f"python3 tools/tts.py tts/{ad}.json")
+    if os.environ.get("KES"): kes(k)
     sh(f"python3 tools/dikey.py shorts/{ad}")
 
 # 4) Sesleri dala gönder (yeniden üretilmesin, kredi gitmesin) [skip ci]: GitHub işleri tetiklenmez
