@@ -276,3 +276,102 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
 #nuryolu #ayetelkursi #hadis #ebuhureyre #dua
 ```
+
+## Sabah 2. Sabah Üç Kez Söylenince Akşama Kadar Koruyan Dua
+30 Aralık Çarşamba, 09:00 · final/sabah-s02-sabah-duasi.mp4
+```
+Efendimiz, sabah ve akşam üç kez okunduğunda hiçbir şeyin zarar vermeyeceği bir dua öğretti: "Bismillâhillezî lâ yedurru maʿasmihî şey'ün fi'l-ardı ve lâ fi's-semâ, ve hüve's-semîʿu'l-alîm."
+
+Kaynak: Ebû Dâvûd, Edeb 110 (5088); Tirmizî, Deavât 13 (3388)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #sabahduasi #dua #hadis #sünnet
+```
+
+## Sabah 3. Sabah Namazını Kılan Kimin Korumasındadır?
+31 Aralık Perşembe, 09:00 · final/sabah-s03-sabah-namazi.mp4
+```
+Herkes uyurken kalkıp abdest alan, günün ilk işini namazla yapan için Efendimiz'in müjdesi: "Sabah namazını kılan, Allah'ın koruması altındadır."
+
+Kaynak: Müslim, Mesâcid 261 (657)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #sabahnamazi #namaz #hadis #sabah
+```
+
+## Sabah 4. Cenazenin Ardından Giden Üç Şeyden Hangisi Kalır?
+1 Ocak Cuma, 09:00 · final/sabah-s04-uc-sey.mp4
+```
+Ölünün ardından ailesi, malı ve ameli gider. Ailesi ve malı geri döner, mezarda yanında yalnız ameli kalır.
+
+Kaynak: Buhârî, Rikâk 42 (6514); Müslim, Zühd 5 (2960)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #amel #ahiret #hadis #iyilik
+```
+
+## Sabah 5. Yarım Hurma İnsanı Ateşten Korur mu?
+2 Ocak Cumartesi, 09:00 · final/sabah-s05-yarim-hurma.mp4
+```
+Efendimiz "Yarım hurmayla da olsa ateşten korunun" buyurdu. Onu da bulamayan için güzel bir söz yeter. Cebin boşken bile verecek bir şeyin var.
+
+Kaynak: Buhârî, Zekât 10 (1417); Müslim, Zekât 66 (1016)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #sadaka #hurma #hadis #iyilik
+```
+
+## Sabah 6. Yoldaki Bir Dal Yüzünden Cennete Giren Adam
+3 Ocak Pazar, 09:00 · final/sabah-s06-yoldaki-dal.mp4
+```
+Bir adam insanların yoluna uzanan bir dalı gördü, kimseye zarar vermesin diye kaldırdı. Efendimiz, bu yüzden cennete girdiğini haber verdi.
+
+Kaynak: Müslim, Birr 128 (1914)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #iyilik #cennet #hadis #sünnet
+```
+
+## Sabah 7. Köpeğe Su Veren Adam Neden Bağışlandı?
+4 Ocak Pazartesi, 09:00 · final/sabah-s07-susuz-kopek.mp4
+```
+Susuzluktan nemli toprağı yalayan bir köpek gören adam kuyuya indi, ayakkabısını suyla doldurup ona içirdi. Allah ondan razı oldu ve onu bağışladı. "Her canlıya yapılan iyilikte sevap var."
+
+Kaynak: Buhârî, Müsâkât 9 (2363); Müslim, Selâm 153 (2244)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #merhamet #hayvanlar #hadis #iyilik
+```
+
+## Sabah 8. Terazide En Ağır Gelecek Amel Hangisi?
+5 Ocak Salı, 09:00 · final/sabah-s08-terazi.mp4
+```
+Efendimiz buyurdu: "Kıyamet günü müminin terazisinde güzel ahlaktan daha ağır bir şey yoktur." Yutulan bir öfke de, söylenmeyen kırıcı bir söz de o kefeye konuyor.
+
+Kaynak: Tirmizî, Birr 62 (2002); Ebû Dâvûd, Edeb 8 (4799)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #güzelahlak #ahlak #hadis #terazi
+```
+
+## Sabah 9. Parasız Verilen Sadaka: Gülümsemek
+6 Ocak Çarşamba, 09:00 · final/sabah-s09-gulumseme.mp4
+```
+Efendimiz buyurdu: "Kardeşinin yüzüne gülümsemen sadakadır." Yol sorana yol göstermek, yoldan taşı kaldırmak da sadaka. En kolayı bir tebessüm.
+
+Kaynak: Tirmizî, Birr 36 (1956)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #tebessüm #sadaka #hadis #sünnet
+```
+
+## Sabah 10. Hesap Gününde İlk Sorulacak Amel
+7 Ocak Perşembe, 09:00 · final/sabah-s10-ilk-soru.mp4
+```
+Efendimiz buyurdu: "Kıyamet günü kulun ilk hesaba çekileceği ameli namazıdır. O düzgün çıkarsa kurtulmuş olur."
+
+Kaynak: Tirmizî, Salât 188 (413); Nesâî, Salât 9 (465)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #namaz #ahiret #hadis #hesapgünü
+```
