@@ -36,7 +36,7 @@ sh('git add shorts/sabah-s*/ses* shorts/sabah-s*/ses_parca && git commit -qm "sa
 # 5) Videoları Release'e yükle: shorts-<ad>/<ad>.mp4
 def api(url, data=None, ctype="application/json", method=None):
     r = urllib.request.Request(url, data=data, method=method, headers={"Authorization": f"token {TOK}", "Content-Type": ctype, "Accept": "application/vnd.github+json"})
-    try: return json.load(urllib.request.urlopen(r))
+    try: b = urllib.request.urlopen(r).read(); return json.loads(b) if b else {}
     except urllib.error.HTTPError as e:
         if e.code == 404: return None
         raise
