@@ -26,13 +26,13 @@ for f in sorted(glob.glob("shorts/sabah-s*/gorsel/s*.png")):
     print("net", f, flush=True)
 
 def kes(k):
-    """döngü kancası: son 'Çünkü' sonrası açılışı tekrar ediyordu, ses 'Çünkü'de biter (bir kez)"""
+    """kullanıcı: sonda açılışı tekrar eden döngü cümlesi olmasın; ses son 'Çünkü' öncesinde ("... yaz.") biter"""
     j = json.load(open(f"{k}/ses.json")); w = j["words"]
-    i = max(n for n, x in enumerate(w) if x["text"].startswith("Çünkü"))
-    if i == len(w) - 1 or "s04-" in k: return
-    son = w[i]["end"] + 0.6
-    sh(f"ffmpeg -v error -y -i {k}/ses.mp3 -t {son:.2f} -af afade=t=out:st={son-0.25:.2f}:d=0.25 {k}/ses_k.mp3 && mv {k}/ses_k.mp3 {k}/ses.mp3")
-    w[i]["text"] = "Çünkü..."; j["words"] = w[:i + 1]
+    c = [n for n, x in enumerate(w) if x["text"].startswith("Çünkü")]
+    if not c: return
+    i = c[-1]; son = w[i - 1]["end"] + 0.3
+    sh(f"ffmpeg -v error -y -i {k}/ses.mp3 -t {son:.2f} -af afade=t=out:st={son-0.2:.2f}:d=0.2 {k}/ses_k.mp3 && mv {k}/ses_k.mp3 {k}/ses.mp3")
+    j["words"] = w[:i]
     json.dump(j, open(f"{k}/ses.json", "w"), ensure_ascii=False, indent=0)
     print("kesildi", k, round(son, 2), flush=True)
 
