@@ -34,7 +34,7 @@ def kes(k):
     if not os.path.exists(f"{k}/ses_ham.mp3"): shutil.copy(f"{k}/ses.mp3", f"{k}/ses_ham.mp3")
     BOS = 0.5  # kullanıcı: "Çünkü"den sonra kısa boşluk, sonra başa sarar
     kes_ = w[i]["end"] + 0.08
-    sh(f"ffmpeg -v error -y -i {k}/ses_ham.mp3 -t {kes_:.2f} -af afade=t=out:st={kes_-0.12:.2f}:d=0.12,apad=pad_dur={BOS} {k}/ses.mp3")
+    sh(f"ffmpeg -v error -y -t {kes_:.2f} -i {k}/ses_ham.mp3 -af afade=t=out:st={kes_-0.12:.2f}:d=0.12,apad=pad_dur={BOS} {k}/ses.mp3")
     w[i]["text"] = "Çünkü..."; j["words"] = w[:i + 1]
     json.dump(j, open(f"{k}/ses.json", "w"), ensure_ascii=False, indent=0)
     son = kes_ + BOS
