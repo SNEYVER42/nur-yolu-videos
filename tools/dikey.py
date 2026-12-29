@@ -185,7 +185,7 @@ def main():
     ad = os.path.basename(os.path.normpath(kl))
     ws, pbas = zamanla(kl, plan)
     sure = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                 os.path.join(kl, "ses.mp3")], capture_output=True, text=True).stdout) + 0.8
+                                 os.path.join(kl, "ses.mp3")], capture_output=True, text=True).stdout) + plan.get("kuyruk", 0.8)  # döngülü Shorts: 0
     ks = 1.0 if plan.get("kapak") else 0.0; sure += ks
     sh = plan["sahneler"]
     for i, s in enumerate(sh):

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Colab'da 10 sabah Shorts'u: görselleri GPU'da x2 netleştir, ses üret, render et, sesleri dala, videoları Release'e gönder.
 Çalıştırma (Colab, depo kökünde): python3 colab/sabah.py   (ortam: GH_TOKEN, ELEVEN_API_KEY)"""
-import glob, os, subprocess, sys, json, urllib.request
+import glob, os, shutil, subprocess, sys, json, urllib.request
 import cv2, numpy as np, torch
 from spandrel import ModelLoader
 
@@ -26,15 +26,28 @@ for f in sorted(glob.glob("shorts/sabah-s*/gorsel/s*.png")):
     print("net", f, flush=True)
 
 def kes(k):
-    """kullanıcı: sonda açılışı tekrar eden döngü cümlesi olmasın; ses son 'Çünkü' öncesinde ("... yaz.") biter"""
+    """döngü: ses 'Çünkü…'de biter, sessiz kuyruk yok, son sahne açılış karesine varır; başa sarınca kesinti hissedilmez"""
     j = json.load(open(f"{k}/ses.json")); w = j["words"]
     c = [n for n, x in enumerate(w) if x["text"].startswith("Çünkü")]
     if not c: return
-    i = c[-1]; son = w[i - 1]["end"] + 0.3
-    sh(f"ffmpeg -v error -y -i {k}/ses.mp3 -t {son:.2f} -af afade=t=out:st={son-0.2:.2f}:d=0.2 {k}/ses_k.mp3 && mv {k}/ses_k.mp3 {k}/ses.mp3")
-    j["words"] = w[:i]
-    json.dump(j, open(f"{k}/ses.json", "w"), ensure_ascii=False, indent=0)
-    print("kesildi", k, round(son, 2), flush=True)
+    i = c[-1]
+    if len(w) > i + 1 or "ses_ham.mp3" not in os.listdir(k):  # ham sesten bir kez kes
+        if not os.path.exists(f"{k}/ses_ham.mp3"): shutil.copy(f"{k}/ses.mp3", f"{k}/ses_ham.mp3")
+        son = w[i]["end"] + 0.08
+        sh(f"ffmpeg -v error -y -i {k}/ses_ham.mp3 -t {son:.2f} -af afade=t=out:st={son-0.12:.2f}:d=0.12 {k}/ses.mp3")
+        w[i]["text"] = "Çünkü..."; j["words"] = w[:i + 1]
+        json.dump(j, open(f"{k}/ses.json", "w"), ensure_ascii=False, indent=0)
+    son = j["words"][-1]["end"] + 0.08
+    p = json.load(open(f"{k}/sahneler.json")); ilk, sonr = p["sahneler"][0], p["sahneler"][-1]
+    p["kuyruk"] = 0.0
+    sonr.update({"dosya": ilk["dosya"], "f0": ilk.get("f1", [.5, .5]), "f1": ilk.get("f0", [.5, .5]),
+                 "z": [ilk.get("z", [1, 1.05])[1], ilk.get("z", [1, 1.05])[0]]})  # açılış hareketinin tersi: son kare = ilk kare
+    y0 = [x for x in p["sahneler"] if x["parca"] == sonr["parca"]]
+    yoruma = max(x["start"] for x in j["words"] if x["text"].startswith("Yoruma"))
+    an = son - (yoruma - 0.1) - 0.5
+    sonr["yazi"] = [dict(y, an=round(an, 2)) for y in ilk.get("yazi", [])]  # açılış başlığı son yarım saniyede belirir
+    json.dump(p, open(f"{k}/sahneler.json", "w"), ensure_ascii=False, indent=1)
+    print("döngü", k, round(son, 2), flush=True)
 
 
 # 2) Ses + 3) render
