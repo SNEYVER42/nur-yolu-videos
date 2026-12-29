@@ -7,6 +7,7 @@ from spandrel import ModelLoader
 
 ADLAR = sorted(os.path.basename(d) for d in glob.glob("shorts/sabah-s[0-9][0-9]-*"))
 assert len(ADLAR) == 10, ADLAR
+if os.environ.get("SADECE"): ADLAR = [a for a in ADLAR if a.split("-")[1] in os.environ["SADECE"].split(",")]  # yalnız düzeltilenleri yeniden çıkar
 TOK = os.environ["GH_TOKEN"]  # ELEVEN_API_KEY yalnız ses_url.txt yoksa gerekir
 DEPO = "SNEYVER42/nur-yolu-videos"
 sh = lambda c: subprocess.run(c, shell=True, check=True)
