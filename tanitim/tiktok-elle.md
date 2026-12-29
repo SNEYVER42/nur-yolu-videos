@@ -267,7 +267,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 1. Ebû Hüreyre'nin Yakaladığı Hırsız Ona Ne Öğretti?
-29 Aralık Salı, 23:30 · final/sabah-s01-ayetelkursi.mp4
+29 Aralık Salı, 12:38 · final/sabah-s01-ayetelkursi.mp4 · paylaşıldı
 ```
 Ebû Hüreyre zekât hurmalarını bekliyordu. Üç gece üst üste bir hırsız yakaladı. Üçüncü gece hırsız, bırakılmak için ona yatmadan okunacak bir âyet öğretti. Efendimiz duyunca "Kendisi yalancı, ama sana doğru söylemiş" buyurdu.
 
