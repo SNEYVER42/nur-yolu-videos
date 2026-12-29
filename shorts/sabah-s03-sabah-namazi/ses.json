@@ -1,412 +1,418 @@
 {
-"words": [
-{
-"text": "Sabah",
-"type": "word",
-"start": 0.0,
-"end": 0.32
-},
-{
-"text": "namazını",
-"type": "word",
-"start": 0.4,
-"end": 0.8
-},
-{
-"text": "kıldıysan,",
-"type": "word",
-"start": 0.84,
-"end": 1.76
-},
-{
-"text": "bugün",
-"type": "word",
-"start": 1.88,
-"end": 2.16
-},
-{
-"text": "Allah'ın",
-"type": "word",
-"start": 2.32,
-"end": 2.72
-},
-{
-"text": "korumasındasın.",
-"type": "word",
-"start": 2.8,
-"end": 3.68
-},
-{
-"text": "Alarm",
-"type": "word",
-"start": 4.16,
-"end": 4.48
-},
-{
-"text": "çaldı.",
-"type": "word",
-"start": 4.56,
-"end": 5.16
-},
-{
-"text": "Ve",
-"type": "word",
-"start": 5.36,
-"end": 5.44
-},
-{
-"text": "bu",
-"type": "word",
-"start": 5.52,
-"end": 5.6
-},
-{
-"text": "sefer",
-"type": "word",
-"start": 5.68,
-"end": 6.0
-},
-{
-"text": "ertelemedin.",
-"type": "word",
-"start": 6.08,
-"end": 7.0
-},
-{
-"text": "Herkes",
-"type": "word",
-"start": 7.2,
-"end": 7.68
-},
-{
-"text": "uyurken",
-"type": "word",
-"start": 7.76,
-"end": 8.16
-},
-{
-"text": "kalktın.",
-"type": "word",
-"start": 8.24,
-"end": 8.72
-},
-{
-"text": "Soğuk",
-"type": "word",
-"start": 9.12,
-"end": 9.44
-},
-{
-"text": "suyla",
-"type": "word",
-"start": 9.52,
-"end": 9.76
-},
-{
-"text": "abdest",
-"type": "word",
-"start": 9.84,
-"end": 10.24
-},
-{
-"text": "aldın.",
-"type": "word",
-"start": 10.32,
-"end": 10.64
-},
-{
-"text": "Gün",
-"type": "word",
-"start": 11.04,
-"end": 11.2
-},
-{
-"text": "daha",
-"type": "word",
-"start": 11.28,
-"end": 11.44
-},
-{
-"text": "başlamadan,",
-"type": "word",
-"start": 11.52,
-"end": 12.32
-},
-{
-"text": "Rabbinin",
-"type": "word",
-"start": 12.48,
-"end": 12.88
-},
-{
-"text": "önüne",
-"type": "word",
-"start": 12.96,
-"end": 13.28
-},
-{
-"text": "çıktın.",
-"type": "word",
-"start": 13.32,
-"end": 13.96
-},
-{
-"text": "Bu",
-"type": "word",
-"start": 14.24,
-"end": 14.32
-},
-{
-"text": "söz",
-"type": "word",
-"start": 14.4,
-"end": 14.64
-},
-{
-"text": "Efendimiz'in:",
-"type": "word",
-"start": 14.8,
-"end": 15.52
-},
-{
-"text": "Sabah",
-"type": "word",
-"start": 16.0,
-"end": 16.24
-},
-{
-"text": "namazını",
-"type": "word",
-"start": 16.32,
-"end": 16.72
-},
-{
-"text": "kılan,",
-"type": "word",
-"start": 16.8,
-"end": 17.24
-},
-{
-"text": "Allah'ın",
-"type": "word",
-"start": 17.36,
-"end": 17.76
-},
-{
-"text": "koruması",
-"type": "word",
-"start": 17.84,
-"end": 18.32
-},
-{
-"text": "altındadır.",
-"type": "word",
-"start": 18.4,
-"end": 19.24
-},
-{
-"text": "Peki",
-"type": "word",
-"start": 19.52,
-"end": 19.84
-},
-{
-"text": "yarın",
-"type": "word",
-"start": 20.08,
-"end": 20.32
-},
-{
-"text": "sabah",
-"type": "word",
-"start": 20.4,
-"end": 20.64
-},
-{
-"text": "alarm",
-"type": "word",
-"start": 20.72,
-"end": 21.04
-},
-{
-"text": "çaldığında",
-"type": "word",
-"start": 21.08,
-"end": 21.6
-},
-{
-"text": "ne",
-"type": "word",
-"start": 21.64,
-"end": 21.68
-},
-{
-"text": "yapacaksın?",
-"type": "word",
-"start": 21.76,
-"end": 22.32
-},
-{
-"text": "Bu",
-"type": "word",
-"start": 22.8,
-"end": 22.88
-},
-{
-"text": "akşam",
-"type": "word",
-"start": 22.96,
-"end": 23.36
-},
-{
-"text": "yarın",
-"type": "word",
-"start": 23.6,
-"end": 23.84
-},
-{
-"text": "sabaha",
-"type": "word",
-"start": 23.92,
-"end": 24.24
-},
-{
-"text": "alarm",
-"type": "word",
-"start": 24.32,
-"end": 24.64
-},
-{
-"text": "kur",
-"type": "word",
-"start": 24.72,
-"end": 24.88
-},
-{
-"text": "ve",
-"type": "word",
-"start": 25.2,
-"end": 25.28
-},
-{
-"text": "onu",
-"type": "word",
-"start": 25.36,
-"end": 25.6
-},
-{
-"text": "ertelememeye",
-"type": "word",
-"start": 25.68,
-"end": 26.4
-},
-{
-"text": "niyet",
-"type": "word",
-"start": 26.44,
-"end": 26.72
-},
-{
-"text": "et.",
-"type": "word",
-"start": 26.8,
-"end": 26.96
-},
-{
-"text": "En",
-"type": "word",
-"start": 27.36,
-"end": 27.52
-},
-{
-"text": "doğrusunu",
-"type": "word",
-"start": 27.6,
-"end": 28.16
-},
-{
-"text": "Allah",
-"type": "word",
-"start": 28.4,
-"end": 28.72
-},
-{
-"text": "celle",
-"type": "word",
-"start": 28.8,
-"end": 29.04
-},
-{
-"text": "celâlühû",
-"type": "word",
-"start": 29.12,
-"end": 29.68
-},
-{
-"text": "bilir.",
-"type": "word",
-"start": 29.76,
-"end": 30.08
-},
-{
-"text": "Yoruma,",
-"type": "word",
-"start": 30.48,
-"end": 31.12
-},
-{
-"text": "Allah'ım",
-"type": "word",
-"start": 31.36,
-"end": 31.84
-},
-{
-"text": "bize",
-"type": "word",
-"start": 32.08,
-"end": 32.32
-},
-{
-"text": "sabahı",
-"type": "word",
-"start": 32.36,
-"end": 32.72
-},
-{
-"text": "nasip",
-"type": "word",
-"start": 32.8,
-"end": 33.12
-},
-{
-"text": "et,",
-"type": "word",
-"start": 33.2,
-"end": 33.44
-},
-{
-"text": "yaz.",
-"type": "word",
-"start": 33.52,
-"end": 34.04
-},
-{
-"text": "Çünkü",
-"type": "word",
-"start": 34.24,
-"end": 34.56
-},
-{
-"text": "sabahı",
-"type": "word",
-"start": 34.72,
-"end": 35.08
-},
-{
-"text": "kılan...",
-"type": "word",
-"start": 35.12,
-"end": 35.76
-}
-]
+ "words": [
+  {
+   "text": "Sabah",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "text": "namazını",
+   "type": "word",
+   "start": 0.4,
+   "end": 0.8
+  },
+  {
+   "text": "kıldıysan,",
+   "type": "word",
+   "start": 0.88,
+   "end": 1.84
+  },
+  {
+   "text": "bugün",
+   "type": "word",
+   "start": 1.92,
+   "end": 2.24
+  },
+  {
+   "text": "Allah'ın",
+   "type": "word",
+   "start": 2.4,
+   "end": 2.8
+  },
+  {
+   "text": "korumasındasın.",
+   "type": "word",
+   "start": 2.88,
+   "end": 3.76
+  },
+  {
+   "text": "Alarm",
+   "type": "word",
+   "start": 4.32,
+   "end": 4.64
+  },
+  {
+   "text": "çaldı.",
+   "type": "word",
+   "start": 4.72,
+   "end": 5.32
+  },
+  {
+   "text": "Ve",
+   "type": "word",
+   "start": 5.52,
+   "end": 5.6
+  },
+  {
+   "text": "bu",
+   "type": "word",
+   "start": 5.68,
+   "end": 5.76
+  },
+  {
+   "text": "sefer",
+   "type": "word",
+   "start": 5.84,
+   "end": 6.16
+  },
+  {
+   "text": "ertelemedin.",
+   "type": "word",
+   "start": 6.24,
+   "end": 7.16
+  },
+  {
+   "text": "Herkes",
+   "type": "word",
+   "start": 7.36,
+   "end": 7.84
+  },
+  {
+   "text": "uyurken",
+   "type": "word",
+   "start": 7.88,
+   "end": 8.32
+  },
+  {
+   "text": "kalktın.",
+   "type": "word",
+   "start": 8.36,
+   "end": 9.04
+  },
+  {
+   "text": "Soğuk",
+   "type": "word",
+   "start": 9.28,
+   "end": 9.6
+  },
+  {
+   "text": "suyla",
+   "type": "word",
+   "start": 9.68,
+   "end": 9.92
+  },
+  {
+   "text": "abdest",
+   "type": "word",
+   "start": 10.0,
+   "end": 10.32
+  },
+  {
+   "text": "aldın.",
+   "type": "word",
+   "start": 10.4,
+   "end": 10.96
+  },
+  {
+   "text": "Gün",
+   "type": "word",
+   "start": 11.2,
+   "end": 11.36
+  },
+  {
+   "text": "daha",
+   "type": "word",
+   "start": 11.4,
+   "end": 11.6
+  },
+  {
+   "text": "başlamadan,",
+   "type": "word",
+   "start": 11.68,
+   "end": 12.44
+  },
+  {
+   "text": "Rabbinin",
+   "type": "word",
+   "start": 12.56,
+   "end": 13.04
+  },
+  {
+   "text": "önüne",
+   "type": "word",
+   "start": 13.12,
+   "end": 13.36
+  },
+  {
+   "text": "çıktın.",
+   "type": "word",
+   "start": 13.44,
+   "end": 13.84
+  },
+  {
+   "text": "Bu",
+   "type": "word",
+   "start": 14.4,
+   "end": 14.48
+  },
+  {
+   "text": "söz",
+   "type": "word",
+   "start": 14.56,
+   "end": 14.88
+  },
+  {
+   "text": "Efendimiz'in:",
+   "type": "word",
+   "start": 15.04,
+   "end": 16.0
+  },
+  {
+   "text": "Sabah",
+   "type": "word",
+   "start": 16.24,
+   "end": 16.48
+  },
+  {
+   "text": "namazını",
+   "type": "word",
+   "start": 16.56,
+   "end": 16.96
+  },
+  {
+   "text": "kılan,",
+   "type": "word",
+   "start": 17.04,
+   "end": 17.48
+  },
+  {
+   "text": "Allah'ın",
+   "type": "word",
+   "start": 17.6,
+   "end": 18.0
+  },
+  {
+   "text": "koruması",
+   "type": "word",
+   "start": 18.08,
+   "end": 18.56
+  },
+  {
+   "text": "altındadır.",
+   "type": "word",
+   "start": 18.64,
+   "end": 19.48
+  },
+  {
+   "text": "Peki",
+   "type": "word",
+   "start": 19.76,
+   "end": 20.08
+  },
+  {
+   "text": "yarın",
+   "type": "word",
+   "start": 20.4,
+   "end": 20.64
+  },
+  {
+   "text": "sabah",
+   "type": "word",
+   "start": 20.68,
+   "end": 20.96
+  },
+  {
+   "text": "alarm",
+   "type": "word",
+   "start": 21.04,
+   "end": 21.28
+  },
+  {
+   "text": "çaldığında",
+   "type": "word",
+   "start": 21.36,
+   "end": 21.84
+  },
+  {
+   "text": "ne",
+   "type": "word",
+   "start": 21.88,
+   "end": 21.92
+  },
+  {
+   "text": "yapacaksın?",
+   "type": "word",
+   "start": 21.96,
+   "end": 22.56
+  },
+  {
+   "text": "Bu",
+   "type": "word",
+   "start": 23.04,
+   "end": 23.12
+  },
+  {
+   "text": "akşam",
+   "type": "word",
+   "start": 23.2,
+   "end": 23.6
+  },
+  {
+   "text": "yarın",
+   "type": "word",
+   "start": 23.84,
+   "end": 24.08
+  },
+  {
+   "text": "sabaha",
+   "type": "word",
+   "start": 24.16,
+   "end": 24.48
+  },
+  {
+   "text": "alarm",
+   "type": "word",
+   "start": 24.56,
+   "end": 24.88
+  },
+  {
+   "text": "kur",
+   "type": "word",
+   "start": 25.0,
+   "end": 25.12
+  },
+  {
+   "text": "ve",
+   "type": "word",
+   "start": 25.44,
+   "end": 25.6
+  },
+  {
+   "text": "onu",
+   "type": "word",
+   "start": 25.68,
+   "end": 25.84
+  },
+  {
+   "text": "ertelememeye",
+   "type": "word",
+   "start": 26.0,
+   "end": 26.72
+  },
+  {
+   "text": "niyet",
+   "type": "word",
+   "start": 26.76,
+   "end": 26.96
+  },
+  {
+   "text": "et.",
+   "type": "word",
+   "start": 27.04,
+   "end": 27.28
+  },
+  {
+   "text": "En",
+   "type": "word",
+   "start": 27.76,
+   "end": 27.84
+  },
+  {
+   "text": "doğrusunu",
+   "type": "word",
+   "start": 27.92,
+   "end": 28.56
+  },
+  {
+   "text": "Allah",
+   "type": "word",
+   "start": 28.72,
+   "end": 29.04
+  },
+  {
+   "text": "celle",
+   "type": "word",
+   "start": 29.12,
+   "end": 29.36
+  },
+  {
+   "text": "celâlühû",
+   "type": "word",
+   "start": 29.44,
+   "end": 29.92
+  },
+  {
+   "text": "bilir.",
+   "type": "word",
+   "start": 30.0,
+   "end": 30.6
+  },
+  {
+   "text": "Yoruma,",
+   "type": "word",
+   "start": 30.88,
+   "end": 31.52
+  },
+  {
+   "text": "Allah'ım",
+   "type": "word",
+   "start": 31.76,
+   "end": 32.24
+  },
+  {
+   "text": "bize",
+   "type": "word",
+   "start": 32.48,
+   "end": 32.72
+  },
+  {
+   "text": "sabahı",
+   "type": "word",
+   "start": 32.8,
+   "end": 33.2
+  },
+  {
+   "text": "nasip",
+   "type": "word",
+   "start": 33.32,
+   "end": 33.6
+  },
+  {
+   "text": "et,",
+   "type": "word",
+   "start": 33.72,
+   "end": 34.0
+  },
+  {
+   "text": "yaz.",
+   "type": "word",
+   "start": 34.04,
+   "end": 34.4
+  },
+  {
+   "text": "Bil",
+   "type": "word",
+   "start": 34.88,
+   "end": 35.12
+  },
+  {
+   "text": "ki…",
+   "type": "word",
+   "start": 35.2,
+   "end": 35.68
+  },
+  {
+   "text": "sabah",
+   "type": "word",
+   "start": 35.92,
+   "end": 36.24
+  },
+  {
+   "text": "namazını…",
+   "type": "word",
+   "start": 36.32,
+   "end": 37.12
+  }
+ ]
 }

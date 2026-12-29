@@ -1,400 +1,406 @@
 {
-"words": [
-{
-"text": "Terazide",
-"type": "word",
-"start": 0.0,
-"end": 0.56
-},
-{
-"text": "bakılacak",
-"type": "word",
-"start": 0.64,
-"end": 1.12
-},
-{
-"text": "öyle",
-"type": "word",
-"start": 1.28,
-"end": 1.52
-},
-{
-"text": "bir",
-"type": "word",
-"start": 1.6,
-"end": 1.68
-},
-{
-"text": "şey",
-"type": "word",
-"start": 1.733,
-"end": 1.84
-},
-{
-"text": "var",
-"type": "word",
-"start": 1.92,
-"end": 2.08
-},
-{
-"text": "ki,",
-"type": "word",
-"start": 2.16,
-"end": 2.72
-},
-{
-"text": "namazın",
-"type": "word",
-"start": 2.8,
-"end": 3.28
-},
-{
-"text": "ve",
-"type": "word",
-"start": 3.32,
-"end": 3.36
-},
-{
-"text": "orucun",
-"type": "word",
-"start": 3.44,
-"end": 3.84
-},
-{
-"text": "yanında",
-"type": "word",
-"start": 3.92,
-"end": 4.32
-},
-{
-"text": "kimse",
-"type": "word",
-"start": 4.56,
-"end": 4.96
-},
-{
-"text": "onu",
-"type": "word",
-"start": 5.0,
-"end": 5.12
-},
-{
-"text": "hesaba",
-"type": "word",
-"start": 5.24,
-"end": 5.52
-},
-{
-"text": "katmıyor.",
-"type": "word",
-"start": 5.6,
-"end": 6.24
-},
-{
-"text": "Efendimiz",
-"type": "word",
-"start": 6.72,
-"end": 7.28
-},
-{
-"text": "buyurdu:",
-"type": "word",
-"start": 7.36,
-"end": 7.76
-},
-{
-"text": "Kıyamet",
-"type": "word",
-"start": 8.24,
-"end": 8.64
-},
-{
-"text": "günü",
-"type": "word",
-"start": 8.72,
-"end": 8.96
-},
-{
-"text": "müminin",
-"type": "word",
-"start": 9.2,
-"end": 9.68
-},
-{
-"text": "terazisinde",
-"type": "word",
-"start": 9.8,
-"end": 10.48
-},
-{
-"text": "güzel",
-"type": "word",
-"start": 10.72,
-"end": 10.96
-},
-{
-"text": "ahlaktan",
-"type": "word",
-"start": 11.04,
-"end": 11.52
-},
-{
-"text": "daha",
-"type": "word",
-"start": 11.68,
-"end": 11.92
-},
-{
-"text": "ağır",
-"type": "word",
-"start": 12.0,
-"end": 12.24
-},
-{
-"text": "bir",
-"type": "word",
-"start": 12.32,
-"end": 12.4
-},
-{
-"text": "şey",
-"type": "word",
-"start": 12.44,
-"end": 12.56
-},
-{
-"text": "yoktur.",
-"type": "word",
-"start": 12.64,
-"end": 13.6
-},
-{
-"text": "Annene",
-"type": "word",
-"start": 14.08,
-"end": 14.4
-},
-{
-"text": "yükselmeyen",
-"type": "word",
-"start": 14.48,
-"end": 15.12
-},
-{
-"text": "ses.",
-"type": "word",
-"start": 15.2,
-"end": 15.84
-},
-{
-"text": "Trafikte",
-"type": "word",
-"start": 16.08,
-"end": 16.56
-},
-{
-"text": "yutulan",
-"type": "word",
-"start": 16.613,
-"end": 16.96
-},
-{
-"text": "bir",
-"type": "word",
-"start": 17.04,
-"end": 17.12
-},
-{
-"text": "öfke.",
-"type": "word",
-"start": 17.2,
-"end": 17.84
-},
-{
-"text": "Kardeşine",
-"type": "word",
-"start": 18.08,
-"end": 18.64
-},
-{
-"text": "söylenmeyen",
-"type": "word",
-"start": 18.68,
-"end": 19.36
-},
-{
-"text": "o",
-"type": "word",
-"start": 19.44,
-"end": 19.52
-},
-{
-"text": "kırıcı",
-"type": "word",
-"start": 19.68,
-"end": 20.0
-},
-{
-"text": "söz.",
-"type": "word",
-"start": 20.08,
-"end": 20.64
-},
-{
-"text": "Hepsi",
-"type": "word",
-"start": 20.88,
-"end": 21.28
-},
-{
-"text": "o",
-"type": "word",
-"start": 21.36,
-"end": 21.44
-},
-{
-"text": "kefeye",
-"type": "word",
-"start": 21.52,
-"end": 21.84
-},
-{
-"text": "konuyor.",
-"type": "word",
-"start": 21.92,
-"end": 22.32
-},
-{
-"text": "Peki",
-"type": "word",
-"start": 22.88,
-"end": 23.2
-},
-{
-"text": "dün",
-"type": "word",
-"start": 23.6,
-"end": 23.76
-},
-{
-"text": "kimin",
-"type": "word",
-"start": 23.84,
-"end": 24.08
-},
-{
-"text": "kalbini",
-"type": "word",
-"start": 24.16,
-"end": 24.56
-},
-{
-"text": "kırdın?",
-"type": "word",
-"start": 24.6,
-"end": 24.96
-},
-{
-"text": "Bugün",
-"type": "word",
-"start": 25.44,
-"end": 25.76
-},
-{
-"text": "ondan",
-"type": "word",
-"start": 25.84,
-"end": 26.08
-},
-{
-"text": "özür",
-"type": "word",
-"start": 26.16,
-"end": 26.4
-},
-{
-"text": "dile.",
-"type": "word",
-"start": 26.44,
-"end": 27.0
-},
-{
-"text": "En",
-"type": "word",
-"start": 27.28,
-"end": 27.36
-},
-{
-"text": "doğrusunu",
-"type": "word",
-"start": 27.44,
-"end": 28.0
-},
-{
-"text": "Allah",
-"type": "word",
-"start": 28.16,
-"end": 28.48
-},
-{
-"text": "celle",
-"type": "word",
-"start": 28.56,
-"end": 28.8
-},
-{
-"text": "celâlühû",
-"type": "word",
-"start": 28.88,
-"end": 29.36
-},
-{
-"text": "bilir.",
-"type": "word",
-"start": 29.44,
-"end": 30.0
-},
-{
-"text": "Yoruma,",
-"type": "word",
-"start": 30.24,
-"end": 30.96
-},
-{
-"text": "Allah'ım",
-"type": "word",
-"start": 31.2,
-"end": 31.76
-},
-{
-"text": "ahlakımı",
-"type": "word",
-"start": 32.0,
-"end": 32.48
-},
-{
-"text": "güzelleştir,",
-"type": "word",
-"start": 32.56,
-"end": 33.52
-},
-{
-"text": "yaz.",
-"type": "word",
-"start": 33.56,
-"end": 33.92
-},
-{
-"text": "Çünkü",
-"type": "word",
-"start": 34.32,
-"end": 34.64
-},
-{
-"text": "terazide...",
-"type": "word",
-"start": 34.76,
-"end": 35.6
-}
-]
+ "words": [
+  {
+   "text": "Terazide",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.56
+  },
+  {
+   "text": "bakılacak",
+   "type": "word",
+   "start": 0.64,
+   "end": 1.12
+  },
+  {
+   "text": "öyle",
+   "type": "word",
+   "start": 1.2,
+   "end": 1.44
+  },
+  {
+   "text": "bir",
+   "type": "word",
+   "start": 1.52,
+   "end": 1.6
+  },
+  {
+   "text": "şey",
+   "type": "word",
+   "start": 1.68,
+   "end": 1.84
+  },
+  {
+   "text": "var",
+   "type": "word",
+   "start": 1.96,
+   "end": 2.08
+  },
+  {
+   "text": "ki,",
+   "type": "word",
+   "start": 2.16,
+   "end": 2.72
+  },
+  {
+   "text": "namazın",
+   "type": "word",
+   "start": 2.8,
+   "end": 3.2
+  },
+  {
+   "text": "ve",
+   "type": "word",
+   "start": 3.28,
+   "end": 3.36
+  },
+  {
+   "text": "orucun",
+   "type": "word",
+   "start": 3.44,
+   "end": 3.84
+  },
+  {
+   "text": "yanında",
+   "type": "word",
+   "start": 3.92,
+   "end": 4.32
+  },
+  {
+   "text": "kimse",
+   "type": "word",
+   "start": 4.56,
+   "end": 4.96
+  },
+  {
+   "text": "onu",
+   "type": "word",
+   "start": 5.04,
+   "end": 5.16
+  },
+  {
+   "text": "hesaba",
+   "type": "word",
+   "start": 5.2,
+   "end": 5.6
+  },
+  {
+   "text": "katmıyor.",
+   "type": "word",
+   "start": 5.68,
+   "end": 6.24
+  },
+  {
+   "text": "Efendimiz",
+   "type": "word",
+   "start": 6.8,
+   "end": 7.28
+  },
+  {
+   "text": "buyurdu:",
+   "type": "word",
+   "start": 7.36,
+   "end": 8.0
+  },
+  {
+   "text": "Kıyamet",
+   "type": "word",
+   "start": 8.24,
+   "end": 8.72
+  },
+  {
+   "text": "günü",
+   "type": "word",
+   "start": 8.8,
+   "end": 9.04
+  },
+  {
+   "text": "müminin",
+   "type": "word",
+   "start": 9.36,
+   "end": 9.76
+  },
+  {
+   "text": "terazisinde",
+   "type": "word",
+   "start": 9.84,
+   "end": 10.64
+  },
+  {
+   "text": "güzel",
+   "type": "word",
+   "start": 10.8,
+   "end": 11.12
+  },
+  {
+   "text": "ahlaktan",
+   "type": "word",
+   "start": 11.2,
+   "end": 11.68
+  },
+  {
+   "text": "daha",
+   "type": "word",
+   "start": 11.84,
+   "end": 12.0
+  },
+  {
+   "text": "ağır",
+   "type": "word",
+   "start": 12.08,
+   "end": 12.32
+  },
+  {
+   "text": "bir",
+   "type": "word",
+   "start": 12.4,
+   "end": 12.48
+  },
+  {
+   "text": "şey",
+   "type": "word",
+   "start": 12.56,
+   "end": 12.72
+  },
+  {
+   "text": "yoktur.",
+   "type": "word",
+   "start": 12.8,
+   "end": 13.28
+  },
+  {
+   "text": "Annene",
+   "type": "word",
+   "start": 14.16,
+   "end": 14.48
+  },
+  {
+   "text": "yükselmeyen",
+   "type": "word",
+   "start": 14.56,
+   "end": 15.2
+  },
+  {
+   "text": "ses.",
+   "type": "word",
+   "start": 15.36,
+   "end": 15.76
+  },
+  {
+   "text": "Trafikte",
+   "type": "word",
+   "start": 16.16,
+   "end": 16.64
+  },
+  {
+   "text": "yutulan",
+   "type": "word",
+   "start": 16.68,
+   "end": 17.04
+  },
+  {
+   "text": "bir",
+   "type": "word",
+   "start": 17.12,
+   "end": 17.28
+  },
+  {
+   "text": "öfke.",
+   "type": "word",
+   "start": 17.36,
+   "end": 17.84
+  },
+  {
+   "text": "Kardeşine",
+   "type": "word",
+   "start": 18.32,
+   "end": 18.88
+  },
+  {
+   "text": "söylenmeyen",
+   "type": "word",
+   "start": 18.92,
+   "end": 19.6
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 19.68,
+   "end": 19.76
+  },
+  {
+   "text": "kırıcı",
+   "type": "word",
+   "start": 19.84,
+   "end": 20.16
+  },
+  {
+   "text": "söz.",
+   "type": "word",
+   "start": 20.24,
+   "end": 20.64
+  },
+  {
+   "text": "Hepsi",
+   "type": "word",
+   "start": 21.12,
+   "end": 21.52
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 21.68,
+   "end": 21.72
+  },
+  {
+   "text": "kefeye",
+   "type": "word",
+   "start": 21.76,
+   "end": 22.08
+  },
+  {
+   "text": "konuyor.",
+   "type": "word",
+   "start": 22.16,
+   "end": 22.64
+  },
+  {
+   "text": "Peki",
+   "type": "word",
+   "start": 23.12,
+   "end": 23.52
+  },
+  {
+   "text": "dün",
+   "type": "word",
+   "start": 23.84,
+   "end": 24.08
+  },
+  {
+   "text": "kimin",
+   "type": "word",
+   "start": 24.16,
+   "end": 24.4
+  },
+  {
+   "text": "kalbini",
+   "type": "word",
+   "start": 24.48,
+   "end": 24.8
+  },
+  {
+   "text": "kırdın?",
+   "type": "word",
+   "start": 24.88,
+   "end": 25.28
+  },
+  {
+   "text": "Bugün",
+   "type": "word",
+   "start": 25.76,
+   "end": 26.0
+  },
+  {
+   "text": "ondan",
+   "type": "word",
+   "start": 26.08,
+   "end": 26.32
+  },
+  {
+   "text": "özür",
+   "type": "word",
+   "start": 26.4,
+   "end": 26.64
+  },
+  {
+   "text": "dile.",
+   "type": "word",
+   "start": 26.68,
+   "end": 27.2
+  },
+  {
+   "text": "En",
+   "type": "word",
+   "start": 27.44,
+   "end": 27.6
+  },
+  {
+   "text": "doğrusunu",
+   "type": "word",
+   "start": 27.68,
+   "end": 28.24
+  },
+  {
+   "text": "Allah",
+   "type": "word",
+   "start": 28.4,
+   "end": 28.72
+  },
+  {
+   "text": "celle",
+   "type": "word",
+   "start": 28.8,
+   "end": 29.04
+  },
+  {
+   "text": "celâlühû",
+   "type": "word",
+   "start": 29.12,
+   "end": 29.64
+  },
+  {
+   "text": "bilir.",
+   "type": "word",
+   "start": 29.68,
+   "end": 30.28
+  },
+  {
+   "text": "Yoruma,",
+   "type": "word",
+   "start": 30.56,
+   "end": 31.2
+  },
+  {
+   "text": "Allah'ım",
+   "type": "word",
+   "start": 31.44,
+   "end": 31.92
+  },
+  {
+   "text": "ahlakımı",
+   "type": "word",
+   "start": 32.16,
+   "end": 32.64
+  },
+  {
+   "text": "güzelleştir,",
+   "type": "word",
+   "start": 32.72,
+   "end": 33.68
+  },
+  {
+   "text": "yaz.",
+   "type": "word",
+   "start": 33.76,
+   "end": 34.16
+  },
+  {
+   "text": "Şunu",
+   "type": "word",
+   "start": 34.64,
+   "end": 34.88
+  },
+  {
+   "text": "bil…",
+   "type": "word",
+   "start": 34.96,
+   "end": 35.68
+  },
+  {
+   "text": "terazide…",
+   "type": "word",
+   "start": 35.8,
+   "end": 36.64
+  }
+ ]
 }

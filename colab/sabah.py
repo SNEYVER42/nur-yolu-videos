@@ -28,7 +28,9 @@ for f in sorted(glob.glob("shorts/sabah-s*/gorsel/s*.png")):
 def kes(k):
     """döngü: ses 'Çünkü…'de biter, sessiz kuyruk yok, son sahne açılış karesine varır; başa sarınca kesinti hissedilmez"""
     j = json.load(open(f"{k}/ses.json")); w = j["words"]
-    c = [n for n, x in enumerate(w) if x["text"].startswith("Çünkü")]
+    e = [n for n, x in enumerate(w) if x["text"].endswith(("…", "..."))]
+    # 29.12: her videonun kendi bağlayıcısı ("Unutma… bu sabah…"): sondan bir önceki üç noktalı kelimede kes
+    c = [e[-2]] if len(e) >= 2 else [n for n, x in enumerate(w) if x["text"].startswith("Çünkü")]
     if not c: return
     i = c[-1]
     if not os.path.exists(f"{k}/ses_ham.mp3"): shutil.copy(f"{k}/ses.mp3", f"{k}/ses_ham.mp3")
@@ -38,7 +40,8 @@ def kes(k):
     sh(f"ffmpeg -v error -y -t {kes_:.2f} -i {k}/ses_ham.mp3 -f lavfi -i anoisesrc=c=pink:a=0.006:r=44100 "
        f"-filter_complex \"[0:a]aresample=44100,afade=t=in:d=0.02,afade=t=out:st={kes_-0.025:.3f}:d=0.025,apad=pad_dur={BOS}[v];"
        f"[1:a]lowpass=f=3000[n];[v][n]amix=inputs=2:duration=first:normalize=0\" {k}/ses.mp3")
-    w[i]["text"] = "Çünkü..."; j["words"] = w[:i + 1]
+    if w[i]["text"].startswith("Çünkü"): w[i]["text"] = "Çünkü..."
+    j["words"] = w[:i + 1]
     json.dump(j, open(f"{k}/ses.json", "w"), ensure_ascii=False, indent=0)
     son = kes_ + BOS
     p = json.load(open(f"{k}/sahneler.json")); ilk, sonr = p["sahneler"][0], p["sahneler"][-1]
@@ -56,6 +59,9 @@ def kes(k):
 # 2) Ses + 3) render
 for ad in ADLAR:
     k = f"shorts/{ad}"
+    if os.environ.get("YENI_SES"):  # ses yeniden üretildi (ses_url.txt yeni): eski ses ve kesilmemiş kopyası atılır
+        for x in ("ses.mp3", "ses_ham.mp3"):
+            if os.path.exists(f"{k}/{x}"): os.remove(f"{k}/{x}")
     if not os.path.exists(f"{k}/ses.mp3"):
         if os.path.exists(f"{k}/ses_url.txt"):  # ses Claude'un ElevenLabs bağlantısında üretildi, ses.json hazır
             u1, u2 = open(f"{k}/ses_url.txt").read().split()[:2]

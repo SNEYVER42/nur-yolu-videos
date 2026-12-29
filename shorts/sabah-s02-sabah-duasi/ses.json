@@ -1,478 +1,478 @@
 {
-"words": [
-{
-"text": "Bu",
-"type": "word",
-"start": 0.0,
-"end": 0.12
-},
-{
-"text": "sabah",
-"type": "word",
-"start": 0.16,
-"end": 0.48
-},
-{
-"text": "üç",
-"type": "word",
-"start": 0.56,
-"end": 0.88
-},
-{
-"text": "kez",
-"type": "word",
-"start": 0.96,
-"end": 1.12
-},
-{
-"text": "söyleyeceğin",
-"type": "word",
-"start": 1.2,
-"end": 1.76
-},
-{
-"text": "bir",
-"type": "word",
-"start": 1.84,
-"end": 1.92
-},
-{
-"text": "cümle",
-"type": "word",
-"start": 2.0,
-"end": 2.24
-},
-{
-"text": "var.",
-"type": "word",
-"start": 2.32,
-"end": 2.8
-},
-{
-"text": "Akşama",
-"type": "word",
-"start": 3.04,
-"end": 3.44
-},
-{
-"text": "kadar",
-"type": "word",
-"start": 3.48,
-"end": 3.76
-},
-{
-"text": "seninle.",
-"type": "word",
-"start": 3.84,
-"end": 4.4
-},
-{
-"text": "Efendimiz",
-"type": "word",
-"start": 4.88,
-"end": 5.44
-},
-{
-"text": "buyurdu:",
-"type": "word",
-"start": 5.52,
-"end": 6.2
-},
-{
-"text": "Kim",
-"type": "word",
-"start": 6.48,
-"end": 6.72
-},
-{
-"text": "sabah",
-"type": "word",
-"start": 6.8,
-"end": 7.12
-},
-{
-"text": "ve",
-"type": "word",
-"start": 7.2,
-"end": 7.28
-},
-{
-"text": "akşam",
-"type": "word",
-"start": 7.36,
-"end": 7.76
-},
-{
-"text": "üç",
-"type": "word",
-"start": 7.84,
-"end": 8.0
-},
-{
-"text": "kez",
-"type": "word",
-"start": 8.08,
-"end": 8.24
-},
-{
-"text": "şunu",
-"type": "word",
-"start": 8.32,
-"end": 8.48
-},
-{
-"text": "söylerse,",
-"type": "word",
-"start": 8.56,
-"end": 9.52
-},
-{
-"text": "ona",
-"type": "word",
-"start": 9.6,
-"end": 9.76
-},
-{
-"text": "hiçbir",
-"type": "word",
-"start": 9.84,
-"end": 10.24
-},
-{
-"text": "şey",
-"type": "word",
-"start": 10.32,
-"end": 10.48
-},
-{
-"text": "zarar",
-"type": "word",
-"start": 10.6,
-"end": 10.8
-},
-{
-"text": "vermez.",
-"type": "word",
-"start": 10.88,
-"end": 11.6
-},
-{
-"text": "Bismillâhillezî",
-"type": "word",
-"start": 11.84,
-"end": 12.96
-},
-{
-"text": "lâ",
-"type": "word",
-"start": 13.04,
-"end": 13.2
-},
-{
-"text": "yedurru",
-"type": "word",
-"start": 13.28,
-"end": 13.76
-},
-{
-"text": "maʿasmihî",
-"type": "word",
-"start": 13.84,
-"end": 14.56
-},
-{
-"text": "şey'ün",
-"type": "word",
-"start": 14.64,
-"end": 15.12
-},
-{
-"text": "fi'l-ardı",
-"type": "word",
-"start": 15.2,
-"end": 15.84
-},
-{
-"text": "ve",
-"type": "word",
-"start": 15.92,
-"end": 16.0
-},
-{
-"text": "lâ",
-"type": "word",
-"start": 16.08,
-"end": 16.16
-},
-{
-"text": "fi's-semâ,",
-"type": "word",
-"start": 16.24,
-"end": 17.16
-},
-{
-"text": "ve",
-"type": "word",
-"start": 17.44,
-"end": 17.52
-},
-{
-"text": "hüve's-semîʿu'l-alîm.",
-"type": "word",
-"start": 17.56,
-"end": 18.96
-},
-{
-"text": "Yani:",
-"type": "word",
-"start": 19.44,
-"end": 20.08
-},
-{
-"text": "Adıyla",
-"type": "word",
-"start": 20.32,
-"end": 20.64
-},
-{
-"text": "birlikte",
-"type": "word",
-"start": 20.72,
-"end": 21.28
-},
-{
-"text": "yerde",
-"type": "word",
-"start": 21.68,
-"end": 22.08
-},
-{
-"text": "ve",
-"type": "word",
-"start": 22.12,
-"end": 22.16
-},
-{
-"text": "gökte",
-"type": "word",
-"start": 22.24,
-"end": 22.64
-},
-{
-"text": "hiçbir",
-"type": "word",
-"start": 22.72,
-"end": 23.04
-},
-{
-"text": "şeyin",
-"type": "word",
-"start": 23.12,
-"end": 23.44
-},
-{
-"text": "zarar",
-"type": "word",
-"start": 23.52,
-"end": 23.76
-},
-{
-"text": "veremediği",
-"type": "word",
-"start": 23.84,
-"end": 24.4
-},
-{
-"text": "Allah'ın",
-"type": "word",
-"start": 24.48,
-"end": 24.96
-},
-{
-"text": "adıyla.",
-"type": "word",
-"start": 25.04,
-"end": 25.44
-},
-{
-"text": "O",
-"type": "word",
-"start": 26.0,
-"end": 26.16
-},
-{
-"text": "her",
-"type": "word",
-"start": 26.48,
-"end": 26.64
-},
-{
-"text": "şeyi",
-"type": "word",
-"start": 26.72,
-"end": 26.92
-},
-{
-"text": "işiten,",
-"type": "word",
-"start": 26.96,
-"end": 27.52
-},
-{
-"text": "her",
-"type": "word",
-"start": 27.84,
-"end": 28.0
-},
-{
-"text": "şeyi",
-"type": "word",
-"start": 28.08,
-"end": 28.32
-},
-{
-"text": "bilendir.",
-"type": "word",
-"start": 28.4,
-"end": 28.96
-},
-{
-"text": "Peki",
-"type": "word",
-"start": 29.6,
-"end": 29.92
-},
-{
-"text": "bu",
-"type": "word",
-"start": 30.32,
-"end": 30.4
-},
-{
-"text": "sabah",
-"type": "word",
-"start": 30.44,
-"end": 30.64
-},
-{
-"text": "evden",
-"type": "word",
-"start": 30.72,
-"end": 31.04
-},
-{
-"text": "çıkmadan",
-"type": "word",
-"start": 31.12,
-"end": 31.52
-},
-{
-"text": "ne",
-"type": "word",
-"start": 31.6,
-"end": 31.68
-},
-{
-"text": "söyledin?",
-"type": "word",
-"start": 31.72,
-"end": 32.44
-},
-{
-"text": "Şimdi,",
-"type": "word",
-"start": 32.72,
-"end": 33.36
-},
-{
-"text": "üç",
-"type": "word",
-"start": 33.4,
-"end": 33.52
-},
-{
-"text": "kez",
-"type": "word",
-"start": 33.6,
-"end": 33.72
-},
-{
-"text": "söyle.",
-"type": "word",
-"start": 33.76,
-"end": 34.16
-},
-{
-"text": "En",
-"type": "word",
-"start": 34.64,
-"end": 34.72
-},
-{
-"text": "doğrusunu",
-"type": "word",
-"start": 34.8,
-"end": 35.36
-},
-{
-"text": "Allah",
-"type": "word",
-"start": 35.52,
-"end": 35.84
-},
-{
-"text": "celle",
-"type": "word",
-"start": 35.92,
-"end": 36.16
-},
-{
-"text": "celâlühû",
-"type": "word",
-"start": 36.28,
-"end": 36.72
-},
-{
-"text": "bilir.",
-"type": "word",
-"start": 36.8,
-"end": 37.12
-},
-{
-"text": "Yoruma",
-"type": "word",
-"start": 37.6,
-"end": 38.0
-},
-{
-"text": "Bismillâh",
-"type": "word",
-"start": 38.08,
-"end": 38.64
-},
-{
-"text": "yaz.",
-"type": "word",
-"start": 38.68,
-"end": 39.16
-},
-{
-"text": "Çünkü",
-"type": "word",
-"start": 39.36,
-"end": 39.68
-},
-{
-"text": "her",
-"type": "word",
-"start": 39.8,
-"end": 39.92
-},
-{
-"text": "sabah...",
-"type": "word",
-"start": 40.0,
-"end": 40.64
-}
-]
+ "words": [
+  {
+   "text": "Bu",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.12
+  },
+  {
+   "text": "sabah",
+   "type": "word",
+   "start": 0.16,
+   "end": 0.44
+  },
+  {
+   "text": "üç",
+   "type": "word",
+   "start": 0.56,
+   "end": 0.8
+  },
+  {
+   "text": "kez",
+   "type": "word",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "text": "söyleyeceğin",
+   "type": "word",
+   "start": 1.12,
+   "end": 1.76
+  },
+  {
+   "text": "bir",
+   "type": "word",
+   "start": 1.84,
+   "end": 1.92
+  },
+  {
+   "text": "cümle",
+   "type": "word",
+   "start": 2.0,
+   "end": 2.24
+  },
+  {
+   "text": "var.",
+   "type": "word",
+   "start": 2.36,
+   "end": 2.76
+  },
+  {
+   "text": "Akşama",
+   "type": "word",
+   "start": 3.04,
+   "end": 3.44
+  },
+  {
+   "text": "kadar",
+   "type": "word",
+   "start": 3.48,
+   "end": 3.76
+  },
+  {
+   "text": "seninle.",
+   "type": "word",
+   "start": 3.84,
+   "end": 4.6
+  },
+  {
+   "text": "Efendimiz",
+   "type": "word",
+   "start": 4.88,
+   "end": 5.44
+  },
+  {
+   "text": "buyurdu:",
+   "type": "word",
+   "start": 5.52,
+   "end": 6.24
+  },
+  {
+   "text": "Kim",
+   "type": "word",
+   "start": 6.56,
+   "end": 6.72
+  },
+  {
+   "text": "sabah",
+   "type": "word",
+   "start": 6.88,
+   "end": 7.12
+  },
+  {
+   "text": "ve",
+   "type": "word",
+   "start": 7.2,
+   "end": 7.28
+  },
+  {
+   "text": "akşam",
+   "type": "word",
+   "start": 7.36,
+   "end": 7.76
+  },
+  {
+   "text": "üç",
+   "type": "word",
+   "start": 7.92,
+   "end": 8.08
+  },
+  {
+   "text": "kez",
+   "type": "word",
+   "start": 8.16,
+   "end": 8.32
+  },
+  {
+   "text": "şunu",
+   "type": "word",
+   "start": 8.4,
+   "end": 8.56
+  },
+  {
+   "text": "söylerse,",
+   "type": "word",
+   "start": 8.64,
+   "end": 9.6
+  },
+  {
+   "text": "ona",
+   "type": "word",
+   "start": 9.72,
+   "end": 9.84
+  },
+  {
+   "text": "hiçbir",
+   "type": "word",
+   "start": 9.92,
+   "end": 10.32
+  },
+  {
+   "text": "şey",
+   "type": "word",
+   "start": 10.4,
+   "end": 10.56
+  },
+  {
+   "text": "zarar",
+   "type": "word",
+   "start": 10.64,
+   "end": 10.88
+  },
+  {
+   "text": "vermez.",
+   "type": "word",
+   "start": 10.96,
+   "end": 11.72
+  },
+  {
+   "text": "Bismillâhillezî",
+   "type": "word",
+   "start": 12.0,
+   "end": 13.2
+  },
+  {
+   "text": "lâ",
+   "type": "word",
+   "start": 13.32,
+   "end": 13.44
+  },
+  {
+   "text": "yedurru",
+   "type": "word",
+   "start": 13.52,
+   "end": 14.0
+  },
+  {
+   "text": "maʿasmihî",
+   "type": "word",
+   "start": 14.08,
+   "end": 14.72
+  },
+  {
+   "text": "şey'ün",
+   "type": "word",
+   "start": 14.88,
+   "end": 15.36
+  },
+  {
+   "text": "fi'l-ardı",
+   "type": "word",
+   "start": 15.44,
+   "end": 16.04
+  },
+  {
+   "text": "ve",
+   "type": "word",
+   "start": 16.08,
+   "end": 16.16
+  },
+  {
+   "text": "lâ",
+   "type": "word",
+   "start": 16.24,
+   "end": 16.4
+  },
+  {
+   "text": "fi's-semâ,",
+   "type": "word",
+   "start": 16.48,
+   "end": 17.6
+  },
+  {
+   "text": "ve",
+   "type": "word",
+   "start": 17.64,
+   "end": 17.68
+  },
+  {
+   "text": "hüve's-semîʿu'l-alîm.",
+   "type": "word",
+   "start": 17.76,
+   "end": 19.48
+  },
+  {
+   "text": "Yani:",
+   "type": "word",
+   "start": 19.76,
+   "end": 20.4
+  },
+  {
+   "text": "Adıyla",
+   "type": "word",
+   "start": 20.64,
+   "end": 21.04
+  },
+  {
+   "text": "birlikte",
+   "type": "word",
+   "start": 21.12,
+   "end": 21.6
+  },
+  {
+   "text": "yerde",
+   "type": "word",
+   "start": 22.0,
+   "end": 22.4
+  },
+  {
+   "text": "ve",
+   "type": "word",
+   "start": 22.44,
+   "end": 22.48
+  },
+  {
+   "text": "gökte",
+   "type": "word",
+   "start": 22.56,
+   "end": 22.88
+  },
+  {
+   "text": "hiçbir",
+   "type": "word",
+   "start": 22.96,
+   "end": 23.36
+  },
+  {
+   "text": "şeyin",
+   "type": "word",
+   "start": 23.44,
+   "end": 23.68
+  },
+  {
+   "text": "zarar",
+   "type": "word",
+   "start": 23.76,
+   "end": 24.0
+  },
+  {
+   "text": "veremediği",
+   "type": "word",
+   "start": 24.08,
+   "end": 24.64
+  },
+  {
+   "text": "Allah'ın",
+   "type": "word",
+   "start": 24.8,
+   "end": 25.28
+  },
+  {
+   "text": "adıyla.",
+   "type": "word",
+   "start": 25.36,
+   "end": 25.76
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 26.32,
+   "end": 26.48
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 26.8,
+   "end": 26.96
+  },
+  {
+   "text": "şeyi",
+   "type": "word",
+   "start": 27.04,
+   "end": 27.28
+  },
+  {
+   "text": "işiten,",
+   "type": "word",
+   "start": 27.36,
+   "end": 27.84
+  },
+  {
+   "text": "her",
+   "type": "word",
+   "start": 28.24,
+   "end": 28.4
+  },
+  {
+   "text": "şeyi",
+   "type": "word",
+   "start": 28.48,
+   "end": 28.72
+  },
+  {
+   "text": "bilendir.",
+   "type": "word",
+   "start": 28.8,
+   "end": 29.56
+  },
+  {
+   "text": "Peki",
+   "type": "word",
+   "start": 29.84,
+   "end": 30.16
+  },
+  {
+   "text": "bu",
+   "type": "word",
+   "start": 30.4,
+   "end": 30.48
+  },
+  {
+   "text": "sabah",
+   "type": "word",
+   "start": 30.56,
+   "end": 30.8
+  },
+  {
+   "text": "evden",
+   "type": "word",
+   "start": 30.88,
+   "end": 31.2
+  },
+  {
+   "text": "çıkmadan",
+   "type": "word",
+   "start": 31.28,
+   "end": 31.68
+  },
+  {
+   "text": "ne",
+   "type": "word",
+   "start": 31.76,
+   "end": 31.84
+  },
+  {
+   "text": "söyledin?",
+   "type": "word",
+   "start": 31.88,
+   "end": 32.6
+  },
+  {
+   "text": "Şimdi,",
+   "type": "word",
+   "start": 32.88,
+   "end": 33.52
+  },
+  {
+   "text": "üç",
+   "type": "word",
+   "start": 33.56,
+   "end": 33.68
+  },
+  {
+   "text": "kez",
+   "type": "word",
+   "start": 33.76,
+   "end": 33.88
+  },
+  {
+   "text": "söyle.",
+   "type": "word",
+   "start": 33.92,
+   "end": 34.32
+  },
+  {
+   "text": "En",
+   "type": "word",
+   "start": 34.8,
+   "end": 34.88
+  },
+  {
+   "text": "doğrusunu",
+   "type": "word",
+   "start": 34.96,
+   "end": 35.52
+  },
+  {
+   "text": "Allah",
+   "type": "word",
+   "start": 35.76,
+   "end": 36.08
+  },
+  {
+   "text": "celle",
+   "type": "word",
+   "start": 36.16,
+   "end": 36.4
+  },
+  {
+   "text": "celâlühû",
+   "type": "word",
+   "start": 36.48,
+   "end": 37.04
+  },
+  {
+   "text": "bilir.",
+   "type": "word",
+   "start": 37.12,
+   "end": 37.44
+  },
+  {
+   "text": "Yoruma",
+   "type": "word",
+   "start": 37.92,
+   "end": 38.4
+  },
+  {
+   "text": "Bismillâh",
+   "type": "word",
+   "start": 38.48,
+   "end": 39.04
+  },
+  {
+   "text": "yaz.",
+   "type": "word",
+   "start": 39.08,
+   "end": 39.44
+  },
+  {
+   "text": "Unutma…",
+   "type": "word",
+   "start": 39.84,
+   "end": 40.8
+  },
+  {
+   "text": "bu",
+   "type": "word",
+   "start": 40.88,
+   "end": 40.96
+  },
+  {
+   "text": "sabah…",
+   "type": "word",
+   "start": 41.04,
+   "end": 41.68
+  }
+ ]
 }

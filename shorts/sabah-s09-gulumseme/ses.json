@@ -1,328 +1,328 @@
 {
-"words": [
-{
-"text": "Bugün",
-"type": "word",
-"start": 0.0,
-"end": 0.4
-},
-{
-"text": "parasız",
-"type": "word",
-"start": 0.56,
-"end": 0.96
-},
-{
-"text": "sadaka",
-"type": "word",
-"start": 1.04,
-"end": 1.36
-},
-{
-"text": "verebilirsin.",
-"type": "word",
-"start": 1.44,
-"end": 2.48
-},
-{
-"text": "Yüzünle.",
-"type": "word",
-"start": 2.52,
-"end": 3.28
-},
-{
-"text": "Efendimiz",
-"type": "word",
-"start": 3.52,
-"end": 4.0
-},
-{
-"text": "buyurdu:",
-"type": "word",
-"start": 4.08,
-"end": 4.56
-},
-{
-"text": "Kardeşinin",
-"type": "word",
-"start": 4.96,
-"end": 5.52
-},
-{
-"text": "yüzüne",
-"type": "word",
-"start": 5.6,
-"end": 5.92
-},
-{
-"text": "gülümsemen",
-"type": "word",
-"start": 5.96,
-"end": 6.56
-},
-{
-"text": "sadakadır.",
-"type": "word",
-"start": 6.64,
-"end": 7.28
-},
-{
-"text": "Yolunu",
-"type": "word",
-"start": 7.68,
-"end": 8.0
-},
-{
-"text": "soran",
-"type": "word",
-"start": 8.04,
-"end": 8.32
-},
-{
-"text": "birine",
-"type": "word",
-"start": 8.4,
-"end": 8.64
-},
-{
-"text": "yol",
-"type": "word",
-"start": 8.72,
-"end": 8.88
-},
-{
-"text": "göstermen",
-"type": "word",
-"start": 8.96,
-"end": 9.52
-},
-{
-"text": "sadaka.",
-"type": "word",
-"start": 9.6,
-"end": 10.08
-},
-{
-"text": "Yoldan",
-"type": "word",
-"start": 10.48,
-"end": 10.8
-},
-{
-"text": "taşı",
-"type": "word",
-"start": 10.88,
-"end": 11.12
-},
-{
-"text": "kaldırman",
-"type": "word",
-"start": 11.2,
-"end": 11.68
-},
-{
-"text": "sadaka.",
-"type": "word",
-"start": 11.76,
-"end": 12.48
-},
-{
-"text": "Ama",
-"type": "word",
-"start": 12.72,
-"end": 12.88
-},
-{
-"text": "en",
-"type": "word",
-"start": 13.04,
-"end": 13.2
-},
-{
-"text": "kolayı",
-"type": "word",
-"start": 13.28,
-"end": 13.68
-},
-{
-"text": "bir",
-"type": "word",
-"start": 13.92,
-"end": 14.08
-},
-{
-"text": "tebessüm.",
-"type": "word",
-"start": 14.16,
-"end": 14.72
-},
-{
-"text": "Fırındaki",
-"type": "word",
-"start": 15.12,
-"end": 15.52
-},
-{
-"text": "çocuk.",
-"type": "word",
-"start": 15.6,
-"end": 16.24
-},
-{
-"text": "Sabah",
-"type": "word",
-"start": 16.48,
-"end": 16.72
-},
-{
-"text": "kapıdaki",
-"type": "word",
-"start": 16.8,
-"end": 17.2
-},
-{
-"text": "komşu.",
-"type": "word",
-"start": 17.28,
-"end": 17.76
-},
-{
-"text": "Peki",
-"type": "word",
-"start": 18.16,
-"end": 18.56
-},
-{
-"text": "bugün",
-"type": "word",
-"start": 18.88,
-"end": 19.2
-},
-{
-"text": "kaç",
-"type": "word",
-"start": 19.28,
-"end": 19.44
-},
-{
-"text": "kişiye",
-"type": "word",
-"start": 19.52,
-"end": 19.76
-},
-{
-"text": "gülümsedin?",
-"type": "word",
-"start": 19.84,
-"end": 20.6
-},
-{
-"text": "Evdeki",
-"type": "word",
-"start": 20.8,
-"end": 21.2
-},
-{
-"text": "annen.",
-"type": "word",
-"start": 21.28,
-"end": 21.68
-},
-{
-"text": "Bugün",
-"type": "word",
-"start": 22.0,
-"end": 22.32
-},
-{
-"text": "ilk",
-"type": "word",
-"start": 22.48,
-"end": 22.64
-},
-{
-"text": "gördüğün",
-"type": "word",
-"start": 22.72,
-"end": 23.04
-},
-{
-"text": "kişiye",
-"type": "word",
-"start": 23.12,
-"end": 23.44
-},
-{
-"text": "gülümse.",
-"type": "word",
-"start": 23.48,
-"end": 24.0
-},
-{
-"text": "En",
-"type": "word",
-"start": 24.32,
-"end": 24.48
-},
-{
-"text": "doğrusunu",
-"type": "word",
-"start": 24.56,
-"end": 25.12
-},
-{
-"text": "Allah",
-"type": "word",
-"start": 25.36,
-"end": 25.68
-},
-{
-"text": "celle",
-"type": "word",
-"start": 25.76,
-"end": 26.0
-},
-{
-"text": "celâlühû",
-"type": "word",
-"start": 26.08,
-"end": 26.64
-},
-{
-"text": "bilir.",
-"type": "word",
-"start": 26.72,
-"end": 27.2
-},
-{
-"text": "Yoruma",
-"type": "word",
-"start": 27.44,
-"end": 27.84
-},
-{
-"text": "Sadaka",
-"type": "word",
-"start": 28.0,
-"end": 28.4
-},
-{
-"text": "yaz.",
-"type": "word",
-"start": 28.44,
-"end": 28.92
-},
-{
-"text": "Çünkü",
-"type": "word",
-"start": 29.12,
-"end": 29.44
-},
-{
-"text": "bugün...",
-"type": "word",
-"start": 29.52,
-"end": 30.16
-}
-]
+ "words": [
+  {
+   "text": "Bugün",
+   "type": "word",
+   "start": 0.0,
+   "end": 0.4
+  },
+  {
+   "text": "parasız",
+   "type": "word",
+   "start": 0.56,
+   "end": 0.96
+  },
+  {
+   "text": "sadaka",
+   "type": "word",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "text": "verebilirsin.",
+   "type": "word",
+   "start": 1.44,
+   "end": 2.28
+  },
+  {
+   "text": "Yüzünle.",
+   "type": "word",
+   "start": 2.48,
+   "end": 3.04
+  },
+  {
+   "text": "Efendimiz",
+   "type": "word",
+   "start": 3.52,
+   "end": 4.08
+  },
+  {
+   "text": "buyurdu:",
+   "type": "word",
+   "start": 4.16,
+   "end": 4.8
+  },
+  {
+   "text": "Kardeşinin",
+   "type": "word",
+   "start": 5.04,
+   "end": 5.6
+  },
+  {
+   "text": "yüzüne",
+   "type": "word",
+   "start": 5.68,
+   "end": 6.0
+  },
+  {
+   "text": "gülümsemen",
+   "type": "word",
+   "start": 6.04,
+   "end": 6.64
+  },
+  {
+   "text": "sadakadır.",
+   "type": "word",
+   "start": 6.72,
+   "end": 7.48
+  },
+  {
+   "text": "Yolunu",
+   "type": "word",
+   "start": 7.68,
+   "end": 8.0
+  },
+  {
+   "text": "soran",
+   "type": "word",
+   "start": 8.08,
+   "end": 8.32
+  },
+  {
+   "text": "birine",
+   "type": "word",
+   "start": 8.4,
+   "end": 8.72
+  },
+  {
+   "text": "yol",
+   "type": "word",
+   "start": 8.76,
+   "end": 8.88
+  },
+  {
+   "text": "göstermen",
+   "type": "word",
+   "start": 8.96,
+   "end": 9.6
+  },
+  {
+   "text": "sadaka.",
+   "type": "word",
+   "start": 9.68,
+   "end": 10.16
+  },
+  {
+   "text": "Yoldan",
+   "type": "word",
+   "start": 10.56,
+   "end": 10.96
+  },
+  {
+   "text": "taşı",
+   "type": "word",
+   "start": 11.04,
+   "end": 11.28
+  },
+  {
+   "text": "kaldırman",
+   "type": "word",
+   "start": 11.32,
+   "end": 11.84
+  },
+  {
+   "text": "sadaka.",
+   "type": "word",
+   "start": 11.92,
+   "end": 12.4
+  },
+  {
+   "text": "Ama",
+   "type": "word",
+   "start": 12.8,
+   "end": 12.96
+  },
+  {
+   "text": "en",
+   "type": "word",
+   "start": 13.12,
+   "end": 13.28
+  },
+  {
+   "text": "kolayı",
+   "type": "word",
+   "start": 13.36,
+   "end": 13.76
+  },
+  {
+   "text": "bir",
+   "type": "word",
+   "start": 14.08,
+   "end": 14.16
+  },
+  {
+   "text": "tebessüm.",
+   "type": "word",
+   "start": 14.24,
+   "end": 14.8
+  },
+  {
+   "text": "Fırındaki",
+   "type": "word",
+   "start": 15.2,
+   "end": 15.6
+  },
+  {
+   "text": "çocuk.",
+   "type": "word",
+   "start": 15.68,
+   "end": 16.32
+  },
+  {
+   "text": "Sabah",
+   "type": "word",
+   "start": 16.56,
+   "end": 16.8
+  },
+  {
+   "text": "kapıdaki",
+   "type": "word",
+   "start": 16.88,
+   "end": 17.36
+  },
+  {
+   "text": "komşu.",
+   "type": "word",
+   "start": 17.44,
+   "end": 18.08
+  },
+  {
+   "text": "Peki",
+   "type": "word",
+   "start": 18.32,
+   "end": 18.64
+  },
+  {
+   "text": "bugün",
+   "type": "word",
+   "start": 18.88,
+   "end": 19.2
+  },
+  {
+   "text": "kaç",
+   "type": "word",
+   "start": 19.28,
+   "end": 19.44
+  },
+  {
+   "text": "kişiye",
+   "type": "word",
+   "start": 19.52,
+   "end": 19.76
+  },
+  {
+   "text": "gülümsedin?",
+   "type": "word",
+   "start": 19.84,
+   "end": 20.4
+  },
+  {
+   "text": "Evdeki",
+   "type": "word",
+   "start": 20.72,
+   "end": 21.12
+  },
+  {
+   "text": "annen.",
+   "type": "word",
+   "start": 21.2,
+   "end": 21.6
+  },
+  {
+   "text": "Bugün",
+   "type": "word",
+   "start": 21.92,
+   "end": 22.32
+  },
+  {
+   "text": "ilk",
+   "type": "word",
+   "start": 22.44,
+   "end": 22.56
+  },
+  {
+   "text": "gördüğün",
+   "type": "word",
+   "start": 22.64,
+   "end": 22.96
+  },
+  {
+   "text": "kişiye",
+   "type": "word",
+   "start": 23.04,
+   "end": 23.36
+  },
+  {
+   "text": "gülümse.",
+   "type": "word",
+   "start": 23.4,
+   "end": 23.92
+  },
+  {
+   "text": "En",
+   "type": "word",
+   "start": 24.24,
+   "end": 24.32
+  },
+  {
+   "text": "doğrusunu",
+   "type": "word",
+   "start": 24.4,
+   "end": 25.04
+  },
+  {
+   "text": "Allah",
+   "type": "word",
+   "start": 25.2,
+   "end": 25.52
+  },
+  {
+   "text": "celle",
+   "type": "word",
+   "start": 25.6,
+   "end": 25.84
+  },
+  {
+   "text": "celâlühû",
+   "type": "word",
+   "start": 25.92,
+   "end": 26.48
+  },
+  {
+   "text": "bilir.",
+   "type": "word",
+   "start": 26.56,
+   "end": 27.04
+  },
+  {
+   "text": "Yoruma",
+   "type": "word",
+   "start": 27.28,
+   "end": 27.68
+  },
+  {
+   "text": "Sadaka",
+   "type": "word",
+   "start": 27.84,
+   "end": 28.24
+  },
+  {
+   "text": "yaz.",
+   "type": "word",
+   "start": 28.28,
+   "end": 28.64
+  },
+  {
+   "text": "Üstelik…",
+   "type": "word",
+   "start": 29.04,
+   "end": 29.84
+  },
+  {
+   "text": "bugün…",
+   "type": "word",
+   "start": 30.08,
+   "end": 30.72
+  }
+ ]
 }
