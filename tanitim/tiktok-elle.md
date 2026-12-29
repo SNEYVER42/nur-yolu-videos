@@ -311,7 +311,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 5. Yarım Hurma İnsanı Ateşten Korur mu?
-2 Ocak Cumartesi, 09:00 · final/sabah-s05-yarim-hurma.mp4
+8 Ocak Cuma, 09:00 · final/sabah-s05-yarim-hurma.mp4
 ```
 Efendimiz "Yarım hurmayla da olsa ateşten korunun" buyurdu. Onu da bulamayan için güzel bir söz yeter. Cebin boşken bile verecek bir şeyin var.
 
