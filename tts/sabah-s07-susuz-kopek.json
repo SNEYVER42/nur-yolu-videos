@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s07-susuz-kopek",
+ "klasor": "shorts/sabah-s07-susuz-kopek",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Bir adam kuyudan ayakkabısıyla su çıkardı. Bir köpek için. Yolda çok susamıştı.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir kuyu buldu, indi, içti.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Çıkınca bir köpek gördü, susuzluktan nemli toprağı yalıyordu. Bu da benim gibi susamış, dedi.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yeniden indi, ayakkabısını suyla doldurdu.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ağzıyla tutarak tırmandı.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ve köpeğe su verdi. Efendimiz buyurdu: Allah ondan razı oldu ve onu bağışladı. Sordular: Hayvanlara iyilikte de sevap var mı? Her canlıya yapılan iyilikte sevap var.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bugün bir canlıya su ya da yem ver. En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma Âmin yaz. Çünkü bir gün, bir adam...",
+   "bosluk": 0.35
+  }
+ ]
+}

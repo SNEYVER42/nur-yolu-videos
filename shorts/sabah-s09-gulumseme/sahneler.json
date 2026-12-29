@@ -1,0 +1,165 @@
+{
+ "tts": "tts/sabah-s09-gulumseme.json",
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/s01.png",
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.0,
+    1.06
+   ],
+   "yazi": [
+    {
+     "metin": "PARASIZ",
+     "y": 330,
+     "boy": 170,
+     "an": -0.3
+    },
+    {
+     "metin": "SADAKA",
+     "y": 540,
+     "boy": 170,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/s02.png",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.06,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Tirmizî, 1956",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat"
+    }
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/s03.png",
+   "f0": [
+    0.48,
+    0.45
+   ],
+   "f1": [
+    0.52,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/s04.png",
+   "f0": [
+    0.5,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.05,
+    1.0
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/s05.png",
+   "f0": [
+    0.5,
+    0.45
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/s06.png",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.06,
+    1.0
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/s07.png",
+   "f0": [
+    0.48,
+    0.45
+   ],
+   "f1": [
+    0.52,
+    0.45
+   ],
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/s08.png",
+   "f0": [
+    0.5,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.05,
+    1.0
+   ]
+  }
+ ]
+}

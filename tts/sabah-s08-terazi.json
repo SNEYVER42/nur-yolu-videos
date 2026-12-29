@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s08-terazi",
+ "klasor": "shorts/sabah-s08-terazi",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Terazide bakılacak öyle bir şey var ki, namazın ve orucun yanında kimse onu hesaba katmıyor.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz buyurdu: Kıyamet günü müminin terazisinde güzel ahlaktan daha ağır bir şey yoktur.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Annene yükselmeyen ses.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Trafikte yutulan bir öfke.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kardeşine söylenmeyen o kırıcı söz. Hepsi o kefeye konuyor.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki dün kimin kalbini kırdın?",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bugün ondan özür dile. En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma, Allah'ım ahlakımı güzelleştir, yaz. Çünkü terazide...",
+   "bosluk": 0.35
+  }
+ ]
+}

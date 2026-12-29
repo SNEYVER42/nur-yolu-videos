@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s09-gulumseme",
+ "klasor": "shorts/sabah-s09-gulumseme",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Bugün parasız sadaka verebilirsin. Yüzünle.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz buyurdu: Kardeşinin yüzüne gülümsemen sadakadır.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yolunu soran birine yol göstermen sadaka.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoldan taşı kaldırman sadaka.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ama en kolayı bir tebessüm. Fırındaki çocuk.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sabah kapıdaki komşu. Peki bugün kaç kişiye gülümsedin?",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Evdeki annen. Bugün ilk gördüğün kişiye gülümse. En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma Sadaka yaz. Çünkü bugün...",
+   "bosluk": 0.35
+  }
+ ]
+}

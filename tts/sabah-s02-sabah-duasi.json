@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s02-sabah-duasi",
+ "klasor": "shorts/sabah-s02-sabah-duasi",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Bu sabah üç kez söyleyeceğin bir cümle var. Akşama kadar seninle.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz buyurdu: Kim sabah ve akşam üç kez şunu söylerse, ona hiçbir şey zarar vermez.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bismillâhillezî lâ yedurru maʿasmihî şey'ün fi'l-ardı ve lâ fi's-semâ, ve hüve's-semîʿu'l-alîm.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yani: Adıyla birlikte yerde ve gökte hiçbir şeyin zarar veremediği Allah'ın adıyla.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O her şeyi işiten, her şeyi bilendir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki bu sabah evden çıkmadan ne söyledin? Şimdi, üç kez söyle.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma Bismillâh yaz. Çünkü her sabah...",
+   "bosluk": 0.35
+  }
+ ]
+}

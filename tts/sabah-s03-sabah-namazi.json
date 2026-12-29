@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s03-sabah-namazi",
+ "klasor": "shorts/sabah-s03-sabah-namazi",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Sabah namazını kıldıysan, bugün Allah'ın korumasındasın.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Alarm çaldı. Ve bu sefer ertelemedin.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Herkes uyurken kalktın. Soğuk suyla abdest aldın.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Gün daha başlamadan, Rabbinin önüne çıktın.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu söz Efendimiz'in: Sabah namazını kılan, Allah'ın koruması altındadır.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki yarın sabah alarm çaldığında ne yapacaksın?",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bu akşam yarın sabaha alarm kur ve onu ertelememeye niyet et. En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma, Allah'ım bize sabahı nasip et, yaz. Çünkü sabahı kılan...",
+   "bosluk": 0.35
+  }
+ ]
+}

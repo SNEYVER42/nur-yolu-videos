@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s10-ilk-soru",
+ "klasor": "shorts/sabah-s10-ilk-soru",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Hesap gününde ilk açılacak defter belli.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz buyurdu: Kıyamet günü kulun ilk hesaba çekileceği ameli namazıdır.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Malın sonra sorulacak. İşin sonra. Konuştukların sonra.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O düzgün çıkarsa kurtulmuş olur. Önce namaz.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki bugünkü ilk namazını kıldın mı?",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bugün ilk namazı vaktinde kıl.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma, Allah'ım namazımı kabul et, yaz. Çünkü hesap gününde...",
+   "bosluk": 0.35
+  }
+ ]
+}

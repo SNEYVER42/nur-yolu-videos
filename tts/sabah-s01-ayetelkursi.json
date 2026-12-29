@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s01-ayetelkursi",
+ "klasor": "shorts/sabah-s01-ayetelkursi",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Bu gece sabaha kadar başında bir bekçi durabilir. Ama önce bir hırsızı dinlemen gerek.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ebû Hüreyre zekât hurmalarını bekliyordu.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Üç gece üst üste bir hırsız yakaladı.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Üçüncü gece hırsız dedi ki: Bırak beni, sana bir şey öğreteyim. Yatağına girince Âyetelkürsî'yi oku. Sabaha kadar Allah'tan bir bekçi başında durur.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz bunu duyunca buyurdu: Kendisi yalancı, ama sana doğru söylemiş. O şeytandı.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki sen bu gece başına kimi bırakacaksın? Yatmadan Âyetelkürsî'yi oku.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma Âmin yaz. Çünkü bu gece de...",
+   "bosluk": 0.35
+  }
+ ]
+}

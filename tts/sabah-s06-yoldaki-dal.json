@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s06-yoldaki-dal",
+ "klasor": "shorts/sabah-s06-yoldaki-dal",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Bir adam sadece bir dalı kenara çekti ve cennete girdi.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ne namazını anlattılar, ne orucunu. Efendimiz haber verdi: Bir adam yolda insanlara takılan bir dal gördü.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bunu kaldırayım, kimseye zarar vermesin, dedi. Kaldırdı.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Belki kimse görmedi. Ama Allah gördü.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ve bu yüzden cennete girdi.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki bugün senin yolunda hangi dal var? Bir taş, bir çöp, bir kırgınlık.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bugün yoldaki bir engeli kaldır. En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma Sübhânallah yaz. Çünkü bir adam...",
+   "bosluk": 0.35
+  }
+ ]
+}

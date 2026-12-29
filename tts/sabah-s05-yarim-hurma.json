@@ -1,0 +1,47 @@
+{
+ "ad": "sabah-s05-yarim-hurma",
+ "klasor": "shorts/sabah-s05-yarim-hurma",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Yarım hurma seni ateşten koruyabilir. Evet, sadece yarım.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir hurmayı ikiye böldüğünü düşün.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz buyurdu: Yarım hurmayla da olsa ateşten korunun.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Onu da bulamayan? Güzel bir sözle.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yani bugün cebin boş olsa bile elin boş değil. Bir selam,",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "bir teşekkür, bir dua. Peki en son ne zaman karşılık beklemeden bir şey verdin?",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bugün küçük de olsa bir sadaka ver. En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 0.35
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yoruma Âmin yaz. Çünkü bazen sadece yarım...",
+   "bosluk": 0.35
+  }
+ ]
+}
