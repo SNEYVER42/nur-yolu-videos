@@ -81,7 +81,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 8. Hz. Hacer Safa ile Merve Arasında Neden Koştu?
-29 Aralık Salı, 21:15 · final/s08-zemzem.mp4
+29 Aralık Salı, 20:15 · final/s08-zemzem.mp4
 ```
 Bir anne, susuz kalan bebeği için iki tepe arasında yedi kez gidip geldi.
 
@@ -94,7 +94,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 9. Hz. Âmine'nin Gördüğü Nur Nereye Uzandı?
-30 Aralık Çarşamba, 21:15 · final/s09-amine.mp4
+30 Aralık Çarşamba, 20:15 · final/s09-amine.mp4
 ```
 Peygamber Efendimiz, annesi Hz. Âmine'nin gördüğünü yıllar sonra bir cümleyle anlattı: "Annem, kendisinden bir nurun çıktığını ve o nurun Şam saraylarını aydınlattığını görmüştü."
 
@@ -107,7 +107,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 10. Hz. Hamza Neden Peygamberimizin Sütkardeşiydi?
-31 Aralık Perşembe, 21:15 · final/s16-hamza.mp4
+31 Aralık Perşembe, 20:15 · final/s16-hamza.mp4
 ```
 Hz. Hamza, Peygamber Efendimiz'in hem amcası hem de sütkardeşiydi.
 
@@ -120,7 +120,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 11. Peygamberimiz Pazartesi Orucunu Neden Önemserdi?
-3 Ocak Pazar, 21:15 · final/s11-pazartesi.mp4
+3 Ocak Pazar, 20:15 · final/s11-pazartesi.mp4
 ```
 Yarın pazartesi. Peygamber Efendimiz'e pazartesi orucu soruldu ve cevabı kendisi verdi: "O gün, benim doğduğum ve bana vahyin indirildiği gündür."
 
@@ -133,7 +133,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 12. Bizans İmparatoru Peygamberimizi Neden Sordu?
-1 Ocak Cuma, 21:15 · final/s10-herakleios.mp4
+1 Ocak Cuma, 20:15 · final/s10-herakleios.mp4
 ```
 Bizans imparatoru Herakleios, Peygamber Efendimiz'i o gün ona karşı savaşan Ebû Süfyân'a sordu: "Onu hiç yalancılıkla suçladınız mı?"
 
@@ -146,7 +146,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 13. Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?
-7 Ocak Perşembe, 21:15 · final/s15-ummu-eymen.mp4
+7 Ocak Perşembe, 20:15 · final/s15-ummu-eymen.mp4
 ```
 Peygamber Efendimiz, onu ömrü boyunca ziyaret etti: Hz. Ümmü Eymen. Babası vefat etmişti; ona bakan, büyüyene kadar yanında olan oydu.
 
@@ -159,7 +159,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 14. Peygamberimiz Yetimleri Neden Hiç Unutmadı?
-4 Ocak Pazartesi, 21:15 · final/s13-yetim.mp4
+4 Ocak Pazartesi, 20:15 · final/s13-yetim.mp4
 ```
 Peygamber Efendimiz babasını hiç görmedi. Yıllar sonra bir hadisinde, yetimi himaye eden kimsenin cennette yanında olacağını müjdeledi ve iki parmağını yan yana gösterdi.
 
@@ -172,7 +172,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 15. Muhammed İsmini Kim Verdi, Ne Demek?
-5 Ocak Salı, 21:15 · final/s12-isim.mp4
+5 Ocak Salı, 20:15 · final/s12-isim.mp4
 ```
 Mekke'de çok az duyulan bir isimdi. Dedesi Abdülmuttalib, torununa bu ismi verdi: Muhammed, yani çokça övülen.
 
@@ -185,7 +185,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 16. Peygamberimiz Neden Çölde Büyüdü?
-6 Ocak Çarşamba, 21:15 · final/s14-col.mp4
+6 Ocak Çarşamba, 20:15 · final/s14-col.mp4
 ```
 Peygamber Efendimiz neden annesinin yanında değil, çölde büyüdü? Mekke'nin eski bir geleneği vardı: açık hava ve duru bir Arapça.
 
@@ -200,7 +200,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 # Miraç Shorts'ları (17–21)
 
 ## 17. Miraç Gecesinin Sabahında Mekke'de Ne Oldu?
-2 Ocak Cumartesi, 21:15 · final/s17-sabah.mp4
+2 Ocak Cumartesi, 20:15 · final/s17-sabah.mp4
 ```
 O sabah Kâbe'nin yanında bir haber yayıldı: Peygamber Efendimiz bir gecede Mekke'den Kudüs'e götürüldüğünü söylemişti.
 
@@ -215,7 +215,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 18. 50 Vakit Namaz Nasıl 5 Vakte İndi?
-8 Ocak Cuma, 21:15 · final/s18-namaz.mp4
+8 Ocak Cuma, 20:15 · final/s18-namaz.mp4
 ```
 Miraç gecesi günde elli vakit namaz emredildi. Dönüşte Hz. Mûsâ, "Ümmetin buna güç yetiremez," dedi.
 
@@ -228,7 +228,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 19. Miraç'ta Yedi Kat Gökte Kimler Vardı?
-9 Ocak Cumartesi, 21:15 · final/s19-kapilar.mp4
+9 Ocak Cumartesi, 20:15 · final/s19-kapilar.mp4
 ```
 Göğün ilk kapısında bir ses sordu: "Kim o?" Her kapıda aynı soru soruldu, her kapının ardında bir peygamber vardı.
 
@@ -241,7 +241,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 20. Peygamberimiz Kudüs'ü Kureyş'e Nasıl Anlattı?
-10 Ocak Pazar, 21:15 · final/s20-mescid.mp4
+10 Ocak Pazar, 20:15 · final/s20-mescid.mp4
 ```
 Kureyş, Peygamber Efendimiz'den gece girdiği mescidin ayrıntılarını istedi. İçlerinde orayı görmüş olanlar vardı.
 
@@ -254,7 +254,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 21. Hz. Ebû Bekir Miraç Haberini Duyunca Ne Dedi?
-11 Ocak Pazartesi, 21:15 · final/s21-siddik.mp4
+11 Ocak Pazartesi, 20:15 · final/s21-siddik.mp4
 ```
 Bazıları koşup Hz. Ebû Bekir'e gitti: "Arkadaşın bir gecede Kudüs'e gidip döndüğünü söylüyor."
 
