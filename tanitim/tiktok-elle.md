@@ -265,3 +265,14 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
 #nuryolu #hzebubekir #sıddık #miraç #sahabe
 ```
+
+## Sabah 1. Ebû Hüreyre'nin Yakaladığı Hırsız Ona Ne Öğretti?
+29 Aralık Salı, 13:00 · final/sabah-s01-ayetelkursi.mp4
+```
+Ebû Hüreyre zekât hurmalarını bekliyordu. Üç gece üst üste bir hırsız yakaladı. Üçüncü gece hırsız, bırakılmak için ona yatmadan okunacak bir âyet öğretti. Efendimiz duyunca "Kendisi yalancı, ama sana doğru söylemiş" buyurdu.
+
+Kaynak: Buhârî, Vekâlet 10 (2311)
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #ayetelkursi #hadis #ebuhureyre #dua
+```
