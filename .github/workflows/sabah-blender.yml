@@ -1,0 +1,60 @@
+name: sabah-blender
+# Sabah Shorts Blender sahneleri. shorts/sabah/blender/is.json push edilince çizer.
+# is.json: {"sahneler": [...], "genislik": 720, "ornek": 48}  -> deneme/<ad>.jpg + deneme/tablo.jpg
+on:
+  push:
+    branches: [main]
+    paths: [shorts/sabah/blender/is.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sabah-blender
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    outputs: {s: "${{ steps.l.outputs.s }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "s=$(jq -c .sahneler shorts/sabah/blender/is.json)" >> $GITHUB_OUTPUT
+  ciz:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix: {sahne: "${{ fromJson(needs.liste.outputs.s) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -sL https://download.blender.org/release/Blender4.2/blender-4.2.3-linux-x64.tar.xz | tar xJ
+          sudo apt-get install -y -qq libxi6 libxkbcommon0 libsm6 libgl1 >/dev/null
+      - run: |
+          G=$(jq .genislik shorts/sabah/blender/is.json); O=$(jq .ornek shorts/sabah/blender/is.json)
+          ./blender-4.2.3-linux-x64/blender -b -P shorts/sabah/blender/sahne.py -- ${{ matrix.sahne }} $PWD/${{ matrix.sahne }}.png $G $O 2>&1 | tail -5
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.sahne }}", path: "${{ matrix.sahne }}.png"}
+  tablo:
+    needs: ciz
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: kare}
+      - run: |
+          pip install -q pillow
+          mkdir -p shorts/sabah/blender/deneme
+          python3 - <<'P'
+          from PIL import Image, ImageDraw; import glob, os
+          f = sorted(glob.glob("kare/*/*.png")); D = "shorts/sabah/blender/deneme"
+          ims = []
+          for p in f:
+              im = Image.open(p).convert("RGB"); im.save(f"{D}/{os.path.basename(p)[:-4]}.jpg", quality=88)
+              t = im.resize((270, 480)); ImageDraw.Draw(t).text((8, 8), os.path.basename(p)[:-4], fill=(255, 255, 0)); ims.append(t)
+          T = Image.new("RGB", (270 * 5, 480 * ((len(ims) + 4) // 5)))
+          for i, t in enumerate(ims): T.paste(t, ((i % 5) * 270, (i // 5) * 480))
+          T.save(f"{D}/tablo.jpg", quality=85); print(len(ims), "kare")
+          P
+          git config user.name Claude; git config user.email noreply@anthropic.com
+          git add shorts/sabah/blender/deneme && git commit -qm "sabah blender deneme" && git pull -q --rebase && git push
