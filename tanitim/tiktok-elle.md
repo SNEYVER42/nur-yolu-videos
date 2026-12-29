@@ -266,6 +266,110 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 #nuryolu #hzebubekir #sıddık #miraç #sahabe
 ```
 
+## 22. Çocuklar Neden "Muhammed Öldürüldü!" Diye Koştu?
+12 Ocak Salı, 20:15 · final/s22-cebrail.mp4
+```
+Efendimiz oyun arkadaşlarıyla oynarken oldu bu. Cebrâil geldi, göğsünü yardı, kalbini Zemzem suyuyla yıkadı.
+
+Çocuklar korkuyla Halîme'ye koştu. Enes bin Mâlik, yıllar sonra o dikiş izini Efendimiz'in göğsünde gördüğünü söyler.
+
+Kaynak: Müslim, Îmân 261
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #şakkısadr #peygamberimiz #siyer #halime
+```
+
+## 23. Hz. Âmine Halîme'ye Ne Cevap Verdi?
+13 Ocak Çarşamba, 20:15 · final/s23-amine-cevap.mp4
+```
+Halîme ile Hâris korkmuştu. Çocuğu alıp Mekke'ye, annesinin yanına götürdüler.
+
+Hz. Âmine önce şaşırdı, sonra ne olduğunu sordu. Halîme anlatınca verdiği cevap tek cümleydi ve içinde hiç tereddüt yoktu.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzamine #halime #peygamberimiz #siyer
+```
+
+## 24. O Gece Halîme'nin Çadırında Ne Değişti?
+14 Ocak Perşembe, 20:15 · final/s24-o-gece.mp4
+```
+Halîme'nin oğlu haftalardır açlıktan ağlıyor, uyuyamıyordu. O gece sabaha kadar uyudu.
+
+Hâris kalkıp yaşlı deveye baktı, memeleri dolmuştu. İkisi de doyana kadar içti. Sabah Hâris tek bir şey söyledi: "Mübarek bir can aldın Halîme."
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #halime #bereket #peygamberimiz #siyer
+```
+
+## 25. Sütanneler Peygamberimizi Neden Almak İstemedi?
+15 Ocak Cuma, 20:15 · final/s25-sutanneler.mp4
+```
+O yıl Benî Sa'd'dan gelen sütanneler Mekke'de emzirecek çocuk arıyordu. Babası olmayan bir yetimi almak kimsenin işine gelmedi, Halîme de önce yüz çevirdi.
+
+Dönüş günü elleri boştu. Kocasına "Arkadaşlarımın yanında eli boş dönmeyeyim" dedi ve geri gitti.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #halime #sütanne #peygamberimiz #siyer
+```
+
+## 26. Peygamberimiz Süt Kardeşlerini Unuttu mu?
+16 Ocak Cumartesi, 20:15 · final/s26-hevazin.mp4
+```
+Hevâzin Huneyn'de yenilmiş, kadınları ve çocukları esir düşmüştü. Bir süre sonra heyetleri Müslüman olarak geldi.
+
+Aralarında Efendimiz'i çocukken emziren Benî Sa'd'dan insanlar da vardı. Esirler ailelerine geri verildi.
+
+Kaynak: Buhârî, Meğâzî 54; İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #huneyn #vefa #peygamberimiz #siyer
+```
+
+## 27. Halîme Peygamberimizi Neden Geri Vermedi?
+17 Ocak Pazar, 20:15 · final/s27-vermedi.mp4
+```
+İki yıl dolmuştu. Halîme çocuğu annesine teslim etmek için Mekke'ye geldi ama içinden gelmiyordu.
+
+Mekke'deki salgından çekindiğini söyleyip bir süre daha yanlarında kalmasını istedi. Hz. Âmine razı oldu, Efendimiz çöle geri döndü.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #halime #hzamine #peygamberimiz #siyer
+```
+
+## 28. Süt Kardeşlik İslam'da Ne Kadar Önemli?
+18 Ocak Pazartesi, 20:15 · final/s28-sut-bagi.mp4
+```
+Efendimiz çölde Abdullah, Üneyse ve Şeymâ ile aynı çadırda büyüdü. Şeymâ ona ablalık yaptı.
+
+İslam'da süt kardeşlik, kan bağı gibi evlenme engeli sayılır. Nisâ Sûresi'nin 23. ayeti ve Buhârî'deki hadis bunu açıkça söyler.
+
+Kaynak: Nisâ 4:23; Buhârî, Şehâdât 7
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #sütkardeş #hadis #ayet #siyer
+```
+
+## 29. Halîme'nin Koyunları Neden Tok Dönerdi?
+19 Ocak Salı, 20:15 · final/s29-koyunlar.mp4
+```
+Kıtlık yılıydı. Akşam sürüler dönünce Halîme'nin koyunları tok ve sütlü, komşularınki aç gelirdi.
+
+Komşular çobanlarına kızdı: "Halîme'nin koyunları nerede otluyorsa siz de orada otlatın." Yine olmadı.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #halime #bereket #peygamberimiz #siyer
+```
+
 ## Sabah 1. Ebû Hüreyre'nin Yakaladığı Hırsız Ona Ne Öğretti?
 29 Aralık Salı, 12:38 · final/sabah-s01-ayetelkursi.mp4 · paylaşıldı
 ```
