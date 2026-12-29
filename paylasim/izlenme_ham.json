@@ -206,101 +206,25 @@
 "u": "2026-12-28T17:06:35.036Z"
 }
 ],
-"plan_zaman": "2026-12-29T10:17+03:00",
+"plan_zaman": "2026-12-29T13:04+03:00",
 "plan": [
 {
-"d": "error",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Yemen'e çevirdiler, kalkıp yürüdü. Mekke'ye çevirdiler, yere çöktü.\n\nOrdunun en ",
-"n": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
-"f": "s04-fil.mp4",
-"t": "2026-12-25T20:30+03:00"
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Ebû Hüreyre zekât hurmalarını bekliyordu. Üç gece üst üste bir hırsız yakaladı. ",
+"f": "gO0fc2g9q04",
+"t": "2026-12-29T11:51+03:00"
 },
 {
-"d": "error",
+"d": "sent",
 "s": "instagram",
 "h": "nuryolutr",
 "k": "6b2a66a801be4a856cb03d63",
-"m": "Abdülmuttalib bir oğlunu kurban etmeye söz vermişti. Kura, Abdullah'a çıktı.\n\nOn",
-"n": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
-"f": "s05-100-deve.mp4",
-"t": "2026-12-26T20:30+03:00"
-},
-{
-"d": "error",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Zemzem kuyusu kapatıldı ve yeri zamanla unutuldu.\n\nYüzyıllar sonra Abdülmuttalib",
-"n": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
-"f": "s06-kayip-zemzem.mp4",
-"t": "2026-12-27T20:30+03:00"
-},
-{
-"d": "error",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Kâbe'nin çevresinde bir zamanlar üç yüz altmış put vardı.\n\nPeki bu ev en başta k",
-"n": "It looks like Buffer has lost authorization to post on your behalf. Please refresh your channel to resume scheduling.",
-"f": "s07-360-put.mp4",
-"t": "2026-12-28T20:30+03:00"
-},
-{
-"d": "scheduled",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Bir anne, susuz kalan bebeği için iki tepe arasında yedi kez gidip geldi.\n\nBugün",
-"f": "s08-zemzem.mp4",
-"t": "2026-12-29T20:30+03:00"
-},
-{
-"d": "scheduled",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Peygamber Efendimiz, annesi Hz. Âmine'nin gördüğünü yıllar sonra bir cümleyle an",
-"f": "s09-amine.mp4",
-"t": "2026-12-30T20:30+03:00"
-},
-{
-"d": "scheduled",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Hz. Hamza, Peygamber Efendimiz'in hem amcası hem de sütkardeşiydi.\n\nİkisini de S",
-"f": "s16-hamza.mp4",
-"t": "2026-12-31T20:30+03:00"
-},
-{
-"d": "scheduled",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Bizans imparatoru Herakleios, Peygamber Efendimiz'i o gün ona karşı savaşan Ebû ",
-"f": "s10-herakleios.mp4",
-"t": "2027-01-01T20:30+03:00"
-},
-{
-"d": "scheduled",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "O sabah Kâbe'nin yanında bir haber yayıldı: Peygamber Efendimiz bir gecede Mekke",
-"f": "s17-sabah.mp4",
-"t": "2027-01-02T10:30+03:00"
-},
-{
-"d": "scheduled",
-"s": "instagram",
-"h": "nuryolutr",
-"k": "6b2a66a801be4a856cb03d63",
-"m": "Yarın pazartesi. Peygamber Efendimiz'e pazartesi orucu soruldu ve cevabı kendisi",
-"f": "s11-pazartesi.mp4",
-"t": "2027-01-03T20:30+03:00"
+"m": "Ebû Hüreyre zekât hurmalarını bekliyordu. Üç gece üst üste bir hırsız yakaladı. ",
+"f": "AQOPFnR4_0I5HwGRYZ_SaFBTTWULDB-Wu7yjmYBetp1mNI_07RcbPQVVwXzVHyhT0-7VDrmcgynxJUBZskkrS2ej0mfCOVpp0xCa_6M.mp4",
+"t": "2026-12-29T12:38+03:00"
 }
 ],
 "profil": {
@@ -317,7 +241,7 @@
 "6b2a66a801be4a856cb03d63": {
 "s": "instagram",
 "h": "nuryolutr",
-"u": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b2a66a801be4a856cb03d63_1797940905121"
+"u": "https://buffer-channel-avatars-bucket.s3.amazonaws.com/6b2a66a801be4a856cb03d63_1798538006448"
 }
 }
 }
