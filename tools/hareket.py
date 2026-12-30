@@ -2,7 +2,7 @@
 Kullanım: python3 tools/hareket.py shorts/<ad>            -> ses_ham.mp3 + ses_tam.json'dan döngü kesimli ses.mp3 + ses.json
           python3 tools/hareket.py shorts/<ad> --titreme  -> cikti/titreme.txt (kareden kareye kayma ölçümü)
 Sahne alanları: "dosya": "s13-01" (hazir/ içinde, tools/hazirla.py çıktısı), "f0","f1": odak, "z": [ilk, son], "kay": derinlik kayması (px, 1440'ta),
-"etki": {"su": 1, "bulut": 1, "ates": 1, "kutuk": [cx, cy, yarıgen, yarıyük, sürüklenme_px], "kumas": 1, "yaprak": 1, "yelken": 1, "yalpa": derece,
+"etki": {"ufuk": deniz ufku (0..1; su ve bulut için şart), "su": 1, "bulut": 1, "ates": 1, "kutuk": [cx, cy, yarıgen, yarıyük, sürüklenme_px], "kumas": 1, "yaprak": 1, "yelken": 1, "yalpa": derece,
 "parilti": [[x, y], ...], "toz": 1, "kus": [[x, y, hız, boy], ...], "isin": [x, y]}; "saat": "bas" | "son" | saniye (hareket saatinin sıfırı); "zref": döngüde ilk ve son sahnede aynı değer.
 Bütün hareketler düzgün sinüs ve sabit hızdır: rastgele oynama yok, titreme olmaz. Görsel tek seferde örneklenir."""
 import json, os, subprocess, sys
@@ -17,7 +17,7 @@ def yumusak(m, s): return cv2.GaussianBlur(m, (0, 0), s)
 def basamak(x, a, b): v = np.clip((x - a) / (b - a), 0, 1); return v * v * (3 - 2 * v)
 
 
-def maske(kl, ad):
+def maske(kl, ad, ufuk=None):
     """derinlik ve bölge ağırlıkları (756x1344, 0..1)"""
     k = ("m", kl, ad)
     if k in _C: return _C[k]
@@ -28,11 +28,13 @@ def maske(kl, ad):
     d = oku("d") / 65535
     d = yumusak(cv2.dilate(d, np.ones((9, 9))), 5)  # yakındaki cismin kenarı bozulmasın, esneme arka planda kalsın
     ins = yumusak(cv2.dilate(np.maximum(ade("person"), (oku("insan") > 130).astype(np.float32)), np.ones((13, 13))), 5)
-    su = ade("sea", "water", "river", "lake"); gok = ade("sky")
-    m = {"d": d, "insan": ins, "gok": yumusak(gok, 6) * (1 - ins), "su": yumusak(cv2.erode(su, np.ones((5, 5))), 5) * (1 - ins)}
-    for n in ("ates", "yaprak", "yelken", "altin"): m[n] = yumusak(basamak(oku(n) / 255, .35, .7), 6)
+    m = {"d": d, "insan": ins, "ufuk": ufuk or 1}
+    for n in ("ates", "yaprak", "yelken"): x = oku(n); m[n] = yumusak(basamak(x / max(x.max(), 1), .35, .7), 6)
+    if ufuk:  # deniz: ADE "sea" tutmuşsa o (korkuluk, iskele dışarıda kalır), tutmamışsa CLIPSeg; gök: ufkun üstündeki uzak bölge
+        yy = np.linspace(0, 1, 1344, dtype=np.float32)[:, None]; su = ade("sea")
+        su = yumusak(cv2.erode(su, np.ones((5, 5))), 5) if su.mean() > .08 else yumusak(basamak(oku("su") / 255, .2, .45), 5)
+        m["su"] = su * (1 - ins) * basamak(yy, ufuk, ufuk + .012); m["gok"] = (1 - basamak(d, .2, .4)) * (1 - ins) * (1 - m["yelken"]) * (1 - basamak(yy, ufuk - .03, ufuk))
     ys = np.where((ade("person") > .5).any(1))[0]; m["kisi_y"] = (ys[0] / 1344, ys[-1] / 1344) if len(ys) else (0, 1)
-    ys = np.where((su > .5).mean(1) > .3)[0]; m["ufuk"] = ys[0] / 1344 if len(ys) else .5
     _C[k] = m
     return m
 
@@ -47,12 +49,12 @@ def kaynak(kl, s):
     return _C[k]
 
 
-def ornek(m, X, Y): return cv2.remap(m, X * m.shape[1] - .5, Y * m.shape[0] - .5, cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+def ornek(m, X, Y): return cv2.remap(m.astype(np.float32), (X * m.shape[1] - .5).astype(np.float32), (Y * m.shape[0] - .5).astype(np.float32), cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
 
 
 def ciz(kl, s, t, g):
     """t: video saati; g: önceki sahneyle erime süresi"""
-    e = s.get("etki", {}); m = maske(kl, s["dosya"]); src = kaynak(kl, s)
+    e = s.get("etki", {}); m = maske(kl, s["dosya"], e.get("ufuk")); src = kaynak(kl, s)
     u = (t - s["bas"] + g) / (s["son"] - s["bas"] + g)
     ref = s.get("saat", "bas"); tau = t - (s[ref] if isinstance(ref, str) else ref)
     z0, z1 = s["z"]; z = z0 * (z1 / z0) ** u; f0, f1 = s["f0"], s.get("f1", s["f0"])
@@ -82,11 +84,11 @@ def ciz(kl, s, t, g):
         w = 1 - basamak(np.hypot((X - cx - c) / rx, (Y - cy) / ry), .8, 1.7)
         a = np.radians(1.6) * np.sin(PI2 * tau / 3.7); iy = .0042 * np.sin(PI2 * tau / 2.9 + .6) - .0042 * np.sin(.6)
         dx = dx * (1 - w) + w * (-c + a * (Y - cy) * H / W); dy = dy * (1 - w) + w * (-iy - a * (X - cx) * W / H)
-    im = cv2.remap(src, cv2.resize((X + dx) * src.shape[1] - .5, (W, H), interpolation=cv2.INTER_LINEAR),
-                   cv2.resize((Y + dy) * src.shape[0] - .5, (W, H), interpolation=cv2.INTER_LINEAR), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
+    im = cv2.remap(src, cv2.resize(((X + dx) * src.shape[1] - .5).astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR),
+                   cv2.resize(((Y + dy) * src.shape[0] - .5).astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR), cv2.INTER_CUBIC, borderMode=cv2.BORDER_REFLECT_101)
     # ışık: su ve ateş parlaması, ışık huzmesi (yumuşak kazanç haritası)
     kz = np.ones_like(X)
-    if e.get("su"): kz += .16 * ornek(m["su"], X, Y) * np.sin(PI2 * (tau / 2.6 + 3 * X + 7 * Y)) * np.sin(PI2 * (tau / 3.7 - 4 * X + 11 * Y))
+    if e.get("su"): kz += .11 * ornek(m["su"], X, Y) * np.maximum(np.sin(PI2 * (tau / 2.6 + 3 * X + 7 * Y)) * np.sin(PI2 * (tau / 3.7 - 4 * X + 11 * Y)), 0)
     if e.get("ates"):
         ys, xs = np.nonzero(m["ates"] > .5); ax, ay = xs.mean() / 756, ys.mean() / 1344
         kz += (.12 * np.sin(PI2 * tau / 1.3) + .08 * np.sin(PI2 * tau / .83 + 1)) * np.exp(-(((X - ax) ** 2 + ((Y - ay) * H / W) ** 2) / .16))
@@ -94,7 +96,7 @@ def ciz(kl, s, t, g):
         ax, ay = e["isin"]; q = np.arctan2(X - ax, (Y - ay) * H / W + 1e-4); r = np.hypot(X - ax, (Y - ay) * H / W)
         kz += .15 * np.exp(-r / .7) * basamak(r, .05, .2) * (np.sin(q * 11 + PI2 * tau / 6.5) + .6 * np.sin(q * 19 - PI2 * tau / 8.3))
     if e.get("su") or e.get("ates") or e.get("isin"):
-        im = cv2.multiply(im, cv2.merge([cv2.resize(kz, (W, H), interpolation=cv2.INTER_LINEAR)] * 3), dtype=cv2.CV_8U)
+        im = cv2.multiply(im, cv2.merge([cv2.resize(kz.astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)] * 3), dtype=cv2.CV_8U)
 
     def yer(px, py):  # görsel noktası -> ekran pikseli
         b = float(ornek(m["d"], np.float32([[px]]), np.float32([[py]]))[0, 0]) - .5
@@ -138,7 +140,7 @@ def kus(im, x, y, b, k, yon):
     if not (-b < x < W + b and -b < y < H + b): return
     def cok(p, dx, dy): return np.round((np.float32(p) * [b * yon, b] + [x + dx, y + dy]) * 16).astype(np.int32)
     uc = -.42 * k - .1
-    par = [([(-.05, 0), (.10, -.02), (-.22, uc * .7 - .05), (-.62, uc)], (214, 226, 236)), ([(-.10, .02), (.12, 0), (.34, uc * .7 - .05), (.60, uc)], (235, 243, 250)),
+    par = [([(-.05, 0), (.10, -.02), (-.22, uc * .7 - .05), (-.62, uc)], (188, 200, 208)), ([(-.10, .02), (.12, 0), (.34, uc * .7 - .05), (.60, uc)], (235, 243, 250)),
            ([(-.24, .05), (.0, -.05), (.24, -.01), (.32, .02), (.2, .06), (0, .08)], (245, 250, 253))]
     x0, y0, x1, y1 = (int(v) for v in (max(x - b, 0), max(y - b, 0), min(x + b, W), min(y + b, H)))
     if x1 - x0 < 2 or y1 - y0 < 2: return
