@@ -185,7 +185,7 @@ def main():
     ad = os.path.basename(os.path.normpath(kl))
     ws, pbas = zamanla(kl, plan)
     sure = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
-                                 os.path.join(kl, "ses.mp3")], capture_output=True, text=True).stdout) + 0.8
+                                 os.path.join(kl, "ses.mp3")], capture_output=True, text=True).stdout) + plan.get("kuyruk", 0.8)  # döngülü Shorts: 0
     ks = 1.0 if plan.get("kapak") else 0.0; sure += ks
     sh = plan["sahneler"]
     for i, s in enumerate(sh):
@@ -222,6 +222,9 @@ def main():
             if s["dosya"] not in cache:
                 cache[s["dosya"]] = kapla(os.path.join(kl, s["dosya"]))
             return kb_kare(cache[s["dosya"]], s, oran(t, s["bas"], s["son"] + GECIS))
+        if s["tip"] == "canli":  # hareketli sahne: erime boyunca da oynar
+            import hareket
+            return hareket.ciz(kl, s, t, s["gecis"] if s["bas"] else 0)
         if s["tip"] == "klip":
             n = min(int((t - s["bas"]) * FPS + 1e-6), s["kare"] - 1) + 1
             if cache.get("klip", (0,))[0] != (s["dosya"], n):
@@ -308,7 +311,7 @@ def main():
         g = sh[i + 1]["gecis"] if i + 1 < len(sh) else 0
         if g and t > sh[i + 1]["bas"] - g:  # erime geçişi
             a = oran(t, sh[i + 1]["bas"] - g, sh[i + 1]["bas"])
-            im = cv2.addWeighted(im, 1 - a, sahne_kare(sh[i + 1], sh[i + 1]["bas"]), a, 0)
+            im = cv2.addWeighted(im, 1 - a, sahne_kare(sh[i + 1], t if sh[i + 1]["tip"] == "canli" else sh[i + 1]["bas"]), a, 0)
         if not any(a <= t < b for a, b in ayet_ar):
             for gi, g in enumerate(gruplar):
                 if g[0]["start"] - 0.05 <= t < g[-1]["end"] + 0.25:
