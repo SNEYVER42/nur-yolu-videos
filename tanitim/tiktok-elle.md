@@ -107,7 +107,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 10. Hz. Hamza Neden Peygamberimizin Sütkardeşiydi?
-31 Aralık Perşembe, 13:00 · final/s16-hamza.mp4
+30 Aralık Çarşamba, 16:00 · final/s16-hamza.mp4
 ```
 Hz. Hamza, Peygamber Efendimiz'in hem amcası hem de sütkardeşiydi.
 
@@ -133,7 +133,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 12. Bizans İmparatoru Peygamberimizi Neden Sordu?
-31 Aralık Perşembe, 19:00 · final/s10-herakleios.mp4
+31 Aralık Perşembe, 13:00 · final/s10-herakleios.mp4
 ```
 Bizans imparatoru Herakleios, Peygamber Efendimiz'i o gün ona karşı savaşan Ebû Süfyân'a sordu: "Onu hiç yalancılıkla suçladınız mı?"
 
@@ -146,7 +146,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 13. Peygamberimiz Bu Kadını Neden Hep Ziyaret Etti?
-4 Ocak Pazartesi, 19:30 · final/s15-ummu-eymen.mp4
+1 Ocak Cuma, 19:30 · final/s15-ummu-eymen.mp4
 ```
 Peygamber Efendimiz, onu ömrü boyunca ziyaret etti: Hz. Ümmü Eymen. Babası vefat etmişti; ona bakan, büyüyene kadar yanında olan oydu.
 
@@ -159,7 +159,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 14. Peygamberimiz Yetimleri Neden Hiç Unutmadı?
-1 Ocak Cuma, 19:30 · final/s13-yetim.mp4
+1 Ocak Cuma, 13:00 · final/s13-yetim.mp4
 ```
 Peygamber Efendimiz babasını hiç görmedi. Yıllar sonra bir hadisinde, yetimi himaye eden kimsenin cennette yanında olacağını müjdeledi ve iki parmağını yan yana gösterdi.
 
@@ -172,7 +172,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 15. Muhammed İsmini Kim Verdi, Ne Demek?
-1 Ocak Cuma, 13:00 · final/s12-isim.mp4
+31 Aralık Perşembe, 19:00 · final/s12-isim.mp4
 ```
 Mekke'de çok az duyulan bir isimdi. Dedesi Abdülmuttalib, torununa bu ismi verdi: Muhammed, yani çokça övülen.
 
@@ -185,7 +185,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 16. Peygamberimiz Neden Çölde Büyüdü?
-5 Ocak Salı, 19:30 · final/s14-col.mp4
+4 Ocak Pazartesi, 19:30 · final/s14-col.mp4
 ```
 Peygamber Efendimiz neden annesinin yanında değil, çölde büyüdü? Mekke'nin eski bir geleneği vardı: açık hava ve duru bir Arapça.
 
@@ -267,7 +267,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 22. Çocuklar Neden "Muhammed Öldürüldü!" Diye Koştu?
-6 Ocak Çarşamba, 13:00 · final/s22-cebrail.mp4
+5 Ocak Salı, 19:30 · final/s22-cebrail.mp4
 ```
 Efendimiz oyun arkadaşlarıyla oynarken oldu bu. Cebrâil geldi, göğsünü yardı, kalbini Zemzem suyuyla yıkadı.
 
@@ -280,7 +280,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 23. Hz. Âmine Halîme'ye Ne Cevap Verdi?
-6 Ocak Çarşamba, 19:30 · final/s23-amine-cevap.mp4
+6 Ocak Çarşamba, 13:00 · final/s23-amine-cevap.mp4
 ```
 Halîme ile Hâris korkmuştu. Çocuğu alıp Mekke'ye, annesinin yanına götürdüler.
 
@@ -293,7 +293,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 24. O Gece Halîme'nin Çadırında Ne Değişti?
-7 Ocak Perşembe, 13:00 · final/s24-o-gece.mp4
+6 Ocak Çarşamba, 19:30 · final/s24-o-gece.mp4
 ```
 Halîme'nin oğlu haftalardır açlıktan ağlıyor, uyuyamıyordu. O gece sabaha kadar uyudu.
 
@@ -306,7 +306,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 25. Sütanneler Peygamberimizi Neden Almak İstemedi?
-7 Ocak Perşembe, 19:00 · final/s25-sutanneler.mp4
+7 Ocak Perşembe, 13:00 · final/s25-sutanneler.mp4
 ```
 O yıl Benî Sa'd'dan gelen sütanneler Mekke'de emzirecek çocuk arıyordu. Babası olmayan bir yetimi almak kimsenin işine gelmedi, Halîme de önce yüz çevirdi.
 
@@ -319,7 +319,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 26. Peygamberimiz Süt Kardeşlerini Unuttu mu?
-8 Ocak Cuma, 09:00 · final/s26-hevazin.mp4
+7 Ocak Perşembe, 19:00 · final/s26-hevazin.mp4
 ```
 Hevâzin Huneyn'de yenilmiş, kadınları ve çocukları esir düşmüştü. Bir süre sonra heyetleri Müslüman olarak geldi.
 
@@ -332,7 +332,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 27. Halîme Peygamberimizi Neden Geri Vermedi?
-8 Ocak Cuma, 13:00 · final/s27-vermedi.mp4
+8 Ocak Cuma, 09:00 · final/s27-vermedi.mp4
 ```
 İki yıl dolmuştu. Halîme çocuğu annesine teslim etmek için Mekke'ye geldi ama içinden gelmiyordu.
 
@@ -345,7 +345,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 28. Süt Kardeşlik İslam'da Ne Kadar Önemli?
-8 Ocak Cuma, 19:30 · final/s28-sut-bagi.mp4
+8 Ocak Cuma, 13:00 · final/s28-sut-bagi.mp4
 ```
 Efendimiz çölde Abdullah, Üneyse ve Şeymâ ile aynı çadırda büyüdü. Şeymâ ona ablalık yaptı.
 
@@ -358,7 +358,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## 29. Halîme'nin Koyunları Neden Tok Dönerdi?
-9 Ocak Cumartesi, 09:00 · final/s29-koyunlar.mp4
+8 Ocak Cuma, 19:30 · final/s29-koyunlar.mp4
 ```
 Kıtlık yılıydı. Akşam sürüler dönünce Halîme'nin koyunları tok ve sütlü, komşularınki aç gelirdi.
 
