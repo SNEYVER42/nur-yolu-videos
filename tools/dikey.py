@@ -284,7 +284,7 @@ def main():
         if cur and (len(cur) == 3 or (len(cur) == 2 and w["text"] == "Hz.") or afont.getlength(" ".join(x["text"] for x in cur + [w])) > 1180):
             gruplar.append(cur); cur = []
         cur.append(w)
-        if re.search(r"[.,:;!?]$", w["text"]) and w["text"] != "Hz.":
+        if re.search(r"[.,:;!?…][\"”]?$", w["text"]) and w["text"] != "Hz.":
             gruplar.append(cur); cur = []
     if cur:
         gruplar.append(cur)
