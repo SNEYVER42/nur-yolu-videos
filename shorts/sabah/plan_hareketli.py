@@ -41,7 +41,7 @@ V = {
   (43.6, 8, (.42, .62), (.36, .45), [1.5, 1.65], lam(.2, .2) | yil(.35)), (45.44, 7, (.6, .32), (.62, .32), [1.7, 1.9], blt(.29) | Y), (48.32, 10, C, (.5, .45), [1.05, 1.2], Y), (50.08, 10, (.5, .72), (.5, .7), [1.9, 1.75], Y),
   (51.52, 7, (.45, .2), (.55, .2), [2.1, 2.0], blt(.29)), (54.64, 11, C, C, [1.04, 1.16], {}), (57.12, 1, C, C, [1.01, 1.06], K | T | isi(.47, .29) | blt(.3))]),
  "s14-bilal": dict(dongu=1, baslik=["GÖĞSÜNE KOCA", "BİR KAYA KOYDULAR"], kaynak=("İbn Mâce, 150", [3, 4]), yorum=["EHAD"], ic={6: [0, 0, 1, .775]},
-  ses=[("col_ruzgari", 0, "ortam"), ("vurgu_darbe", 0, "hafif"), ("col_ruzgari", 4, "ortam"), ("vurgu_gizem", 5, "ortam"), ("vurgu_ilahi_isik", 8, "hafif"), ("kalabalik", 10, "ortam"), ("vurgu_ilahi_isik", 13, "hafif"), ("kus_suru", 17, "ortam"), ("vurgu_huzun", 20, "ortam"), ("col_ruzgari", 25, "ortam")], s=[
+  ses=[("col_ruzgari", 0, "ortam"), ("vurgu_darbe", 0, "hafif"), ("col_ruzgari", 4, "ortam"), ("vurgu_gizem", 5, "ortam"), ("vurgu_ilahi_isik", 8, "hafif"), ("kalabalik", 10, "ortam"), ("vurgu_ilahi_isik", 13, "hafif"), ("kus_suru", 17, "ortam"), ("vurgu_huzun", 20, "ortam"), ("col_ruzgari", 24, "ortam")], s=[
   (0, 1, C, (.45, .5), [1.06, 1.2], T | Y | isi(.5, .16)), (3.28, 1, (.5, .22), (.5, .2), [1.8, 2.0], isi(.5, .16)), (5.44, 1, (.38, .55), (.36, .55), [1.8, 1.95], T | Y),
   (6.96, 2, (.5, .4), (.5, .38), [1.2, 1.35], T | isi(.8, .12)), (8.96, 3, (.5, .4), C, [1.35, 1.1], T | Y | isi(.5, .09)), (12.64, 3, (.5, .58), (.5, .56), [1.7, 1.85], T | Y),
   (15.2, 1, (.55, .62), (.5, .6), [1.6, 1.45], T | Y), (19.12, 5, (.42, .6), (.42, .58), [2.1, 2.2], T), (20.4, 4, (.55, .42), (.6, .4), [1.1, 1.6], T | {"parilti": [[.62, .18], [.77, .2], [.72, .36]]}),
@@ -72,7 +72,7 @@ V = {
   (22.64, 9, C, C, [1.05, 1.2], Y | T | isi(.52, .36)), (25.52, 6, (.45, .52), (.42, .52), [1.3, 1.42], Y | K | isi(.72, .45)), (27.04, 2, (.45, .58), (.45, .57), [1.65, 1.85], T | isi(.6, .37)), (29.92, 7, C, (.5, .52), [1.08, 1.18], yil(.2) | lam(.6, .66)),
   (31.44, 9, (.58, .6), (.6, .6), [1.8, 2.05], T), (35.36, 9, (.52, .38), (.52, .37), [1.9, 1.75], Y | T | isi(.52, .36)), (37.2, 8, C, (.55, .45), [1.05, 1.22], lam(.68, .35) | yil(.08) | Y), (39.84, 7, (.5, .5), (.5, .48), [1.6, 1.8], lam(.5, .5) | yil(.2)),
   (42.56, 5, C, C, [1.4, 1.1], lam(.5, .47) | Y), (44.9, 4, (.62, .5), (.6, .5), [1.6, 1.75], Y | blt(.3)), (46.64, 10, C, (.5, .48), [1.05, 1.18], {}), (48.9, 10, (.62, .45), (.64, .44), [1.55, 1.75], {}), (50.48, 11, C, C, [1.04, 1.16], {}), (53.2, 7, (.5, .17), (.5, .16), [2.6, 2.3], yil(.22))]),
- "s18-kabir": dict(baslik=["KABİRDE", "İLK SORU"], kaynak=("Buhârî, 1374; Tirmizî, 1071", [2, 3]), yorum=["SALLALLÂHU ALEYHİ", "VE SELLEM"], ic={},
+ "s18-kabir": dict(kesme=[10], baslik=["KABİRDE", "İLK SORU"], kaynak=("Buhârî, 1374; Tirmizî, 1071", [2, 3]), yorum=["SALLALLÂHU ALEYHİ", "VE SELLEM"], ic={},
   ses=[("col_ruzgari", 0, "ortam"), ("vurgu_gizem", 4, "hafif"), ("vurgu_gizem", 5, "ortam"), ("vurgu_ilahi_isik", 8, "hafif"), ("vurgu_gizem", 9, "ortam"), ("vurgu_ilahi_isik", 10, "hafif"), ("kus_suru", 11, "ortam"), ("gece_col", 12, "ortam"), ("vurgu_huzun", 14, "ortam"), ("vurgu_gizem", 16, "ortam"), ("vurgu_ilahi_isik", 21, "hafif")], s=[
   (0, 1, C, (.5, .45), [1.05, 1.2], Y | blt(.22)), (2.3, 2, (.5, .58), (.5, .4), [1.35, 1.25], Y), (4.32, 3, C, (.5, .47), [1.06, 1.18], Y | blt(.5)), (6.4, 3, (.66, .58), (.68, .57), [1.9, 2.05], Y | blt(.5)), (8.0, 5, (.5, .55), (.5, .53), [1.08, 1.25], T | lam(.5, .55)), (9.84, 5, (.5, .55), (.5, .55), [1.45, 1.65], T | lam(.5, .55)),
   (13.76, 4, (.5, .55), (.5, .56), [1.3, 1.42], T | Y), (15.36, 5, (.5, .55), (.5, .52), [1.7, 1.35], T | lam(.5, .55)), (18.24, 6, C, (.5, .48), [1.05, 1.25], Y | A), (20.48, 4, (.5, .58), (.5, .57), [1.8, 2.0], T), (23.24, 6, (.5, .47), (.5, .46), [1.5, 1.85], Y | A),
@@ -87,10 +87,12 @@ for ad, v in V.items():
     json.dump({"words": W}, open(f"{kl}/ses_tam.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     n = len(v["s"]); ix = [min(range(len(W)), key=lambda i: abs(W[i]["start"] - r[0])) for r in v["s"]]; assert ix == sorted(set(ix)), ad
     for r, i in zip(v["s"], ix): assert abs(W[i]["start"] - r[0]) < .45, (ad, r[0], W[i])
+    assert all(e[1] < n for e in v["ses"]), ad
     parca = [{"metin": " ".join(w["text"] for w in W[a:b])} for a, b in zip(ix, ix[1:] + [len(W)])]
     sah = []
     for i, (t, no, f0, f1, z, e) in enumerate(v["s"]):
         s = {"parca": i, "tip": "canli", "dosya": f"{ad[:3]}-{no:02d}", "f0": f0, "f1": f1, "z": z, "kay": round((38 if i % 2 else -38) / max(z) ** .3), "etki": e, "gecis": .35 if i and v["s"][i - 1][1] != no else 0, "saat": "bas"}
+        if i in v.get("kesme", []): s["gecis"] = 0  # sert kesme: söz bitmeden sonraki görüntü sızmasın
         if no in v["ic"]: s["ic"] = v["ic"][no]
         if i == 0: s["yazi"] = baslik(v["baslik"], 290)
         if i in v["kaynak"][1]: s["yazi"] = [{"metin": "Kaynak: " + v["kaynak"][0], "y": 200, "boy": 46, "font": "Montserrat", "an": 0 if i == v["kaynak"][1][0] else -.6}]
