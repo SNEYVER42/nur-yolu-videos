@@ -1,0 +1,63 @@
+name: hareketli
+# Hareketli Shorts: 1) görsel başına netleştirme + derinlik + maske (Release'te hazir.zip varsa atlanır), 2) sesi indir/kes, çiz, Release "shorts-<ad>"e yükle.
+on:
+  workflow_dispatch:
+    inputs:
+      ad: {description: "shorts/<ad> klasör adı", required: true}
+      asama: {description: "hazirla / ciz", default: "hazirla"}
+permissions: {contents: write}
+jobs:
+  liste:
+    if: inputs.asama == 'hazirla'
+    runs-on: ubuntu-latest
+    outputs: {g: "${{ steps.l.outputs.g }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: "shorts/${{ inputs.ad }}"}
+      - id: l
+        run: echo "g=$(ls shorts/${{ inputs.ad }}/gorsel/*.jpg | jq -Rnc '[inputs]')" >> $GITHUB_OUTPUT
+  hazirla:
+    needs: liste
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy: {fail-fast: false, matrix: {g: "${{ fromJSON(needs.liste.outputs.g) }}"}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: "tools\nshorts/${{ inputs.ad }}"}
+      - run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q spandrel transformers opencv-python-headless pillow
+          curl -sSfL -o model.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth
+          python3 tools/hazirla.py "${{ matrix.g }}" cikan model.pth
+      - uses: actions/upload-artifact@v4
+        with: {name: "h-${{ strategy.job-index }}", path: cikan/, retention-days: 1}
+  paket:
+    needs: hazirla
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: "shorts/${{ inputs.ad }}"}
+      - uses: actions/download-artifact@v4
+        with: {pattern: "h-*", merge-multiple: true, path: cikan}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          A="shorts-${{ inputs.ad }}"; curl -sSfL -o ses_ham.mp3 "$(cat shorts/${{ inputs.ad }}/ses_url.txt)"
+          (cd cikan && zip -q -0 ../hazir.zip *)
+          (cd cikan && zip -q -0 ../maske.zip *.png)
+          gh release view "$A" >/dev/null 2>&1 || gh release create "$A" --title "$A" --notes "hareketli shorts"
+          gh release upload "$A" hazir.zip maske.zip ses_ham.mp3 --clobber
+  ciz:
+    if: inputs.asama == 'ciz'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: "tools\nyatay/fontlar\nses-kutuphanesi\nshorts/${{ inputs.ad }}"}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          for i in 1 2 3 4; do sudo timeout 90 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only ffmpeg libraqm0' >/dev/null && break; done
+          sudo apt-get install -y -qq ffmpeg libraqm0 >/dev/null; pip install -q opencv-python-headless numpy pillow
+          A="shorts-${{ inputs.ad }}"; K="shorts/${{ inputs.ad }}"
+          gh release download "$A" -p hazir.zip -p ses_ham.mp3 -D /tmp; unzip -oq /tmp/hazir.zip -d "$K/hazir"; cp /tmp/ses_ham.mp3 "$K/"
+          python3 tools/hareket.py "$K"
+          gh release upload "$A" "$K"/cikti/*.mp4 "$K"/cikti/titreme.txt --clobber
