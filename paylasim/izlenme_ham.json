@@ -374,7 +374,7 @@
 "u": "2026-12-30T12:06:40.000Z"
 }
 ],
-"plan_zaman": "2026-12-30T20:05+03:00",
+"plan_zaman": "2026-12-30T21:02+03:00",
 "plan": [
 {
 "d": "sent",
@@ -420,6 +420,15 @@
 "m": "Hz. Hamza, Peygamber Efendimiz'in hem amcası hem de sütkardeşiydi.\n\nİkisini de S",
 "f": "gT6Ei0PzdQ4",
 "t": "2026-12-30T14:44+03:00"
+},
+{
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Peygamber Efendimiz, annesi Hz. Âmine'nin gördüğünü yıllar sonra bir cümleyle an",
+"f": "nVU0yogbIBk",
+"t": "2026-12-30T20:00+03:00"
 }
 ],
 "profil": {
