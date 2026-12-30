@@ -38,7 +38,7 @@ def zamanla(kl, plan):
     bas, i = [], 0
     for p in parcalar:
         ilk = [nrm(x) for x in p["metin"].split()[:2]]
-        while nw[i:i + 2] != ilk:
+        while nw[i:i + len(ilk)] != ilk:
             i += 1
             assert i < len(nw), f"parça bulunamadı: {p['metin'][:30]}"
         bas.append(ws[i]["start"])

@@ -3,7 +3,7 @@ Kullanım: python3 tools/hareket.py shorts/<ad>            -> ses_ham.mp3 + ses_
           python3 tools/hareket.py shorts/<ad> --titreme  -> cikti/titreme.txt (kareden kareye kayma ölçümü)
 Sahne alanları: "dosya": "s13-01" (hazir/ içinde, tools/hazirla.py çıktısı), "f0","f1": odak, "z": [ilk, son], "kay": derinlik kayması (px, 1440'ta),
 "etki": {"ufuk": deniz ufku (0..1; su ve bulut için şart), "su": 1, "bulut": 1, "ates": 1, "kutuk": [cx, cy, yarıgen, yarıyük, sürüklenme_px], "kumas": 1, "yaprak": 1, "yelken": 1, "yalpa": derece,
-"parilti": [[x, y], ...], "toz": 1, "kus": [[x, y, hız, boy], ...], "isin": [x, y]}; "saat": "bas" | "son" | saniye (hareket saatinin sıfırı); "zref": döngüde ilk ve son sahnede aynı değer.
+"akarsu": 1 (nehir, şelale, kova; ufuk gerekmez), "lamba": [x, y] (titrek ışık), "yildiz": y (gökte bu yüksekliğe kadar göz kırpan yıldız), "parilti": [[x, y], ...], "toz": 1, "kus": [[x, y, hız, boy], ...], "isin": [x, y]}; "saat": "bas" | "son" | saniye (hareket saatinin sıfırı); "ic": [x0, y0, x1, y1] görselin kullanılabilir alanı (boş şerit dışarıda kalır); "zref": döngüde ilk ve son sahnede aynı değer.
 Bütün hareketler düzgün sinüs ve sabit hızdır: rastgele oynama yok, titreme olmaz. Görsel tek seferde örneklenir."""
 import json, os, subprocess, sys
 import cv2, numpy as np
@@ -30,6 +30,7 @@ def maske(kl, ad, ufuk=None):
     ins = yumusak(cv2.dilate(np.maximum(ade("person"), (oku("insan") > 130).astype(np.float32)), np.ones((13, 13))), 5)
     m = {"d": d, "insan": ins, "ufuk": ufuk or 1}
     for n in ("ates", "yaprak", "yelken"): x = oku(n); m[n] = yumusak(basamak(x / max(x.max(), 1), .35, .7), 6)
+    x = oku("su"); m["akarsu"] = yumusak(basamak(x / max(x.max(), 1), .3, .6), 6) * (1 - ins)
     if ufuk:  # deniz: ADE "sea" tutmuşsa o (korkuluk, iskele dışarıda kalır), tutmamışsa CLIPSeg; gök: ufkun üstündeki uzak bölge
         yy = np.linspace(0, 1, 1344, dtype=np.float32)[:, None]; su = ade("sea")
         su = yumusak(cv2.erode(su, np.ones((5, 5))), 5) if su.mean() > .08 else yumusak(basamak(oku("su") / 255, .2, .45), 5)
@@ -59,7 +60,8 @@ def ciz(kl, s, t, g):
     ref = s.get("saat", "bas"); tau = t - (s[ref] if isinstance(ref, str) else ref)
     z0, z1 = s["z"]; z = z0 * (z1 / z0) ** u; f0, f1 = s["f0"], s.get("f1", s["f0"])
     pay = .5 / z + .012
-    fx, fy = (min(max(a + (b - a) * u, pay), 1 - pay) if pay < .5 else .5 for a, b in zip(f0, f1))
+    ic = s.get("ic", [0, 0, 1, 1])
+    fx, fy = (min(max(a + (b - a) * u, x + pay), y - pay) if 2 * pay < y - x else (x + y) / 2 for a, b, x, y in zip(f0, f1, ic[:2], ic[2:]))
     kay = s.get("kay", 30) / W * (u - .5) * 2 / z; yak = .35 * np.log(z / s.get("zref", (z0 * z1) ** .5))
     aci = np.radians(e.get("yalpa", 0)) * np.sin(PI2 * tau / 5.2)
     gx, gy = GX - .5, (GY - .5) * H / W
@@ -72,6 +74,9 @@ def ciz(kl, s, t, g):
         w = ornek(m["su"], X, Y) * e["su"]; r = np.clip((Y - m["ufuk"]) / (1 - m["ufuk"]), 0, 1); p = np.log(.12 + r) * 1.6; A = .0125 * (.12 + r) / (1 + .25 * (z - 1))
         dx += w * A * (np.sin(PI2 * (tau / 3.6 - 1.3 * p + 1.2 * X)) + .45 * np.sin(PI2 * (tau / 2.4 + 2.1 * p - 1.9 * X)))
         dy += w * A * .42 * (np.sin(PI2 * (tau / 3.1 - 1.6 * p + 1.6 * X)) + .4 * np.sin(PI2 * (tau / 2.2 + 1.1 * p + 2.3 * X)))
+    if e.get("akarsu"):
+        w = ornek(m["akarsu"], X, Y) * e["akarsu"]
+        dx += w * .0045 * np.sin(PI2 * (tau / 1.9 - 7 * Y + 2 * X)); dy += w * .004 * (np.sin(PI2 * (tau / 1.5 - 9 * Y + 3 * X)) + .5 * np.sin(PI2 * (tau / 2.3 + 5 * X)))
     if e.get("bulut"): dx -= ornek(m["gok"], X, Y) * .0055 * tau * e["bulut"] * np.clip((m["ufuk"] - Y) / .25, 0, 1)
     if e.get("yelken"): dx += ornek(m["yelken"], X, Y) * .006 * np.sin(PI2 * (tau / 3.8 + Y * .8))
     if e.get("yaprak"): dx += ornek(m["yaprak"], X, Y) * .0035 * np.sin(PI2 * (tau / 2.7 + X * 1.3 + Y * 1.7)); dy += ornek(m["yaprak"], X, Y) * .002 * np.sin(PI2 * (tau / 3.3 + X * 2))
@@ -92,10 +97,14 @@ def ciz(kl, s, t, g):
     if e.get("ates"):
         ys, xs = np.nonzero(m["ates"] > .5); ax, ay = xs.mean() / 756, ys.mean() / 1344
         kz += (.12 * np.sin(PI2 * tau / 1.3) + .08 * np.sin(PI2 * tau / .83 + 1)) * np.exp(-(((X - ax) ** 2 + ((Y - ay) * H / W) ** 2) / .16))
+    if e.get("akarsu"): kz += .10 * ornek(m["akarsu"], X, Y) * np.maximum(np.sin(PI2 * (tau / 1.7 - 12 * Y + 5 * X)) * np.sin(PI2 * (tau / 2.9 + 9 * X)), 0)
+    if e.get("lamba"):
+        lx, ly = e["lamba"]; kz += (.10 * np.sin(PI2 * tau / 1.7) + .06 * np.sin(PI2 * tau / 1.1 + 1)) * np.exp(-(((X - lx) ** 2 + ((Y - ly) * H / W) ** 2) / .05))
     if e.get("isin"):
         ax, ay = e["isin"]; q = np.arctan2(X - ax, (Y - ay) * H / W + 1e-4); r = np.hypot(X - ax, (Y - ay) * H / W)
-        kz += .15 * np.exp(-r / .7) * basamak(r, .05, .2) * (np.sin(q * 11 + PI2 * tau / 6.5) + .6 * np.sin(q * 19 - PI2 * tau / 8.3))
-    if e.get("su") or e.get("ates") or e.get("isin"):
+        v = np.sin(q * 11 + PI2 * tau / 6.5) + .6 * np.sin(q * 19 - PI2 * tau / 8.3)
+        kz += .15 * np.exp(-r / .7) * basamak(r, .05, .2) * np.where(v < 0, .3 * v, v)  # koyu çizgi hafif: açık gökte gri leke olmasın
+    if any(e.get(n) for n in ("su", "akarsu", "lamba", "ates", "isin")):
         im = cv2.multiply(im, cv2.merge([cv2.resize(kz.astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)] * 3), dtype=cv2.CV_8U)
 
     def yer(px, py):  # görsel noktası -> ekran pikseli
@@ -103,10 +112,14 @@ def ciz(kl, s, t, g):
         x, y = (px - fx - kay * b) * z / (1 - yak * b), (py - fy) * z / (1 - yak * b) * H / W
         return (x * np.cos(aci) + y * np.sin(aci) + .5) * W, (-x * np.sin(aci) + y * np.cos(aci)) * W + H / 2
     ek = None
-    if e.get("parilti") or e.get("toz") or e.get("ates"): ek = np.zeros((H // 2, W // 2, 3), np.float32)
+    if any(e.get(n) for n in ("parilti", "toz", "ates", "yildiz")): ek = np.zeros((H // 2, W // 2, 3), np.float32)
     for i, (px, py) in enumerate(e.get("parilti", [])):  # altın ışıltısı: dört kollu yıldız, sırayla yanar
         g_ = max(np.sin(PI2 * (tau / 2.3 + i * .37)), 0) ** 6
         if g_ > .02: yildiz(ek, *(v / 2 for v in yer(px, py)), 60 * z ** .5, g_)
+    if e.get("yildiz"):
+        for i in range(46):
+            a, b, c = ((i * q + .31) % 1 for q in (.618, .755, .382)); x, y = yer(a, b * e["yildiz"])
+            nokta(ek, x / 2, y / 2, 1.6 + 1.6 * c, np.array([235, 225, 200]) * max(np.sin(PI2 * (tau / (2.2 + 2 * a) + b)), 0) ** 2)
     if e.get("toz"):
         for i in range(34):  # havada süzülen ışıklı toz
             a, b, c = ((i * q) % 1 for q in (.618, .755, .382))
@@ -153,7 +166,11 @@ def kus(im, x, y, b, k, yon):
 
 def ses_kes(kl):
     """döngü: ses, sondan ikinci "…" ile biten kelimede biter; 100 ms boşluk + çok kısık oda sesi (colab/sabah.py ile aynı ayar)"""
-    w = json.load(open(f"{kl}/ses_tam.json", encoding="utf-8"))["words"]; i = [n for n, x in enumerate(w) if x["text"].endswith("…")][-2]; son = w[i]["end"] + .07
+    w = json.load(open(f"{kl}/ses_tam.json", encoding="utf-8"))["words"]
+    if sum(x["text"].endswith("…") for x in w) < 2:  # başa bağlanmayan video: ses olduğu gibi
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{kl}/ses_ham.mp3", "-ar", "44100", f"{kl}/ses.mp3"], check=True)
+        return json.dump({"words": w}, open(f"{kl}/ses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    i = [n for n, x in enumerate(w) if x["text"].endswith("…")][-2]; son = w[i]["end"] + .07
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-t", f"{son:.2f}", "-i", f"{kl}/ses_ham.mp3", "-f", "lavfi", "-i", "anoisesrc=c=pink:a=0.006:r=44100", "-filter_complex",
                     f"[0:a]aresample=44100,afade=t=in:d=0.02,afade=t=out:st={son - .025:.3f}:d=0.025,apad=pad_dur=0.1[v];[1:a]lowpass=f=3000[n];[v][n]amix=inputs=2:duration=first:normalize=0", f"{kl}/ses.mp3"], check=True)
     json.dump({"words": w[:i + 1]}, open(f"{kl}/ses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
