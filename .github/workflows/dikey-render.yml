@@ -2,7 +2,7 @@ name: dikey-render
 # shorts/<ad>/sahneler.json push edilince dikey Shorts'u (1440x2560) çizer; video Release "shorts-<ad>"e yüklenir.
 on:
   push:
-    paths: ["shorts/*/sahneler.json"]
+    paths: ["shorts/*/sahneler.json", "!shorts/sabah-*/sahneler.json"]  # sabah serisi: hareketli.yml
   workflow_dispatch:
     inputs:
       klasor: {description: "shorts/<ad>", required: true}
