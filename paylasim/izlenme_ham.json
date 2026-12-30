@@ -302,8 +302,18 @@
 "u": "2026-12-29T20:47:07.752Z"
 }
 ],
-"plan_zaman": "2026-12-30T07:00+03:00",
-"plan": [],
+"plan_zaman": "2026-12-30T09:42+03:00",
+"plan": [
+{
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Efendimiz, sabah ve akşam üç kez okunduğunda hiçbir şeyin zarar vermeyeceği bir ",
+"f": "MRcyIZMdKlI",
+"t": "2026-12-30T09:00+03:00"
+}
+],
 "profil": {
 "6b2aa0b701be4a856cb420cf": {
 "s": "youtube",
