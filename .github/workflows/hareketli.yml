@@ -42,12 +42,12 @@ jobs:
         with: {pattern: "h-*", merge-multiple: true, path: cikan}
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
-          A="shorts-${{ inputs.ad }}"; curl -sSfL -o ses_ham.mp3 "$(cat shorts/${{ inputs.ad }}/ses_url.txt)"
+          A="shorts-${{ inputs.ad }}"
           mkdir -p eski; gh release download "$A" -p hazir.zip -D eski 2>/dev/null && unzip -nq eski/hazir.zip -d cikan || true  # yeni işlenen görseller eskilerin üstüne
           (cd cikan && zip -q -0 ../hazir.zip *)
           (cd cikan && zip -q -0 ../maske.zip *.png)
           gh release view "$A" >/dev/null 2>&1 || gh release create "$A" --title "$A" --notes "hareketli shorts"
-          gh release upload "$A" hazir.zip maske.zip ses_ham.mp3 --clobber
+          gh release upload "$A" hazir.zip maske.zip --clobber
   ciz:
     if: inputs.asama == 'ciz'
     runs-on: ubuntu-latest
@@ -60,6 +60,7 @@ jobs:
           for i in 1 2 3 4; do sudo timeout 90 sh -c 'apt-get update -qq && apt-get install -y -qq --download-only ffmpeg libraqm0' >/dev/null && break; done
           sudo apt-get install -y -qq ffmpeg libraqm0 >/dev/null; pip install -q opencv-python-headless numpy pillow
           A="shorts-${{ inputs.ad }}"; K="shorts/${{ inputs.ad }}"
-          gh release download "$A" -p hazir.zip -p ses_ham.mp3 -D /tmp; unzip -oq /tmp/hazir.zip -d "$K/hazir"; cp /tmp/ses_ham.mp3 "$K/"
+          gh release download "$A" -p hazir.zip -D /tmp; gh release download "$A" -p ses_ham.mp3 -D /tmp || { curl -sSfL -o /tmp/ses_ham.mp3 "$(cat "$K/ses_url.txt")" && gh release upload "$A" /tmp/ses_ham.mp3; }  # ElevenLabs adresinin süresi dolar, ses Release'te kalır
+          unzip -oq /tmp/hazir.zip -d "$K/hazir"; cp /tmp/ses_ham.mp3 "$K/"
           python3 tools/hareket.py "$K"; python3 tools/dikey.py "$K"; python3 tools/hareket.py "$K" --titreme
           gh release upload "$A" "$K"/cikti/*.mp4 "$K"/cikti/titreme.txt --clobber
