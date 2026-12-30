@@ -49,3 +49,23 @@ Fikir havuzunda durur; üretim ve tarih için ayrıca onay gerekir.
 2. **Shorts: kısa dua ve sünnet.** Yalnız sahih kaynaklı, kaynağı ekranda yazan, 20–40 sn. Sevap sayısı/vaat yalnız hadiste geçtiği kadar söylenir. Shorts sohbeti üretir.
 
 Cevap bekleyen öneriler (Deen Stories TV incelemesinden): Miraç açılışında el çırpan Kureyşlinin yakın plan yüzü · 1. bölüme Ebrehe yüzlü kapak seçeneği · Hira bölümü başlığı "Alak Sûresi Neden İndi?"
+
+## Sabah Shorts konu havuzu (29.12.2026, kullanıcı: "konulara ekle")
+Kaynak: Amel Defterin kanalı incelemesi (ahiret/kıyamet/kabir ve "Sakın...!" başlıkları tutuyor). Üretim için ayrıca onay gerekir. Kaynak numaraları metin yazılırken tek tek doğrulanır; zayıf rivayet kullanılmaz.
+
+| # | Konu | Başlık önerisi | Kaynak (doğrulanacak) |
+|---|---|---|---|
+| 1 | Kabirde sorulan 3 soru | Kabirde Sorulacak 3 Soru: Cevabın Hazır mı? | Ebû Dâvûd, Sünnet 4753 |
+| 2 | Arşın gölgesindeki 7 kişi | Kıyamet Günü Gölgelenecek 7 Kişi: Sen Hangisisin? | Buhârî 660; Müslim 1031 |
+| 3 | Ölünce de sevabı süren 3 şey | Öldükten Sonra Bile Sevap Yazan 3 Şey | Müslim 1631 |
+| 4 | Allah bir kulu sevince | Allah Bir Kulunu Sevince Gökte Ne Olur? | Buhârî 3209; Müslim 2637 |
+| 5 | Cennetin Reyyân kapısı | Cennette Yalnız Oruç Tutanların Girdiği Kapı | Buhârî 1896 |
+| 6 | Deccal'den korunma: Kehf'in ilk 10 âyeti | Deccal Çıktığında Seni Koruyacak 10 Âyet | Müslim 809 |
+| 7 | Deccal'in cenneti ateştir | Deccal'in Cennetine Sakın Girme! | Buhârî 7130; Müslim 2934 |
+| 8 | Namazda vesvese veren şeytan (Hınzeb) | Namazda Aklını Dağıtanın Bir Adı Var | Müslim 2203 |
+| 9 | Terazide ağır iki cümle | Dile Hafif, Terazide Ağır: Bu İki Cümle | Buhârî 6406; Müslim 2694 |
+| 10 | Ye'cüc ve Me'cüc | Kur'an'da Geçen Duvarın Arkasındakiler | Kehf 94–98; Enbiyâ 96 |
+| 11 | Mümine ölüm meleğinin gelişi | Ölüm Meleği Mümine Nasıl Gelir? | Ahmed, Berâ b. Âzib hadisi (sıhhati kontrol) |
+| 12 | Sırat köprüsü | Sırat'ı Nasıl Geçeceksin? | Buhârî 7439; Müslim 183 |
+
+Başlık kalıpları: "Bu ...'e Sakın ...!", "... Biliyorsun, Peki ...?", ikinci tekil ("Seni ..."). Sonda yorum yazdıran tek cümle. Abartı ve korku dili Nur Yolu ölçüsünde kalır.
