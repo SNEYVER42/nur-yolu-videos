@@ -1,0 +1,152 @@
+{
+ "tts": "shorts/s31-abdullah/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k1",
+   "kaynak": "yatay/b02/klip-30/k1.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.47,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k1-%04d.jpg",
+   "kare": 110,
+   "yazi": [
+    {
+     "metin": "BABASI NASIL",
+     "y": 320,
+     "boy": 154,
+     "an": -0.3
+    },
+    {
+     "metin": "VEFAT ETTİ?",
+     "y": 512,
+     "boy": 154,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g67.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g21.jpg",
+   "z": [
+    1.0,
+    1.049
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h003.jpg",
+   "z": [
+    1.0,
+    1.023
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g20.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h005.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/g06.jpg",
+   "z": [
+    1.0,
+    1.038
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "klip",
+   "ad": "k3",
+   "kaynak": "yatay/b02/klip-30/k3.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.4,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k3-%04d.jpg",
+   "kare": 202,
+   "yazi": [
+    {
+     "metin": "TAMAMI",
+     "y": 330,
+     "boy": 150,
+     "an": 0.8
+    },
+    {
+     "metin": "2. BÖLÜMDE",
+     "y": 518,
+     "boy": 140,
+     "an": 0.8,
+     "renk": "sari"
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "col_ruzgari",
+   0,
+   -0.5,
+   "ortam"
+  ],
+  [
+   "deve_suru",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   3,
+   0,
+   "olay"
+  ],
+  [
+   "mesale",
+   5,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   7,
+   0,
+   "hafif"
+  ]
+ ]
+}

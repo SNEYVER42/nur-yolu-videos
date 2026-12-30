@@ -1,0 +1,33 @@
+{
+ "kaynak": "yatay/b02",
+ "ara": 0.35,
+ "bas": 0.5,
+ "kesimler": [
+  [
+   0.0,
+   2.64
+  ],
+  {
+   "kaynak": "yatay/b01",
+   "metin": "Abdullah, Şam yönüne giden bir ticaret yolculuğundan dönerken hastalandı. Medine'de, akrabaları Neccâroğullarının yanında kaldı. Ve orada vefat etti. Henüz çok gençti; yaşı hakkında kaynaklarda farklı rivayetler vardır."
+  },
+  [
+   10.58,
+   16.42
+  ],
+  [
+   622.57,
+   628.33
+  ]
+ ],
+ "parcalar": [
+  "Bu evin kapısında bekleyen bir baba yoktu.",
+  "Abdullah, Şam yönüne giden bir ticaret yolculuğundan dönerken hastalandı.",
+  "Medine'de, akrabaları Neccâroğullarının yanında kaldı.",
+  "Ve orada vefat etti.",
+  "Henüz çok gençti; yaşı hakkında kaynaklarda farklı rivayetler vardır.",
+  "Geride genç eşi Hz. Âmine kaldı.",
+  "Peygamber Efendimiz henüz dünyaya gelmemişti.",
+  "Babası yoktu. Ama annesi, dedesi ve ona bakan şefkatli eller vardı."
+ ]
+}

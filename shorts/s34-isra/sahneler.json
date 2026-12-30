@@ -1,0 +1,233 @@
+{
+ "tts": "shorts/s34-isra/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k03",
+   "kaynak": "yatay/ozel-mirac/klip-30/k03.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.62,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k03-%04d.jpg",
+   "kare": 106,
+   "yazi": [
+    {
+     "metin": "EN ZOR GÜNLERDE",
+     "y": 320,
+     "boy": 113,
+     "an": -0.3
+    },
+    {
+     "metin": "NE OLDU?",
+     "y": 461,
+     "boy": 113,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m05.jpg",
+   "z": [
+    1.043,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m06.jpg",
+   "z": [
+    1.0,
+    1.046
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m07.jpg",
+   "z": [
+    1.0,
+    1.034
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m08.jpg",
+   "z": [
+    1.049,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m10.jpg",
+   "z": [
+    1.0,
+    1.046
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "klip",
+   "ad": "k04",
+   "kaynak": "yatay/ozel-mirac/klip-30/k04.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k04-%04d.jpg",
+   "kare": 118
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m11.jpg",
+   "z": [
+    1.053,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "klip",
+   "ad": "k05",
+   "kaynak": "yatay/ozel-mirac/klip-30/k05.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.47,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k05-%04d.jpg",
+   "kare": 51
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m13.jpg",
+   "z": [
+    1.0,
+    1.028
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Müslim, Îmân 259",
+     "y": 250,
+     "boy": 62,
+     "renk": "sari",
+     "font": "Montserrat",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m12.jpg",
+   "z": [
+    1.027,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m15.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 12,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m15-sut.jpg",
+   "z": [
+    1.0,
+    1.03
+   ]
+  },
+  {
+   "parca": 13,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m41.jpg",
+   "z": [
+    1.055,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "DEVAMI",
+     "y": 330,
+     "boy": 150,
+     "an": 0.8
+    },
+    {
+     "metin": "MİRAÇ ÖZEL'DE",
+     "y": 518,
+     "boy": 140,
+     "an": 0.8,
+     "renk": "sari"
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "mesale",
+   0,
+   -0.5,
+   "ortam"
+  ],
+  [
+   "vurgu_huzun",
+   1,
+   0,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   4,
+   0,
+   "olay"
+  ],
+  [
+   "gece_col",
+   6,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   9,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   11,
+   0,
+   "hafif"
+  ]
+ ]
+}

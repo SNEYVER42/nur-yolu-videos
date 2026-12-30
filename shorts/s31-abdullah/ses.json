@@ -1,0 +1,340 @@
+{
+"words": [
+{
+"text": "Bu",
+"start": 0.5,
+"end": 0.66,
+"type": "word"
+},
+{
+"text": "evin",
+"start": 0.78,
+"end": 0.9,
+"type": "word"
+},
+{
+"text": "kapısında",
+"start": 0.98,
+"end": 1.38,
+"type": "word"
+},
+{
+"text": "bekleyen",
+"start": 1.46,
+"end": 1.94,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 2.02,
+"end": 2.1,
+"type": "word"
+},
+{
+"text": "baba",
+"start": 2.18,
+"end": 2.42,
+"type": "word"
+},
+{
+"text": "yoktu.",
+"start": 2.46,
+"end": 3.14,
+"type": "word"
+},
+{
+"text": "Abdullah,",
+"start": 3.49,
+"end": 4.29,
+"type": "word"
+},
+{
+"text": "Şam",
+"start": 4.37,
+"end": 4.61,
+"type": "word"
+},
+{
+"text": "yönüne",
+"start": 4.65,
+"end": 4.93,
+"type": "word"
+},
+{
+"text": "giden",
+"start": 4.97,
+"end": 5.25,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 5.33,
+"end": 5.41,
+"type": "word"
+},
+{
+"text": "ticaret",
+"start": 5.49,
+"end": 5.97,
+"type": "word"
+},
+{
+"text": "yolculuğundan",
+"start": 6.01,
+"end": 6.69,
+"type": "word"
+},
+{
+"text": "dönerken",
+"start": 6.73,
+"end": 7.25,
+"type": "word"
+},
+{
+"text": "hastalandı.",
+"start": 7.33,
+"end": 8.05,
+"type": "word"
+},
+{
+"text": "Medine'de,",
+"start": 8.61,
+"end": 9.25,
+"type": "word"
+},
+{
+"text": "akrabaları",
+"start": 9.57,
+"end": 10.21,
+"type": "word"
+},
+{
+"text": "Neccâroğullarının",
+"start": 10.29,
+"end": 11.17,
+"type": "word"
+},
+{
+"text": "yanında",
+"start": 11.25,
+"end": 11.57,
+"type": "word"
+},
+{
+"text": "kaldı.",
+"start": 11.65,
+"end": 12.29,
+"type": "word"
+},
+{
+"text": "Ve",
+"start": 12.71,
+"end": 12.87,
+"type": "word"
+},
+{
+"text": "orada",
+"start": 13.03,
+"end": 13.35,
+"type": "word"
+},
+{
+"text": "vefat",
+"start": 13.43,
+"end": 13.75,
+"type": "word"
+},
+{
+"text": "etti.",
+"start": 13.91,
+"end": 14.15,
+"type": "word"
+},
+{
+"text": "Henüz",
+"start": 14.63,
+"end": 14.95,
+"type": "word"
+},
+{
+"text": "çok",
+"start": 14.99,
+"end": 15.11,
+"type": "word"
+},
+{
+"text": "gençti;",
+"start": 15.19,
+"end": 16.15,
+"type": "word"
+},
+{
+"text": "yaşı",
+"start": 16.23,
+"end": 16.47,
+"type": "word"
+},
+{
+"text": "hakkında",
+"start": 16.51,
+"end": 16.95,
+"type": "word"
+},
+{
+"text": "kaynaklarda",
+"start": 17.11,
+"end": 17.75,
+"type": "word"
+},
+{
+"text": "farklı",
+"start": 17.79,
+"end": 18.07,
+"type": "word"
+},
+{
+"text": "rivayetler",
+"start": 18.15,
+"end": 18.71,
+"type": "word"
+},
+{
+"text": "vardır.",
+"start": 18.83,
+"end": 19.43,
+"type": "word"
+},
+{
+"text": "Geride",
+"start": 19.78,
+"end": 20.18,
+"type": "word"
+},
+{
+"text": "genç",
+"start": 20.42,
+"end": 20.66,
+"type": "word"
+},
+{
+"text": "eşi",
+"start": 20.7,
+"end": 20.98,
+"type": "word"
+},
+{
+"text": "Hz.",
+"start": 21.06,
+"end": 21.46,
+"type": "word"
+},
+{
+"text": "Âmine",
+"start": 21.54,
+"end": 21.86,
+"type": "word"
+},
+{
+"text": "kaldı.",
+"start": 21.94,
+"end": 22.34,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 22.82,
+"end": 23.22,
+"type": "word"
+},
+{
+"text": "Efendimiz",
+"start": 23.3,
+"end": 23.86,
+"type": "word"
+},
+{
+"text": "henüz",
+"start": 23.94,
+"end": 24.18,
+"type": "word"
+},
+{
+"text": "dünyaya",
+"start": 24.26,
+"end": 24.66,
+"type": "word"
+},
+{
+"text": "gelmemişti.",
+"start": 24.74,
+"end": 25.62,
+"type": "word"
+},
+{
+"text": "Babası",
+"start": 25.97,
+"end": 26.37,
+"type": "word"
+},
+{
+"text": "yoktu.",
+"start": 26.41,
+"end": 27.09,
+"type": "word"
+},
+{
+"text": "Ama",
+"start": 27.33,
+"end": 27.49,
+"type": "word"
+},
+{
+"text": "annesi,",
+"start": 27.57,
+"end": 28.21,
+"type": "word"
+},
+{
+"text": "dedesi",
+"start": 28.45,
+"end": 28.93,
+"type": "word"
+},
+{
+"text": "ve",
+"start": 29.25,
+"end": 29.41,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 29.49,
+"end": 29.65,
+"type": "word"
+},
+{
+"text": "bakan",
+"start": 29.73,
+"end": 30.05,
+"type": "word"
+},
+{
+"text": "şefkatli",
+"start": 30.13,
+"end": 30.61,
+"type": "word"
+},
+{
+"text": "eller",
+"start": 30.69,
+"end": 31.01,
+"type": "word"
+},
+{
+"text": "vardı.",
+"start": 31.17,
+"end": 31.73,
+"type": "word"
+}
+]
+}

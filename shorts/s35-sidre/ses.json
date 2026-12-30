@@ -1,0 +1,448 @@
+{
+"words": [
+{
+"text": "Yedinci",
+"start": 0.54,
+"end": 0.94,
+"type": "word"
+},
+{
+"text": "gökte",
+"start": 1.02,
+"end": 1.42,
+"type": "word"
+},
+{
+"text": "Beytü'l-Ma'mûr",
+"start": 1.66,
+"end": 2.46,
+"type": "word"
+},
+{
+"text": "vardı.",
+"start": 2.62,
+"end": 3.14,
+"type": "word"
+},
+{
+"text": "Her",
+"start": 3.42,
+"end": 3.58,
+"type": "word"
+},
+{
+"text": "gün",
+"start": 3.66,
+"end": 3.9,
+"type": "word"
+},
+{
+"text": "yetmiş",
+"start": 3.98,
+"end": 4.38,
+"type": "word"
+},
+{
+"text": "bin",
+"start": 4.46,
+"end": 4.54,
+"type": "word"
+},
+{
+"text": "meleğin",
+"start": 4.62,
+"end": 4.94,
+"type": "word"
+},
+{
+"text": "girdiği,",
+"start": 5.02,
+"end": 5.82,
+"type": "word"
+},
+{
+"text": "çıkanın",
+"start": 5.9,
+"end": 6.3,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 6.38,
+"end": 6.54,
+"type": "word"
+},
+{
+"text": "daha",
+"start": 6.62,
+"end": 6.78,
+"type": "word"
+},
+{
+"text": "dönmediği",
+"start": 6.86,
+"end": 7.42,
+"type": "word"
+},
+{
+"text": "bir",
+"start": 7.5,
+"end": 7.58,
+"type": "word"
+},
+{
+"text": "ibadet",
+"start": 7.66,
+"end": 8.06,
+"type": "word"
+},
+{
+"text": "evi.",
+"start": 8.14,
+"end": 8.62,
+"type": "word"
+},
+{
+"text": "Onun",
+"start": 9.04,
+"end": 9.28,
+"type": "word"
+},
+{
+"text": "da",
+"start": 9.32,
+"end": 9.36,
+"type": "word"
+},
+{
+"text": "ötesinde",
+"start": 9.44,
+"end": 10.0,
+"type": "word"
+},
+{
+"text": "Sidretü'l-Müntehâ.",
+"start": 10.32,
+"end": 11.76,
+"type": "word"
+},
+{
+"text": "Âlimler",
+"start": 12.0,
+"end": 12.48,
+"type": "word"
+},
+{
+"text": "onu,",
+"start": 12.56,
+"end": 12.88,
+"type": "word"
+},
+{
+"text": "yaratılmışların",
+"start": 13.2,
+"end": 14.0,
+"type": "word"
+},
+{
+"text": "bilgisinin",
+"start": 14.08,
+"end": 14.56,
+"type": "word"
+},
+{
+"text": "son",
+"start": 14.72,
+"end": 14.88,
+"type": "word"
+},
+{
+"text": "bulduğu",
+"start": 14.96,
+"end": 15.28,
+"type": "word"
+},
+{
+"text": "yer",
+"start": 15.36,
+"end": 15.6,
+"type": "word"
+},
+{
+"text": "diye",
+"start": 15.68,
+"end": 15.84,
+"type": "word"
+},
+{
+"text": "de",
+"start": 15.88,
+"end": 15.92,
+"type": "word"
+},
+{
+"text": "açıklamıştır.",
+"start": 15.96,
+"end": 17.0,
+"type": "word"
+},
+{
+"text": "Hadiste,",
+"start": 17.28,
+"end": 17.84,
+"type": "word"
+},
+{
+"text": "onun",
+"start": 18.24,
+"end": 18.48,
+"type": "word"
+},
+{
+"text": "güzelliğini",
+"start": 18.56,
+"end": 19.2,
+"type": "word"
+},
+{
+"text": "hiç",
+"start": 19.28,
+"end": 19.52,
+"type": "word"
+},
+{
+"text": "kimsenin",
+"start": 19.6,
+"end": 20.08,
+"type": "word"
+},
+{
+"text": "anlatamayacağı",
+"start": 20.16,
+"end": 20.88,
+"type": "word"
+},
+{
+"text": "söylenir.",
+"start": 20.96,
+"end": 21.68,
+"type": "word"
+},
+{
+"text": "Biz",
+"start": 21.92,
+"end": 22.08,
+"type": "word"
+},
+{
+"text": "de",
+"start": 22.16,
+"end": 22.24,
+"type": "word"
+},
+{
+"text": "anlatmaya",
+"start": 22.32,
+"end": 22.72,
+"type": "word"
+},
+{
+"text": "çalışmayacağız.",
+"start": 22.8,
+"end": 23.84,
+"type": "word"
+},
+{
+"text": "Peki,",
+"start": 24.26,
+"end": 24.82,
+"type": "word"
+},
+{
+"text": "Peygamber",
+"start": 24.98,
+"end": 25.38,
+"type": "word"
+},
+{
+"text": "Efendimiz",
+"start": 25.46,
+"end": 26.02,
+"type": "word"
+},
+{
+"text": "o",
+"start": 26.18,
+"end": 26.26,
+"type": "word"
+},
+{
+"text": "gece",
+"start": 26.34,
+"end": 26.58,
+"type": "word"
+},
+{
+"text": "Rabbini",
+"start": 26.62,
+"end": 26.98,
+"type": "word"
+},
+{
+"text": "gördü",
+"start": 27.06,
+"end": 27.38,
+"type": "word"
+},
+{
+"text": "mü?",
+"start": 27.46,
+"end": 27.62,
+"type": "word"
+},
+{
+"text": "Bunu",
+"start": 28.1,
+"end": 28.34,
+"type": "word"
+},
+{
+"text": "ona",
+"start": 28.5,
+"end": 28.66,
+"type": "word"
+},
+{
+"text": "sahabeden",
+"start": 28.82,
+"end": 29.38,
+"type": "word"
+},
+{
+"text": "Ebû",
+"start": 29.46,
+"end": 29.7,
+"type": "word"
+},
+{
+"text": "Zer",
+"start": 29.78,
+"end": 29.94,
+"type": "word"
+},
+{
+"text": "sordu.",
+"start": 30.02,
+"end": 30.66,
+"type": "word"
+},
+{
+"text": "Cevabı",
+"start": 30.9,
+"end": 31.3,
+"type": "word"
+},
+{
+"text": "kısaydı.",
+"start": 31.38,
+"end": 32.1,
+"type": "word"
+},
+{
+"text": "Bir",
+"start": 32.92,
+"end": 33.16,
+"type": "word"
+},
+{
+"text": "nur.",
+"start": 33.24,
+"end": 33.92,
+"type": "word"
+},
+{
+"text": "O'nu",
+"start": 34.2,
+"end": 34.44,
+"type": "word"
+},
+{
+"text": "nasıl",
+"start": 34.6,
+"end": 34.84,
+"type": "word"
+},
+{
+"text": "görebilirim?",
+"start": 34.92,
+"end": 35.8,
+"type": "word"
+},
+{
+"text": "Âlimler,",
+"start": 36.32,
+"end": 37.04,
+"type": "word"
+},
+{
+"text": "o",
+"start": 37.08,
+"end": 37.12,
+"type": "word"
+},
+{
+"text": "gece",
+"start": 37.2,
+"end": 37.36,
+"type": "word"
+},
+{
+"text": "hakkında",
+"start": 37.44,
+"end": 37.84,
+"type": "word"
+},
+{
+"text": "farklı",
+"start": 37.92,
+"end": 38.16,
+"type": "word"
+},
+{
+"text": "görüşler",
+"start": 38.24,
+"end": 38.64,
+"type": "word"
+},
+{
+"text": "belirtmiştir.",
+"start": 38.72,
+"end": 39.92,
+"type": "word"
+},
+{
+"text": "Biz",
+"start": 40.04,
+"end": 40.16,
+"type": "word"
+},
+{
+"text": "sözü",
+"start": 40.2,
+"end": 40.48,
+"type": "word"
+},
+{
+"text": "burada",
+"start": 40.56,
+"end": 40.8,
+"type": "word"
+},
+{
+"text": "bırakıyoruz.",
+"start": 40.88,
+"end": 41.76,
+"type": "word"
+}
+]
+}

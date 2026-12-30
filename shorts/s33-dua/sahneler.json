@@ -1,0 +1,234 @@
+{
+ "tts": "shorts/s33-dua/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h136.jpg",
+   "z": [
+    1.0,
+    1.025
+   ],
+   "yazi": [
+    {
+     "metin": "İKİ PEYGAMBER",
+     "y": 320,
+     "boy": 136,
+     "an": -0.3
+    },
+    {
+     "metin": "NE SÖYLEDİ?",
+     "y": 490,
+     "boy": 136,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h045.jpg",
+   "z": [
+    1.021,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h134.jpg",
+   "z": [
+    1.0,
+    1.029
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h039.jpg",
+   "z": [
+    1.0,
+    1.025
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h043.jpg",
+   "z": [
+    1.052,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h137.jpg",
+   "z": [
+    1.0,
+    1.047
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m25.jpg",
+   "z": [
+    1.0,
+    1.048
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ",
+    "يَتْلُو عَلَيْهِمْ آيَاتِكَ",
+    "وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ"
+   ],
+   "meal": "“Rabbimiz! İçlerinden onlara bir peygamber gönder; onlara âyetlerini okusun, kitabı ve hikmeti öğretsin ve onları her kötülükten arındırsın.”",
+   "kaynak": "Bakara Sûresi, 129'dan"
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m03.jpg",
+   "z": [
+    1.0,
+    1.026
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h044.jpg",
+   "z": [
+    1.0,
+    1.039
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m47.jpg",
+   "z": [
+    1.035,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "ayet",
+   "boy": 1.2,
+   "arapca": [
+    "يَا بَنِي إِسْرَائِيلَ إِنِّي رَسُولُ اللَّهِ إِلَيْكُمْ",
+    "مُصَدِّقًا لِمَا بَيْنَ يَدَيَّ مِنَ التَّوْرَاةِ",
+    "وَمُبَشِّرًا بِرَسُولٍ يَأْتِي مِنْ بَعْدِي اسْمُهُ أَحْمَدُ"
+   ],
+   "meal": "“Ey İsrâiloğulları! Bilin ki benden önceki Tevrat'ı doğrulamak ve benden sonra gelecek Ahmed isimli elçiyi müjdelemek üzere size Allah tarafından gönderilmiş elçiyim.”",
+   "kaynak": "Saff Sûresi, 6'dan"
+  },
+  {
+   "parca": 12,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h135.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 13,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h045-sol.jpg",
+   "z": [
+    1.037,
+    1.0
+   ]
+  },
+  {
+   "parca": 14,
+   "tip": "klip",
+   "ad": "k2",
+   "kaynak": "yatay/b02/klip-30/k2.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k2-%04d.jpg",
+   "kare": 185,
+   "yazi": [
+    {
+     "metin": "TAMAMI",
+     "y": 330,
+     "boy": 150,
+     "an": 0.8
+    },
+    {
+     "metin": "2. BÖLÜMDE",
+     "y": 518,
+     "boy": 140,
+     "an": 0.8,
+     "renk": "sari"
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "col_ruzgari",
+   0,
+   -0.5,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   2,
+   0,
+   "hafif"
+  ],
+  [
+   "tas_yerlestirme_uzun",
+   5,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   6,
+   0,
+   "hafif"
+  ],
+  [
+   "deve_suru",
+   8,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   10,
+   0,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   14,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   14,
+   0,
+   "hafif"
+  ]
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "tts": "shorts/s30-dede/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h062.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "DEDESİ ONU",
+     "y": 320,
+     "boy": 133,
+     "an": -0.3
+    },
+    {
+     "metin": "NASIL KORUDU?",
+     "y": 486,
+     "boy": 133,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h123.jpg",
+   "z": [
+    1.044,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h124.jpg",
+   "z": [
+    1.0,
+    1.024
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h125.jpg",
+   "z": [
+    1.0,
+    1.048
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h126.jpg",
+   "z": [
+    1.042,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h127.jpg",
+   "z": [
+    1.0,
+    1.043
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h128.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "klip",
+   "ad": "k6",
+   "kaynak": "yatay/b02/klip-30/k6.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.55,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k6-%04d.jpg",
+   "kare": 104
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h129.jpg",
+   "z": [
+    1.0,
+    1.048
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m05.jpg",
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/h130.jpg",
+   "z": [
+    1.055,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "TAMAMI",
+     "y": 330,
+     "boy": 150,
+     "an": 0.8
+    },
+    {
+     "metin": "2. BÖLÜMDE",
+     "y": 518,
+     "boy": 140,
+     "an": 0.8,
+     "renk": "sari"
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "gece_col",
+   0,
+   -0.5,
+   "ortam"
+  ],
+  [
+   "su_fiskirma",
+   2,
+   0,
+   "hafif"
+  ],
+  [
+   "deve_suru",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   6,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   9,
+   0,
+   "hafif"
+  ]
+ ]
+}

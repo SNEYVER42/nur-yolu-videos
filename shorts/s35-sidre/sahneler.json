@@ -1,0 +1,217 @@
+{
+ "tts": "shorts/s35-sidre/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "klip",
+   "ad": "k07",
+   "kaynak": "yatay/ozel-mirac/klip-30/k07.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k07-%04d.jpg",
+   "kare": 108,
+   "yazi": [
+    {
+     "metin": "YEDİNCİ GÖKTE",
+     "y": 170,
+     "boy": 136,
+     "an": -0.3
+    },
+    {
+     "metin": "NE VARDI?",
+     "y": 340,
+     "boy": 136,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m17.jpg",
+   "z": [
+    1.03,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m18.jpg",
+   "z": [
+    1.0,
+    1.038
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Müslim, Îmân 259",
+     "y": 250,
+     "boy": 62,
+     "renk": "sari",
+     "font": "Montserrat",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m25.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m20.jpg",
+   "z": [
+    1.055,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "klip",
+   "ad": "k08",
+   "kaynak": "yatay/ozel-mirac/klip-30/k08.mp4",
+   "ofset": 0,
+   "kadraj": [
+    0.5,
+    1,
+    0.5
+   ],
+   "dosya": "gorsel/x4/k08-%04d.jpg",
+   "kare": 145
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m43.jpg",
+   "z": [
+    1.0,
+    1.028
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m48.jpg",
+   "z": [
+    1.046,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m21.jpg",
+   "z": [
+    1.0,
+    1.034
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m14.jpg",
+   "z": [
+    1.0,
+    1.024
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m22.jpg",
+   "z": [
+    1.041,
+    1.0
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: Müslim, Îmân 291",
+     "y": 250,
+     "boy": 62,
+     "renk": "sari",
+     "font": "Montserrat",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m16.jpg",
+   "z": [
+    1.0,
+    1.045
+   ]
+  },
+  {
+   "parca": 12,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/m39.jpg",
+   "z": [
+    1.0,
+    1.03
+   ],
+   "yazi": [
+    {
+     "metin": "DEVAMI",
+     "y": 330,
+     "boy": 150,
+     "an": 0.8
+    },
+    {
+     "metin": "MİRAÇ ÖZEL'DE",
+     "y": 518,
+     "boy": 140,
+     "an": 0.8,
+     "renk": "sari"
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "vurgu_ilahi_isik",
+   0,
+   -0.5,
+   "olay"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   3,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   7,
+   0,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   9,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   10,
+   0,
+   "olay"
+  ]
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "tts": "shorts/s32-halime/parcalar.json",
+ "kapak": "kapak.jpg",
+ "fon_kis": 0.3,
+ "acilis": 0,
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c011.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "HALÎME'NİN",
+     "y": 320,
+     "boy": 126,
+     "an": -0.3
+    },
+    {
+     "metin": "ZOR YOLCULUĞU",
+     "y": 478,
+     "boy": 126,
+     "an": -0.3,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c012.jpg",
+   "z": [
+    1.036,
+    1.0
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c032.jpg",
+   "z": [
+    1.0,
+    1.046
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c038.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "Kaynak: İbn Hişâm, es-Sîre",
+     "y": 250,
+     "boy": 62,
+     "renk": "sari",
+     "font": "Montserrat",
+     "an": 0.4
+    }
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c013.jpg",
+   "z": [
+    1.033,
+    1.0
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c014.jpg",
+   "z": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "parca": 6,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c015.jpg",
+   "z": [
+    1.0,
+    1.036
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c016.jpg",
+   "z": [
+    1.027,
+    1.0
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c031.jpg",
+   "z": [
+    1.0,
+    1.055
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c017.jpg",
+   "z": [
+    1.0,
+    1.049
+   ]
+  },
+  {
+   "parca": 10,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c033.jpg",
+   "z": [
+    1.036,
+    1.0
+   ]
+  },
+  {
+   "parca": 11,
+   "tip": "gorsel",
+   "dosya": "gorsel/x4/c036.jpg",
+   "z": [
+    1.0,
+    1.055
+   ],
+   "yazi": [
+    {
+     "metin": "TAMAMI",
+     "y": 330,
+     "boy": 150,
+     "an": 0.8
+    },
+    {
+     "metin": "3. BÖLÜMDE",
+     "y": 518,
+     "boy": 140,
+     "an": 0.8,
+     "renk": "sari"
+    }
+   ]
+  }
+ ],
+ "efekt": [
+  [
+   "col_ruzgari",
+   0,
+   -0.5,
+   "ortam"
+  ],
+  [
+   "deve_suru",
+   0,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   4,
+   0,
+   "hafif"
+  ],
+  [
+   "mesale",
+   7,
+   0,
+   "ortam"
+  ],
+  [
+   "kalabalik",
+   9,
+   0,
+   "hafif"
+  ],
+  [
+   "vurgu_gizem",
+   11,
+   0,
+   "hafif"
+  ]
+ ]
+}
