@@ -55,7 +55,7 @@ o.P = {
   ("Bindiği merkep o kadar zayıftı ki, kafileden geri kalıyordu.", "c014", {}),
   ("Yanlarındaki devenin bir damla sütü yoktu.", "c015", {}),
   ("Halîme'nin kendi sütü de azdı.", "c016", {}),
-  ("Oğlu açlıktan geceleri ağlıyor, kimseyi uyutmuyordu.", "c031", {"z": [1.5, 1.55], "f0": [.45, .3], "f1": [.45, .3]}),
+  ("Oğlu açlıktan geceleri ağlıyor, kimseyi uyutmuyordu.", "c031", {"z": [2.0, 2.06], "f0": [.8, .38], "f1": [.8, .38]}),
   ("Kadınlar Mekke'ye varınca evleri tek tek dolaştı.", "c017", {}),
   ("Kafile çöle dönmek için yola çıktı.", "c033", {}),
   ("Gelirken herkesi bekleten o zayıf merkep, şimdi kafilenin önüne geçmişti.", "c036", son("TAMAMI", "3. BÖLÜMDE"))],
