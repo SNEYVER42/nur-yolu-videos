@@ -557,3 +557,237 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
 #nuryolu #hzosman #sahabe #sadaka #medine
 ```
+
+## 30. Dedesi Peygamberimizi Nasıl Korudu?
+9 Ocak Cumartesi, 19:30 · final/s30-dede.mp4
+```
+Abdülmuttalib oğlu Abdullah'ı gurbette kaybetmişti. Sonra onun emaneti dünyaya geldi.
+
+Kureyş'in büyükleriyle otururken bile torununu yanından ayırmadı.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #abdülmuttalib #peygamberimiz #siyer #mekke
+```
+
+## 31. Peygamberimizin Babası Nasıl Vefat Etti?
+10 Ocak Pazar, 19:30 · final/s31-abdullah.mp4
+```
+Abdullah, Şam yönüne giden ticaret yolculuğundan dönerken hastalandı. Medine'de akrabalarının yanında kaldı ve orada vefat etti.
+
+Efendimiz henüz doğmamıştı.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzabdullah #peygamberimiz #siyer #medine
+```
+
+## 32. Halîme'nin Zor Yolculuğu
+11 Ocak Pazartesi, 19:30 · final/s32-halime.mp4
+```
+Kıtlık yılıydı. Merkebi kafileden geri kalıyor, devesi süt vermiyor, oğlu geceleri açlıktan ağlıyordu.
+
+Dönüşte aynı merkep kafilenin önüne geçti.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #halime #bereket #siyer #peygamberimiz
+```
+
+## 33. Bir Peygamber Dua Etti, Biri Müjde Verdi
+12 Ocak Salı, 19:30 · final/s33-dua.mp4
+```
+Hz. İbrahim, Kâbe'nin duvarlarını yükseltirken bir peygamber istedi. Asırlar sonra Hz. İsa, Ahmed isimli elçiyi müjdeledi.
+
+Efendimiz, duanın yapıldığı şehirde doğdu.
+
+Kaynak: Bakara Sûresi, 129; Saff Sûresi, 6
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzibrahim #hzisa #kuran #siyer
+```
+
+## 34. Mekke'den Kudüs'e Bir Gecede
+13 Ocak Çarşamba, 19:30 · final/s34-isra.mp4
+```
+Hz. Hatice ve Ebû Tâlib vefat etmiş, Mekke'de kapılar kapanmıştı. O günlerde bir gece Cebrâil geldi.
+
+Kudüs'te önüne iki kap kondu, Efendimiz sütü seçti.
+
+Kaynak: Müslim, Îmân 259
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #isra #miraç #kudüs #mescidiaksa
+```
+
+## 35. Yedinci Göğün Ötesinde Ne Vardı?
+14 Ocak Perşembe, 19:30 · final/s35-sidre.mp4
+```
+Beytü'l-Ma'mûr'a her gün yetmiş bin melek girer, çıkan bir daha dönmez. Onun da ötesinde Sidretü'l-Müntehâ var.
+
+Ebû Zer, Efendimiz'e o gece Rabbini görüp görmediğini sordu.
+
+Kaynak: Müslim, Îmân 259 ve 291
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #miraç #sidretülmünteha #hadis #siyer
+```
+
+## Sabah 19. Evden Çıkarken Bunu Söyleyene Ne Cevap Verilir?
+15 Ocak Cuma, 09:00 · final/sabah-s19-evden-cikma.mp4
+```
+Kapıdan çıkmadan söylenen kısa bir dua var: Bismillâh, tevekkeltü alallâh, lâ havle ve lâ kuvvete illâ billâh.
+
+Efendimiz, bunu söyleyene üç şey söylendiğini haber veriyor. Şeytan da o kişiden uzaklaşıyor.
+
+Kaynak: Ebû Dâvûd 5095; Tirmizî 3426
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #dua #tevekkül #sabahduası #hadis
+```
+
+## Sabah 17. Peygamberimiz Hz. Hatice'yi Nasıl Anardı?
+15 Ocak Cuma, 19:30 · final/sabah-s17-vefa.mp4
+```
+Hz. Hatice vefat etmişti. Efendimiz bir koyun kestiğinde onun arkadaşlarına da et gönderirdi.
+
+Bunu anlatan Hz. Âişe. Hiç görmediği hâlde en çok onu kıskandığını söylüyor.
+
+Kaynak: Buhârî 3818
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzhatice #vefa #hadis #peygamberimiz
+```
+
+## Sabah 20. Tövbe Dualarının Efendisi Hangisi?
+16 Ocak Cumartesi, 09:00 · final/sabah-s20-istigfar.mp4
+```
+Efendimiz bu duaya "istiğfarın efendisi" dedi. İçinde bahane yok; kul nimeti de günahını da kabul ediyor, sonra af istiyor.
+
+Videoda duanın Türkçesi baştan sona okunuyor.
+
+Kaynak: Buhârî 6306
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #istiğfar #tövbe #dua #hadis
+```
+
+## Sabah 24. Hz. Fâtıma Babasından Ne İstedi?
+16 Ocak Cumartesi, 19:30 · final/sabah-s24-fatima.mp4
+```
+Un öğütmekten elleri iz olmuştu. Ev işine yardım edecek birini istemek için babasına gitti, onu evde bulamadı.
+
+Efendimiz o gece kendisi geldi ve yatarken söylenecek bir zikir öğretti: 33, 33, 34.
+
+Kaynak: Buhârî 5361; Müslim 2727
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzfatıma #zikir #tesbih #hadis
+```
+
+## Sabah 27. Birine Gizlice Dua Edince Yanındaki Melek Ne Der?
+17 Ocak Pazar, 09:00 · final/sabah-s27-habersiz-dua.mp4
+```
+Birine haberi olmadan dua ettiğinde başucundaki melek "Âmin, aynısı sana da olsun" der. Efendimiz böyle haber verdi.
+
+O kişinin haberi olmuyor, teşekkür de beklenmiyor.
+
+Kaynak: Müslim 2733
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #dua #melek #kardeşlik #hadis
+```
+
+## Sabah 22. Balığın Karnında Edilen Dua
+17 Ocak Pazar, 19:30 · final/sabah-s22-yunus.mp4
+```
+Hz. Yûnus gecenin, denizin ve balığın karanlığındaydı. "Beni buradan çıkar" demedi. Önce Rabbini andı, sonra kendi hatasını söyledi.
+
+Efendimiz, sıkıntıya düşen Müslümana da bu duayı haber verdi.
+
+Kaynak: Enbiyâ Sûresi, 87-88; Tirmizî 3505
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzyunus #dua #kuran #sıkıntı
+```
+
+## Sabah 21. Saatlerce Zikirden Ağır Gelen Dört Cümle
+18 Ocak Pazartesi, 09:00 · final/sabah-s21-cuveyriye.mp4
+```
+Hz. Cüveyriye sabah namazından kuşluk vaktine kadar yerinden kalkmamıştı. Efendimiz dönünce ona üç kez söylediği dört cümleyi öğretti.
+
+Üçünü de okumak bir dakika sürmüyor.
+
+Kaynak: Müslim 2726
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #zikir #tesbih #hzcüveyriye #hadis
+```
+
+## Sabah 23. Peygamberimiz Hangi Sekiz Şeyden Allah'a Sığınırdı?
+18 Ocak Pazartesi, 19:30 · final/sabah-s23-borc-keder.mp4
+```
+Kaygı ve üzüntü, âcizlik ve tembellik, korkaklık ve cimrilik, borcun ağırlığı ve insanların baskısı. Efendimiz bunları tek tek sayıp Allah'a sığınırdı.
+
+Bunu yıllarca yanında hizmet eden Hz. Enes anlatıyor.
+
+Kaynak: Buhârî 6369
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #dua #borç #kaygı #hadis
+```
+
+## Sabah 28. Sofradan Kalkmadan Söylenen O Cümle
+19 Ocak Salı, 13:00 · final/sabah-s28-sofra.mp4
+```
+Yemekten sonra okunan bir hamd duası var. Efendimiz, bunu söyleyenin geçmiş günahlarının bağışlanacağını haber veriyor. Âlimler bununla küçük günahların kastedildiğini söyler.
+
+Duanın okunuşu ve Türkçesi videoda.
+
+Kaynak: Tirmizî 3458; Ebû Dâvûd, Libâs 1
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #yemekduası #şükür #hamd #hadis
+```
+
+## Sabah 18. Kabirde Sorulacak İlk Soru
+19 Ocak Salı, 19:30 · final/sabah-s18-kabir.mp4
+```
+Defnedenler dönüp giderken ayak sesleri duyulur. Sonra iki melek gelir ve Efendimiz'i sorar: "Bu zat hakkında ne derdin?"
+
+Cevap orada ezberlenmiyor.
+
+Kaynak: Buhârî 1374; Tirmizî 1071
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #kabir #ahiret #hadis #salavat
+```
+
+## Sabah 26. Hz. İbrahim Ateşe Atılırken Ne Söyledi?
+20 Ocak Çarşamba, 09:00 · final/sabah-s26-ibrahim-ates.mp4
+```
+Hz. İbrahim'in ateşe atılırken son sözü tek cümleydi: Allah bana yeter, O ne güzel vekildir.
+
+Asırlar sonra Efendimiz ve ashabı da aynı cümleyi, üzerlerine ordu toplandığı haberi gelince söyledi.
+
+Kaynak: Buhârî 4563; Enbiyâ Sûresi, 69; Âl-i İmrân Sûresi, 173
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzibrahim #tevekkül #kuran #dua
+```
+
+## Sabah 25. Kocasını Kaybedince Söylediği Dua
+20 Ocak Çarşamba, 19:30 · final/sabah-s25-ummu-seleme.mp4
+```
+Hz. Ümmü Seleme eşi Ebû Seleme'yi kaybetmişti. Efendimiz'den duyduğu duayı söyledi ama içinden "Ondan daha iyisi kim olabilir?" diye geçiriyordu.
+
+Cevabı bir süre sonra kapısını çaldı.
+
+Kaynak: Müslim 918
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #ümmüseleme #dua #sabır #hadis
+```
