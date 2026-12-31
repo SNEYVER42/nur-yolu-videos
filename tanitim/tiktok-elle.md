@@ -479,3 +479,185 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 
 #nuryolu #namaz #ahiret #hadis #hesapgünü
 ```
+
+## Sabah 11. Cennete En Son Girecek Adam
+9 Ocak Cumartesi, 09:00 · final/sabah-s11-son-giren.mp4
+```
+Ateşten sürünerek çıkar, cennetin kapısına gelir ve dolu sanıp geri döner. Sonra Allah ona dünya kadar yer verildiğini söyler. Adam inanamaz.
+
+Bu, cennettekilerin en alt derecesindeki kişidir.
+
+Kaynak: Buhârî 6571
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #cennet #umut #hadis #ahiret
+```
+
+## Sabah 12. Yüz Kişiyi Öldüren Adam Affedildi mi?
+10 Ocak Pazar, 09:00 · final/sabah-s12-yuz-kisi.mp4
+```
+Doksan dokuz kişiyi öldürmüştü. "Tövbem kabul olur mu?" diye sordu. Bir âlim ona gideceği yeri gösterdi, adam yolda öldü.
+
+Melekler iki yerin arasını ölçtü.
+
+Kaynak: Müslim 2766; Buhârî 3470
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #tövbe #rahmet #hadis #kıssa
+```
+
+## Sabah 13. Borcunu Denize Bırakan Adam
+11 Ocak Pazartesi, 09:00 · final/sabah-s13-bin-altin.mp4
+```
+Ödeme günü gelmişti, gemi yoktu. Bir kütüğü oydu, içine bin altını ve bir mektup koyup denize bıraktı. Şahidi de kefili de Allah'tı.
+
+Karşı kıyıda alacaklı o kütüğü yakmak için eve götürdü.
+
+Kaynak: Buhârî 2291
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #tevekkül #emanet #hadis #kıssa
+```
+
+## Sabah 14. Hz. Bilal Kızgın Kumda Ne Söyledi?
+12 Ocak Salı, 09:00 · final/sabah-s14-bilal.mp4
+```
+Ümeyye onu öğle sıcağında kuma yatırdı, göğsüne kaya koydurdu. Hz. Bilal tek kelimeyi tekrarladı: Ehad. Allah birdir.
+
+O ses sonra İslam'ın ilk ezanını okudu.
+
+Kaynak: İbn Mâce 150; TDV İslâm Ansiklopedisi, Bilâl-i Habeşî
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzbilal #sahabe #ehad #ezan
+```
+
+## Sabah 15. Hz. Eyyûb'un Şikâyetsiz Duası
+13 Ocak Çarşamba, 09:00 · final/sabah-s15-eyyub.mp4
+```
+Hastaydı, ailesinden uzaktı. "Neden ben?" demedi, "beni iyileştir" bile demedi. Hâlini söyledi ve Rabbinin merhametini andı.
+
+Cevap geldi: "Ayağını yere vur."
+
+Kaynak: Enbiyâ Sûresi, 83-84; Sâd Sûresi, 41-44
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzeyyub #sabır #dua #kuran
+```
+
+## Sabah 16. Hz. Osman'ın Herkese Açtığı Kuyu
+14 Ocak Perşembe, 09:00 · final/sabah-s16-rume.mp4
+```
+Medine'de içilecek tatlı su Rûme kuyusundaydı. Hz. Osman onu kendi malıyla satın aldı ve sırada kendine öncelik istemedi.
+
+Yıllar sonra evini kuşatanlara bu kuyuyu hatırlattı.
+
+Kaynak: Tirmizî 3703
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzosman #sahabe #sadaka #medine
+```
+
+## Sabah 17. Peygamberimiz Hz. Hatice'yi Nasıl Anardı?
+15 Ocak Cuma, 09:00 · final/sabah-s17-vefa.mp4
+```
+Hz. Hatice vefat etmişti. Efendimiz bir koyun kestiğinde onun arkadaşlarına da et gönderirdi.
+
+Bunu anlatan Hz. Âişe. Hiç görmediği hâlde en çok onu kıskandığını söylüyor.
+
+Kaynak: Buhârî 3818
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzhatice #vefa #hadis #peygamberimiz
+```
+
+## Sabah 18. Kabirde Sorulacak İlk Soru
+16 Ocak Cumartesi, 09:00 · final/sabah-s18-kabir.mp4
+```
+Defnedenler dönüp giderken ayak sesleri duyulur. Sonra iki melek gelir ve Efendimiz'i sorar: "Bu zat hakkında ne derdin?"
+
+Cevap orada ezberlenmiyor.
+
+Kaynak: Buhârî 1374; Tirmizî 1071
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #kabir #ahiret #hadis #salavat
+```
+
+## 30. Dedesi Peygamberimizi Nasıl Korudu?
+9 Ocak Cumartesi, 13:00 · final/s30-dede.mp4
+```
+Abdülmuttalib oğlu Abdullah'ı gurbette kaybetmişti. Sonra onun emaneti dünyaya geldi.
+
+Kureyş'in büyükleriyle otururken bile torununu yanından ayırmadı.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #abdülmuttalib #peygamberimiz #siyer #mekke
+```
+
+## 31. Peygamberimizin Babası Nasıl Vefat Etti?
+9 Ocak Cumartesi, 19:30 · final/s31-abdullah.mp4
+```
+Abdullah, Şam yönüne giden ticaret yolculuğundan dönerken hastalandı. Medine'de akrabalarının yanında kaldı ve orada vefat etti.
+
+Efendimiz henüz doğmamıştı.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzabdullah #peygamberimiz #siyer #medine
+```
+
+## 32. Halîme'nin Zor Yolculuğu
+10 Ocak Pazar, 13:00 · final/s32-halime.mp4
+```
+Kıtlık yılıydı. Merkebi kafileden geri kalıyor, devesi süt vermiyor, oğlu geceleri açlıktan ağlıyordu.
+
+Dönüşte aynı merkep kafilenin önüne geçti.
+
+Kaynak: İbn Hişâm, es-Sîre
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #halime #bereket #siyer #peygamberimiz
+```
+
+## 33. Bir Peygamber Dua Etti, Biri Müjde Verdi
+10 Ocak Pazar, 19:30 · final/s33-dua.mp4
+```
+Hz. İbrahim, Kâbe'nin duvarlarını yükseltirken bir peygamber istedi. Asırlar sonra Hz. İsa, Ahmed isimli elçiyi müjdeledi.
+
+Efendimiz, duanın yapıldığı şehirde doğdu.
+
+Kaynak: Bakara Sûresi, 129; Saff Sûresi, 6
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #hzibrahim #hzisa #kuran #siyer
+```
+
+## 34. Mekke'den Kudüs'e Bir Gecede
+11 Ocak Pazartesi, 13:00 · final/s34-isra.mp4
+```
+Hz. Hatice ve Ebû Tâlib vefat etmiş, Mekke'de kapılar kapanmıştı. O günlerde bir gece Cebrâil geldi.
+
+Kudüs'te önüne iki kap kondu, Efendimiz sütü seçti.
+
+Kaynak: Müslim, Îmân 259
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #isra #miraç #kudüs #mescidiaksa
+```
+
+## 35. Yedinci Göğün Ötesinde Ne Vardı?
+11 Ocak Pazartesi, 19:30 · final/s35-sidre.mp4
+```
+Beytü'l-Ma'mûr'a her gün yetmiş bin melek girer, çıkan bir daha dönmez. Onun da ötesinde Sidretü'l-Müntehâ var.
+
+Ebû Zer, Efendimiz'e o gece Rabbini görüp görmediğini sordu.
+
+Kaynak: Müslim, Îmân 259 ve 291
+Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
+
+#nuryolu #miraç #sidretülmünteha #hadis #siyer
+```
