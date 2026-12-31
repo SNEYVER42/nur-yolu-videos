@@ -83,7 +83,7 @@ def yazi_rgba(metin, font, boy, renk, maxw, satir_ara=1.25, rtl=False, kontur=0,
     d = ImageDraw.Draw(im)
     for k, s in enumerate(satirlar):
         tw = f.getlength(s, direction=yon)
-        d.text(((im.width - tw) / 2, k * lh + boy * 0.1), s, font=f, fill=renk, direction=yon, stroke_width=kontur, stroke_fill=(30, 19, 11, 255))
+        d.text(((im.width - tw) / 2, k * lh + boy * (0.35 if rtl else 0.1)), s, font=f, fill=renk, direction=yon, stroke_width=kontur, stroke_fill=(30, 19, 11, 255))
     a = np.array(im)
     ys = np.where(a[:, :, 3].max(1) > 0)[0]
     a = a[ys[0]:ys[-1] + 1] if len(ys) else a
