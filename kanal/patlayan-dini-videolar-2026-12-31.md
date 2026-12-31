@@ -28,3 +28,15 @@ Biçim: izlenme | abone | tarih | beğeni oranı | kanal | başlık | adres
 - 142.898 | 497 | 23.12 | %0,6 | THANGLUNG | Eşek Bile Onu Uyardı: Bel'am bin Bâûrâ | PazCSuHMqAk
 - 138.597 | 8.360 | 23.12 | %0,4 | Beyan Medya | Bu Sabah Güneş Batıdan Doğdu | _zSBxI4jGBQ
 - 82.347 | 897 | 28.12 | %0,8 | Gölgedeki Gizem | Peygamber'den Sonra İslam'da Ne Değişti? | RvReVEWON_w
+
+# Son 15 günde 1 milyonu geçen uzun dinî videolar (16–31 Aralık 2026, 3 dakikadan uzun)
+61 arama, 3.502 aday. Türkçe olan yalnız ilk iki. izlenme | abone | tarih | süre | kanal | başlık | adres
+- 3.466.401 | 8.360 | 22.12 | 11 dk | Islamic Anime Cinema | Ölümden Kabre: Ameli Güzel Bir Müminin Yolculuğu | Nv3YnxPvxIY
+- 2.998.525 | 9.990 | 24.12 | 8 dk | Kıssanın Aslı | Sebe Kavmi'nin Sonunu Getiren Fare | RYfu5u6dZ9E
+- 2.113.976 | 9.830 | 17.12 | 20 dk | Islamic Waqia | Who Is Dajjal? (Bölüm 2) | QmQOuwhsReY
+- 1.773.379 | 38.100 | 22.12 | 9 dk | Just Religion | A Muslim, a Christian & a Hindu Die Together… | m2p0wpmBNNw
+- 1.554.188 | 8.260 | 23.12 | 43 dk | Continental Histories | What Was Arabia REALLY Like Before Islam? | vNYIm_vxm30
+- 1.404.439 | 22.800 | 19.12 | 67 dk | Dear Quran TV | Morning Dua for Rizq, Barakah & Protection | Gs4dQUFej7o
+- 1.300.130 | 5.910 | 20.12 | 9 dk | Aash Ki Duniya | Quran Ka Kaatib Aur Us Ka Anjaam | n1skZGw0T00
+- 1.294.543 | 9.830 | 24.12 | 22 dk | Islamic Waqia | The Rise Of Imam Mahdi (Bölüm 3) | 5sLE-Je7pRQ
+Büyük kanallar: 2.317.898 Nuh tufanı filmi (171 bin) uC_Ho2o8N_w; 1.392.689 Üç kardeş, Qabas Anime (189 bin) 0p5y9Xa8mFo; 1.349.175 ALI The Movie, Deen Stories TV (294 bin) zGG10MNS4Ys; 1.351.298 Nuh tufanı ne kadar büyüktü (2,5 mn) 9TCSim7F_m0; 1.216.319 Bi'r Maûne, Nadia Omara (19,4 mn) yC-MEr-Dclw
