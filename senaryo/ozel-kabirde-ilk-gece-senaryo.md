@@ -1,28 +1,29 @@
-# Nur Yolu — Özel: Kabirde İlk Gece (v1, 1 Ocak 2027)
+# Nur Yolu — Özel: Kabirde İlk Gece (v2, 1 Ocak 2027)
 
-Durum: ONAY BEKLİYOR. Görsel promptu, ses ve render yok.
-Örnek alınan kalıp: 3,47 milyon izlenen "Ölümden Kabre". Metni bizim, cümle ve kurgu alınmadı.
-Fark: her bilgi hadis kaynağıyla; korkutma değil, hazırlık ve ümit.
+Durum: METİN ONAYI BEKLİYOR. Görsel promptu, ses ve render yok.
+v2: iki denetim raporu (7,8/10 ve 7/10, ikisi de "ÖNCE DÜZELT") asıl kaynaklarla karşılaştırıldı, metin düzeltildi. v1 git geçmişinde.
 
-Başlık önerisi: **Kabirde İlk Gece: Sana Sorulacak 3 Soru**
+Başlık önerisi: **Kabirde İlk Gece: Üç Soru ve Bir Soru Daha**
+Yedek başlık: Kabirde İlk Gece: Üç Soru
 Kapak: yakın plan, içeriden yukarı bakan toprak çukur, üstte kapanan son ışık. Yazı: "İLK GECE"
 
-Karakter: Kerem. Uydurma, sıradan bir adam; metinde örnek olduğu açıkça söylenir. Yüzü görünür, öldükten sonra gösterilmez.
-**Melekler çizilmez:** karanlıkta beliren iki ışık ve ses. (Kullanıcı kararı gerekir.)
+Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylenir. Öldükten sonra gösterilmez.
+**Melekler çizilmez.** Işık huzmesi de yok: karanlık, sessizlik ve ortam ışığının hafifçe değişmesi. (Öneri, kullanıcı kararı.)
+**Rüya sonu kaldırıldı.** Kerem uyanmaz, söz izleyiciye döner. (Öneri, kullanıcı kararı.)
 
 ## SESLENDİRME METNİ
 
 ### 1. Açılış (önce 0,5 sn sessizlik)
-**ANLATICI:** Son kürek toprak da atıldı. Ayak sesleri uzaklaşıyor.
+**ANLATICI:** Son kürek toprak da atıldı. Yakınları geri dönüyor.
 
-**ANLATICI:** Kerem hepsini duyuyor. Ama seslenemiyor.
+**ANLATICI:** Efendimiz haber veriyor: Kabre konulan kişi, uzaklaşan o ayak seslerini işitir. Sonra iki melek gelir. Ve sorular başlar.
 
-**ANLATICI:** Birazdan ona üç soru sorulacak. Aynı üç soru bir gün sana da sorulacak.
-
-**ANLATICI:** Kabirde ilk gece ne olur? Bu videoda yalnız Kur'an'a ve hadislere bakacağız. Kerem ise bir örnek. Onun yerinde herhangi birimiz olabiliriz.
+**ANLATICI:** Kabirde ilk gece ne olur? Üç soruyu çoğumuz biliriz. Ama hadiste bir soru daha var.
 
 ### 2. O sabah
-**ANLATICI:** O sabah Kerem işe geç kalmıştı. Telefonunda cevap bekleyen on yedi mesaj vardı.
+**ANLATICI:** Kerem gerçek biri değil, bir örnek. Ama sabahı hepimize tanıdık gelecek.
+
+**ANLATICI:** İşe geç kalmıştı. Telefonunda cevap bekleyen on yedi mesaj vardı.
 
 **ANLATICI:** Annesi aramıştı. "Akşam ararım" dedi. Bir borcu vardı. "Ay başında veririm" dedi. Ezan okundu. "Eve gidince kılarım" dedi.
 
@@ -31,148 +32,177 @@ Karakter: Kerem. Uydurma, sıradan bir adam; metinde örnek olduğu açıkça s�
 *(2 saniye sessizlik: masada titreşen telefon.)*
 
 ### 3. Son nefes
-**ANLATICI:** Efendimiz, bir müminin son anını da anlatır. Berâ bin Âzib'in rivayetine göre yüzleri güneş gibi parlayan melekler gelir. Yanlarında cennet kokusu vardır.
+**ANLATICI:** Yatağın çevresindekiler yalnız sustuğunu gördü. Oysa o anın, bizim görmediğimiz bir tarafı var.
 
-**ANLATICI:** Ölüm meleği başucuna oturur. Ruhu, su kabından süzülen bir damla gibi kolayca çıkar.
+**ANLATICI:** Berâ bin Âzib'in uzun rivayetinde, Efendimiz bir müminin son anını anlatır. Yüzleri güneş gibi parlayan melekler gelir. Yanlarında cennetten bir kefen ve güzel koku vardır.
 
-**ANLATICI:** Kerem hangi melekleri gördü? Bunu Allah'tan başka kimse bilmez. Yatağın çevresindekiler yalnız sustuğunu gördü.
+**ANLATICI:** Ölüm meleği başucuna oturur. Ruh, su kabının ağzından süzülen bir damla gibi çıkar.
+
+**ANLATICI:** Kerem'in son anı nasıldı? Bunu yalnız Allah bilir.
 
 ### 4. Üç şey yola çıktı
-**ANLATICI:** Ertesi gün Kerem'i omuzlarda taşıdılar. Peygamber Efendimiz bu yolu şöyle anlatır:
+**ANLATICI:** Ertesi gün Kerem'i omuzlarda taşıdılar. Efendimiz bu yolu şöyle anlatır:
 
 **ALINTI:** "Ölünün ardından üç şey gider: ailesi, malı ve ameli. İkisi geri döner, biri onunla kalır. Ailesi ve malı döner, ameli kalır." (Buhârî, Rikāk 42; Müslim, Zühd 5)
 
-**ANLATICI:** Ailesi ağlayarak döndü. Arabası, evi, telefonu yukarıda kaldı.
+**ANLATICI:** Ailesi ağlayarak döndü. Arabası, evi, telefonu dünyada kaldı. Kerem'in yanında artık yalnız yaptıkları vardı.
 
-**ANLATICI:** Kerem'in yanında artık yalnız yaptıkları vardı.
+**ANLATICI:** Üstelik geri dönüp bir şey ekleyemezdi. Kur'an, ölüm gelince "Rabbim, beni geri gönder" diye yalvaran kişiden söz eder. Dönüş yoktur. Diriltilecekleri güne kadar önlerinde bir engel vardır. Kur'an'daki adıyla berzah. (Mü'minûn 23:99–100)
 
 ### 5. Ayak sesleri
-**ANLATICI:** Hz. Osman bir kabrin başında durunca sakalı ıslanıncaya kadar ağlardı. Sebebini sordular. Efendimiz'den şunu duyduğunu söyledi:
+**ANLATICI:** Hz. Osman bir kabrin başında durunca, sakalı ıslanıncaya kadar ağlardı. Sebebini sordular. Efendimiz'den şunu duyduğunu söyledi:
 
 **ALINTI:** "Kabir, ahiret duraklarının ilkidir. Kişi ondan kurtulursa sonrası daha kolaydır." (Tirmizî, Zühd 5)
 
-**ANLATICI:** Peki bu ilk durakta ne olur? Efendimiz haber veriyor:
+**ANLATICI:** Peki bu ilk durakta ne olur?
 
 **ALINTI:** "Kul kabrine konulup yakınları dönüp gittiğinde, onların ayak seslerini işitir. O sırada yanına iki melek gelir ve onu oturturlar." (Buhârî, Cenâiz 67, 87; Müslim, Cennet 70)
 
 **ANLATICI:** Ayak sesleri kesildi.
 
-*(4 saniye sessizlik, karanlık. Sonra iki ışık belirir.)*
+*(4 saniye sessizlik, karanlık. Ortam ışığı hafifçe değişir.)*
 
-### 6. Üç soru
-**ANLATICI:** Birinci soru geldi.
+### 6. Üç soru ve bir soru daha
+**ANLATICI:** Birinci soru.
 
 **ALINTI:** "Rabbin kim?"
 
-**ANLATICI:** Bu cevabı herkes biliyor sanırız. Ama orada ezber konuşmaz. İnsan kimin için yaşadıysa onu söyler.
+*(2 saniye sessizlik.)*
 
-**ANLATICI:** İkinci soru.
+**ANLATICI:** Mümin cevap verir: "Rabbim Allah'tır." İkinci soru.
 
 **ALINTI:** "Dinin ne?"
 
-**ANLATICI:** Üçüncü soru.
+*(2 saniye sessizlik.)*
 
-**ALINTI:** "Size gönderilen o zat hakkında ne dersin?"
+**ANLATICI:** "Dinim İslam'dır." Üçüncü soru.
 
-**ANLATICI:** Bu üç soru, Berâ bin Âzib'in rivayet ettiği hadiste geçer. Ebû Dâvûd ve Ahmed bin Hanbel nakleder.
+**ALINTI:** "Size gönderilen bu zat kimdir?"
 
-**ANLATICI:** Sahîh-i Buhârî'de ise iki cevap anlatılır.
+*(2 saniye sessizlik.)*
 
-### 7. İki cevap
-**ANLATICI:** Birinci kişi, dünyada inanarak yaşamıştı. Şöyle der:
+**ANLATICI:** "O, Allah'ın elçisidir."
 
-**ALINTI:** "Şehadet ederim ki o, Allah'ın kulu ve elçisidir."
+**ANLATICI:** Çoğumuz burada bittiğini sanırız. Bitmez. Melekler bir şey daha sorar:
 
-**ANLATICI:** İkinci kişi, inanıyormuş gibi yapmıştı. O şöyle der:
-
-**ALINTI:** "Bilmiyorum. İnsanların söylediğini ben de söylüyordum."
+**ALINTI:** "Bunu nereden biliyorsun?"
 
 *(3 saniye sessizlik.)*
 
-**ANLATICI:** Bu cümleyi bir daha düşünelim. "İnsanların söylediğini ben de söylüyordum."
+**ANLATICI:** Müminin cevabı şudur:
+
+**ALINTI:** "Allah'ın kitabını okudum. Ona inandım ve onu doğruladım." (Ebû Dâvûd, Sünnet 27; Ahmed bin Hanbel, 18534)
+
+**ANLATICI:** Demek ki mesele üç cevabı ezberlemek değil. O cevapların nereden geldiği de soruluyor.
+
+### 7. Bilmiyorum
+**ANLATICI:** Bir de cevap veremeyen var. Buhârî'deki hadiste bu kişi, inkâr eden ya da münafık diye geçer. Ona Efendimiz sorulur. Şöyle der:
+
+**ALINTI:** "Bilmiyorum. İnsanların söylediğini ben de söylüyordum." (Buhârî, Cenâiz 67)
+
+*(3 saniye sessizlik.)*
+
+**ANLATICI:** Bu cümlede biraz duralım. "İnsanların söylediğini ben de söylüyordum."
 
 **ANLATICI:** Peki biz neye, neden inandığımızı kendimize hiç sorduk mu?
 
 ### 8. Kabir genişler
-**ANLATICI:** Doğru cevabı veren mümin için gökten bir ses gelir: "Kulum doğru söyledi." Berâ hadisine göre ona cennetten bir kapı açılır. Kabri, gözünün görebildiği yere kadar genişler.
+**ANLATICI:** Mümin cevabını verince gökten bir ses gelir:
 
-**ANLATICI:** O dar yer artık dar değildir.
+**ALINTI:** "Kulum doğru söyledi."
 
-**ANLATICI:** Yalan söyleyen için ise kabir daralır. Efendimiz bu yüzden sahabelerine defalarca şöyle demişti:
+**ANLATICI:** Ona cennetten bir kapı açılır. Kabri, gözünün görebildiği yere kadar genişler.
 
-**ALINTI:** "Kabir azabından Allah'a sığının." (Ebû Dâvûd, Sünnet 27)
+**ANLATICI:** O cevabı verdiren kendi gücü değildir. Kur'an şöyle bildirir:
 
-**ANLATICI:** Kur'an, o an ayakta tutanın kim olduğunu bildirir:
+**ALINTI:** "Allah, iman edenleri hem dünya hayatında hem de ahirette sabit bir sözle sağlamlaştırır." (İbrâhim 14:27, Diyanet meali)
 
-**ALINTI:** "Allah, iman edenleri hem dünya hayatında hem de ahirette sabit sözle sağlamlaştırır." (İbrâhim 14:27)
-
-**ANLATICI:** Efendimiz, bu âyetin kabirdeki sorgu hakkında olduğunu haber vermiştir.
+**ANLATICI:** Sahih hadislerde, bu âyetin kabirdeki sorguyla ilgili olduğu açıklanır.
 
 ### 9. Karanlıkta gelen misafir
-**ANLATICI:** Hadis burada bitmez. O genişleyen kabre biri gelir. Yüzü güzel, elbisesi güzel, kokusu güzeldir.
-
-**ANLATICI:** Mümin ona sorar: "Sen kimsin? Yüzün hayır getiren birine benziyor."
+**ANLATICI:** Sonra o geniş kabre biri gelir. Yüzü güzel, elbisesi güzel, kokusu güzeldir. Mümin ona kim olduğunu sorar.
 
 *(2 saniye sessizlik.)*
 
-**ALINTI:** "Ben senin salih amelinim."
+**ALINTI:** "Ben senin salih amelinim." (Ahmed bin Hanbel, 18534)
 
-**ANLATICI:** Kimsenin görmediği bir sadaka. Uykudan kalkılıp kılınan bir namaz. Affedilen bir kırgınlık. Orada yalnız bırakmayan bunlardır.
+**ANLATICI:** Belki kimsenin görmediği bir sadaka. Belki uykudan kalkılıp kılınan bir namaz. Belki affedilen bir kırgınlık.
 
-**ANLATICI:** Kötü amel de gelir. O da kendini tanıtır. İnsan, dünyada neyi biriktirdiyse kabirde onunla karşılaşır.
+**ANLATICI:** İnkâr edenin kabri ise daralır. Ona da biri gelir. Ama yüzü çirkindir. "Ben senin kötü amelinim" der.
 
-**ANLATICI:** Sonra ona gideceği yer gösterilir. Buhârî ve Müslim'deki hadise göre bu, kıyamete kadar her sabah ve her akşam tekrar eder.
+**ANLATICI:** Efendimiz bunları anlatırken, bir kabrin başında oturuyordu. Yanındakilere iki ya da üç kez şöyle dedi:
+
+**ALINTI:** "Kabir azabından Allah'a sığının." (Ebû Dâvûd, Sünnet 27)
+
+**ANLATICI:** Bir de her sabah ve her akşam olan bir şey var. Kişiye, kıyamette gideceği yer gösterilir. Diriltileceği güne kadar. (Buhârî, Cenâiz 89; Müslim, Cennet 65)
 
 ### 10. Küçük sanılan iki şey
+**ANLATICI:** Peki kabirde azaba sebep olan şeyler, hep bildiğimiz büyük suçlar mı?
+
 **ANLATICI:** Efendimiz bir gün iki kabrin yanından geçti. İkisinin de azap gördüğünü söyledi.
 
-**ANLATICI:** Sebepleri büyük görünen suçlar değildi. Biri idrardan sakınmıyordu. Diğeri insanlar arasında laf taşıyordu. Bu hadis de Buhârî ve Müslim'de geçer.
+**ALINTI:** "Büyük bir şey yüzünden azap görmüyorlar." 
 
-**ANLATICI:** İkisi de "bundan bir şey olmaz" dediğimiz türden şeyler.
+**ANLATICI:** Sonra ekledi:
 
-**ANLATICI:** Laf taşımak. Bugün bunun için bir ekran görüntüsü yetiyor.
+**ALINTI:** "Evet, aslında büyüktür." (Buhârî, Vudû 55)
+
+**ANLATICI:** Yani insanların küçük gördüğü, ama Allah katında büyük olan iki şey. Biri, üzerine idrar bulaşmasından sakınmıyordu. Diğeri, insanların arasını bozmak için laf taşıyordu.
+
+**ANLATICI:** Laf taşımak bugün daha da kolay. Bazen bir ekran görüntüsü yetiyor.
+
+**ANLATICI:** Efendimiz oradan öylece geçip gitmedi. Yaş bir hurma dalı istedi. İkiye böldü, her kabre birini koydu. Sebebini sordular.
+
+**ALINTI:** "Bunlar kurumadıkça, azaplarının hafifletilmesi umulur." (Buhârî, Vudû 55)
+
+**ANLATICI:** Hiç tanımadığımız iki insan. Ve onların azabı hafiflesin isteyen bir Peygamber.
 
 ### 11. Kapanmayan defter
-**ANLATICI:** Kerem'in hikâyesi burada bitmiyor. Yukarıda onun için hâlâ yapılabilecek şeyler var.
+**ANLATICI:** Ölen kişi için geride yapılabilecek bir şey kalır mı? Kalır.
 
 **ALINTI:** "İnsan ölünce ameli kesilir. Üç şey bundan ayrıdır: devam eden sadaka, faydalanılan ilim ve kendisine dua eden hayırlı evlat." (Müslim, Vasiyyet 14)
 
-**ANLATICI:** Efendimiz bir sahabeyi defnettikten sonra kabrin başında durur, şöyle derdi:
+**ANLATICI:** Efendimiz bir ölü defnedilince hemen ayrılmazdı. Kabrin başında durur, şöyle derdi:
 
 **ALINTI:** "Kardeşiniz için bağışlanma dileyin. Allah'tan ona sebat isteyin. Çünkü o şu anda sorguya çekiliyor." (Ebû Dâvûd, Cenâiz 69)
 
-**ANLATICI:** Ayak seslerimiz uzaklaşırken arkada bıraktığımız kişinin, en çok bu duaya ihtiyacı vardır.
+**ANLATICI:** Kendimiz için de bir dua öğretti. Namazın sonunda, selamdan önce okunur:
 
-**ANLATICI:** Efendimiz namazın sonunda, selamdan önce kabir azabından Allah'a sığınırdı. Bunu sahabelerine de öğretti. Müslim'de geçen bu dua birkaç saniye sürer.
+**ALINTI:** "Allah'ım! Cehennem azabından, kabir azabından, hayatın ve ölümün fitnesinden, Mesih Deccâl'in fitnesinden sana sığınırım." (Müslim, Mesâcid 128)
 
-### 12. Kerem uyanıyor
-**ANLATICI:** Şimdi o sabaha dönelim.
+**ANLATICI:** Birkaç saniye sürer. Bu akşamki namazda okuyabilirsin.
 
-**ANLATICI:** Kerem gözünü açtı. Ter içindeydi. Hepsi bir rüyaydı.
+### 12. Akşam olmadan
+**ANLATICI:** Kerem bir örnekti. Onun hikâyesi burada bitiyor. Bizimki sürüyor.
 
-**ANLATICI:** Telefonuna uzandı. On yedi mesajı geçti. Önce annesini aradı. Sonra borcunu gönderdi. Sonra abdest aldı.
+**ANLATICI:** O on yedi mesaj bekleyebilir. Ama anneni bugün arayabilirsin. Borcunu bugün gönderebilirsin. Ezan okununca kalkabilirsin.
 
-**ANLATICI:** Onun için bu bir rüyaydı. Bizim içinse hâlâ vakit var.
+**ANLATICI:** Kerem için akşam olmadı. Senin için hâlâ vakit var.
 
-**ANLATICI:** Bu gece yatmadan önce kendine o üç soruyu sor. Rabbin kim? Dinin ne? Peygamberin kim?
+**ANLATICI:** Bugün ertelediğin hangi işi yapacaksın? Yorumlara yaz.
 
-**ANLATICI:** Bugün geciktirdiğin hangi işi yapacaksın? Yorumlara yaz. Nur Yolu'nda buluşmak üzere.
-
-## KAYNAK TABLOSU
-| Bilgi | Kaynak | Kontrol (1 Ocak) |
+## KAYNAK TABLOSU (1 Ocak 2027'de kontrol edildi)
+| Bilgi | Kaynak | Sonuç |
 |---|---|---|
-| Ayak sesleri, iki melek, "ne diyordun", iki cevap | Buhârî, Cenâiz 67/68, 87; Müslim, Cennet 70 | Metin ikincil kaynaktan bakıldı; bab numaraları yayınlara göre değişiyor |
-| Üç soru, kabrin genişlemesi ve daralması, "azaptan sığının" | Berâ hadisi: Ebû Dâvûd 4753; Ahmed | HadeethEnc'ten bakıldı, orada "sahih" |
-| Son nefes, güzel yüzlü misafir "salih amelin" | Berâ hadisi, uzun metin: Ahmed; Ebû Dâvûd 4753 | islamqa.info'dan bakıldı, "sahih" (Elbânî) |
-| Yerinin sabah akşam gösterilmesi | Buhârî, Cenâiz 89; Müslim, Cennet 65 | DENETLENECEK |
-| Selamdan önce kabir azabından sığınma | Müslim, Mesâcid 128 | DENETLENECEK |
-| İbrâhim 27'nin kabir sorgusu hakkında oluşu | Buhârî, Cenâiz 87 (TDV'de 86); Müslim, Cennet 73–74 | TDV "Kabir"den bakıldı; meal lafzı DENETLENECEK |
-| Hz. Osman ve "ilk durak" | Tirmizî 2308 | İkincil kaynaktan bakıldı; sıhhat derecesi (hasen garîb) DENETLENECEK |
-| Üç şey takip eder | Buhârî, Rikāk 42; Müslim, Zühd 5 | Metin bakıldı |
-| İki kabir | Buhârî, Vudû 55, Cenâiz 82; Müslim, Tahâret 111 | Olay bakıldı; iki sebep DENETLENECEK |
-| Üç amel | Müslim, Vasiyyet 14 | DENETLENECEK |
-| Defin sonrası dua | Ebû Dâvûd, Cenâiz 69 (3221) | Metin bakıldı |
+| Ayak sesleri, iki melek, "Bilmiyorum…" cevabı | Buhârî 1338 (Cenâiz 67), Müslim Cennet 70 | Sahih. Kişi "kâfir ya da münafık" diye geçer |
+| Üç soru, "nereden biliyorsun", gökten ses, kabrin genişlemesi/daralması, "sığının" (2 ya da 3 kez) | Ebû Dâvûd 4753 (Sünnet 27) | Sahih (Elbânî) |
+| Güneş yüzlü melekler, kefen/koku, ruhun damla gibi çıkması, salih ve kötü amel | Ahmed 18534 (Berâ'nın uzun rivayeti) | Sayfada senedi sağlam. Bunlar Ebû Dâvûd 4753'te YOK, kaynak Ahmed yazılır |
+| İki kabir, "aslında büyüktür", hurma dalı | Buhârî 216 (Vudû 55); Müslim, Tahâret 111 | Sahih. "Aslında büyüktür" sözü 216'da var, 218'de yok |
+| Üç şey takip eder | Buhârî 6514 (Rikāk 42); Müslim, Zühd 5 | Sahih (iki rapor da onayladı) |
+| İlk durak | Tirmizî 2308 | Hasen garîb |
+| Yerinin sabah akşam gösterilmesi | Buhârî 1379; Müslim 2866 | Sahih |
+| Üç amel | Müslim 1631 | Sahih |
+| Defin sonrası dua | Ebû Dâvûd 3221 | Sahih (iki rapor da onayladı) |
+| Dört şeyden sığınma | Müslim 588 (Mesâcid 128) | Sahih |
+| İbrâhim 27 | Diyanet meali; Buhârî 1369, Müslim 2871 | Meal lafzı düzeltildi: "sabit BİR sözle" |
+| Berzah | Mü'minûn 23:99–100 | Anlatıcı özeti, meal alıntısı değil. Diyanet meali seslendirmeden önce açılıp karşılaştırılacak |
+
+## RAPORLARDAN ALINMAYANLAR
+- "Kabir ziyareti ahireti hatırlatır" eki: rapor Müslim, Cenâiz 106 demiş; bu lafız Tirmizî, Cenâiz 60'ta. Metne konmadı.
+- 1. raporun İbrâhim 27 için verdiği "Diyanet meali" lafzı Diyanet mealiyle uyuşmuyor.
+- 2. raporun "aslında büyüktür" kısmını anmaması eksik; Buhârî 216'da açıkça var.
+- Âl-i İmrân 185 eki: sonu uzatıyor.
 
 ## KULLANICI KARARLARI
-1. Melekler: iki ışık (öneri) ya da hiç görüntü yok, yalnız ses.
-2. Rüya sonu: Kerem uyanıyor (öneri, ümitli) ya da uyanmıyor (daha sert).
+1. Melekler: yalnız karanlık ve ortam ışığı (öneri) ya da iki ışık.
+2. Son: rüya yok (öneri, v2 böyle) ya da v1'deki gibi Kerem uyanıyor.
