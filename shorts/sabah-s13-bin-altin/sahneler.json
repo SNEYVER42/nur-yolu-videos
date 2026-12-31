@@ -283,7 +283,7 @@
      ]
     ]
    },
-   "gecis": 0.3,
+   "gecis": 0,
    "saat": "bas",
    "yazi": [
     {
@@ -569,7 +569,7 @@
     ],
     "ufuk": 0.345
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -605,7 +605,7 @@
     ],
     "ufuk": 0.342
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -639,7 +639,7 @@
     ],
     "ufuk": 0.44
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -814,7 +814,7 @@
    ],
    "kay": 44,
    "etki": {},
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -853,7 +853,7 @@
     ],
     "ufuk": 0.5
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {

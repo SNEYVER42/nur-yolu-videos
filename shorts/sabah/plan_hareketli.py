@@ -24,7 +24,7 @@ AT, YG, SI, TC = {"ates": 1}, {"yagmur": 1}, {"sis": .8}, {"tac": 1}
 OI, HK, IH, GK = ("vurgu_ilahi_isik", "vurgu_huzun", "vurgu_gizem", "gece_col")
 C = (.5, .5)
 V = {
- "s11-son-giren": dict(dongu=1, baslik=["CENNETE EN SON", "GİREN ADAM"], kaynak=("Buhârî, 6571", [2, 3]), yorum=["ALLAH'IM BİZİ", "CENNETİNE AL"], ic={1: [0, 0, 1, .775], 5: [0, 0, 1, .77]},
+ "s11-son-giren": dict(kesme=[2, 3, 4, 7, 10, 11, 12, 15, 16, 17, 18, 20, 21], dongu=1, baslik=["CENNETE EN SON", "GİREN ADAM"], kaynak=("Buhârî, 6571", [2, 3]), yorum=["ALLAH'IM BİZİ", "CENNETİNE AL"], ic={1: [0, 0, 1, .775], 5: [0, 0, 1, .77]},
   ses=[("vurgu_ilahi_isik", 0, "hafif"), ("col_ruzgari", 3, "ortam"), ("su_fiskirma", 13, "ortam"), ("vurgu_ilahi_isik", 13, "hafif"), ("vurgu_huzun", 17, "hafif"), ("vurgu_ilahi_isik", 21, "ortam")], s=[
   (0, 1, (.5, .37), (.5, .38), [1.42, 1.56], Y | A | isi(.5, .3)), (2.3, 1, (.5, .4), (.5, .38), [2.2, 2.4], Y | A | isi(.5, .3)),
   (4.48, 8, (.5, .45), (.5, .42), [1.1, 1.25], T | isi(.5, .3)), (6.72, 2, (.5, .48), (.5, .52), [1.1, 1.35], T | blt(.35)),
@@ -71,7 +71,7 @@ V = {
   (33.04, 7, C, C, [1.4, 1.1], {"akarsu": 1.6}), (34.9, 7, (.5, .55), (.5, .5), [1.7, 1.85], {"akarsu": 1.6}), (36.64, 9, C, (.5, .48), [1.06, 1.18], blt(.2) | Y), (39.3, 9, (.68, .4), (.7, .4), [1.8, 1.95], Y),
   (41.6, 1, (.6, .5), (.55, .48), [1.7, 1.55], Y | A), (43.76, 7, (.5, .43), (.5, .42), [1.9, 2.1], {"akarsu": 1.6}), (46.4, 10, C, (.5, .48), [1.05, 1.2], Y), (49.28, 10, (.5, .45), (.52, .44), [1.7, 1.85], Y),
   (50.88, 2, (.55, .17), (.6, .17), [2.6, 2.5], T | Y | isi(.75, .16)), (54.08, 11, C, C, [1.04, 1.16], {}), (56.8, 1, (.5, .45), (.5, .45), [1.01, 1.06], Y | A)]),
- "s17-vefa": dict(baslik=["HZ. HATİCE'YE", "VEFA"], kaynak=("Buhârî, 3818", [3, 4]), yorum=["RAHMET"], ic={},
+ "s17-vefa": dict(kesme=[2, 3, 4, 5, 7, 10, 11, 18, 19, 21], baslik=["HZ. HATİCE'YE", "VEFA"], kaynak=("Buhârî, 3818", [3, 4]), yorum=["RAHMET"], ic={},
   ses=[("vurgu_huzun", 0, "hafif"), ("col_ruzgari", 1, "ortam"), ("vurgu_huzun", 6, "ortam"), ("kus_suru", 9, "ortam"), ("gece_col", 12, "ortam"), ("vurgu_ilahi_isik", 13, "hafif"), ("vurgu_huzun", 15, "hafif"), ("gece_col", 16, "ortam"), ("vurgu_ilahi_isik", 18, "ortam"), ("gece_col", 22, "ortam"), ("vurgu_huzun", 22, "ortam")], s=[
   (0, 2, C, (.5, .48), [1.05, 1.2], isi(.6, .37) | T), (2.32, 5, C, (.5, .47), [1.08, 1.3], lam(.5, .47) | Y), (4.7, 1, C, (.5, .48), [1.08, 1.2], isi(.35, .45) | Y | K | blt(.2)), (6.96, 6, C, (.5, .52), [1.06, 1.2], Y | K | isi(.72, .45)),
   (9.12, 3, C, (.5, .47), [1.08, 1.25], Y), (12.3, 4, C, (.55, .48), [1.06, 1.2], Y | blt(.3)), (15.28, 5, (.5, .27), (.5, .3), [1.8, 1.6], Y), (17.12, 6, (.35, .62), (.35, .6), [1.6, 1.7], Y | K), (19.76, 6, (.68, .45), (.7, .45), [1.75, 1.95], isi(.72, .45) | Y),
