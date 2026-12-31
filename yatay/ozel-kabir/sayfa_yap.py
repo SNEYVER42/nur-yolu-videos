@@ -59,3 +59,12 @@ o='<h1>Kabirde İlk Gece: kalan 17 görsel</h1><p>3 kopyalama yeter. Ek yok. Her
 for b,ob,L in Z: o+=sec(b,', '.join(L),BAS.format(n=len(L))+ob+SON+'\n\n'.join(f'{x}) {D[x]}' for x in L)+'\n'+BIT.rstrip(),0)
 h=f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kabirde İlk Gece: kalan görseller</title><style>{css}</style>{o}<script>{js}</script></html>'
 open('/home/claude/Kabirde İlk Gece - Kalan Görseller.html','w').write(h); print(h.count('<section>'),sum(len(L) for *_,L in Z))
+REF.pop('k32',None); D['k32']=D['k32'].replace('Aynı mezarlığın','Sade bir mezarlığın')
+SIRA=[k for *_,L in Z for k in L]
+o='<h1>Kabirde İlk Gece: Flow ile 17 görsel</h1><p>Flow\'da görsel modu, Nano Banana, 16:9, tek çıktı. Kopyala, yapıştır, üret; bitmesini beklemeden sıradakine geç. Ek yok.</p>'
+for k in SIRA:
+    o+=sec(f'{k}: {SOZ[k][1]}',f'Söz: {e(SOZ[k][0])}',tek(k,top[k]),k)
+h=f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kabirde İlk Gece: Flow 17 görsel</title><style>{css}</style>{o}<script>{js}</script></html>'
+for y in ('/home/claude/Kabirde İlk Gece - Flow 17 Görsel.html',O+'flow-17-gorsel.html'): open(y,'w').write(h)
+print(h.count('<section>'),SIRA); assert "Ekteki" not in o and "k14'teki" not in o
+print(tek('k66',top['k66'])[:600])
