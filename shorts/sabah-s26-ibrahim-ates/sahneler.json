@@ -211,7 +211,7 @@
    "saat": "bas",
    "yazi": [
     {
-     "metin": "Kaynak: Buhârî, 4563-4564; Enbiyâ, 68-69; Âl-i İmrân, 173-174",
+     "metin": "Kaynak: Buhârî, 4563; Enbiyâ, 69; Âl-i İmrân, 173",
      "y": 200,
      "boy": 46,
      "font": "Montserrat",
@@ -247,7 +247,7 @@
    "saat": "bas",
    "yazi": [
     {
-     "metin": "Kaynak: Buhârî, 4563-4564; Enbiyâ, 68-69; Âl-i İmrân, 173-174",
+     "metin": "Kaynak: Buhârî, 4563; Enbiyâ, 69; Âl-i İmrân, 173",
      "y": 200,
      "boy": 46,
      "font": "Montserrat",
@@ -307,7 +307,7 @@
      "y": 330,
      "boy": 150,
      "font": "Amiri",
-     "renk": "sari",
+     "renk": "beyaz",
      "an": 0.2
     }
    ]
