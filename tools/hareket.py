@@ -217,7 +217,8 @@ def ses_kes(kl):
     """döngü: ses, sondan ikinci "…" ile biten kelimede biter; 100 ms boşluk + çok kısık oda sesi (colab/sabah.py ile aynı ayar)"""
     w = json.load(open(f"{kl}/ses_tam.json", encoding="utf-8"))["words"]
     if sum(x["text"].endswith("…") for x in w) < 2:  # başa bağlanmayan video: ses olduğu gibi
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{kl}/ses_ham.mp3", "-ar", "44100", f"{kl}/ses.mp3"], check=True)
+        son = w[-1]["end"] + .1  # ses_tam kısaltıldıysa ham kaydın sonu da atılır
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-t", f"{son:.2f}", "-i", f"{kl}/ses_ham.mp3", "-af", f"afade=t=out:st={son - .04:.3f}:d=0.04", "-ar", "44100", f"{kl}/ses.mp3"], check=True)
         return json.dump({"words": w}, open(f"{kl}/ses.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     i = [n for n, x in enumerate(w) if x["text"].endswith("…")][-2]; son = w[i]["end"] + .07
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-t", f"{son:.2f}", "-i", f"{kl}/ses_ham.mp3", "-f", "lavfi", "-i", "anoisesrc=c=pink:a=0.006:r=44100", "-filter_complex",

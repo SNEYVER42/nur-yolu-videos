@@ -1,6 +1,6 @@
 {
  "tts": "shorts/sabah-s28-sofra/parcalar.json",
- "kuyruk": 0,
+ "kuyruk": 0.8,
  "acilis": 0,
  "fon_kis": 0.55,
  "efekt": [
@@ -75,12 +75,6 @@
    17,
    -0.2,
    "ortam"
-  ],
-  [
-   "kus_suru",
-   19,
-   -0.2,
-   "ortam"
   ]
  ],
  "sahneler": [
@@ -106,7 +100,7 @@
     "toz": 1
    },
    "gecis": 0,
-   "saat": 0,
+   "saat": "bas",
    "yazi": [
     {
      "metin": "SOFRADAN KALKMADAN",
@@ -121,8 +115,7 @@
      "boy": 130,
      "an": -0.3
     }
-   ],
-   "zref": 1.05
+   ]
   },
   {
    "parca": 1,
@@ -622,46 +615,6 @@
      "boy": 121,
      "an": 0.5,
      "renk": "sari"
-    }
-   ]
-  },
-  {
-   "parca": 19,
-   "tip": "canli",
-   "dosya": "s28-01",
-   "f0": [
-    0.5,
-    0.49
-   ],
-   "f1": [
-    0.5,
-    0.5
-   ],
-   "z": [
-    1.01,
-    1.05
-   ],
-   "kay": 46,
-   "etki": {
-    "nefes": 1,
-    "toz": 1
-   },
-   "gecis": 0.35,
-   "saat": "son",
-   "zref": 1.05,
-   "yazi": [
-    {
-     "metin": "SOFRADAN KALKMADAN",
-     "y": 290,
-     "boy": 85,
-     "an": 0.45,
-     "renk": "sari"
-    },
-    {
-     "metin": "BUNU SÖYLE",
-     "y": 396,
-     "boy": 130,
-     "an": 0.45
     }
    ]
   }
