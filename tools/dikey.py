@@ -204,8 +204,8 @@ def main():
     def etiket(metin, boy, renk="beyaz", font="Archivo"):
         k = (metin, boy, renk, font)
         if k not in cache:
-            yol = os.path.join(FONT, {"Archivo": "ArchivoBlack-Regular.ttf", "Cardo": "Cardo-Bold.ttf", "Montserrat": "Montserrat.ttf"}[font])
-            cache[k] = yazi_rgba(metin, yol, boy, RENK[renk], 1320 if font != "Montserrat" else 1180, 1.15, kontur=max(5, boy // 20), bant=font == "Montserrat")
+            yol = os.path.join(FONT, {"Archivo": "ArchivoBlack-Regular.ttf", "Cardo": "Cardo-Bold.ttf", "Montserrat": "Montserrat.ttf", "Amiri": "Amiri-Regular.ttf"}[font])
+            cache[k] = yazi_rgba(metin, yol, boy, RENK[renk], 1320 if font != "Montserrat" else 1180, 1.6 if font == "Amiri" else 1.15, rtl=font == "Amiri", kontur=max(5, boy // 20), bant=font == "Montserrat")
         return cache[k]
 
     def sahne_kare(s, t):

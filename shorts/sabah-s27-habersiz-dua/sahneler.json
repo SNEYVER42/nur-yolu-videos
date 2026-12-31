@@ -1,0 +1,731 @@
+{
+ "tts": "shorts/sabah-s27-habersiz-dua/parcalar.json",
+ "kuyruk": 0,
+ "acilis": 0,
+ "fon_kis": 0.55,
+ "efekt": [
+  [
+   "gece_col",
+   0,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   1,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   2,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   6,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   8,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "su_fiskirma",
+   10,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "kus_suru",
+   12,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   14,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   15,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "kus_suru",
+   16,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "kus_suru",
+   18,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   20,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "gece_col",
+   22,
+   -0.2,
+   "ortam"
+  ]
+ ],
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "canli",
+   "dosya": "s27-01",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.46
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": -47,
+   "etki": {
+    "nefes": 1,
+    "nur": [
+     0.5,
+     0.12
+    ],
+    "lamba": [
+     0.1,
+     0.47
+    ]
+   },
+   "gecis": 0,
+   "saat": 0,
+   "yazi": [
+    {
+     "metin": "HABERSİZ DUANA",
+     "y": 290,
+     "boy": 115,
+     "an": -0.3,
+     "renk": "sari"
+    },
+    {
+     "metin": "MELEK NE DER?",
+     "y": 433,
+     "boy": 128,
+     "an": -0.3
+    }
+   ],
+   "zref": 1.05
+  },
+  {
+   "parca": 1,
+   "tip": "canli",
+   "dosya": "s27-01",
+   "f0": [
+    0.5,
+    0.26
+   ],
+   "f1": [
+    0.5,
+    0.25
+   ],
+   "z": [
+    1.75,
+    1.95
+   ],
+   "kay": 41,
+   "etki": {
+    "nefes": 1,
+    "nur": [
+     0.5,
+     0.12
+    ]
+   },
+   "gecis": 0,
+   "saat": 0
+  },
+  {
+   "parca": 2,
+   "tip": "canli",
+   "dosya": "s27-02",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": -47,
+   "etki": {
+    "nefes": 1,
+    "nur": [
+     0.5,
+     0.6
+    ],
+    "yildiz": 0.15
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "Kaynak: Müslim, 2733",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat",
+     "an": 0
+    }
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "canli",
+   "dosya": "s27-03",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.44
+   ],
+   "z": [
+    1.1,
+    1.3
+   ],
+   "kay": 46,
+   "etki": {
+    "yildiz": 0.35,
+    "zerre": [
+     0.7,
+     0.45
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "Kaynak: Müslim, 2733",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat",
+     "an": -0.6
+    }
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "canli",
+   "dosya": "s27-01",
+   "f0": [
+    0.5,
+    0.32
+   ],
+   "f1": [
+    0.5,
+    0.28
+   ],
+   "z": [
+    1.5,
+    1.6
+   ],
+   "kay": -43,
+   "etki": {
+    "nefes": 1,
+    "nur": [
+     0.5,
+     0.12
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 5,
+   "tip": "canli",
+   "dosya": "s27-09",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": 47,
+   "etki": {
+    "nefes": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 6,
+   "tip": "canli",
+   "dosya": "s27-03",
+   "f0": [
+    0.68,
+    0.44
+   ],
+   "f1": [
+    0.6,
+    0.42
+   ],
+   "z": [
+    1.8,
+    1.8
+   ],
+   "kay": -42,
+   "etki": {
+    "yildiz": 0.35,
+    "zerre": [
+     0.7,
+     0.45
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 7,
+   "tip": "canli",
+   "dosya": "s27-06",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.49
+   ],
+   "z": [
+    1.05,
+    1.1
+   ],
+   "kay": 49,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 8,
+   "tip": "canli",
+   "dosya": "s27-06",
+   "f0": [
+    0.52,
+    0.46
+   ],
+   "f1": [
+    0.52,
+    0.44
+   ],
+   "z": [
+    1.4,
+    1.5
+   ],
+   "kay": -44,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 9,
+   "tip": "canli",
+   "dosya": "s27-06",
+   "f0": [
+    0.55,
+    0.42
+   ],
+   "f1": [
+    0.55,
+    0.41
+   ],
+   "z": [
+    1.95,
+    2.1
+   ],
+   "kay": 40,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 10,
+   "tip": "canli",
+   "dosya": "s27-05",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.05,
+    1.15
+   ],
+   "kay": -48,
+   "etki": {
+    "akarsu": 1.3,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 11,
+   "tip": "canli",
+   "dosya": "s27-05",
+   "f0": [
+    0.5,
+    0.58
+   ],
+   "f1": [
+    0.5,
+    0.6
+   ],
+   "z": [
+    1.8,
+    1.95
+   ],
+   "kay": 41,
+   "etki": {
+    "akarsu": 1.3
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 12,
+   "tip": "canli",
+   "dosya": "s27-07",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "z": [
+    1.06,
+    1.2
+   ],
+   "kay": -47,
+   "etki": {
+    "yagmur": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 13,
+   "tip": "canli",
+   "dosya": "s27-07",
+   "f0": [
+    0.64,
+    0.45
+   ],
+   "f1": [
+    0.64,
+    0.43
+   ],
+   "z": [
+    1.8,
+    1.95
+   ],
+   "kay": 41,
+   "etki": {
+    "yaprak": 1
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 14,
+   "tip": "canli",
+   "dosya": "s27-01",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.47
+   ],
+   "z": [
+    1.7,
+    1.85
+   ],
+   "kay": -42,
+   "etki": {
+    "nefes": 1,
+    "nur": [
+     0.5,
+     0.12
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 15,
+   "tip": "canli",
+   "dosya": "s27-08",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.05,
+    1.2
+   ],
+   "kay": 47,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 16,
+   "tip": "canli",
+   "dosya": "s27-04",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.49
+   ],
+   "z": [
+    1.06,
+    1.12
+   ],
+   "kay": -48,
+   "etki": {
+    "nefes": 1,
+    "isin": [
+     0.5,
+     0.25
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 17,
+   "tip": "canli",
+   "dosya": "s27-09",
+   "f0": [
+    0.42,
+    0.46
+   ],
+   "f1": [
+    0.46,
+    0.46
+   ],
+   "z": [
+    1.7,
+    1.8
+   ],
+   "kay": 42,
+   "etki": {
+    "nefes": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 18,
+   "tip": "canli",
+   "dosya": "s27-10",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.44
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": -47,
+   "etki": {
+    "nefes": 1,
+    "isin": [
+     0.3,
+     0.3
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 19,
+   "tip": "canli",
+   "dosya": "s27-10",
+   "f0": [
+    0.5,
+    0.38
+   ],
+   "f1": [
+    0.5,
+    0.37
+   ],
+   "z": [
+    2.0,
+    2.1
+   ],
+   "kay": 40,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 20,
+   "tip": "canli",
+   "dosya": "s27-02",
+   "f0": [
+    0.5,
+    0.55
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.6,
+    1.4
+   ],
+   "kay": -43,
+   "etki": {
+    "nefes": 1,
+    "nur": [
+     0.5,
+     0.6
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 21,
+   "tip": "canli",
+   "dosya": "s27-11",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.04,
+    1.1
+   ],
+   "kay": 49,
+   "etki": {},
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "ÂMİN",
+     "y": 200,
+     "boy": 130,
+     "an": 0.5,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 22,
+   "tip": "canli",
+   "dosya": "s27-01",
+   "f0": [
+    0.5,
+    0.47
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.01,
+    1.05
+   ],
+   "kay": 47,
+   "etki": {
+    "nefes": 1,
+    "nur": [
+     0.5,
+     0.12
+    ],
+    "lamba": [
+     0.1,
+     0.47
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "son",
+   "zref": 1.05,
+   "yazi": [
+    {
+     "metin": "HABERSİZ DUANA",
+     "y": 290,
+     "boy": 115,
+     "an": 0.45,
+     "renk": "sari"
+    },
+    {
+     "metin": "MELEK NE DER?",
+     "y": 433,
+     "boy": 128,
+     "an": 0.45
+    }
+   ]
+  }
+ ]
+}

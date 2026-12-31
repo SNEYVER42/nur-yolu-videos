@@ -1,4 +1,4 @@
-# Sabah Shorts 3 — 10 dua (S19–S28) — v1, 31.12.2026; metinler KULLANICI ONAYI BEKLİYOR; ses ve görsel yok
+# Sabah Shorts 3 — 10 dua (S19–S28) — v1, 31.12.2026; kullanıcı 31.12.2026 16:30'da S20–S28 için "başla" dedi
 Kalıp: olayla ya da soruyla açılış → hikâye → dua → bugünkü tek adım → "En doğrusunu Allah celle celâlühû bilir." → yorum çağrısı → başa bağlanan yarım cümle (yalnız S19, S20, S21, S24, S27, S28). S22, S23, S25, S26 başa bağlanmaz.
 Peygamberler ve melekler çizilmez; sahabe ve aile tam arkadan. Hadis duaları Arapça okunur; âyetler (S22, S25'teki "İnnâ lillâh", S26) yalnız Türkçe okunur, Arapçası ekranda yazılır.
 Kaynaklar 31.12.2026'da internetten kontrol edildi. SES ÖNCESİ: S22'deki Enbiyâ 87–88 ve S26'daki Âl-i İmrân 173–174 sözleri Diyanet mealiyle birebir karşılaştırılacak; Arapça okunuşlar kaynakla harf harf kontrol edilecek.
@@ -34,7 +34,7 @@ Hz. Ümmü Seleme eşini kaybetmişti. İçinden bir ses, "Ondan daha iyisi kim 
 
 ## S26 Hz. İbrâhim ateşe atılırken (Buhârî 4563–4564; Enbiyâ 68–69; Âl-i İmrân 173–174)
 Başlık: Hz. İbrâhim Ateşe Atılırken Ne Söyledi?
-Ateş hazırdı. Hz. İbrâhim'i içine atacaklardı. Son sözü tek bir cümle oldu: "Allah bana yeter. O ne güzel vekildir." Kavmi "Yakın onu" demişti. Ama ateşin de bir Rabbi vardı. Kur'an bildiriyor: "Ey ateş! İbrahim'e karşı serin ve esenlik ol." Ve ateş onu yakmadı. Asırlar geçti. Efendimiz'e ve ashabına haber geldi: "Düşman size karşı toplandı, onlardan korkun." Korkmadılar. İmanları arttı. Aynı cümleyi söylediler: "Allah bize yeter. O ne güzel vekildir." Ve başlarına hiçbir kötülük gelmeden geri döndüler. Bir cümle. Birinde ateşin önünde söylendi, ötekinde ordunun. Senin önünde bugün ne var? Elinden geleni yap, sonra aynı cümleyi söyle. Yoruma "Allah bana yeter" yaz. En doğrusunu Allah celle celâlühû bilir.
+Ateş hazırdı. Hz. İbrâhim'i içine atacaklardı. Son sözü tek bir cümle oldu: "Allah bana yeter. O ne güzel vekildir." Kavmi "Yakın onu" demişti. Ama ateşin de bir Rabbi vardı. Kur'an bildiriyor: "Ey ateş! İbrahim'e karşı serin ve esenlik ol." Ve ateş onu yakmadı. Asırlar geçti. Efendimiz'e ve ashabına haber geldi: "İnsanlar size karşı ordu toplamışlar, onlardan korkun." Korkmadılar. İmanları arttı. Aynı cümleyi söylediler: "Allah bize yeter. O ne güzel vekildir." Ve başlarına hiçbir kötülük gelmeden geri döndüler. Bir cümle. Birinde ateşin önünde söylendi, ötekinde ordunun. Senin önünde bugün ne var? Elinden geleni yap, sonra aynı cümleyi söyle. Yoruma "Allah bana yeter" yaz. En doğrusunu Allah celle celâlühû bilir.
 
 ## S27 Habersiz edilen dua (Müslim 2733)
 Başlık: Birine Gizlice Dua Edince Yanındaki Melek Ne Der?

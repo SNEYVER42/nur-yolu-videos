@@ -1,0 +1,667 @@
+{
+ "tts": "shorts/sabah-s26-ibrahim-ates/parcalar.json",
+ "kuyruk": 0.8,
+ "acilis": 0,
+ "fon_kis": 0.55,
+ "efekt": [
+  [
+   "mesale",
+   0,
+   0,
+   "olay"
+  ],
+  [
+   "mesale",
+   1,
+   -0.2,
+   "olay"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   2,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "kalabalik",
+   3,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "mesale",
+   4,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   5,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "kus_suru",
+   7,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "col_ruzgari",
+   8,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "gece_col",
+   9,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_gizem",
+   10,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   12,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   13,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "mesale",
+   14,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "gece_col",
+   15,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "kus_suru",
+   16,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   19,
+   -0.2,
+   "ortam"
+  ]
+ ],
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "canli",
+   "dosya": "s26-01",
+   "f0": [
+    0.5,
+    0.42
+   ],
+   "f1": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.2,
+    1.4
+   ],
+   "kay": -45,
+   "etki": {
+    "ates": 1
+   },
+   "gecis": 0,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "ATEŞE ATILIRKEN",
+     "y": 290,
+     "boy": 116,
+     "an": -0.3,
+     "renk": "sari"
+    },
+    {
+     "metin": "NE SÖYLEDİ?",
+     "y": 435,
+     "boy": 130,
+     "an": -0.3
+    }
+   ]
+  },
+  {
+   "parca": 1,
+   "tip": "canli",
+   "dosya": "s26-04",
+   "f0": [
+    0.5,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.37
+   ],
+   "z": [
+    1.3,
+    1.5
+   ],
+   "kay": 44,
+   "etki": {
+    "ates": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 2,
+   "tip": "canli",
+   "dosya": "s26-01",
+   "f0": [
+    0.46,
+    0.34
+   ],
+   "f1": [
+    0.46,
+    0.33
+   ],
+   "z": [
+    1.9,
+    2.1
+   ],
+   "kay": -40,
+   "etki": {
+    "ates": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 3,
+   "tip": "canli",
+   "dosya": "s26-02",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "z": [
+    1.06,
+    1.25
+   ],
+   "kay": 47,
+   "etki": {
+    "nefes": 1,
+    "toz": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "Kaynak: Buhârî, 4563-4564; Enbiyâ, 68-69; Âl-i İmrân, 173-174",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat",
+     "an": 0
+    }
+   ]
+  },
+  {
+   "parca": 4,
+   "tip": "canli",
+   "dosya": "s26-04",
+   "f0": [
+    0.6,
+    0.45
+   ],
+   "f1": [
+    0.6,
+    0.4
+   ],
+   "z": [
+    1.8,
+    1.95
+   ],
+   "kay": -41,
+   "etki": {
+    "ates": 1,
+    "zerre": [
+     0.5,
+     0.7
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "Kaynak: Buhârî, 4563-4564; Enbiyâ, 68-69; Âl-i İmrân, 173-174",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat",
+     "an": -0.6
+    }
+   ]
+  },
+  {
+   "parca": 5,
+   "tip": "canli",
+   "dosya": "s26-05",
+   "f0": [
+    0.5,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.28,
+    1.4
+   ],
+   "kay": 45,
+   "etki": {
+    "ates": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 6,
+   "tip": "canli",
+   "dosya": "s26-06",
+   "f0": [
+    0.5,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.28,
+    1.5
+   ],
+   "kay": -44,
+   "etki": {
+    "yaprak": 1,
+    "ates": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "يَا نَارُ كُونِي بَرْدًا وَسَلَامًا عَلَىٰ إِبْرَاهِيمَ",
+     "y": 330,
+     "boy": 150,
+     "font": "Amiri",
+     "renk": "sari",
+     "an": 0.2
+    }
+   ]
+  },
+  {
+   "parca": 7,
+   "tip": "canli",
+   "dosya": "s26-07",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.05,
+    1.22
+   ],
+   "kay": 47,
+   "etki": {
+    "nefes": 1,
+    "nur": [
+     0.5,
+     0.3
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 8,
+   "tip": "canli",
+   "dosya": "s26-03",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.44
+   ],
+   "z": [
+    1.06,
+    1.2
+   ],
+   "kay": -47,
+   "etki": {
+    "toz": 1,
+    "isin": [
+     0.5,
+     0.2
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 9,
+   "tip": "canli",
+   "dosya": "s26-08",
+   "f0": [
+    0.65,
+    0.5
+   ],
+   "f1": [
+    0.65,
+    0.46
+   ],
+   "z": [
+    1.45,
+    1.6
+   ],
+   "kay": 43,
+   "etki": {
+    "nefes": 1,
+    "yildiz": 0.3,
+    "lamba": [
+     0.5,
+     0.7
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 10,
+   "tip": "canli",
+   "dosya": "s26-08",
+   "f0": [
+    0.58,
+    0.42
+   ],
+   "f1": [
+    0.55,
+    0.42
+   ],
+   "z": [
+    2.0,
+    2.1
+   ],
+   "kay": -40,
+   "etki": {
+    "lamba": [
+     0.42,
+     0.51
+    ],
+    "yildiz": 0.3
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 11,
+   "tip": "canli",
+   "dosya": "s26-08",
+   "f0": [
+    0.72,
+    0.6
+   ],
+   "f1": [
+    0.72,
+    0.58
+   ],
+   "z": [
+    1.75,
+    1.85
+   ],
+   "kay": 42,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 12,
+   "tip": "canli",
+   "dosya": "s26-08",
+   "f0": [
+    0.5,
+    0.3
+   ],
+   "f1": [
+    0.5,
+    0.28
+   ],
+   "z": [
+    1.75,
+    1.6
+   ],
+   "kay": -42,
+   "etki": {
+    "yildiz": 0.3
+   },
+   "gecis": 0,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+     "y": 330,
+     "boy": 150,
+     "font": "Amiri",
+     "renk": "sari",
+     "an": 0.2
+    }
+   ]
+  },
+  {
+   "parca": 13,
+   "tip": "canli",
+   "dosya": "s26-09",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.47
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": 47,
+   "etki": {
+    "nefes": 1,
+    "kumas": 1,
+    "toz": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 14,
+   "tip": "canli",
+   "dosya": "s26-01",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.7,
+    1.55
+   ],
+   "kay": -43,
+   "etki": {
+    "ates": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 15,
+   "tip": "canli",
+   "dosya": "s26-08",
+   "f0": [
+    0.62,
+    0.44
+   ],
+   "f1": [
+    0.63,
+    0.44
+   ],
+   "z": [
+    1.8,
+    1.9
+   ],
+   "kay": 41,
+   "etki": {
+    "yildiz": 0.3,
+    "lamba": [
+     0.42,
+     0.51
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 16,
+   "tip": "canli",
+   "dosya": "s26-10",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": -47,
+   "etki": {
+    "nefes": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 17,
+   "tip": "canli",
+   "dosya": "s26-10",
+   "f0": [
+    0.52,
+    0.37
+   ],
+   "f1": [
+    0.52,
+    0.36
+   ],
+   "z": [
+    2.0,
+    2.15
+   ],
+   "kay": 40,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 18,
+   "tip": "canli",
+   "dosya": "s26-11",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.04,
+    1.12
+   ],
+   "kay": -48,
+   "etki": {},
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "ALLAH BANA",
+     "y": 200,
+     "boy": 130,
+     "an": 0.5,
+     "renk": "sari"
+    },
+    {
+     "metin": "YETER",
+     "y": 362,
+     "boy": 130,
+     "an": 0.5
+    }
+   ]
+  },
+  {
+   "parca": 19,
+   "tip": "canli",
+   "dosya": "s26-05",
+   "f0": [
+    0.5,
+    0.4
+   ],
+   "f1": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.45,
+    1.28
+   ],
+   "kay": 45,
+   "etki": {
+    "ates": 1,
+    "yaprak": 1,
+    "zerre": [
+     0.5,
+     0.6
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  }
+ ]
+}

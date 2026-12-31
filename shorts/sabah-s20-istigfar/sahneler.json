@@ -1,0 +1,681 @@
+{
+ "tts": "shorts/sabah-s20-istigfar/parcalar.json",
+ "kuyruk": 0,
+ "acilis": 0,
+ "fon_kis": 0.55,
+ "efekt": [
+  [
+   "gece_col",
+   0,
+   0,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   2,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   5,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_huzun",
+   9,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   10,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "kus_suru",
+   11,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "gece_col",
+   14,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   15,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "vurgu_huzun",
+   19,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "gece_col",
+   21,
+   -0.2,
+   "ortam"
+  ]
+ ],
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "canli",
+   "dosya": "s20-01",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.54
+   ],
+   "z": [
+    1.05,
+    1.3
+   ],
+   "kay": -46,
+   "etki": {
+    "nefes": 1,
+    "yildiz": 0.5
+   },
+   "gecis": 0,
+   "saat": 0,
+   "yazi": [
+    {
+     "metin": "İSTİĞFARIN",
+     "y": 290,
+     "boy": 165,
+     "an": -0.3,
+     "renk": "sari"
+    },
+    {
+     "metin": "EFENDİSİ",
+     "y": 496,
+     "boy": 130,
+     "an": -0.3
+    }
+   ],
+   "zref": 1.05
+  },
+  {
+   "parca": 1,
+   "tip": "canli",
+   "dosya": "s20-05",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.08,
+    1.3
+   ],
+   "kay": 46,
+   "etki": {
+    "nur": [
+     0.5,
+     0.1
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "Kaynak: Buhârî, 6306",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat",
+     "an": 0
+    }
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "canli",
+   "dosya": "s20-06",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.1,
+    1.35
+   ],
+   "kay": -46,
+   "etki": {
+    "nefes": 1,
+    "toz": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "Kaynak: Buhârî, 6306",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat",
+     "an": -0.6
+    }
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "canli",
+   "dosya": "s20-01",
+   "f0": [
+    0.5,
+    0.22
+   ],
+   "f1": [
+    0.5,
+    0.28
+   ],
+   "z": [
+    1.7,
+    1.6
+   ],
+   "kay": 43,
+   "etki": {
+    "yildiz": 0.5
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 4,
+   "tip": "canli",
+   "dosya": "s20-02",
+   "f0": [
+    0.5,
+    0.42
+   ],
+   "f1": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    1.08,
+    1.35
+   ],
+   "kay": -46,
+   "etki": {
+    "akarsu": 1,
+    "zerre": [
+     0.5,
+     0.3
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 5,
+   "tip": "canli",
+   "dosya": "s20-04",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.1,
+    1.35
+   ],
+   "kay": 46,
+   "etki": {
+    "nefes": 1,
+    "kumas": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 6,
+   "tip": "canli",
+   "dosya": "s20-04",
+   "f0": [
+    0.5,
+    0.55
+   ],
+   "f1": [
+    0.5,
+    0.54
+   ],
+   "z": [
+    1.9,
+    2.1
+   ],
+   "kay": -40,
+   "etki": {
+    "nefes": 1,
+    "kumas": 1
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 7,
+   "tip": "canli",
+   "dosya": "s20-03",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.08,
+    1.3
+   ],
+   "kay": 46,
+   "etki": {
+    "nefes": 1,
+    "yaprak": 1,
+    "isin": [
+     0.7,
+     0.1
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 8,
+   "tip": "canli",
+   "dosya": "s20-06",
+   "f0": [
+    0.68,
+    0.7
+   ],
+   "f1": [
+    0.66,
+    0.68
+   ],
+   "z": [
+    1.9,
+    2.1
+   ],
+   "kay": -40,
+   "etki": {
+    "nefes": 1,
+    "toz": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 9,
+   "tip": "canli",
+   "dosya": "s20-07",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.08,
+    1.35
+   ],
+   "kay": 46,
+   "etki": {
+    "yagmur": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 10,
+   "tip": "canli",
+   "dosya": "s20-09",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.47
+   ],
+   "z": [
+    1.06,
+    1.25
+   ],
+   "kay": -47,
+   "etki": {
+    "nefes": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 11,
+   "tip": "canli",
+   "dosya": "s20-08",
+   "f0": [
+    0.32,
+    0.38
+   ],
+   "f1": [
+    0.3,
+    0.38
+   ],
+   "z": [
+    1.9,
+    2.05
+   ],
+   "kay": 40,
+   "etki": {
+    "isin": [
+     0.2,
+     0.46
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 12,
+   "tip": "canli",
+   "dosya": "s20-09",
+   "f0": [
+    0.5,
+    0.6
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.7,
+    1.9
+   ],
+   "kay": -41,
+   "etki": {
+    "nefes": 1,
+    "yaprak": 1,
+    "nur": [
+     0.5,
+     0.4
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 13,
+   "tip": "canli",
+   "dosya": "s20-08",
+   "f0": [
+    0.72,
+    0.32
+   ],
+   "f1": [
+    0.72,
+    0.36
+   ],
+   "z": [
+    1.9,
+    1.75
+   ],
+   "kay": 41,
+   "etki": {
+    "yildiz": 0.5
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 14,
+   "tip": "canli",
+   "dosya": "s20-09",
+   "f0": [
+    0.5,
+    0.42
+   ],
+   "f1": [
+    0.5,
+    0.4
+   ],
+   "z": [
+    2.0,
+    2.2
+   ],
+   "kay": -39,
+   "etki": {
+    "yaprak": 1,
+    "nur": [
+     0.5,
+     0.4
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 15,
+   "tip": "canli",
+   "dosya": "s20-05",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.52
+   ],
+   "z": [
+    1.7,
+    1.9
+   ],
+   "kay": 41,
+   "etki": {
+    "nur": [
+     0.5,
+     0.1
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 16,
+   "tip": "canli",
+   "dosya": "s20-03",
+   "f0": [
+    0.4,
+    0.6
+   ],
+   "f1": [
+    0.45,
+    0.58
+   ],
+   "z": [
+    1.9,
+    2.05
+   ],
+   "kay": -40,
+   "etki": {
+    "nefes": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 17,
+   "tip": "canli",
+   "dosya": "s20-07",
+   "f0": [
+    0.5,
+    0.6
+   ],
+   "f1": [
+    0.5,
+    0.55
+   ],
+   "z": [
+    1.8,
+    1.6
+   ],
+   "kay": 42,
+   "etki": {
+    "yagmur": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 18,
+   "tip": "canli",
+   "dosya": "s20-10",
+   "f0": [
+    0.5,
+    0.48
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.06,
+    1.3
+   ],
+   "kay": -46,
+   "etki": {
+    "nefes": 1,
+    "lamba": [
+     0.17,
+     0.36
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 19,
+   "tip": "canli",
+   "dosya": "s20-02",
+   "f0": [
+    0.5,
+    0.3
+   ],
+   "f1": [
+    0.5,
+    0.25
+   ],
+   "z": [
+    1.6,
+    1.4
+   ],
+   "kay": 43,
+   "etki": {
+    "yildiz": 0.2,
+    "akarsu": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 20,
+   "tip": "canli",
+   "dosya": "s20-11",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.04,
+    1.14
+   ],
+   "kay": -48,
+   "etki": {},
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "BENİ BAĞIŞLA",
+     "y": 200,
+     "boy": 130,
+     "an": 0.5,
+     "renk": "sari"
+    },
+    {
+     "metin": "ALLAH'IM",
+     "y": 362,
+     "boy": 130,
+     "an": 0.5
+    }
+   ]
+  },
+  {
+   "parca": 21,
+   "tip": "canli",
+   "dosya": "s20-01",
+   "f0": [
+    0.5,
+    0.47
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.01,
+    1.05
+   ],
+   "kay": 46,
+   "etki": {
+    "nefes": 1,
+    "yildiz": 0.5
+   },
+   "gecis": 0.35,
+   "saat": "son",
+   "zref": 1.05,
+   "yazi": [
+    {
+     "metin": "İSTİĞFARIN",
+     "y": 290,
+     "boy": 165,
+     "an": 0.45,
+     "renk": "sari"
+    },
+    {
+     "metin": "EFENDİSİ",
+     "y": 496,
+     "boy": 130,
+     "an": 0.45
+    }
+   ]
+  }
+ ]
+}

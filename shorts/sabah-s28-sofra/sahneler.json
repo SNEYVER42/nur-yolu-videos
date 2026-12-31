@@ -1,0 +1,669 @@
+{
+ "tts": "shorts/sabah-s28-sofra/parcalar.json",
+ "kuyruk": 0,
+ "acilis": 0,
+ "fon_kis": 0.55,
+ "efekt": [
+  [
+   "kus_suru",
+   0,
+   0,
+   "ortam"
+  ],
+  [
+   "kus_suru",
+   1,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   3,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "mesale",
+   4,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   7,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "col_ruzgari",
+   8,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_huzun",
+   10,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "gok_gurultusu",
+   12,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "vurgu_ilahi_isik",
+   13,
+   -0.2,
+   "hafif"
+  ],
+  [
+   "su_fiskirma",
+   14,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "kus_suru",
+   15,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "col_ruzgari",
+   17,
+   -0.2,
+   "ortam"
+  ],
+  [
+   "kus_suru",
+   19,
+   -0.2,
+   "ortam"
+  ]
+ ],
+ "sahneler": [
+  {
+   "parca": 0,
+   "tip": "canli",
+   "dosya": "s28-01",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.43
+   ],
+   "z": [
+    1.05,
+    1.28
+   ],
+   "kay": -46,
+   "etki": {
+    "nefes": 1,
+    "toz": 1
+   },
+   "gecis": 0,
+   "saat": 0,
+   "yazi": [
+    {
+     "metin": "SOFRADAN KALKMADAN",
+     "y": 290,
+     "boy": 85,
+     "an": -0.3,
+     "renk": "sari"
+    },
+    {
+     "metin": "BUNU SÖYLE",
+     "y": 396,
+     "boy": 130,
+     "an": -0.3
+    }
+   ],
+   "zref": 1.05
+  },
+  {
+   "parca": 1,
+   "tip": "canli",
+   "dosya": "s28-02",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": 47,
+   "etki": {
+    "nefes": 1,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "Kaynak: Tirmizî, 3458; Ebû Dâvûd, Libâs 1",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat",
+     "an": 0
+    }
+   ]
+  },
+  {
+   "parca": 2,
+   "tip": "canli",
+   "dosya": "s28-02",
+   "f0": [
+    0.5,
+    0.6
+   ],
+   "f1": [
+    0.5,
+    0.59
+   ],
+   "z": [
+    1.7,
+    1.85
+   ],
+   "kay": -42,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "Kaynak: Tirmizî, 3458; Ebû Dâvûd, Libâs 1",
+     "y": 200,
+     "boy": 46,
+     "font": "Montserrat",
+     "an": -0.6
+    }
+   ]
+  },
+  {
+   "parca": 3,
+   "tip": "canli",
+   "dosya": "s28-01",
+   "f0": [
+    0.48,
+    0.36
+   ],
+   "f1": [
+    0.48,
+    0.35
+   ],
+   "z": [
+    1.8,
+    1.95
+   ],
+   "kay": 41,
+   "etki": {
+    "nefes": 1,
+    "toz": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 4,
+   "tip": "canli",
+   "dosya": "s28-07",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.46
+   ],
+   "z": [
+    1.05,
+    1.2
+   ],
+   "kay": -47,
+   "etki": {
+    "ates": 1,
+    "buhar": [
+     0.5,
+     0.4
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 5,
+   "tip": "canli",
+   "dosya": "s28-07",
+   "f0": [
+    0.5,
+    0.44
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.7,
+    1.9
+   ],
+   "kay": 41,
+   "etki": {
+    "ates": 1,
+    "buhar": [
+     0.5,
+     0.4
+    ]
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 6,
+   "tip": "canli",
+   "dosya": "s28-09",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.05,
+    1.22
+   ],
+   "kay": -47,
+   "etki": {
+    "nefes": 1,
+    "toz": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 7,
+   "tip": "canli",
+   "dosya": "s28-08",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.58
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": 47,
+   "etki": {
+    "nefes": 1,
+    "buhar": [
+     0.5,
+     0.4
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "ic": [
+    0,
+    0.04,
+    1,
+    1
+   ]
+  },
+  {
+   "parca": 8,
+   "tip": "canli",
+   "dosya": "s28-05",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.47
+   ],
+   "z": [
+    1.05,
+    1.2
+   ],
+   "kay": -47,
+   "etki": {
+    "yaprak": 1.4
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "ic": [
+    0,
+    0,
+    1,
+    0.775
+   ]
+  },
+  {
+   "parca": 9,
+   "tip": "canli",
+   "dosya": "s28-10",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.48
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": 47,
+   "etki": {
+    "toz": 1,
+    "isin": [
+     0.1,
+     0.3
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 10,
+   "tip": "canli",
+   "dosya": "s28-01",
+   "f0": [
+    0.55,
+    0.66
+   ],
+   "f1": [
+    0.55,
+    0.67
+   ],
+   "z": [
+    1.9,
+    2.1
+   ],
+   "kay": -40,
+   "etki": {
+    "toz": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 11,
+   "tip": "canli",
+   "dosya": "s28-08",
+   "f0": [
+    0.5,
+    0.63
+   ],
+   "f1": [
+    0.5,
+    0.62
+   ],
+   "z": [
+    1.8,
+    2.0
+   ],
+   "kay": 41,
+   "etki": {
+    "buhar": [
+     0.5,
+     0.4
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "ic": [
+    0,
+    0.04,
+    1,
+    1
+   ]
+  },
+  {
+   "parca": 12,
+   "tip": "canli",
+   "dosya": "s28-03",
+   "f0": [
+    0.5,
+    0.44
+   ],
+   "f1": [
+    0.5,
+    0.42
+   ],
+   "z": [
+    1.1,
+    1.3
+   ],
+   "kay": -46,
+   "etki": {
+    "yagmur": 1.4
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 13,
+   "tip": "canli",
+   "dosya": "s28-04",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.45
+   ],
+   "z": [
+    1.05,
+    1.3
+   ],
+   "kay": 46,
+   "etki": {
+    "lamba": [
+     0.45,
+     0.42
+    ]
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "ic": [
+    0,
+    0,
+    1,
+    0.78
+   ]
+  },
+  {
+   "parca": 14,
+   "tip": "canli",
+   "dosya": "s28-06",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.42,
+    0.55
+   ],
+   "z": [
+    1.05,
+    1.25
+   ],
+   "kay": -47,
+   "etki": {
+    "akarsu": 1.4,
+    "yaprak": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "ic": [
+    0,
+    0,
+    1,
+    0.775
+   ]
+  },
+  {
+   "parca": 15,
+   "tip": "canli",
+   "dosya": "s28-09",
+   "f0": [
+    0.38,
+    0.42
+   ],
+   "f1": [
+    0.38,
+    0.41
+   ],
+   "z": [
+    1.8,
+    1.9
+   ],
+   "kay": 41,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0.35,
+   "saat": "bas"
+  },
+  {
+   "parca": 16,
+   "tip": "canli",
+   "dosya": "s28-09",
+   "f0": [
+    0.7,
+    0.5
+   ],
+   "f1": [
+    0.7,
+    0.49
+   ],
+   "z": [
+    1.9,
+    2.05
+   ],
+   "kay": -40,
+   "etki": {
+    "nefes": 1
+   },
+   "gecis": 0,
+   "saat": "bas"
+  },
+  {
+   "parca": 17,
+   "tip": "canli",
+   "dosya": "s28-05",
+   "f0": [
+    0.58,
+    0.4
+   ],
+   "f1": [
+    0.58,
+    0.38
+   ],
+   "z": [
+    1.5,
+    1.35
+   ],
+   "kay": 44,
+   "etki": {
+    "yaprak": 1.6
+   },
+   "gecis": 0.35,
+   "saat": "bas",
+   "ic": [
+    0,
+    0,
+    1,
+    0.775
+   ]
+  },
+  {
+   "parca": 18,
+   "tip": "canli",
+   "dosya": "s28-11",
+   "f0": [
+    0.5,
+    0.5
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.04,
+    1.1
+   ],
+   "kay": -49,
+   "etki": {},
+   "gecis": 0.35,
+   "saat": "bas",
+   "yazi": [
+    {
+     "metin": "ELHAMDÜLİLLAH",
+     "y": 200,
+     "boy": 121,
+     "an": 0.5,
+     "renk": "sari"
+    }
+   ]
+  },
+  {
+   "parca": 19,
+   "tip": "canli",
+   "dosya": "s28-01",
+   "f0": [
+    0.5,
+    0.49
+   ],
+   "f1": [
+    0.5,
+    0.5
+   ],
+   "z": [
+    1.01,
+    1.05
+   ],
+   "kay": 46,
+   "etki": {
+    "nefes": 1,
+    "toz": 1
+   },
+   "gecis": 0.35,
+   "saat": "son",
+   "zref": 1.05,
+   "yazi": [
+    {
+     "metin": "SOFRADAN KALKMADAN",
+     "y": 290,
+     "boy": 85,
+     "an": 0.45,
+     "renk": "sari"
+    },
+    {
+     "metin": "BUNU SÖYLE",
+     "y": 396,
+     "boy": 130,
+     "an": 0.45
+    }
+   ]
+  }
+ ]
+}
