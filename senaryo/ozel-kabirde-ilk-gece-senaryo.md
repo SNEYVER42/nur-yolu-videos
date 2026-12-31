@@ -1,7 +1,9 @@
-# Nur Yolu — Özel: Kabirde İlk Gece (v2, 1 Ocak 2027)
+# Nur Yolu — Özel: Kabirde İlk Gece (v3, 1 Ocak 2027)
 
 Durum: METİN ONAYI BEKLİYOR. Görsel promptu, ses ve render yok.
 v2: iki denetim raporu (7,8/10 ve 7/10, ikisi de "ÖNCE DÜZELT") asıl kaynaklarla karşılaştırıldı, metin düzeltildi. v1 git geçmişinde.
+v3: dil, seslendirme-dili kuralına göre temizlendi (ortak-hafiza hafiza/topics/seslendirme-dili.md). Bilgi ve alıntılar v2 ile aynı.
+Parantez içindeki kaynaklar seslendirilmez, ekranda yazılır.
 
 Başlık önerisi: **Kabirde İlk Gece: Üç Soru ve Bir Soru Daha**
 Yedek başlık: Kabirde İlk Gece: Üç Soru
@@ -32,7 +34,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 *(2 saniye sessizlik: masada titreşen telefon.)*
 
 ### 3. Son nefes
-**ANLATICI:** Yatağın çevresindekiler yalnız sustuğunu gördü. Oysa o anın, bizim görmediğimiz bir tarafı var.
+**ANLATICI:** Yatağın çevresindekiler yalnız sustuğunu gördü. O anın görünmeyen bir tarafı var.
 
 **ANLATICI:** Berâ bin Âzib'in uzun rivayetinde, Efendimiz bir müminin son anını anlatır. Yüzleri güneş gibi parlayan melekler gelir. Yanlarında cennetten bir kefen ve güzel koku vardır.
 
@@ -45,7 +47,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 **ALINTI:** "Ölünün ardından üç şey gider: ailesi, malı ve ameli. İkisi geri döner, biri onunla kalır. Ailesi ve malı döner, ameli kalır." (Buhârî, Rikāk 42; Müslim, Zühd 5)
 
-**ANLATICI:** Ailesi ağlayarak döndü. Arabası, evi, telefonu dünyada kaldı. Kerem'in yanında artık yalnız yaptıkları vardı.
+**ANLATICI:** Ailesi ağlayarak döndü. Arabası da telefonu da dünyada kaldı. Kerem'in yanında artık yalnız yaptıkları vardı.
 
 **ANLATICI:** Üstelik geri dönüp bir şey ekleyemezdi. Kur'an, ölüm gelince "Rabbim, beni geri gönder" diye yalvaran kişiden söz eder. Dönüş yoktur. Diriltilecekleri güne kadar önlerinde bir engel vardır. Kur'an'daki adıyla berzah. (Mü'minûn 23:99–100)
 
@@ -89,11 +91,11 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 *(3 saniye sessizlik.)*
 
-**ANLATICI:** Müminin cevabı şudur:
+**ANLATICI:** Mümin şöyle der:
 
 **ALINTI:** "Allah'ın kitabını okudum. Ona inandım ve onu doğruladım." (Ebû Dâvûd, Sünnet 27; Ahmed bin Hanbel, 18534)
 
-**ANLATICI:** Demek ki mesele üç cevabı ezberlemek değil. O cevapların nereden geldiği de soruluyor.
+*(2 saniye sessizlik.)*
 
 ### 7. Bilmiyorum
 **ANLATICI:** Bir de cevap veremeyen var. Buhârî'deki hadiste bu kişi, inkâr eden ya da münafık diye geçer. Ona Efendimiz sorulur. Şöyle der:
@@ -102,7 +104,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 *(3 saniye sessizlik.)*
 
-**ANLATICI:** Bu cümlede biraz duralım. "İnsanların söylediğini ben de söylüyordum."
+**ANLATICI:** "İnsanların söylediğini ben de söylüyordum."
 
 **ANLATICI:** Peki biz neye, neden inandığımızı kendimize hiç sorduk mu?
 
@@ -113,11 +115,11 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 **ANLATICI:** Ona cennetten bir kapı açılır. Kabri, gözünün görebildiği yere kadar genişler.
 
-**ANLATICI:** O cevabı verdiren kendi gücü değildir. Kur'an şöyle bildirir:
+**ANLATICI:** O anda onu ayakta tutan kim? Kur'an bildiriyor:
 
 **ALINTI:** "Allah, iman edenleri hem dünya hayatında hem de ahirette sabit bir sözle sağlamlaştırır." (İbrâhim 14:27, Diyanet meali)
 
-**ANLATICI:** Sahih hadislerde, bu âyetin kabirdeki sorguyla ilgili olduğu açıklanır.
+**ANLATICI:** Sahih hadisler bu âyeti kabirdeki sorguyla açıklar.
 
 ### 9. Karanlıkta gelen misafir
 **ANLATICI:** Sonra o geniş kabre biri gelir. Yüzü güzel, elbisesi güzel, kokusu güzeldir. Mümin ona kim olduğunu sorar.
@@ -126,7 +128,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 **ALINTI:** "Ben senin salih amelinim." (Ahmed bin Hanbel, 18534)
 
-**ANLATICI:** Belki kimsenin görmediği bir sadaka. Belki uykudan kalkılıp kılınan bir namaz. Belki affedilen bir kırgınlık.
+**ANLATICI:** Belki kimsenin görmediği bir sadaka. Belki affettiği bir kırgınlık.
 
 **ANLATICI:** İnkâr edenin kabri ise daralır. Ona da biri gelir. Ama yüzü çirkindir. "Ben senin kötü amelinim" der.
 
@@ -134,7 +136,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 **ALINTI:** "Kabir azabından Allah'a sığının." (Ebû Dâvûd, Sünnet 27)
 
-**ANLATICI:** Bir de her sabah ve her akşam olan bir şey var. Kişiye, kıyamette gideceği yer gösterilir. Diriltileceği güne kadar. (Buhârî, Cenâiz 89; Müslim, Cennet 65)
+**ANLATICI:** Her sabah ve her akşam, kişiye kıyamette gideceği yer gösterilir. Diriltileceği güne kadar. (Buhârî, Cenâiz 89; Müslim, Cennet 65)
 
 ### 10. Küçük sanılan iki şey
 **ANLATICI:** Peki kabirde azaba sebep olan şeyler, hep bildiğimiz büyük suçlar mı?
@@ -147,7 +149,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 **ALINTI:** "Evet, aslında büyüktür." (Buhârî, Vudû 55)
 
-**ANLATICI:** Yani insanların küçük gördüğü, ama Allah katında büyük olan iki şey. Biri, üzerine idrar bulaşmasından sakınmıyordu. Diğeri, insanların arasını bozmak için laf taşıyordu.
+**ANLATICI:** İnsanların küçük gördüğü, Allah katında büyük olan iki şey. Biri, üzerine idrar bulaşmasından sakınmıyordu. Diğeri, insanların arasını bozmak için laf taşıyordu.
 
 **ANLATICI:** Laf taşımak bugün daha da kolay. Bazen bir ekran görüntüsü yetiyor.
 
@@ -155,7 +157,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 **ALINTI:** "Bunlar kurumadıkça, azaplarının hafifletilmesi umulur." (Buhârî, Vudû 55)
 
-**ANLATICI:** Hiç tanımadığımız iki insan. Ve onların azabı hafiflesin isteyen bir Peygamber.
+**ANLATICI:** Adlarını bilmiyoruz. Efendimiz onların azabı hafiflesin istedi.
 
 ### 11. Kapanmayan defter
 **ANLATICI:** Ölen kişi için geride yapılabilecek bir şey kalır mı? Kalır.
@@ -173,7 +175,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 **ANLATICI:** Birkaç saniye sürer. Bu akşamki namazda okuyabilirsin.
 
 ### 12. Akşam olmadan
-**ANLATICI:** Kerem bir örnekti. Onun hikâyesi burada bitiyor. Bizimki sürüyor.
+**ANLATICI:** Kerem'in hikâyesi burada bitiyor. Bizimki sürüyor.
 
 **ANLATICI:** O on yedi mesaj bekleyebilir. Ama anneni bugün arayabilirsin. Borcunu bugün gönderebilirsin. Ezan okununca kalkabilirsin.
 
@@ -205,4 +207,4 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 ## KULLANICI KARARLARI
 1. Melekler: yalnız karanlık ve ortam ışığı (öneri) ya da iki ışık.
-2. Son: rüya yok (öneri, v2 böyle) ya da v1'deki gibi Kerem uyanıyor.
+2. Son: rüya yok (öneri, metin böyle) ya da v1'deki gibi Kerem uyanıyor.
