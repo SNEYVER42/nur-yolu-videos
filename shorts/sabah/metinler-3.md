@@ -6,7 +6,7 @@ Alınmayanlar: "Radîtü billâhi rabbâ" sabah–akşam rivayeti (zayıf sayıl
 
 ## S19 Evden çıkma duası (Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34)
 Başlık: Evden Çıkarken Bunu Söyleyene Ne Cevap Verilir?
-Elin kapının kolunda. Dışarı çıkmadan önce, tek bir cümle söyle. Efendimiz, evinden çıkarken bunu söyleyen kişiye cevap verildiğini haber verdi. Cümle şu: "Bismillâh, tevekkeltü alallâh, ve lâ havle ve lâ kuvvete illâ billâh." Yani: Allah'ın adıyla. Allah'a dayandım. Güç de kuvvet de yalnız O'nundur. Peki verilen cevap ne? "Doğru yola iletildin. İhtiyacın karşılandı. Korundun." Sonra şeytan ondan uzaklaşır. Ve bir başka şeytan ona der ki: "Doğru yola iletilmiş, ihtiyacı karşılanmış, korunmuş birine sen ne yapabilirsin?" Anahtarını unutmuyorsun. Telefonunu unutmuyorsun. Bu cümleyi de unutma. En doğrusunu Allah celle celâlühû bilir. Yoruma "Tevekkeltü alallâh" yaz. Çünkü yarın sabah yine…
+Elin kapının kolunda. Dışarı çıkmadan önce, tek bir cümle söyle. Efendimiz, evinden çıkarken bunu söyleyen kişiye cevap verildiğini haber verdi. Cümle şu: "Bismillâh, tevekkeltü alallâh, lâ havle ve lâ kuvvete illâ billâh." Yani: Allah'ın adıyla. Allah'a dayandım. Güç de kuvvet de yalnız O'nundur. Peki verilen cevap ne? "Doğru yola iletildin. İhtiyacın karşılandı. Korundun." Sonra şeytan ondan uzaklaşır. Ve bir başka şeytan ona der ki: "Doğru yola iletilmiş, ihtiyacı karşılanmış, korunmuş birine sen ne yapabilirsin?" Anahtarını unutmuyorsun. Telefonunu unutmuyorsun. Bu cümleyi de unutma. En doğrusunu Allah celle celâlühû bilir. Yoruma "Tevekkeltü alallâh" yaz. Çünkü yarın sabah yine…
 
 ## S20 Seyyidü'l-istiğfar (Buhârî 6306)
 Başlık: Tövbe Dualarının Efendisi Hangisi?
