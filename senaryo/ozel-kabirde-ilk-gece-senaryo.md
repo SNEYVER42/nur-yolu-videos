@@ -1,8 +1,9 @@
-# Nur Yolu — Özel: Kabirde İlk Gece (v3, 1 Ocak 2027)
+# Nur Yolu — Özel: Kabirde İlk Gece (v4, 1 Ocak 2027)
 
 Durum: METİN ONAYI BEKLİYOR. Görsel promptu, ses ve render yok.
 v2: iki denetim raporu (7,8/10 ve 7/10, ikisi de "ÖNCE DÜZELT") asıl kaynaklarla karşılaştırıldı, metin düzeltildi. v1 git geçmişinde.
 v3: dil, seslendirme-dili kuralına göre temizlendi (ortak-hafiza hafiza/topics/seslendirme-dili.md). Bilgi ve alıntılar v2 ile aynı.
+v4: son cümle eklendi (kullanıcı): "En doğrusunu Allah celle celâlühû bilir."
 Parantez içindeki kaynaklar seslendirilmez, ekranda yazılır.
 
 Başlık önerisi: **Kabirde İlk Gece: Üç Soru ve Bir Soru Daha**
@@ -182,6 +183,8 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 **ANLATICI:** Kerem için akşam olmadı. Senin için hâlâ vakit var.
 
 **ANLATICI:** Bugün ertelediğin hangi işi yapacaksın? Yorumlara yaz.
+
+**ANLATICI:** En doğrusunu Allah celle celâlühû bilir.
 
 ## KAYNAK TABLOSU (1 Ocak 2027'de kontrol edildi)
 | Bilgi | Kaynak | Sonuç |

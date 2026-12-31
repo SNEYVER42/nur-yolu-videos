@@ -1,6 +1,6 @@
 # Kabirde İlk Gece: Yapım Planı (1 Ocak 2027)
 
-Durum: ONAY BEKLİYOR. Üç dış yapım planı, kendi kurallarımız ve metin v3 birleştirildi. Ses, görsel, klip ve render yok.
+Durum: ONAY BEKLİYOR. Üç dış yapım planı, kendi kurallarımız ve metin v4 birleştirildi. Ses, görsel, klip ve render yok.
 Metnin 2. kaynak denetimi henüz gelmedi. Metin değişirse sahne tablosu yeniden hesaplanır.
 
 ## 1. Kararlar
@@ -247,4 +247,5 @@ Süreler metnin uzunluğundan ve yazılı sessizliklerden hesaplandı, ses gelin
 | 92 | 2 sn | Borcunu bugün gönderebilirsin.… | Zarf uzatan el | Gemini | yağlı boya | kâğıt |
 | 93 | 2 sn | Ezan okununca kalkabilirsin.… | Kapıda ayakkabısını giyen kişi, yalnız ayaklar | Gemini | yağlı boya | uzak ezan |
 | 94 | 4 sn | Kerem için akşam olmadı. Senin… | Sabah güneşi dolan oda | Parallax | yağlı boya | müzik hafif yükselir |
-| 95 | 4 sn | Bugün ertelediğin hangi işi yapacaksın?… | Soru yazısı ve bitiş ekranı yerleri | Kod | grafik | müzik söner |
+| 95 | 4 sn | Bugün ertelediğin hangi işi yapacaksın?… | Soru yazısı, sade zemin | Kod | grafik | müzik hafif |
+| 96 | 3 sn | En doğrusunu Allah celle celâlühû… | Sabah göğü, geniş ve boş; ardından bitiş ekranı yerleri | Gemini | yağlı boya | müzik söner |
