@@ -1,0 +1,264 @@
+Sen yüksek izlenen belgesel ve kıssa videoları yapmış bir YouTube yapımcısı, görüntü yönetmeni, kurgucu ve ses tasarımcısısın. "Nur Yolu" (@nur_yolu_tr) adlı Türkçe İslam kanalı için "Kabirde İlk Gece" adında uzun, yatay (16:9) bir video yapacağız. Metin aşağıda. Metnin dinî kaynak kontrolü AYRI yapılıyor; burada metni yeniden yazma. Senden videonun YAPIM PLANINI istiyorum: kapak, giriş, seslendirme, görseller, Flow klipleri, 3D, ses, montaj ve yayın.
+
+Beni memnun etmeye çalışma. Bizim yöntemimizde yanlış, gereksiz ya da eksik gördüğünü açıkça söyle. Genel tavsiye verme; her öneri bu metnin belli bir cümlesine bağlı olsun. Emin olmadığını "tahmin" diye işaretle. Bir aracın güncel özelliğinden söz edeceksen internetten bak ve link ver.
+
+==================================================
+A. KANALIN DURUMU
+==================================================
+- Yeni kanal. 1. bölüm 11 günde yaklaşık 725 izlenme aldı. Gösterimde tıklama %2,6, ortalama izleme 3:51 (%37), 30. saniyede kalan %62.
+- 24 Aralık ölçümünde izleyicinin yaklaşık %42'si ilk 25 saniyede çıkmıştı. En büyük sorunlarımız: kapak/başlık ve ilk 30 saniye.
+- İzlenme süresinin %74'ü televizyondan. Yazı ve görsel uzaktan okunmalı.
+- Kapak testinde önde olan: "Kâbe'ye Yürümedi" (tek olay, kısa yazı).
+- Bu video yaklaşık 6,5 dakika.
+
+==================================================
+B. KESİN KURALLAR (öneriler bunlara uymalı)
+==================================================
+Dinî ve görsel:
+- Peygamber Efendimiz ve peygamberler çizilmez. Efendimiz'in varlığı gerekiyorsa boş yerden yükselen, kenarsız güçlü nur ışımasıyla ya da ışıktan yarı saydam bir gülle gösterilir. Top, küre, hale, siluet, insan biçimi yok.
+- Melekler çizilmez; yüz, beden, kanat yok. Önerimiz: yalnız karanlık, sessizlik ve hafif değişen ortam ışığı.
+- Sahabelerin yüzü görünmez; tam arkadan ya da uzaktan.
+- Kadınlar kapalı ve sade giyimli. Aile sahnelerinde kadın yüzü gösterilmez.
+- Ceset, kefenli beden yakın planı, çürüme, kan, azap sahnesi, iskelet, korku filmi görüntüsü yok. Amaç hazırlık ve ümit.
+- Kerem uydurma bir karakter: günümüzde yaşayan sıradan bir Türk erkeği. Yüzü görünebilir, ölümünden sonra gösterilmez.
+- Yapay zekâ Arapça âyet okumaz. Âyet Arapça olarak yalnız ekranda yazılır, Türkçe mealini alıntı sesi okur.
+- 7. yüzyıl sahnelerinde minare, kubbe, cam fener, modern eşya olmaz.
+
+Kurgu:
+- Açılışta 0,5 sn sessizlik, sonra konuşma. Girişte logo, jenerik, bölüm kartı ve abone çağrısı yok. İlk 25 saniyede görüntü en geç 4 saniyede bir değişir.
+- Sahneler ortalama 4-6 sn. 8 sn'yi geçen sahnede ikinci bir olay ya da yeni görsel olur.
+- Aynı görsel iki kez kullanılmaz. Aynı kamera hareketi arka arkaya gelmez. Kare titremez, yakınlaşma çok yavaş ve hafiftir.
+- Yazılar sabit durur, yalnız belirir. Önemli sözler kalın sarı Montserrat, kaynak yazısı koyu yarı saydam bantta. Altyazı videoya gömülmez.
+- Ortada abone çağrısı yok. Sonda tek kısa çağrı var.
+- Abartı, bağırma, korkutma ve yalan vaat yok.
+- Tek tarzda video yapmıyoruz: Gemini görselleri, Flow klipleri, kodla çizilen sahneler ve uygunsa 3D karışık kullanılır.
+
+==================================================
+C. ELİMİZDEKİ ARAÇLAR
+==================================================
+1. GEMINI (görsel): Promptu Türkçe veriyoruz, görselleri ben üretiyorum. Videonun yaklaşık %60'ı bu görsellerden oluşur. Üç tarzımız var:
+   a) Sinematik, gerçekçi yağlı boya; altın-amber ışık (uzun bölümlerin tarzı).
+   b) Katmanlı kâğıt-kesim; sıcak turuncu, yeşil ve krem tonlar (kıssa sahnelerinde çok beğendiğim tarz).
+   c) Günümüz sahneleri için sade, ışıklı illüstrasyon.
+2. GOOGLE FLOW (Omni 1.2 Flash): Görseli başlangıç karesi yapıp canlandırıyoruz. Video başına en çok 10 klip, klip en çok 14 sn, tercihen 6-8 sn. Klip başına en çok 2 eylem ve tek kamera hareketi. Konuşma ve müzik yok, yalnız doğal efekt sesi. Klip promptu İngilizce yazılır. Klibin başlangıç görseli videoda ayrıca durağan kullanılmaz. Önce 360p deneme, tutarsa 720p. Üretilen süre kullanılacak süre kadar olur.
+3. KODLA ÇİZİLEN SAHNELER (Python, kendi motorumuz): âyet ve hadis kartı, harita, sayı sayacı, zaman çizelgesi, siluet, kum animasyonu, gravür, kâğıt katman, parşömen, Osmanlı minyatürü tarzı 3D sahne.
+4. DERİNLİK: Tek görseli katmanlara ayırıp kamerayı içinde gezdirme (2.5D parallax).
+5. 3D (three.js): harita, yapı ve mekân kesiti, şehir maketi. Dinî kişiler 3D yapılmaz.
+6. BLENDER: Gerçekçi 3D sahne yapabiliyoruz (ekran kartıyla kare başına yaklaşık 11 sn). Bu kanaldaki ilk Blender denemesi soluk ve oyuncak gibi çıktı, kullanmadık.
+7. SES: ElevenLabs v4. Anlatıcı: Ahmet Akyalçın (sakin belgesel sesi). Alıntı: Adam (derin, tok erkek sesi). Her metin tek seferde üretilir. v4'te [pause] ve [long pause] gibi köşeli parantezli etiketler kullanılıyor.
+8. EFEKT KÜTÜPHANEMİZ: çöl rüzgârı, gece çölü, gök gürültüsü, kalabalık, kazma-taş, taş yerleştirme, meşale, su fışkırması, kuş sürüsü, deve sürüsü, deniz dalgası, vurgu sesleri (darbe, gizem, hüzün, ilahî ışık, yükselen darbe). Eksik efekt üretilebilir.
+9. ÇIKTI: 2560x1440, 30 fps. Ses -14 LUFS. Müzik konuşmanın 18-24 dB altında, ara ara. Âyet ve hadis okunurken müzik yok.
+
+==================================================
+D. SENDEN İSTEDİKLERİM (bu numaralarla yanıtla)
+==================================================
+1. YÖNTEM DEĞERLENDİRMESİ: Yukarıdaki kurallarımızdan ve araçlarımızdan hangilerine katılıyorsun, hangilerine katılmıyorsun, neden? En önemli 5 eksik ya da yanlış nedir?
+
+2. GÖRÜNÜM KARARI: Kerem'in günümüz sahneleri, kabir sahneleri ve 7. yüzyıl hadis sahneleri hangi tarzda olmalı? Üçü nasıl aynı videonun parçası gibi durur? Renk paletini (en çok 5 renk, hex koduyla) ve ışığın baştan sona nasıl değişeceğini yaz. Kabrin içi, korku filmine dönmeden nasıl gösterilir?
+
+3. KAPAK: YouTube'da yan yana test edilecek 3 farklı kapak fikri ver. Her biri için: tek ana öğe, kadraj, renk, yazı (en çok 4 kelime), yazının yeri ve neden tıklanacağı. Sağ alt köşeyi süre kutusu kapatıyor, orası boş kalsın. Her biri için komple, kopyala-yapıştır hazır Türkçe Gemini promptu yaz; yazıyı görsele yazdırma, yazıyı biz ekliyoruz. Hangisini 1. sıraya koyarsın?
+
+4. BAŞLIK: Bu kapaklarla uyumlu 3 başlık (en çok 50 karakter). Kapak yazısı ile başlık aynı şeyi tekrarlamasın.
+
+5. İLK 30 SANİYE: Saniye saniye tablo yap: saniye | duyulan cümle | ekranda ne var | kamera | ses ve efekt | ekran yazısı. İlk karenin kapakla bağını ve ilk 3 saniyede izleyiciyi tutan şeyi açıkça yaz. İzleyici hangi saniyede neden çıkabilir, nasıl önlersin?
+
+6. SESLENDİRME YÖNETMENLİĞİ: 12 bölümün her biri için duygu, hız, vurgulanacak kelime ve sessizlik süresi yaz. Meleklerin soruları ALINTI sesiyle okunurken yankı ya da başka işlem olmalı mı? Üç soru ve dördüncü soru bölümünün (6. bölüm) ElevenLabs v4'e yapıştırılacak etiketli hâlini yaz; kelimeleri değiştirme. Yanlış okunabilecek kelimeleri listele.
+
+7. SAHNE PLANI: Bütün metin için tablo yap: sahne no | tahmini süre | söylenen cümle | ekranda ne görünür | araç (Gemini / Flow / kod / parallax / 3D / Blender) | tarz | kamera hareketi | geçiş | efekt. Her sahne farklı mekân ya da kadraj olsun. Sondaki toplamda her aracın yüzdesini yaz.
+
+8. GEMINI PROMPTLARI: Önce bütün sahnelerde aynen kullanılacak ORTAK TARZ ve KURALLAR paragrafını yaz. Sonra videonun en önemli 12 görseli için komple, kopyala-yapıştır hazır Türkçe prompt ver. Kerem her görselde aynı kişi olsun: yaş, saç, sakal, kıyafet bir kez belirlensin ve her promptta aynen geçsin.
+
+9. FLOW KLİPLERİ: Hangi sahneler canlanmalı, hangileri kesinlikle durağan kalmalı? En çok 8 klip seç, önem sırasıyla. Her biri için: metindeki yeri, süre, başlangıç görselinin Türkçe Gemini promptu ve komple İngilizce Flow promptu. İngilizce prompt şu başlıkları içersin: STYLE LOCK, ACTION, CAMERA, CONTENT LOCK, SOUND, ENDING. Işınlanma, kıyafet değişimi ve yoktan eşya çıkması olmasın.
+
+10. 3D VE BLENDER: Bu videoda gerçekten 3D gerektiren sahne var mı? Varsa en çok 2 tane: neden Gemini ya da Flow yetmiyor, nasıl görünmeli, oyuncak gibi durmaması için malzeme, ışık ve kamera ne olmalı? Yoksa "gerek yok" de.
+
+11. KOD SAHNELERİ: Hadis kartları, âyet kartı, üç soru + dördüncü soru ve "sabah-akşam gösterilir" bölümü için ekran tasarımı öner. Televizyondan okunmalı.
+
+12. SES TASARIMI: Zaman çizelgesi gibi yaz: hangi bölümde hangi ortam sesi, nerede müzik girer, nerede tamamen kesilir, hangi kelimede efekt var? Ayak sesleri videonun ana motifi olabilir mi, nerelerde geri dönmeli? Kütüphanemizde olmayan efektler için kısa İngilizce üretim promptu ver.
+
+13. MONTAJ RİTMİ: Bölüm bölüm ortalama sahne süresi, hızlanan ve yavaşlayan yerler, izleyicinin çıkabileceği 3 an ve her biri için çözüm.
+
+14. FİNAL VE BİTİŞ EKRANI: Son 20 saniye nasıl olmalı? Bitiş ekranı kartları görüntüyü bozmadan nereye gelmeli? Hangi eski videomuza yönlendirmeli: 1. bölüm (Fil Yılı), 2. bölüm (Doğum Gecesi) ya da Miraç?
+
+15. SHORTS: Bu videodan kesilecek 4 dikey Shorts öner. Her biri 30-50 sn, tek soru sorsun ve cevabını versin. Başlık, metindeki başlangıç ve bitiş cümlesi, dikey kadraj notu yaz.
+
+16. YAYIN PAKETİ: Yayın günü ve saati önerisi, açıklama metni (kısa, insan yazmış gibi, kaynaklar listeli), bölüm zaman damgaları, 12 etiket ve sabit yorum. Yapay zekâ kullanıldığı açıkça belirtilsin.
+
+17. RİSKLER: Bu videoda dinî hassasiyet, YouTube kuralları, telif ve kalite açısından en büyük 5 risk ve önlemi.
+
+18. SON KARAR: Yapım planı için en önemli 10 işi yapılış sırasıyla yaz. En az emekle en çok kazandıracak 3 değişikliği ayrıca belirt.
+
+Cevabı Türkçe ver; yalnız Flow ve efekt promptları İngilizce olsun. Promptları "şunu ekle" diye parça parça verme, her biri tek başına yapıştırılabilir olsun. Cevap tek mesaja sığmazsa kısaltma: bir maddeyi bitirince dur, ben "devam" yazınca sıradaki maddeden sürdür.
+
+==================================================
+E. SESLENDİRME METNİ
+==================================================
+Parantez içindeki kaynaklar seslendirilmez, ekranda yazılır.
+
+### 1. Açılış (önce 0,5 sn sessizlik)
+ANLATICI: Son kürek toprak da atıldı. Yakınları geri dönüyor.
+
+ANLATICI: Efendimiz haber veriyor: Kabre konulan kişi, uzaklaşan o ayak seslerini işitir. Sonra iki melek gelir. Ve sorular başlar.
+
+ANLATICI: Kabirde ilk gece ne olur? Üç soruyu çoğumuz biliriz. Ama hadiste bir soru daha var.
+
+### 2. O sabah
+ANLATICI: Kerem gerçek biri değil, bir örnek. Ama sabahı hepimize tanıdık gelecek.
+
+ANLATICI: İşe geç kalmıştı. Telefonunda cevap bekleyen on yedi mesaj vardı.
+
+ANLATICI: Annesi aramıştı. "Akşam ararım" dedi. Bir borcu vardı. "Ay başında veririm" dedi. Ezan okundu. "Eve gidince kılarım" dedi.
+
+ANLATICI: Akşam olmadı.
+
+(2 saniye sessizlik: masada titreşen telefon.)
+
+### 3. Son nefes
+ANLATICI: Yatağın çevresindekiler yalnız sustuğunu gördü. O anın görünmeyen bir tarafı var.
+
+ANLATICI: Berâ bin Âzib'in uzun rivayetinde, Efendimiz bir müminin son anını anlatır. Yüzleri güneş gibi parlayan melekler gelir. Yanlarında cennetten bir kefen ve güzel koku vardır.
+
+ANLATICI: Ölüm meleği başucuna oturur. Ruh, su kabının ağzından süzülen bir damla gibi çıkar.
+
+ANLATICI: Kerem'in son anı nasıldı? Bunu yalnız Allah bilir.
+
+### 4. Üç şey yola çıktı
+ANLATICI: Ertesi gün Kerem'i omuzlarda taşıdılar. Efendimiz bu yolu şöyle anlatır:
+
+ALINTI: "Ölünün ardından üç şey gider: ailesi, malı ve ameli. İkisi geri döner, biri onunla kalır. Ailesi ve malı döner, ameli kalır." (Buhârî, Rikāk 42; Müslim, Zühd 5)
+
+ANLATICI: Ailesi ağlayarak döndü. Arabası da telefonu da dünyada kaldı. Kerem'in yanında artık yalnız yaptıkları vardı.
+
+ANLATICI: Üstelik geri dönüp bir şey ekleyemezdi. Kur'an, ölüm gelince "Rabbim, beni geri gönder" diye yalvaran kişiden söz eder. Dönüş yoktur. Diriltilecekleri güne kadar önlerinde bir engel vardır. Kur'an'daki adıyla berzah. (Mü'minûn 23:99–100)
+
+### 5. Ayak sesleri
+ANLATICI: Hz. Osman bir kabrin başında durunca, sakalı ıslanıncaya kadar ağlardı. Sebebini sordular. Efendimiz'den şunu duyduğunu söyledi:
+
+ALINTI: "Kabir, ahiret duraklarının ilkidir. Kişi ondan kurtulursa sonrası daha kolaydır." (Tirmizî, Zühd 5)
+
+ANLATICI: Peki bu ilk durakta ne olur?
+
+ALINTI: "Kul kabrine konulup yakınları dönüp gittiğinde, onların ayak seslerini işitir. O sırada yanına iki melek gelir ve onu oturturlar." (Buhârî, Cenâiz 67, 87; Müslim, Cennet 70)
+
+ANLATICI: Ayak sesleri kesildi.
+
+(4 saniye sessizlik, karanlık. Ortam ışığı hafifçe değişir.)
+
+### 6. Üç soru ve bir soru daha
+ANLATICI: Birinci soru.
+
+ALINTI: "Rabbin kim?"
+
+(2 saniye sessizlik.)
+
+ANLATICI: Mümin cevap verir: "Rabbim Allah'tır." İkinci soru.
+
+ALINTI: "Dinin ne?"
+
+(2 saniye sessizlik.)
+
+ANLATICI: "Dinim İslam'dır." Üçüncü soru.
+
+ALINTI: "Size gönderilen bu zat kimdir?"
+
+(2 saniye sessizlik.)
+
+ANLATICI: "O, Allah'ın elçisidir."
+
+ANLATICI: Çoğumuz burada bittiğini sanırız. Bitmez. Melekler bir şey daha sorar:
+
+ALINTI: "Bunu nereden biliyorsun?"
+
+(3 saniye sessizlik.)
+
+ANLATICI: Mümin şöyle der:
+
+ALINTI: "Allah'ın kitabını okudum. Ona inandım ve onu doğruladım." (Ebû Dâvûd, Sünnet 27; Ahmed bin Hanbel, 18534)
+
+(2 saniye sessizlik.)
+
+### 7. Bilmiyorum
+ANLATICI: Bir de cevap veremeyen var. Buhârî'deki hadiste bu kişi, inkâr eden ya da münafık diye geçer. Ona Efendimiz sorulur. Şöyle der:
+
+ALINTI: "Bilmiyorum. İnsanların söylediğini ben de söylüyordum." (Buhârî, Cenâiz 67)
+
+(3 saniye sessizlik.)
+
+ANLATICI: "İnsanların söylediğini ben de söylüyordum."
+
+ANLATICI: Peki biz neye, neden inandığımızı kendimize hiç sorduk mu?
+
+### 8. Kabir genişler
+ANLATICI: Mümin cevabını verince gökten bir ses gelir:
+
+ALINTI: "Kulum doğru söyledi."
+
+ANLATICI: Ona cennetten bir kapı açılır. Kabri, gözünün görebildiği yere kadar genişler.
+
+ANLATICI: O anda onu ayakta tutan kim? Kur'an bildiriyor:
+
+ALINTI: "Allah, iman edenleri hem dünya hayatında hem de ahirette sabit bir sözle sağlamlaştırır." (İbrâhim 14:27, Diyanet meali)
+
+ANLATICI: Sahih hadisler bu âyeti kabirdeki sorguyla açıklar.
+
+### 9. Karanlıkta gelen misafir
+ANLATICI: Sonra o geniş kabre biri gelir. Yüzü güzel, elbisesi güzel, kokusu güzeldir. Mümin ona kim olduğunu sorar.
+
+(2 saniye sessizlik.)
+
+ALINTI: "Ben senin salih amelinim." (Ahmed bin Hanbel, 18534)
+
+ANLATICI: Belki kimsenin görmediği bir sadaka. Belki affettiği bir kırgınlık.
+
+ANLATICI: İnkâr edenin kabri ise daralır. Ona da biri gelir. Ama yüzü çirkindir. "Ben senin kötü amelinim" der.
+
+ANLATICI: Efendimiz bunları anlatırken, bir kabrin başında oturuyordu. Yanındakilere iki ya da üç kez şöyle dedi:
+
+ALINTI: "Kabir azabından Allah'a sığının." (Ebû Dâvûd, Sünnet 27)
+
+ANLATICI: Her sabah ve her akşam, kişiye kıyamette gideceği yer gösterilir. Diriltileceği güne kadar. (Buhârî, Cenâiz 89; Müslim, Cennet 65)
+
+### 10. Küçük sanılan iki şey
+ANLATICI: Peki kabirde azaba sebep olan şeyler, hep bildiğimiz büyük suçlar mı?
+
+ANLATICI: Efendimiz bir gün iki kabrin yanından geçti. İkisinin de azap gördüğünü söyledi.
+
+ALINTI: "Büyük bir şey yüzünden azap görmüyorlar." 
+
+ANLATICI: Sonra ekledi:
+
+ALINTI: "Evet, aslında büyüktür." (Buhârî, Vudû 55)
+
+ANLATICI: İnsanların küçük gördüğü, Allah katında büyük olan iki şey. Biri, üzerine idrar bulaşmasından sakınmıyordu. Diğeri, insanların arasını bozmak için laf taşıyordu.
+
+ANLATICI: Laf taşımak bugün daha da kolay. Bazen bir ekran görüntüsü yetiyor.
+
+ANLATICI: Efendimiz oradan öylece geçip gitmedi. Yaş bir hurma dalı istedi. İkiye böldü, her kabre birini koydu. Sebebini sordular.
+
+ALINTI: "Bunlar kurumadıkça, azaplarının hafifletilmesi umulur." (Buhârî, Vudû 55)
+
+ANLATICI: Adlarını bilmiyoruz. Efendimiz onların azabı hafiflesin istedi.
+
+### 11. Kapanmayan defter
+ANLATICI: Ölen kişi için geride yapılabilecek bir şey kalır mı? Kalır.
+
+ALINTI: "İnsan ölünce ameli kesilir. Üç şey bundan ayrıdır: devam eden sadaka, faydalanılan ilim ve kendisine dua eden hayırlı evlat." (Müslim, Vasiyyet 14)
+
+ANLATICI: Efendimiz bir ölü defnedilince hemen ayrılmazdı. Kabrin başında durur, şöyle derdi:
+
+ALINTI: "Kardeşiniz için bağışlanma dileyin. Allah'tan ona sebat isteyin. Çünkü o şu anda sorguya çekiliyor." (Ebû Dâvûd, Cenâiz 69)
+
+ANLATICI: Kendimiz için de bir dua öğretti. Namazın sonunda, selamdan önce okunur:
+
+ALINTI: "Allah'ım! Cehennem azabından, kabir azabından, hayatın ve ölümün fitnesinden, Mesih Deccâl'in fitnesinden sana sığınırım." (Müslim, Mesâcid 128)
+
+ANLATICI: Birkaç saniye sürer. Bu akşamki namazda okuyabilirsin.
+
+### 12. Akşam olmadan
+ANLATICI: Kerem'in hikâyesi burada bitiyor. Bizimki sürüyor.
+
+ANLATICI: O on yedi mesaj bekleyebilir. Ama anneni bugün arayabilirsin. Borcunu bugün gönderebilirsin. Ezan okununca kalkabilirsin.
+
+ANLATICI: Kerem için akşam olmadı. Senin için hâlâ vakit var.
+
+ANLATICI: Bugün ertelediğin hangi işi yapacaksın? Yorumlara yaz.
