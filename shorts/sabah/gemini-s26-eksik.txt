@@ -1,0 +1,36 @@
+"Hz. İbrâhim ateşe atılırken" için 9 ayrı görsel üret (numaralar 2'den 10'a kadar).
+
+Dikey 9:16, 1440x2560, yüksek ayrıntılı, aydınlık ve sıcak ışıklı görseller üret. Görsellerin hiçbirinde yazı, harf, rakam, logo ya da filigran olmasın.
+
+İKİ TARZ VAR, sahne başında hangisi olduğu yazıyor:
+- [KISSA]: katmanlı kâğıt-kesim dokulu illüstrasyon; sıcak turuncu, yeşil ve krem tonlar; kâğıt katmanları arasında yumuşak gölge; derinlikli, ışıklı, zengin ayrıntılı sahne. Dönem çok eski zamanlar, sade bir Orta Doğu coğrafyası.
+- [BUGÜN]: yumuşak, sıcak 3D animasyon filmi tarzı; yuvarlak hatlar, canlı ama yumuşak renkler, sinematik ışık. Karakter hep AYNI: YUSUF, 25 yaşında Türk genç erkek, kısa siyah sakal, kısa siyah saç, koyu yeşil örgü kazak, bej pantolon, kahverengi bot.
+
+BU HİKÂYENİN KİŞİLERİ (her karede aynı kıyafet, aynı boy):
+- Peygamber HİÇ GÖSTERİLMEZ: bedeni, eli, ayağı, gölgesi, silueti yok. Yerine boş mekân, eşya ve doğa çizilir.
+- KALABALIK: koyu kırmızı ve gri kıyafetli insanlar; çok uzakta ve arkadan.
+
+KESİN KURALLAR:
+- [KISSA] sahnelerinde kamera insanların tam ARKASINDA ya da çok uzakta. Hiçbir yüz görünmez: önden, yandan ya da yarım yüz yok.
+- Peygamberler asla çizilmez; el, ayak, gölge ya da siluet olarak da gösterilmez.
+- Melekler insan ya da kanatlı varlık olarak çizilmez.
+- Allah'ı temsil eden hiçbir ışık, el, yüz ya da şekil çizilmez.
+- "Nur ışıması" yazan yerde ışık boş bir mekândan yükselir; yumuşak, güçlü ve kenarsızdır. Top, küre, halka ya da disk değildir. Hiç kimsenin başının arkasında yuvarlak hale olmaz.
+- Kadınlar kapalı, sade ve bol kıyafetlidir, tam arkadan görünür.
+- Eski zaman sahnelerinde minare, kubbe, hilal, camlı fener ve modern eşya yok. Evler alçak ve sade kerpiçtir.
+- Kan, yara, silah ve korkutucu görüntü yok.
+- Sahnenin önemli öğesi kadrajın ortasında durur; en alttaki dörtte bir sade kalır, çünkü oraya altyazı gelecek.
+- Her görsel farklı kadraj ve farklı mekândan olsun, birbirinin kopyası olmasın.
+
+SAHNELER:
+2. [KISSA] Ovaya yığılmış dev odun yığınları, odun taşıyan küçük insanlar arkadan; gün batımı.
+3. [KISSA] Kırılmış taş heykel parçaları yerde, sessiz ve boş eski bir tapınak avlusu. İnsan yok.
+4. [KISSA] Ateşin yakın çekimi: kat kat kâğıt alevler, uçuşan kıvılcımlar. İnsan yok.
+5. [KISSA] Dağ gibi yükselen dev bir ateşin tam ortasında yemyeşil, serin, çiçekli bir bahçe açılmış; alevler çevresinde geri çekiliyor. İnsan yok.
+6. [KISSA] Alevlerin yerini yavaşça yeşil yapraklar ve su damlaları alıyor; turuncudan yeşile geçiş. İnsan yok.
+7. [KISSA] KALABALIK hayretle geri çekilmiş, arkadan ve uzaktan; önlerinde ışıklı yeşil bahçe.
+8. [KISSA] 7. yüzyıl Arabistan'ı: çölde gece kurulmuş bir ordugâh, uzakta sıra sıra ateşler; ön planda birkaç sahabe arkadan, sakin duruyor. Silah yok.
+9. [KISSA] Sabah; sade kıyafetli bir grup sahabe arkadan, ışıklı Medine'ye dönüyor. Silah yok, minare yok.
+10. [BUGÜN] Yusuf büyük bir binanın kapısı önünde derin bir nefes alıyor, elini kalbine koymuş; yüzünde sakin bir güven.
+
+Tüm görselleri tek seferde, kolay indirilebilir TEK BİR ZIP dosyası olarak ver. Dosya adları s26-02, s26-03, s26-04 … s26-10 olsun. ZIP içinde 9 dosyanın hepsi bulunsun.
