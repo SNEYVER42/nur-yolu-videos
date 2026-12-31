@@ -53,3 +53,9 @@ js="""const ad=b=>document.title+b.parentElement.querySelector('h2').textContent
 h=f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kabirde İlk Gece</title><style>{css}</style>{o}<script>{js}</script></html>'
 for y in ('/home/claude/Kabirde İlk Gece - Görseller ve Klipler.html',O+'promptlar.html'): open(y,'w').write(h)
 print(len(h),h.count('<section>'),'bölüm',[ (f[0],f[2]) for f in FL])
+
+Z=[('1. Kâğıt-kesim: hiç gelmeyen 10 görsel',F[6][0],F[6][1]),('2. Kâğıt-kesim: 2 düzeltme',F[7][0],['k77','k83']),('3. Yağlı boya: 5 düzeltme',F[1][0],['k08','k15','k50','k51','k54'])]
+o='<h1>Kabirde İlk Gece: kalan 17 görsel</h1><p>3 kopyalama yeter. Ek yok. Her prompt için yeni bir Gemini sohbeti aç, eski hatalar tekrarlanmasın.</p>'
+for b,ob,L in Z: o+=sec(b,', '.join(L),BAS.format(n=len(L))+ob+SON+'\n\n'.join(f'{x}) {D[x]}' for x in L)+'\n'+BIT.rstrip(),0)
+h=f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kabirde İlk Gece: kalan görseller</title><style>{css}</style>{o}<script>{js}</script></html>'
+open('/home/claude/Kabirde İlk Gece - Kalan Görseller.html','w').write(h); print(h.count('<section>'),sum(len(L) for *_,L in Z))

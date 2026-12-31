@@ -10,9 +10,9 @@ KESİN YASAK: Ceset, kefenli beden, tabut içi, iskelet, kan, böcek, çürüme,
 
 GÖRSELLER:
 
-k50) Büyük bir şehir meydanında akıp giden, hareketten bulanıklaşmış kalabalık; tam ortada kımıldamadan duran tek bir erkek, tam arkadan görünüyor, kahverengi paltolu. Kalabalık soğuk gri, ortadaki kişi net. Tabela ve yüz yok.
+k50) İstanbul'da vapur iskelesi önündeki geniş meydanda akşamüstü akıp giden kalabalık; YALNIZ erkekler var, sade kışlık kıyafetli, hepsi hareketten iyice bulanık, yüzleri seçilmiyor. Tam ortada kımıldamadan duran tek bir erkek, tam arkadan, kahverengi paltolu ve gri bereli; yalnız o net. Arkada bulanık deniz ve martılar. Avrupa şehri, gotik bina, tabela, yazı, cami yok.
 
-k51) Gece, yüksek bir katın penceresi: camda aşağıdaki şehrin bulanık ışıkları ve cama yaslanmış bir erkek elinin yakın planı. Camda çok silik, yüzü seçilmeyen bir yansıma. Düşünceli bir hava.
+k51) Gece, yüksek bir katın penceresi: camın ardında şehrin bulanık ışıkları; cama dayanmış bir erkek elinin yakın planı, kolunda kahverengi kazak. Camda HİÇBİR yansıma yok: yüz, baş, omuz, siluet görünmez, cam temiz. Düşünceli, sakin bir hava.
 
 k62) Gece, eski ve sessiz bir mahalle sokağı: ahşap bir ev kapısının eşiğine bırakılmış bez torba, içinden taze ekmek görünüyor. Uzaktaki sokak lambasının sıcak ışığı yalnız kapının önünü aydınlatıyor. İnsan yok.
 

@@ -18,9 +18,9 @@ K="""ORTAK TARZ: Katmanlı kâğıt-kesim dokulu illüstrasyon; üst üste binmi
 
 YER VE ZAMAN: 7. yüzyıl Arabistan'ı, Medine çevresi: hurma ağaçları, taşlı toprak, uzakta alçak düz damlı kerpiç evler, çıplak tepeler. Kabirler yalnız alçak toprak tümsek; mezar taşı, yazı, süs yok.
 
-İNSAN KURALI: Sahabeler yalnız arkadan ya da çok uzaktan görünür; kamera tam arkalarındadır, başlarını çevirmezler. Yüz, yanak, burun, sakal, göz, kulak HİÇ görünmez. Kıyafetleri sade, bol, krem ve toprak renginde; başlarında sarık. Kadın çizilmez.
+İNSAN KURALI: Sahabeler yalnız TAM ARKADAN ya da çok uzaktan görünür. Hepsi yan yana durur ya da oturur, HEPSİ kameradan uzağa, ufka doğru bakar; birbirlerine ya da ortaya dönmezler. Başlarını sağa sola çevirmezler. Sarığın arkası bütün başı ve enseyi kaplar. Yüz, yanak, burun, sakal, göz, kulak HİÇ görünmez; yandan görünüm (profil) YASAK. Kenarda duranlar da tam arkadan görünür. Kıyafetleri sade, bol, krem ve toprak renginde; başlarında sarık. Kadın çizilmez.
 
-EN ÖNEMLİ KURAL: Peygamber Efendimiz hiçbir şekilde çizilmez; bedeni, eli, gölgesi, kıyafeti görünmez. Maddede "nur" yazıyorsa: boş yerden yükselen, kenarı olmayan, güçlü, beyaz-altın bir ışıma; dışa doğru sise karışıp söner, içinde ince altın tozlar uçuşur, çevredeki toprağı ve yakındakilerin sırtını aydınlatır, sahnenin en parlak yeridir. Top, küre, daire, güneş diski, hale ya da insan biçimi DEĞİLDİR.
+EN ÖNEMLİ KURAL: Peygamber Efendimiz hiçbir şekilde çizilmez; bedeni, eli, gölgesi, kıyafeti görünmez. Maddede "nur" yazıyorsa: BOŞ topraktan yükselen, eni boyundan geniş, alçak ve yumuşak, beyaz-altın bir ışıma; sabah sisi gibi yere yayılır, kenarı belli değildir, yukarı ve yanlara doğru yavaşça söner, içinde ince altın tozlar uçuşur, çevredeki toprağı aydınlatır, sahnenin en parlak yeridir. Işık sütunu, gökten inen huzme, alev, ateş, kıvrılan duman, top, küre, güneş diski, hale ya da insan biçimi DEĞİLDİR. Kabrin üstünden ya da içinden ÇIKMAZ.
 
 KESİN YASAK: Melek, kanatlı varlık, ceset, kefen, kan, korku görüntüsü, minare, kubbe, hilal, cami benzeri yapı, camlı pencere, camlı fener, mum, modern eşya. Aydınlatma yalnız güneş, ay, yıldız, ateş ya da kil kandil. Görselde hiçbir yazı, harf, rakam, logo ya da filigran yok.
 """
@@ -37,8 +37,8 @@ D={
 'k14':"Akşam karanlığında boş ve sessiz bir ev odası. Koyu ceviz masanın ortasında siyah telefon duruyor, ekranı soğuk mavi-beyaz parlıyor ama üstünde hiçbir şey okunmuyor. Yanında yarım kalmış ince belli çay bardağı. Arkada koyu pencere ve uzak, bulanık şehir ışıkları. İnsan yok.",
 'k88':"k14'teki aynı ceviz masa, bu kez sabahın ilk soluk ışığında: telefonun ekranı sönmüş, çay bardağı boş, sandalye masaya yaslanmış. Farklı açıdan, biraz yukarıdan. İnsan yok, sessizlik hissi.",
 'k90':"Aynı ceviz masada ekranı aşağı gelecek şekilde ters çevrilmiş siyah telefon, yanında buharı tüten taze bir çay. Sıcak sabah güneşi masaya vuruyor. Yakın plan, huzurlu.",
-'k08':"Sabah mutfağı: tezgâhta yarım bırakılmış ince belli bir çay ve ısırılmış bir dilim ekmek; arkada sandalyenin arkasına asılı koyu lacivert ceketi çekip alan bir erkek eli. Soğuk sabah ışığı, yüz yok.",
-'k15':"Yarı açık bir oda kapısının eşiğinden bakış: içeride yan yana duran üç yakın, tam arkadan görünüyor, başları öne eğik; bir kadın kapalı ve sade giyimli, o da arkadan. Neye baktıkları görünmüyor, yatak kadrajda yok. Pencereden soluk akşam ışığı.",
+'k08':"Sabah mutfağı: tezgâhta yarım bırakılmış ince belli bir çay ve ısırılmış bir dilim ekmek; arkada sandalyenin arkasına asılı koyu lacivert ceketi çekip alan bir erkek eli. Kolunda YALNIZ açık gri gömlek kolu var; üstünde ceket yok, çünkü ceketi şimdi alıyor. Soğuk sabah ışığı, yüz yok.",
+'k15':"Yarı açık bir oda kapısının eşiğinden bakış: içeride yan yana duran üç yakın, TAM arkadan, başları öne eğik, hiçbiri yana dönmüyor: solda beyaz saçlı yaşlı bir adam gri yelekli, ortada geniş omuzlu, kel bir adam kahverengi kazaklı, sağda koyu renk bol giysili, başörtülü bir kadın. Yanak ve burun görünmez. Neye baktıkları görünmüyor, yatak kadrajda yok. Pencereden soluk akşam ışığı.",
 'k16':"Yakın plan: hafif esintiyle içeri dolan ince beyaz tül perde; arkasında soluk altın akşam ışığı. Oda boş ve sessiz.",
 'k20':"Akşamüstü sade bir oda: pencerenin yanında, duvar dibinde tek başına duran boş ahşap bir sandalye. Işık sandalyenin yanındaki boş zemine düşüyor. Ön planda bulanık bir perde kenarı, ortada sandalye, arkada pencere; katmanlar belirgin. İnsan yok, yatak yok.",
 'k22':"Geniş, sakin bir akşam göğü: alçak bulutların altı son güneşle amber, üstü lacivert. Altta ince, koyu bir ufuk çizgisi. İnsan ve bina yok.",
@@ -57,7 +57,7 @@ D={
 'k47':"İki yanı yüksek toprak duvar olan dar ve boş bir geçit; soğuk gri-mavi ışık, ileride karanlığa karışıyor. Ön duvarlar bulanık, orta bölüm net, arka koyu; derinlik belirgin. İnsan yok.",
 'k52':"Kabir duvarının geniş görünüşü: soldan sağa doğru soğuk lacivertten sıcak ambere dönen yumuşak bir aydınlık yayılıyor. Işık kaynağı ve huzme görünmüyor. Havada birkaç altın toz tanesi. Ümitli bir an.",
 'k64':"İki koyu, pürüzlü taş duvarın birbirine çok yaklaştığı, ileride iyice daralan bir geçit; üstte ince, soluk gri bir gökyüzü çizgisi. Soğuk renkler. Ön duvarlar bulanık, orta net. İnsan ve korkutucu şekil yok.",
-'k54':"Koyu toprak bir duvarda açılmış kemersiz, sade bir aralık; aralığın ötesinde sabah ışığında yemyeşil bir vadi, ince bir su ve ağaçlar görünüyor. Işık aralıktan içeri yumuşakça taşıyor. Bina, kapı kanadı, insan yok.",
+'k54':"Koyu toprak bir duvarda, yerden başlayan, insan boyundan yüksek, sade ve kapısız bir GEÇİT; pencere değil, eşiği yerle aynı hizada, içinden yürünüp geçilebilir. Geçidin ötesinde sabah ışığında yemyeşil bir vadi, ince bir su ve ağaçlar var; yeşillik eşikten başlıyor. Işık içeri, toprak zemine yumuşakça taşıyor. Kapı kanadı, bina, insan yok.",
 'k55':"Ön planda iki yanda koyu toprak duvarların kenarı; aralarındaki geniş açıklıktan göz alabildiğine uzanan, hafif sisli, altın ışıklı yeşil bir ova ve uzak tepeler görünüyor. Ferahlık hissi. İnsan, bina, yol yok.",
 'k59':"Aydınlık, geniş bir çayırın içinden ufka uzanan ince toprak patika; iki yanda alçak çiçekler, ileride altın sabah sisi. Ön planda bulanık otlar, ortada patika, arkada ışıklı ufuk; derinlik belirgin. Patikada kimse yok.",
 'k60':"Sade taş bir odanın açık kapı eşiği; dışarıdan içeriye sıcak, yumuşak gün ışığı düşüyor, eşikte ve zeminde uzun ışık alanı var. Kapıda ve odada kimse yok, gölge de yok.",
@@ -67,8 +67,8 @@ D={
 'k56':"Tek başına duran büyük, yaşlı ve sağlam bir ağaç; toprağın altındaki geniş, derin kökleri kesit gibi görünüyor, dalları göğe yayılmış. Sabah ışığı. Üstte açık gökyüzü, altta kökler ve toprak katmanları.",
 'k46':"Gece, sade bir oda: ahşap rahlenin üstünde koyu yeşil deri ciltli, kapalı bir Kur'an-ı Kerim; kapağında yazı ve süs yok. Yandan sıcak bir lamba ışığı düşüyor. Saygılı ve sakin bir hava, insan yok.",
 'k96':"Çok geniş, sade bir sabah göğü: altta ince, koyu bir tepe çizgisi, üstte krem ve açık maviye dönen temiz gökyüzü, birkaç ince bulut. Kadrajın büyük bölümü boş gökyüzü. Kuş, insan, bina yok.",
-'k50':"Büyük bir şehir meydanında akıp giden, hareketten bulanıklaşmış kalabalık; tam ortada kımıldamadan duran tek bir erkek, tam arkadan görünüyor, kahverengi paltolu. Kalabalık soğuk gri, ortadaki kişi net. Tabela ve yüz yok.",
-'k51':"Gece, yüksek bir katın penceresi: camda aşağıdaki şehrin bulanık ışıkları ve cama yaslanmış bir erkek elinin yakın planı. Camda çok silik, yüzü seçilmeyen bir yansıma. Düşünceli bir hava.",
+'k50':"İstanbul'da vapur iskelesi önündeki geniş meydanda akşamüstü akıp giden kalabalık; YALNIZ erkekler var, sade kışlık kıyafetli, hepsi hareketten iyice bulanık, yüzleri seçilmiyor. Tam ortada kımıldamadan duran tek bir erkek, tam arkadan, kahverengi paltolu ve gri bereli; yalnız o net. Arkada bulanık deniz ve martılar. Avrupa şehri, gotik bina, tabela, yazı, cami yok.",
+'k51':"Gece, yüksek bir katın penceresi: camın ardında şehrin bulanık ışıkları; cama dayanmış bir erkek elinin yakın planı, kolunda kahverengi kazak. Camda HİÇBİR yansıma yok: yüz, baş, omuz, siluet görünmez, cam temiz. Düşünceli, sakin bir hava.",
 'k62':"Gece, eski ve sessiz bir mahalle sokağı: ahşap bir ev kapısının eşiğine bırakılmış bez torba, içinden taze ekmek görünüyor. Uzaktaki sokak lambasının sıcak ışığı yalnız kapının önünü aydınlatıyor. İnsan yok.",
 'k63':"Yakın plan: iki erkek elinin samimi tokalaşması; biri yaşlı, biri genç eli. Kollar sade kahverengi ve gri. Arkada sıcak, bulanık ikindi ışığı. Yüz yok.",
 'k76':"Karanlık odada bir elin tuttuğu telefon; ekranda üst üste duran boş, yazısız mesaj baloncukları parlıyor, soğuk ışık parmaklara vuruyor. Çevre koyu lacivert. Yüz yok.",
@@ -81,22 +81,22 @@ D={
 'k93':"Kapı eşiğinde yalnız ayaklar ve eller: bir erkek eğilmiş siyah ayakkabısını giyiyor, açık kapıdan içeri amber akşam ışığı doluyor. Yüz kadraj dışında.",
 'k94':"Sade bir oda, pencere ardına kadar açık; tül perdeler hafif kıpırdıyor, güçlü ve temiz sabah güneşi bütün odaya doluyor, zeminde uzun ışık alanları var. Ön planda bulanık perde, ortada pencere, arkada aydınlık gökyüzü; derinlik belirgin. İnsan yok.",
 'kapak-b':"Kapak görseli: yere çok yakın kamera, ön planda taze kahverengi toprakta büyük ve net ayakkabı izleri; izler sağa kıvrılan boş bir toprak yolda uzaklaşıyor. Ufukta alçalan güneşin amber ışığı izlerin kenarlarını parlatıyor, gökyüzü koyu lacivert. Sol üst bölge sade ve koyu, sağ alt köşe boş ve koyu. İnsan, ayak, bina, mezar taşı yok.",
-'k17':"Gece, açık havada halka hâlinde yere oturmuş sekiz-on sahabe; kamera tam arkalarında, yalnız sırtları ve sarıkları görünüyor, hepsi içeriye dönük. Ortada küçük bir ateş, üstte yıldızlı gökyüzü.",
+'k17':"Gece, açık havada yan yana tek sıra hâlinde yere oturmuş yedi sahabe; kamera tam arkalarında, yalnız sırtları ve sarıklarının arkası görünüyor, hepsi karşıdaki yıldızlı ufka bakıyor. Önlerinde uzakta küçük bir ateşin sıcaklığı yere vuruyor.",
 'k29':"Boş, geniş bir toprak yolda tek sıra ayak izi; izler yolun ortasında birden bitiyor, ötesi dümdüz ve el değmemiş. Alçak güneş, uzun gölgeler. İnsan yok.",
 'k31':"Gün batımında alçak bir toprak kabrin başında tek başına duran bir sahabe; tam arkadan, orta-uzak plan, başı öne eğik, krem renkli bol giysi ve sarık. Uzakta hurmalar ve tepeler.",
 'k32':"Aynı mezarlığın çok geniş görünüşü: uzakta küçücük iki kişi kabrin yanında yan yana duruyor, ikisi de arkadan; ön planda büyük kuru otlar ve taşlar. Turuncu-krem gökyüzü.",
 'k48':"Sade, alçak bir ahşap sehpanın üstünde kapalı duran, kalın, koyu kahverengi deri ciltli eski bir kitap; kapağında yazı yok. Yanında kamış kalem ve küçük bir hokka. Kil kandilin sıcak ışığı.",
 'k58':"Kerpiç bir odada duvar nişine dizilmiş eski deri ciltli el yazmaları, önde yanan kil kandil. Ciltlerin sırtında yazı yok. Sıcak ışık ve uzun gölgeler, insan yok.",
-'k66':"Açık bir mezarlık alanında yarım halka hâlinde yere oturmuş sahabeler, tam arkadan. Hepsinin döndüğü yerde, alçak bir toprak tümseğin yanındaki BOŞ yerden nur yükseliyor ve sahabelerin sırtlarını aydınlatıyor. Nurun içinde ya da altında kimse yok.",
+'k66':"Açık bir mezarlık alanında yan yana tek sıra hâlinde yere oturmuş altı sahabe, tam arkadan, hepsi ileri bakıyor. Önlerinde, uzaktaki alçak bir toprak tümseğin YANINDAKİ boş düzlükten nur yükseliyor. Nurun içinde ya da altında kimse ve hiçbir eşya yok; tümseğin kendisi ışıksız.",
 'k69':"Hurmalıkların arasından geçip uzaktaki sade bir mezarlığa giden kıvrımlı toprak yol; öğle sonrası ışığı, uzun gölgeler. İnsan yok.",
-'k70':"Yan yana duran iki alçak toprak kabir ön planda; arkalarından geçen toprak yolun BOŞ bir yerinden nur yükseliyor, kabirlerin kenarlarını aydınlatıyor. İnsan yok, gölge yok.",
+'k70':"Ön planda yan yana iki alçak toprak kabir, ikisi de ışıksız ve sade. Onlardan ayrı, arkadaki toprak yolun boş bir yerinden nur yükseliyor ve yolu aydınlatıyor. İnsan yok, gölge yok.",
 'k73':"Eski, sade, iki kefeli bir terazi yakın planda: bir kefede küçücük koyu bir taş var ve o kefe iyice aşağı inmiş; öbür kefede kocaman ama hafif bir hurma yaprağı demeti yukarıda kalmış. Arkada sade kâğıt tepeler.",
 'k74':"Temizlik için hazırlanmış sade bir köşe: toprak ibrik, yanında içi berrak su dolu toprak bir leğen ve katlanmış temiz bir bez. Suyun üstünde güneş parıltısı. İnsan yok.",
 'k75':"Yan yana iki kerpiç ev; ortak duvarlarından toprağa kadar inen derin bir çatlak iki evi birbirinden ayırmış. Bir ev sıcak turuncu, öbürü soğuk zeytin yeşili. İnsan yok.",
-'k77':"Yemyeşil, taze yapraklı büyük bir hurma ağacı ön planda; ağacın yanındaki BOŞ toprak yerden nur yükseliyor ve yaprakların altını aydınlatıyor. İnsan ve el yok, dal havada durmuyor.",
+'k77':"Ön planda solda yemyeşil, taze yapraklı büyük bir hurma ağacı; sağda, ağaçtan ayrı boş düzlükten alçak ve geniş bir nur yükseliyor, yaprakların altını sıcak ışıkla aydınlatıyor. Gökyüzü sade ve ışıksız, yukarıdan inen ışık yok. İnsan ve el yok.",
 'k78':"Yan yana iki alçak toprak kabir, yakın-orta plan; her birinin üstünde toprağa konmuş birer taze, yemyeşil yarım hurma dalı var. Sıcak ikindi ışığı, uzun gölgeler. İnsan ve el yok.",
 'k80':"Aynı iki kabir çok uzaktan, gün batımında: küçük iki tümsek ve üstlerindeki yeşil dallar, çevrede geniş boş arazi, turuncu-krem büyük gökyüzü. İnsan yok, sakin ve merhametli bir hava.",
-'k83':"Akşamüstü yeni kapanmış alçak bir kabrin başında ayakta duran beş-altı sahabe, tam arkadan, elleri dua için önlerinde (eller görünmüyor). Önlerindeki BOŞ yerden nur yükselip kıyafetlerini aydınlatıyor. Nurun içinde kimse yok.",
+'k83':"Akşamüstü yan yana tek sıra hâlinde ayakta duran beş sahabe, TAM arkadan, hepsi ileri bakıyor. Önlerinde uzakta yeni kapanmış, alçak, IŞIKSIZ bir toprak kabir var. Kabrin sağ yanındaki boş düzlükten alçak ve geniş bir nur yükseliyor. Nurun içinde kimse yok.",
 }
 F=[(Y+KER,['k00','k07','k09','k10','k11','k12','k13','k14','k88','k90']),
 (Y,['k08','k15','k16','k20','k22','k23','k25','k26','k27','k28']),
