@@ -1,9 +1,10 @@
 # Nur Yolu — Özel: Kabirde İlk Gece (v4, 1 Ocak 2027)
 
-Durum: METİN ONAYI BEKLİYOR. Görsel promptu, ses ve render yok.
+Durum: ONAYLANDI, ÜRETİMDE (kullanıcı 1 Ocak 2027 02:08 "tamam başla").
 v2: iki denetim raporu (7,8/10 ve 7/10, ikisi de "ÖNCE DÜZELT") asıl kaynaklarla karşılaştırıldı, metin düzeltildi. v1 git geçmişinde.
 v3: dil, seslendirme-dili kuralına göre temizlendi (ortak-hafiza hafiza/topics/seslendirme-dili.md). Bilgi ve alıntılar v2 ile aynı.
 v4: son cümle eklendi (kullanıcı): "En doğrusunu Allah celle celâlühû bilir."
+v4 düzeltme: Mü'minûn 99-100 cümlesinde "kişiden" yerine "inkârcıdan".
 Parantez içindeki kaynaklar seslendirilmez, ekranda yazılır.
 
 Başlık önerisi: **Kabirde İlk Gece: Üç Soru ve Bir Soru Daha**
@@ -50,7 +51,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 **ANLATICI:** Ailesi ağlayarak döndü. Arabası da telefonu da dünyada kaldı. Kerem'in yanında artık yalnız yaptıkları vardı.
 
-**ANLATICI:** Üstelik geri dönüp bir şey ekleyemezdi. Kur'an, ölüm gelince "Rabbim, beni geri gönder" diye yalvaran kişiden söz eder. Dönüş yoktur. Diriltilecekleri güne kadar önlerinde bir engel vardır. Kur'an'daki adıyla berzah. (Mü'minûn 23:99–100)
+**ANLATICI:** Üstelik geri dönüp bir şey ekleyemezdi. Kur'an, ölüm gelince "Rabbim, beni geri gönder" diye yalvaran inkârcıdan söz eder. Dönüş yoktur. Diriltilecekleri güne kadar önlerinde bir engel vardır. Kur'an'daki adıyla berzah. (Mü'minûn 23:99–100)
 
 ### 5. Ayak sesleri
 **ANLATICI:** Hz. Osman bir kabrin başında durunca, sakalı ıslanıncaya kadar ağlardı. Sebebini sordular. Efendimiz'den şunu duyduğunu söyledi:
@@ -200,7 +201,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 | Defin sonrası dua | Ebû Dâvûd 3221 | Sahih (iki rapor da onayladı) |
 | Dört şeyden sığınma | Müslim 588 (Mesâcid 128) | Sahih |
 | İbrâhim 27 | Diyanet meali; Buhârî 1369, Müslim 2871 | Meal lafzı düzeltildi: "sabit BİR sözle" |
-| Berzah | Mü'minûn 23:99–100 | Anlatıcı özeti, meal alıntısı değil. Diyanet meali seslendirmeden önce açılıp karşılaştırılacak |
+| Berzah | Mü'minûn 23:99–100 | Anlatıcı özeti, meal alıntısı değil. Diyanet mealiyle karşılaştırıldı, özet uygun; âyet inkârcılardan söz ettiği için cümleye "inkârcı" yazıldı |
 
 ## RAPORLARDAN ALINMAYANLAR
 - "Kabir ziyareti ahireti hatırlatır" eki: rapor Müslim, Cenâiz 106 demiş; bu lafız Tirmizî, Cenâiz 60'ta. Metne konmadı.

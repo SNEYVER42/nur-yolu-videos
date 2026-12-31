@@ -1,0 +1,366 @@
+{
+ "ad": "ozel-kabir",
+ "model": "eleven_v4",
+ "parcalar": [
+  {
+   "ses": "anlatici",
+   "metin": "Son kürek toprak da atıldı. Yakınları geri dönüyor.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz haber veriyor: Kabre konulan kişi, uzaklaşan o ayak seslerini işitir. Sonra iki melek gelir. Ve sorular başlar.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kabirde ilk gece ne olur? Üç soruyu çoğumuz biliriz. Ama hadiste bir soru daha var.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kerem gerçek biri değil, bir örnek. Ama sabahı hepimize tanıdık gelecek.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İşe geç kalmıştı. Telefonunda cevap bekleyen on yedi mesaj vardı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Annesi aramıştı. \"Akşam ararım\" dedi. Bir borcu vardı. \"Ay başında veririm\" dedi. Ezan okundu. \"Eve gidince kılarım\" dedi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Akşam olmadı.",
+   "bosluk": 2.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Yatağın çevresindekiler yalnız sustuğunu gördü. O anın görünmeyen bir tarafı var.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Berâ bin Âzib'in uzun rivayetinde, Efendimiz bir müminin son anını anlatır. Yüzleri güneş gibi parlayan melekler gelir. Yanlarında cennetten bir kefen ve güzel koku vardır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ölüm meleği başucuna oturur. Ruh, su kabının ağzından süzülen bir damla gibi çıkar.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kerem'in son anı nasıldı? Bunu yalnız Allah bilir.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ertesi gün Kerem'i omuzlarda taşıdılar. Efendimiz bu yolu şöyle anlatır:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ölünün ardından üç şey gider: ailesi, malı ve ameli. İkisi geri döner, biri onunla kalır. Ailesi ve malı döner, ameli kalır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ailesi ağlayarak döndü. Arabası da telefonu da dünyada kaldı. Kerem'in yanında artık yalnız yaptıkları vardı.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Üstelik geri dönüp bir şey ekleyemezdi. Kur'an, ölüm gelince \"Rabbim, beni geri gönder\" diye yalvaran inkârcıdan söz eder. Dönüş yoktur. Diriltilecekleri güne kadar önlerinde bir engel vardır. Kur'an'daki adıyla berzah.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Hz. Osman bir kabrin başında durunca, sakalı ıslanıncaya kadar ağlardı. Sebebini sordular. Efendimiz'den şunu duyduğunu söyledi:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Kabir, ahiret duraklarının ilkidir. Kişi ondan kurtulursa sonrası daha kolaydır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki bu ilk durakta ne olur?",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Kul kabrine konulup yakınları dönüp gittiğinde, onların ayak seslerini işitir. O sırada yanına iki melek gelir ve onu oturturlar.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ayak sesleri kesildi.",
+   "bosluk": 4.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Birinci soru.",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Rabbin kim?",
+   "bosluk": 2.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mümin cevap verir: \"Rabbim Allah'tır.\"",
+   "bosluk": 0.9
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İkinci soru.",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Dinin ne?",
+   "bosluk": 2.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "\"Dinim İslam'dır.\"",
+   "bosluk": 0.9
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Üçüncü soru.",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Size gönderilen bu zat kimdir?",
+   "bosluk": 2.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "\"O, Allah'ın elçisidir.\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Çoğumuz burada bittiğini sanırız. Bitmez. Melekler bir şey daha sorar:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Bunu nereden biliyorsun?",
+   "bosluk": 3.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mümin şöyle der:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Allah'ın kitabını okudum. Ona inandım ve onu doğruladım.",
+   "bosluk": 2.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bir de cevap veremeyen var. Buhârî'deki hadiste bu kişi, inkâr eden ya da münafık diye geçer. Ona Efendimiz sorulur. Şöyle der:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Bilmiyorum. İnsanların söylediğini ben de söylüyordum.",
+   "bosluk": 3.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "\"İnsanların söylediğini ben de söylüyordum.\"",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki biz neye, neden inandığımızı kendimize hiç sorduk mu?",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Mümin cevabını verince gökten bir ses gelir:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Kulum doğru söyledi.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ona cennetten bir kapı açılır. Kabri, gözünün görebildiği yere kadar genişler.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O anda onu ayakta tutan kim? Kur'an bildiriyor:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Allah, iman edenleri hem dünya hayatında hem de ahirette sabit bir sözle sağlamlaştırır.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sahih hadisler bu âyeti kabirdeki sorguyla açıklar.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sonra o geniş kabre biri gelir. Yüzü güzel, elbisesi güzel, kokusu güzeldir. Mümin ona kim olduğunu sorar.",
+   "bosluk": 2.0
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ben senin salih amelinim.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Belki kimsenin görmediği bir sadaka. Belki affettiği bir kırgınlık.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İnkâr edenin kabri ise daralır. Ona da biri gelir. Ama yüzü çirkindir. \"Ben senin kötü amelinim\" der.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz bunları anlatırken, bir kabrin başında oturuyordu. Yanındakilere iki ya da üç kez şöyle dedi:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Kabir azabından Allah'a sığının.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Her sabah ve her akşam, kişiye kıyamette gideceği yer gösterilir. Diriltileceği güne kadar.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Peki kabirde azaba sebep olan şeyler, hep bildiğimiz büyük suçlar mı?",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz bir gün iki kabrin yanından geçti. İkisinin de azap gördüğünü söyledi.",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Büyük bir şey yüzünden azap görmüyorlar.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Sonra ekledi:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Evet, aslında büyüktür.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "İnsanların küçük gördüğü, Allah katında büyük olan iki şey. Biri, üzerine idrar bulaşmasından sakınmıyordu. Diğeri, insanların arasını bozmak için laf taşıyordu.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Laf taşımak bugün daha da kolay. Bazen bir ekran görüntüsü yetiyor.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz oradan öylece geçip gitmedi. Yaş bir hurma dalı istedi. İkiye böldü, her kabre birini koydu. Sebebini sordular.",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Bunlar kurumadıkça, azaplarının hafifletilmesi umulur.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Adlarını bilmiyoruz. Efendimiz onların azabı hafiflesin istedi.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Ölen kişi için geride yapılabilecek bir şey kalır mı? Kalır.",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "İnsan ölünce ameli kesilir. Üç şey bundan ayrıdır: devam eden sadaka, faydalanılan ilim ve kendisine dua eden hayırlı evlat.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Efendimiz bir ölü defnedilince hemen ayrılmazdı. Kabrin başında durur, şöyle derdi:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Kardeşiniz için bağışlanma dileyin. Allah'tan ona sebat isteyin. Çünkü o şu anda sorguya çekiliyor.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kendimiz için de bir dua öğretti. Namazın sonunda, selamdan önce okunur:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Allah'ım! Cehennem azabından, kabir azabından, hayatın ve ölümün fitnesinden, Mesih Deccâl'in fitnesinden sana sığınırım.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Birkaç saniye sürer. Bu akşamki namazda okuyabilirsin.",
+   "bosluk": 1.0
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kerem'in hikâyesi burada bitiyor. Bizimki sürüyor.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "O on yedi mesaj bekleyebilir. Ama anneni bugün arayabilirsin. Borcunu bugün gönderebilirsin. Ezan okununca kalkabilirsin.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Kerem için akşam olmadı. Senin için hâlâ vakit var.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "Bugün ertelediğin hangi işi yapacaksın? Yorumlara yaz.",
+   "bosluk": 0.5
+  },
+  {
+   "ses": "anlatici",
+   "metin": "En doğrusunu Allah celle celâlühû bilir.",
+   "bosluk": 1.0
+  }
+ ]
+}
