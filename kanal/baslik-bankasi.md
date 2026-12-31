@@ -69,3 +69,16 @@ Kaynak: Amel Defterin kanalı incelemesi (ahiret/kıyamet/kabir ve "Sakın...!" 
 | 12 | Sırat köprüsü | Sırat'ı Nasıl Geçeceksin? | Buhârî 7439; Müslim 183 |
 
 Başlık kalıpları: "Bu ...'e Sakın ...!", "... Biliyorsun, Peki ...?", ikinci tekil ("Seni ..."). Sonda yorum yazdıran tek cümle. Abartı ve korku dili Nur Yolu ölçüsünde kalır.
+
+## Sabah dua konuları (31.12.2026; kullanıcı "dua konularını artıralım" önerisini onayladı, konu seçimi bekleniyor; üretim yok)
+
+| # | Dua | Başlık önerisi | Kaynak (internetten kontrol edildi) |
+|---|---|---|---|
+| D1 | Evden çıkma duası | Evden Çıkarken Bu Cümleyi Söyleyene Ne Denir? | Ebû Dâvûd, Edeb 103; Tirmizî, Deavât 34 |
+| D2 | Seyyidü'l-istiğfar | Akşama Çıkmadan Ölürse Cennetlik Olan Kim? | Buhârî 6306 |
+| D3 | Hz. Cüveyriye'ye öğretilen tesbih | Saatlerce Zikirden Ağır Gelen Dört Cümle | Müslim 2726 |
+| D4 | Hz. Yûnus'un duası | Balığın Karnında Edilen Dua | Enbiyâ 87; Tirmizî 3505 |
+| D5 | Keder ve borçtan sığınma | Peygamberimiz Borçtan Nasıl Sığınırdı? | Buhârî 6369 |
+
+- D4 âyettir: Arapçası okunmaz, yalnız ekranda yazılır (tilavet kararı).
+- D5'te Ebû Ümâme rivayeti ("borcunu öder" vaadi) kullanılmaz; Buhârî metni vaat içermez.
