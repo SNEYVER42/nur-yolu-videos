@@ -1,7 +1,7 @@
 # Kabirde İlk Gece: Yapım Planı (1 Ocak 2027)
 
-Durum: ONAY BEKLİYOR. Üç dış yapım planı, kendi kurallarımız ve metin v4 birleştirildi. Ses, görsel, klip ve render yok.
-Metnin 2. kaynak denetimi henüz gelmedi. Metin değişirse sahne tablosu yeniden hesaplanır.
+Durum: ONAYLANDI (1 Ocak 2027 02:08), ÜRETİMDE. Üç dış yapım planı, kendi kurallarımız ve metin v4 birleştirildi.
+Ses üretildi: gerçek süre 7:09. Gerçek sahne zamanları: yatay/ozel-kabir/sahneler.json. Promptlar: yatay/ozel-kabir/promptlar.html.
 
 ## 1. Kararlar
 

@@ -1,0 +1,21 @@
+Bir YouTube belgeseli için 4 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında belgesel resmi; görünür ama ince fırça dokusu, zengin ayrıntı, doğal malzeme. Yatay 16:9. Renkler: koyu gece laciverdi, toprak kahvesi, sıcak amber ve krem. Işık yumuşak ve yönlü; gölgeler derin ama içindeki ayrıntı seçilir, görsel simsiyah olmaz. Ana öğe net ve büyük, televizyondan uzaktan bakınca hemen anlaşılır. Aynı dünyanın parçası gibi dursunlar.
+
+HAVA: Ağırbaşlı, sessiz, düşündüren ve ümit veren. Korku filmi görünümü yok.
+
+KESİN YASAK: Ceset, kefenli beden, tabut içi, iskelet, kan, böcek, çürüme, hayalet, melek, kanatlı varlık, insan biçiminde ışık, ışık topu, hale, siluet biçiminde duman. Peygamber çizilmez. Kadın yüzü gösterilmez; kadınlar kapalı ve sade giyimli. Görselde hiçbir yazı, harf, rakam, plaka, logo ya da filigran yok; telefon ekranlarında okunabilir hiçbir şey yok.
+
+ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
+
+GÖRSELLER:
+
+k92) Yakın plan: bir erkeğin eli krem renkli zarfı başka bir erkeğin açık avucuna uzatıyor. Arkada sıcak, bulanık bir dükkân önü. Yüz yok, para görünmüyor.
+
+k93) Kapı eşiğinde yalnız ayaklar ve eller: bir erkek eğilmiş siyah ayakkabısını giyiyor, açık kapıdan içeri amber akşam ışığı doluyor. Yüz kadraj dışında.
+
+k94) Sade bir oda, pencere ardına kadar açık; tül perdeler hafif kıpırdıyor, güçlü ve temiz sabah güneşi bütün odaya doluyor, zeminde uzun ışık alanları var. Ön planda bulanık perde, ortada pencere, arkada aydınlık gökyüzü; derinlik belirgin. İnsan yok.
+
+kapak-b) Kapak görseli: yere çok yakın kamera, ön planda taze kahverengi toprakta büyük ve net ayakkabı izleri; izler sağa kıvrılan boş bir toprak yolda uzaklaşıyor. Ufukta alçalan güneşin amber ışığı izlerin kenarlarını parlatıyor, gökyüzü koyu lacivert. Sol üst bölge sade ve koyu, sağ alt köşe boş ve koyu. İnsan, ayak, bina, mezar taşı yok.
+
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.

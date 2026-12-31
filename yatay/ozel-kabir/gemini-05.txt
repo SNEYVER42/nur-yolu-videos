@@ -1,0 +1,33 @@
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında belgesel resmi; görünür ama ince fırça dokusu, zengin ayrıntı, doğal malzeme. Yatay 16:9. Renkler: koyu gece laciverdi, toprak kahvesi, sıcak amber ve krem. Işık yumuşak ve yönlü; gölgeler derin ama içindeki ayrıntı seçilir, görsel simsiyah olmaz. Ana öğe net ve büyük, televizyondan uzaktan bakınca hemen anlaşılır. Aynı dünyanın parçası gibi dursunlar.
+
+HAVA: Ağırbaşlı, sessiz, düşündüren ve ümit veren. Korku filmi görünümü yok.
+
+KESİN YASAK: Ceset, kefenli beden, tabut içi, iskelet, kan, böcek, çürüme, hayalet, melek, kanatlı varlık, insan biçiminde ışık, ışık topu, hale, siluet biçiminde duman. Peygamber çizilmez. Kadın yüzü gösterilmez; kadınlar kapalı ve sade giyimli. Görselde hiçbir yazı, harf, rakam, plaka, logo ya da filigran yok; telefon ekranlarında okunabilir hiçbir şey yok.
+
+ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
+
+GÖRSELLER:
+
+k50) Büyük bir şehir meydanında akıp giden, hareketten bulanıklaşmış kalabalık; tam ortada kımıldamadan duran tek bir erkek, tam arkadan görünüyor, kahverengi paltolu. Kalabalık soğuk gri, ortadaki kişi net. Tabela ve yüz yok.
+
+k51) Gece, yüksek bir katın penceresi: camda aşağıdaki şehrin bulanık ışıkları ve cama yaslanmış bir erkek elinin yakın planı. Camda çok silik, yüzü seçilmeyen bir yansıma. Düşünceli bir hava.
+
+k62) Gece, eski ve sessiz bir mahalle sokağı: ahşap bir ev kapısının eşiğine bırakılmış bez torba, içinden taze ekmek görünüyor. Uzaktaki sokak lambasının sıcak ışığı yalnız kapının önünü aydınlatıyor. İnsan yok.
+
+k63) Yakın plan: iki erkek elinin samimi tokalaşması; biri yaşlı, biri genç eli. Kollar sade kahverengi ve gri. Arkada sıcak, bulanık ikindi ışığı. Yüz yok.
+
+k76) Karanlık odada bir elin tuttuğu telefon; ekranda üst üste duran boş, yazısız mesaj baloncukları parlıyor, soğuk ışık parmaklara vuruyor. Çevre koyu lacivert. Yüz yok.
+
+k81) Gece, tepeden görünen sessiz bir mahalle; bütün evler karanlık, yalnız bir evin tek penceresi sıcak ışıkla yanıyor. Lacivert gökyüzü, birkaç yıldız. İnsan yok.
+
+k85) Sade bir odada yere serilmiş, desensiz sayılacak kadar sade lacivert-krem bir seccade; pencereden giren sıcak akşam ışığı üstüne düşüyor. Havada ince tozlar. İnsan yok.
+
+k87) Sade bir odada seccade üstünde, namazın oturuşunda duran bir erkek; kamera tam arkasında, yüzü hiç görünmüyor. Üstünde bej düz bir gömlek, başında takke. Önündeki duvara yumuşak lamba ışığı düşüyor.
+
+k89) Güne uyanan bir Türk mahallesi: kırmızı kiremitli çatılar, açılan bir pencere, balkonda çiçekler, sokağa düşen ilk sıcak güneş ışığı. Geniş açı, huzurlu. Tabela ve yazı yok.
+
+k91) Yakın plan: yaşlı bir kadının kırışık elleri eski, sade bir telefonu tutuyor; kucağında örgüsü, kolunda bol, sade çiçekli kumaş. Pencereden sıcak gün ışığı. Yüz ve saç görünmüyor.
+
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.

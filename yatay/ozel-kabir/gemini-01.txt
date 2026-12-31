@@ -1,0 +1,37 @@
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında belgesel resmi; görünür ama ince fırça dokusu, zengin ayrıntı, doğal malzeme. Yatay 16:9. Renkler: koyu gece laciverdi, toprak kahvesi, sıcak amber ve krem. Işık yumuşak ve yönlü; gölgeler derin ama içindeki ayrıntı seçilir, görsel simsiyah olmaz. Ana öğe net ve büyük, televizyondan uzaktan bakınca hemen anlaşılır. Aynı dünyanın parçası gibi dursunlar.
+
+HAVA: Ağırbaşlı, sessiz, düşündüren ve ümit veren. Korku filmi görünümü yok.
+
+KESİN YASAK: Ceset, kefenli beden, tabut içi, iskelet, kan, böcek, çürüme, hayalet, melek, kanatlı varlık, insan biçiminde ışık, ışık topu, hale, siluet biçiminde duman. Peygamber çizilmez. Kadın yüzü gösterilmez; kadınlar kapalı ve sade giyimli. Görselde hiçbir yazı, harf, rakam, plaka, logo ya da filigran yok; telefon ekranlarında okunabilir hiçbir şey yok.
+
+KEREM (adı geçen her görselde AYNI kişi): 35 yaşında, sıradan bir Türk erkeği; kısa koyu kahverengi saç, kısa düzgün koyu sakal, buğday ten, orta yapılı; üstünde koyu lacivert düz kumaş ceket, içinde açık gri düz gömlek (kravatsız), altında koyu gri pantolon, siyah sade ayakkabı. Yüzü, saçı, sakalı ve kıyafeti hiçbir görselde değişmez.
+
+EŞYA (hep aynı): Kerem'in telefonu siyah, ince, kılıfsız. Evdeki masa koyu ceviz ahşap, düz ve sade; üstünde ince belli bir çay bardağı.
+
+ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
+
+GÖRSELLER:
+
+k00) Kerem'in referans görseli: sade, düz koyu gri zemin önünde, belden yukarısı, kameraya dönük, sakin ve biraz yorgun ifade. Yumuşak ön ışık, yüz ve kıyafet net. Sonraki görsellerde bu kişi aynen kullanılacak.
+
+k07) Kerem sabah evinin kapısından telaşla çıkıyor; bir eli kapı kolunda, öbür elinde telefonu. Yüzü yandan-önden net görünüyor, geç kalmış bir ifade. Arkada sade bir ev girişi, soğuk gri sabah ışığı.
+
+k09) Kerem eski bir apartmanın merdivenlerinden hızla iniyor; geniş açı, alttan bakış, ceketi hafif savrulmuş. Merdiven penceresinden soğuk sabah ışığı giriyor.
+
+k10) Çok yakın plan: Kerem'in iki eli telefonu tutuyor; ekran soğuk mavi-beyaz parlıyor, üst üste binmiş boş bildirim baloncukları var, hiçbirinde yazı ya da rakam yok. Arka planda bulanık sabah trafiği. Ekranın sağ üstünde boş, sade bir alan kalsın.
+
+k11) Yakın plan, sabit: Kerem'in sağ eli telefonu dik tutuyor, ekranda yumuşak yeşil-beyaz bir gelen arama ışığı var, yazı yok. Başparmağı telefonun yan tuşunun hemen yanında. Lacivert ceketin kolu görünüyor, yüz yok. Arkada bulanık gri sabah.
+
+k12) Yakın plan: Kerem'in eli krem renkli kapalı bir zarfı ahşap çekmeceye bırakıyor; çekmece yarı açık. Yandan gelen soğuk gün ışığı. Yüz yok.
+
+k13) Kerem bir ofis masasında yandan, başını ekrana eğmiş çalışıyor. Yanındaki büyük pencereden sıcak ikindi ışığı ve uzakta bulanık bir şehir silueti giriyor. Pencere ışığı onun üstüne düşmüş, o fark etmiyor.
+
+k14) Akşam karanlığında boş ve sessiz bir ev odası. Koyu ceviz masanın ortasında siyah telefon duruyor, ekranı soğuk mavi-beyaz parlıyor ama üstünde hiçbir şey okunmuyor. Yanında yarım kalmış ince belli çay bardağı. Arkada koyu pencere ve uzak, bulanık şehir ışıkları. İnsan yok.
+
+k88) k14'teki aynı ceviz masa, bu kez sabahın ilk soluk ışığında: telefonun ekranı sönmüş, çay bardağı boş, sandalye masaya yaslanmış. Farklı açıdan, biraz yukarıdan. İnsan yok, sessizlik hissi.
+
+k90) Aynı ceviz masada ekranı aşağı gelecek şekilde ters çevrilmiş siyah telefon, yanında buharı tüten taze bir çay. Sıcak sabah güneşi masaya vuruyor. Yakın plan, huzurlu.
+
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.

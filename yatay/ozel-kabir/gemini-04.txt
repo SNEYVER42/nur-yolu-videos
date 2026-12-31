@@ -1,0 +1,33 @@
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında belgesel resmi; görünür ama ince fırça dokusu, zengin ayrıntı, doğal malzeme. Yatay 16:9. Renkler: koyu gece laciverdi, toprak kahvesi, sıcak amber ve krem. Işık yumuşak ve yönlü; gölgeler derin ama içindeki ayrıntı seçilir, görsel simsiyah olmaz. Ana öğe net ve büyük, televizyondan uzaktan bakınca hemen anlaşılır. Aynı dünyanın parçası gibi dursunlar.
+
+HAVA: Ağırbaşlı, sessiz, düşündüren ve ümit veren. Korku filmi görünümü yok.
+
+KESİN YASAK: Ceset, kefenli beden, tabut içi, iskelet, kan, böcek, çürüme, hayalet, melek, kanatlı varlık, insan biçiminde ışık, ışık topu, hale, siluet biçiminde duman. Peygamber çizilmez. Kadın yüzü gösterilmez; kadınlar kapalı ve sade giyimli. Görselde hiçbir yazı, harf, rakam, plaka, logo ya da filigran yok; telefon ekranlarında okunabilir hiçbir şey yok.
+
+ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
+
+GÖRSELLER:
+
+k54) Koyu toprak bir duvarda açılmış kemersiz, sade bir aralık; aralığın ötesinde sabah ışığında yemyeşil bir vadi, ince bir su ve ağaçlar görünüyor. Işık aralıktan içeri yumuşakça taşıyor. Bina, kapı kanadı, insan yok.
+
+k55) Ön planda iki yanda koyu toprak duvarların kenarı; aralarındaki geniş açıklıktan göz alabildiğine uzanan, hafif sisli, altın ışıklı yeşil bir ova ve uzak tepeler görünüyor. Ferahlık hissi. İnsan, bina, yol yok.
+
+k59) Aydınlık, geniş bir çayırın içinden ufka uzanan ince toprak patika; iki yanda alçak çiçekler, ileride altın sabah sisi. Ön planda bulanık otlar, ortada patika, arkada ışıklı ufuk; derinlik belirgin. Patikada kimse yok.
+
+k60) Sade taş bir odanın açık kapı eşiği; dışarıdan içeriye sıcak, yumuşak gün ışığı düşüyor, eşikte ve zeminde uzun ışık alanı var. Kapıda ve odada kimse yok, gölge de yok.
+
+k18) Bulutların üstünden görünen gün doğumu: ufukta doğan güneş, altın ve krem ışık tabakaları, sonsuz sakin gökyüzü. Figür, kanat, ışık huzmesi, insan biçiminde bulut yok.
+
+k19) Taş bir sedirin üstünde özenle katlanmış, tertemiz, sade beyaz bir kumaş; yanında birkaç taze beyaz çiçek ve küçük yeşil yaprak. Yumuşak altın sabah ışığı. İnsan ve beden biçimi yok, kumaş düz katlı.
+
+k21) Çok yakın plan: eğik duran sade toprak bir testinin ağzı; kenarında büyümüş, altın ışığı yansıtan tek berrak su damlası düşmek üzere. Arka plan koyu, sıcak ve bulanık. El yok.
+
+k56) Tek başına duran büyük, yaşlı ve sağlam bir ağaç; toprağın altındaki geniş, derin kökleri kesit gibi görünüyor, dalları göğe yayılmış. Sabah ışığı. Üstte açık gökyüzü, altta kökler ve toprak katmanları.
+
+k46) Gece, sade bir oda: ahşap rahlenin üstünde koyu yeşil deri ciltli, kapalı bir Kur'an-ı Kerim; kapağında yazı ve süs yok. Yandan sıcak bir lamba ışığı düşüyor. Saygılı ve sakin bir hava, insan yok.
+
+k96) Çok geniş, sade bir sabah göğü: altta ince, koyu bir tepe çizgisi, üstte krem ve açık maviye dönen temiz gökyüzü, birkaç ince bulut. Kadrajın büyük bölümü boş gökyüzü. Kuş, insan, bina yok.
+
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.

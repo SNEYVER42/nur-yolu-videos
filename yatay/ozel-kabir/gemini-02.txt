@@ -1,0 +1,33 @@
+Bir YouTube belgeseli için 10 ayrı görsel üretmeni istiyorum. Her madde AYRI bir görsel olacak; kolaj, panel ya da bölünmüş kare yapma. Hepsi aynı tarzda ve aynı kurallara uygun olsun.
+
+ORTAK TARZ: Sinematik, gerçekçi yağlı boya tarzında belgesel resmi; görünür ama ince fırça dokusu, zengin ayrıntı, doğal malzeme. Yatay 16:9. Renkler: koyu gece laciverdi, toprak kahvesi, sıcak amber ve krem. Işık yumuşak ve yönlü; gölgeler derin ama içindeki ayrıntı seçilir, görsel simsiyah olmaz. Ana öğe net ve büyük, televizyondan uzaktan bakınca hemen anlaşılır. Aynı dünyanın parçası gibi dursunlar.
+
+HAVA: Ağırbaşlı, sessiz, düşündüren ve ümit veren. Korku filmi görünümü yok.
+
+KESİN YASAK: Ceset, kefenli beden, tabut içi, iskelet, kan, böcek, çürüme, hayalet, melek, kanatlı varlık, insan biçiminde ışık, ışık topu, hale, siluet biçiminde duman. Peygamber çizilmez. Kadın yüzü gösterilmez; kadınlar kapalı ve sade giyimli. Görselde hiçbir yazı, harf, rakam, plaka, logo ya da filigran yok; telefon ekranlarında okunabilir hiçbir şey yok.
+
+ÇÖZÜNÜRLÜK: Her görseli en yüksek çözünürlükte (en az 2688x1512) üret; küçültme, sıkıştırma yapma.
+
+GÖRSELLER:
+
+k08) Sabah mutfağı: tezgâhta yarım bırakılmış ince belli bir çay ve ısırılmış bir dilim ekmek; arkada sandalyenin arkasına asılı koyu lacivert ceketi çekip alan bir erkek eli. Soğuk sabah ışığı, yüz yok.
+
+k15) Yarı açık bir oda kapısının eşiğinden bakış: içeride yan yana duran üç yakın, tam arkadan görünüyor, başları öne eğik; bir kadın kapalı ve sade giyimli, o da arkadan. Neye baktıkları görünmüyor, yatak kadrajda yok. Pencereden soluk akşam ışığı.
+
+k16) Yakın plan: hafif esintiyle içeri dolan ince beyaz tül perde; arkasında soluk altın akşam ışığı. Oda boş ve sessiz.
+
+k20) Akşamüstü sade bir oda: pencerenin yanında, duvar dibinde tek başına duran boş ahşap bir sandalye. Işık sandalyenin yanındaki boş zemine düşüyor. Ön planda bulanık bir perde kenarı, ortada sandalye, arkada pencere; katmanlar belirgin. İnsan yok, yatak yok.
+
+k22) Geniş, sakin bir akşam göğü: alçak bulutların altı son güneşle amber, üstü lacivert. Altta ince, koyu bir ufuk çizgisi. İnsan ve bina yok.
+
+k23) İki yanı selvi ağaçlı bir mezarlık yolunda yürüyen kalabalık bir erkek cemaati; çok uzaktan ve tam arkadan. Omuzlarda yeşil örtülü sade bir tabut uzakta küçük görünüyor. Sabah sisi, yumuşak ışık. Yüz yok.
+
+k25) Bir ev kapısının önünde, paspasın çevresinde yan yana dizilmiş çok sayıda farklı ayakkabı: erkek, kadın ve çocuk ayakkabıları. Kapı aralık, içeriden sıcak ışık sızıyor. İnsan yok.
+
+k26) Yağmur sonrası ıslak bir sokakta park etmiş koyu gri, sade bir otomobil; plakası görünmüyor. Yan camdan boş sürücü koltuğu ve yolcu koltuğunda ekranı sönük siyah telefon seçiliyor. Alacakaranlık, insan yok.
+
+k27) Uçsuz bucaksız sade bir arazide tek başına uzanan toprak yol, ufka doğru incelerek gidiyor. Ufukta ince sıcak bir ışık çizgisi. İnsan, araç, bina yok.
+
+k28) Kalın, eski, kapalı bir ahşap kapı; demir kulpu ve kilidi var, altından ince bir ışık çizgisi sızıyor. Kapı tam karşıdan, çevresi taş duvar. Ön planda taş zemin, ortada kapı, yanlarda gölgeli duvar; derinlik belirgin.
+
+Görselleri yukarıdaki numara sırasıyla, tek tek ver.
