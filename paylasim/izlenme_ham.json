@@ -434,7 +434,7 @@
 "u": "2026-12-31T03:33:03.015Z"
 }
 ],
-"plan_zaman": "2026-12-31T07:00+03:00",
+"plan_zaman": "2026-12-31T09:39+03:00",
 "plan": [
 {
 "d": "sent",
@@ -444,6 +444,15 @@
 "m": "Peygamber Efendimiz, annesi Hz. Âmine'nin gördüğünü yıllar sonra bir cümleyle an",
 "f": "7725223832608443655",
 "t": "2026-12-31T01:14+03:00"
+},
+{
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Herkes uyurken kalkıp abdest alan, günün ilk işini namazla yapan için Efendimiz'",
+"f": "GUn8zlbmGvg",
+"t": "2026-12-31T09:00+03:00"
 }
 ],
 "profil": {
