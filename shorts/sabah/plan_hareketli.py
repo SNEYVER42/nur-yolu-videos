@@ -16,6 +16,7 @@ def lam(x, y): return {"lamba": [x, y]}
 def yil(y): return {"yildiz": y}
 def blt(u, k=1.4): return {"ufuk": u, "bulut": k}
 K = {"kumas": 1}
+N = {"nefes": 1}  # S19'dan sonra: "kay": 50 ve her insanlı çekimde N; ayrıca nur, zerre, yagmur, sis, buhar, tac (tools/hareket.py başı)
 C = (.5, .5)
 V = {
  "s11-son-giren": dict(dongu=1, baslik=["CENNETE EN SON", "GİREN ADAM"], kaynak=("Buhârî, 6571", [2, 3]), yorum=["ALLAH'IM BİZİ", "CENNETİNE AL"], ic={1: [0, 0, 1, .775], 5: [0, 0, 1, .77]},
@@ -91,7 +92,7 @@ for ad, v in V.items():
     parca = [{"metin": " ".join(w["text"] for w in W[a:b])} for a, b in zip(ix, ix[1:] + [len(W)])]
     sah = []
     for i, (t, no, f0, f1, z, e) in enumerate(v["s"]):
-        s = {"parca": i, "tip": "canli", "dosya": f"{ad[:3]}-{no:02d}", "f0": f0, "f1": f1, "z": z, "kay": round((38 if i % 2 else -38) / max(z) ** .3), "etki": e, "gecis": .35 if i and v["s"][i - 1][1] != no else 0, "saat": "bas"}
+        s = {"parca": i, "tip": "canli", "dosya": f"{ad[:3]}-{no:02d}", "f0": f0, "f1": f1, "z": z, "kay": round((v.get("kay", 38) if i % 2 else -v.get("kay", 38)) / max(z) ** .3), "etki": e, "gecis": .35 if i and v["s"][i - 1][1] != no else 0, "saat": "bas"}
         if i in v.get("kesme", []): s["gecis"] = 0  # sert kesme: söz bitmeden sonraki görüntü sızmasın
         if no in v["ic"]: s["ic"] = v["ic"][no]
         if i == 0: s["yazi"] = baslik(v["baslik"], 290)
