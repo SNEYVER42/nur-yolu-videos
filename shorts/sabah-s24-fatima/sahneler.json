@@ -1,6 +1,6 @@
 {
  "tts": "shorts/sabah-s24-fatima/parcalar.json",
- "kuyruk": 0,
+ "kuyruk": 0.8,
  "acilis": 0,
  "fon_kis": 0.55,
  "efekt": [
@@ -63,12 +63,6 @@
    17,
    -0.2,
    "ortam"
-  ],
-  [
-   "tas_yerlestirme",
-   20,
-   -0.2,
-   "ortam"
   ]
  ],
  "sahneler": [
@@ -98,7 +92,7 @@
     "toz": 1
    },
    "gecis": 0,
-   "saat": 0,
+   "saat": "bas",
    "yazi": [
     {
      "metin": "HZ. FÂTIMA",
@@ -113,8 +107,7 @@
      "boy": 83,
      "an": -0.3
     }
-   ],
-   "zref": 1.05
+   ]
   },
   {
    "parca": 1,
@@ -509,7 +502,7 @@
     "nefes": 1,
     "toz": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -534,7 +527,7 @@
     "kumas": 1,
     "yaprak": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -561,7 +554,7 @@
      0.22
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -611,7 +604,7 @@
      0.55
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -641,50 +634,6 @@
      "boy": 121,
      "an": 0.5,
      "renk": "sari"
-    }
-   ]
-  },
-  {
-   "parca": 20,
-   "tip": "canli",
-   "dosya": "s24-01",
-   "f0": [
-    0.5,
-    0.49
-   ],
-   "f1": [
-    0.5,
-    0.5
-   ],
-   "z": [
-    1.01,
-    1.05
-   ],
-   "kay": 46,
-   "etki": {
-    "nefes": 1,
-    "isin": [
-     0.8,
-     0.25
-    ],
-    "toz": 1
-   },
-   "gecis": 0.35,
-   "saat": "son",
-   "zref": 1.05,
-   "yazi": [
-    {
-     "metin": "HZ. FÂTIMA",
-     "y": 290,
-     "boy": 165,
-     "an": 0.45,
-     "renk": "sari"
-    },
-    {
-     "metin": "BABASINDAN NE İSTEDİ?",
-     "y": 496,
-     "boy": 83,
-     "an": 0.45
     }
    ]
   }

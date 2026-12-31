@@ -183,7 +183,7 @@
     ],
     "yildiz": 0.15
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas",
    "yazi": [
     {
@@ -279,7 +279,7 @@
     "nefes": 1,
     "yaprak": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -473,7 +473,7 @@
      0.12
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -496,7 +496,7 @@
    "etki": {
     "nefes": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -523,7 +523,7 @@
      0.25
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -547,7 +547,7 @@
     "nefes": 1,
     "yaprak": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -574,7 +574,7 @@
      0.3
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -624,7 +624,7 @@
      0.6
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {

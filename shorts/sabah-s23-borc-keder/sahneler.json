@@ -199,7 +199,7 @@
      0.55
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas",
    "yazi": [
     {
@@ -595,7 +595,7 @@
    "etki": {
     "nefes": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -622,7 +622,7 @@
      0.34
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -645,7 +645,7 @@
    "etki": {
     "nefes": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -669,7 +669,7 @@
     "nefes": 1,
     "yaprak": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {

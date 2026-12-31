@@ -62,5 +62,6 @@ jobs:
           A="shorts-${{ inputs.ad }}"; K="shorts/${{ inputs.ad }}"
           gh release download "$A" -p hazir.zip -D /tmp; gh release download "$A" -p ses_ham.mp3 -D /tmp || { curl -sSfL -o /tmp/ses_ham.mp3 "$(cat "$K/ses_url.txt")" && gh release upload "$A" /tmp/ses_ham.mp3; }  # ElevenLabs adresinin süresi dolar, ses Release'te kalır
           unzip -oq /tmp/hazir.zip -d "$K/hazir"; cp /tmp/ses_ham.mp3 "$K/"
+          if [ -f "$K/ses_yama.json" ]; then gh release download "$A" -p ses_yama.mp3 -D /tmp || { curl -sSfL -o /tmp/ses_yama.mp3 "$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['url'])" "$K/ses_yama.json")" && gh release upload "$A" /tmp/ses_yama.mp3; }; cp /tmp/ses_yama.mp3 "$K/"; fi
           python3 tools/hareket.py "$K"; python3 tools/dikey.py "$K"; python3 tools/hareket.py "$K" --titreme
           gh release upload "$A" "$K"/cikti/*.mp4 "$K"/cikti/titreme.txt --clobber

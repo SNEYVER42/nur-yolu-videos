@@ -194,7 +194,7 @@
    "etki": {
     "yildiz": 0.5
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -297,7 +297,7 @@
      0.1
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -395,7 +395,7 @@
      0.46
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -423,7 +423,7 @@
      0.4
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -598,7 +598,7 @@
     "yildiz": 0.2,
     "akarsu": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {

@@ -214,7 +214,7 @@
      0.4
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas",
    "yazi": [
     {
@@ -371,7 +371,7 @@
      0.2
     ]
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas",
    "ic": [
     0.03,
@@ -448,7 +448,7 @@
     "tac": 1,
     "yaprak": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -527,7 +527,7 @@
     "nefes": 1,
     "yaprak": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {
@@ -554,7 +554,7 @@
     ],
     "toz": 1
    },
-   "gecis": 0.35,
+   "gecis": 0,
    "saat": "bas"
   },
   {

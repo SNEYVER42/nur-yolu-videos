@@ -7,7 +7,7 @@ Sahne alanları: "dosya": "s13-01" (hazir/ içinde, tools/hazirla.py çıktısı
 "nefes": 1 (baş ve omuz soluk alır), "nur": [x, y] (kenarsız ışık yavaşça güçlenip yumuşar), "zerre": [x, y] (yükselen altın ışık taneleri), "yagmur": 1, "sis": 1 (süzülen sis), "buhar": [x, y] (yükselen buhar), "tac": 1 (düşen beyaz taç yapraklar);
 su, bulut, akarsu, yaprak, nefes, sis ve yagmur değeri şiddettir (1 = olağan)}; "saat": "bas" | "son" | saniye (hareket saatinin sıfırı); "ic": [x0, y0, x1, y1] görselin kullanılabilir alanı (boş şerit dışarıda kalır); "zref": döngüde ilk ve son sahnede aynı değer.
 Bütün hareketler düzgün sinüs ve sabit hızdır: rastgele oynama yok, titreme olmaz. Görsel tek seferde örneklenir."""
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 import cv2, numpy as np
 W, H, K = 1440, 2560, 4  # K: yer değiştirme alanı çeyrek boyda hesaplanır
 PI2 = 2 * np.pi
@@ -216,6 +216,13 @@ def kus(im, x, y, b, k, yon):
 def ses_kes(kl):
     """döngü: ses, sondan ikinci "…" ile biten kelimede biter; 100 ms boşluk + çok kısık oda sesi (colab/sabah.py ile aynı ayar)"""
     w = json.load(open(f"{kl}/ses_tam.json", encoding="utf-8"))["words"]
+    if os.path.exists(f"{kl}/ses_yama.json"):  # yalnız bir cümle yeniden okunduysa ham kayda eklenir (ses_tam zamanları yamalı sese göredir)
+        y = json.load(open(f"{kl}/ses_yama.json", encoding="utf-8")); (a, b), (c, d) = y["eski"], y["yeni"]
+        db = lambda yol, x, z: float(re.search(r"mean_volume: (\S+)", subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(x), "-to", str(z), "-i", yol, "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr)[1])
+        g = db(f"{kl}/ses_ham.mp3", a, b) - db(f"{kl}/ses_yama.mp3", c, d); assert abs(g) < 8, g
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"{kl}/ses_ham.mp3", "-i", f"{kl}/ses_yama.mp3", "-filter_complex",
+                        f"[0:a]asplit[p][q];[p]atrim=0:{a},afade=t=out:st={a - .02}:d=0.02,aresample=44100[x];[1:a]atrim={c}:{d},asetpts=PTS-STARTPTS,volume={g:.2f}dB,afade=t=in:d=0.01,afade=t=out:st={d - c - .02}:d=0.02,aresample=44100,aformat=channel_layouts=mono[y];[q]atrim={b},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,aresample=44100[z];[x][y][z]concat=n=3:v=0:a=1", "-b:a", "192k", f"{kl}/yamali.mp3"], check=True)
+        os.replace(f"{kl}/yamali.mp3", f"{kl}/ses_ham.mp3"); print("ses yaması", f"{g:+.1f} dB")
     if sum(x["text"].endswith("…") for x in w) < 2:  # başa bağlanmayan video: ses olduğu gibi
         son = w[-1]["end"] + .1  # ses_tam kısaltıldıysa ham kaydın sonu da atılır
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-t", f"{son:.2f}", "-i", f"{kl}/ses_ham.mp3", "-af", f"afade=t=out:st={son - .04:.3f}:d=0.04", "-ar", "44100", f"{kl}/ses.mp3"], check=True)
