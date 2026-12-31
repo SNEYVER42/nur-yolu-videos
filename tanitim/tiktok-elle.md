@@ -689,7 +689,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 27. Birine Gizlice Dua Edince Yanındaki Melek Ne Der?
-17 Ocak Pazar, 09:00 · final/sabah-s27-habersiz-dua.mp4
+9 Ocak Cumartesi, 13:00 · final/sabah-s27-habersiz-dua.mp4
 ```
 Birine haberi olmadan dua ettiğinde başucundaki melek "Âmin, aynısı sana da olsun" der. Efendimiz böyle haber verdi.
 
@@ -702,7 +702,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 22. Balığın Karnında Edilen Dua
-17 Ocak Pazar, 19:30 · final/sabah-s22-yunus.mp4
+14 Ocak Perşembe, 13:00 · final/sabah-s22-yunus.mp4
 ```
 Hz. Yûnus gecenin, denizin ve balığın karanlığındaydı. "Beni buradan çıkar" demedi. Önce Rabbini andı, sonra kendi hatasını söyledi.
 
@@ -715,7 +715,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 21. Saatlerce Zikirden Ağır Gelen Dört Cümle
-18 Ocak Pazartesi, 09:00 · final/sabah-s21-cuveyriye.mp4
+11 Ocak Pazartesi, 13:00 · final/sabah-s21-cuveyriye.mp4
 ```
 Hz. Cüveyriye sabah namazından kuşluk vaktine kadar yerinden kalkmamıştı. Efendimiz dönünce ona üç kez söylediği dört cümleyi öğretti.
 
@@ -728,7 +728,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 23. Peygamberimiz Hangi Sekiz Şeyden Allah'a Sığınırdı?
-18 Ocak Pazartesi, 19:30 · final/sabah-s23-borc-keder.mp4
+13 Ocak Çarşamba, 13:00 · final/sabah-s23-borc-keder.mp4
 ```
 Kaygı ve üzüntü, âcizlik ve tembellik, korkaklık ve cimrilik, borcun ağırlığı ve insanların baskısı. Efendimiz bunları tek tek sayıp Allah'a sığınırdı.
 
@@ -741,7 +741,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 28. Sofradan Kalkmadan Söylenen O Cümle
-19 Ocak Salı, 13:00 · final/sabah-s28-sofra.mp4
+10 Ocak Pazar, 13:00 · final/sabah-s28-sofra.mp4
 ```
 Yemekten sonra okunan bir hamd duası var. Efendimiz, bunu söyleyenin geçmiş günahlarının bağışlanacağını haber veriyor. Âlimler bununla küçük günahların kastedildiğini söyler.
 
@@ -754,7 +754,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 18. Kabirde Sorulacak İlk Soru
-19 Ocak Salı, 19:30 · final/sabah-s18-kabir.mp4
+12 Ocak Salı, 13:00 · final/sabah-s18-kabir.mp4
 ```
 Defnedenler dönüp giderken ayak sesleri duyulur. Sonra iki melek gelir ve Efendimiz'i sorar: "Bu zat hakkında ne derdin?"
 
@@ -767,7 +767,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 26. Hz. İbrahim Ateşe Atılırken Ne Söyledi?
-20 Ocak Çarşamba, 09:00 · final/sabah-s26-ibrahim-ates.mp4
+15 Ocak Cuma, 13:00 · final/sabah-s26-ibrahim-ates.mp4
 ```
 Hz. İbrahim'in ateşe atılırken son sözü tek cümleydi: Allah bana yeter, O ne güzel vekildir.
 
@@ -780,7 +780,7 @@ Görseller ve ses yapay zekâ yardımıyla üretilmiştir.
 ```
 
 ## Sabah 25. Kocasını Kaybedince Söylediği Dua
-20 Ocak Çarşamba, 19:30 · final/sabah-s25-ummu-seleme.mp4
+16 Ocak Cumartesi, 13:00 · final/sabah-s25-ummu-seleme.mp4
 ```
 Hz. Ümmü Seleme eşi Ebû Seleme'yi kaybetmişti. Efendimiz'den duyduğu duayı söyledi ama içinden "Ondan daha iyisi kim olabilir?" diye geçiriyordu.
 
