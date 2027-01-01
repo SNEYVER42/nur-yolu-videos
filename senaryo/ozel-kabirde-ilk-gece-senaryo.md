@@ -18,7 +18,7 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 ## SESLENDİRME METNİ
 
 ### 1. Açılış (önce 0,5 sn sessizlik)
-**ANLATICI:** Son kürek toprak da atıldı. Yakınları geri dönüyor.
+**ANLATICI:** Son kürek toprak atıldı. Yakınları geri dönüyor.
 
 **ANLATICI:** Efendimiz haber veriyor: Kabre konulan kişi, uzaklaşan o ayak seslerini işitir. Sonra iki melek gelir. Ve sorular başlar.
 
@@ -132,7 +132,9 @@ Karakter: Kerem. Uydurma, sıradan bir adam; örnek olduğu 2. bölümde söylen
 
 **ANLATICI:** Belki kimsenin görmediği bir sadaka. Belki affettiği bir kırgınlık.
 
-**ANLATICI:** İnkâr edenin kabri ise daralır. Ona da biri gelir. Ama yüzü çirkindir. "Ben senin kötü amelinim" der.
+**ANLATICI:** İnkâr edenin kabri ise daralır. Ona da biri gelir. Ama yüzü çirkindir. Ona şöyle der:
+
+**ALINTI:** Ben senin kötü amelinim.
 
 **ANLATICI:** Efendimiz bunları anlatırken, bir kabrin başında oturuyordu. Yanındakilere iki ya da üç kez şöyle dedi:
 

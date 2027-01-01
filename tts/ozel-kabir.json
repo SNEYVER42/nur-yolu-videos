@@ -4,7 +4,7 @@
  "parcalar": [
   {
    "ses": "anlatici",
-   "metin": "Son kürek toprak da atıldı. Yakınları geri dönüyor.",
+   "metin": "Son kürek toprak atıldı. Yakınları geri dönüyor.",
    "bosluk": 0.5
   },
   {
@@ -234,8 +234,13 @@
   },
   {
    "ses": "anlatici",
-   "metin": "İnkâr edenin kabri ise daralır. Ona da biri gelir. Ama yüzü çirkindir. \"Ben senin kötü amelinim\" der.",
-   "bosluk": 0.5
+   "metin": "İnkâr edenin kabri ise daralır. Ona da biri gelir. Ama yüzü çirkindir. Ona şöyle der:",
+   "bosluk": 0.4
+  },
+  {
+   "ses": "alinti",
+   "metin": "Ben senin kötü amelinim.",
+   "bosluk": 0.8
   },
   {
    "ses": "anlatici",
