@@ -30,7 +30,7 @@ jobs:
           curl -sSfL -o model.pth "https://github.com/xinntao/Real-ESRGAN/releases/download/$U"
           curl -sSfL -o klip.pth "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.1/RealESRGAN_x2plus.pth"
       - name: Klip kareleri (dikey Shorts'ta Flow klibi varsa)
-        run: if [ -f "${{ inputs.klasor }}/sahneler.json" ]; then python3 tools/klip_kare.py "${{ inputs.klasor }}"; fi
+        run: if [[ "${{ inputs.klasor }}" == shorts/* && -f "${{ inputs.klasor }}/sahneler.json" ]]; then python3 tools/klip_kare.py "${{ inputs.klasor }}"; fi
       - name: Netleştir
         run: python3 tools/netlestir.py "${{ inputs.klasor }}/gorsel/gemini" cikan model.pth ${{ matrix.i }}/${{ strategy.job-total }} klip.pth
       - uses: actions/upload-artifact@v4
