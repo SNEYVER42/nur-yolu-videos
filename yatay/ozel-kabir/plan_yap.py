@@ -68,9 +68,9 @@ S = {
     5: ({"tip": "kod", "fonk": "sorular", "p": {"ad": "k04", "uc": z(5, "Üç"), "dort": Z[6][0] - Z[5][0] + .9}}, "kes"),
     7: (g("k07", yazi="Temsilî karakter"), "karar"), 8: (g("k08"), "kes"), 9: (g("k09"), "kes"), 10: (g("k10y", rozet=[1385, 170, 62, "17", z(10, "on yedi")]), "kes"),
     11: (f(3), "kes"), 12: (g("k12"), "kes"), 13: (g("k13"), "kes"), 14: (f(4), "kes"),
-    15: (g("k15"), "karar"), 16: (g("k16", toz=True), "kes"),
+    15: (g("k15"), "karar"), 16: (f(9), "kes"),
     17: (g("k17", isik=[960, 560, 330, "#FF9A3C", .5, "alev"], kaynak="Ahmed bin Hanbel, 18534", kaynak_an=1.0), "karar"), 18: (g("k18", sis=[.35, 760]), "erit"), 19: (g("k19"), "kes"), 20: (g("k20", toz=True), "kes"), 21: (f(5), "kes"), 22: (g("k22"), "erit"),
-    23: (g("k23", sis=[.4, 620]), "karar"),
+    23: (f(10), "karar"),
     24: (kart("k23", [("Ölünün ardından üç şey gider", z(24, "Ölünün"), 62), ("ailesi", z(24, "ailesi, malı"), 84, KREM, z(24, "Ailesi ve")), ("malı", z(24, "malı ve ameli. İkisi"), 84, KREM, z(24, "Ailesi ve") + .5), ("ameli", z(24, "ameli. İkisi"), 84),
                      ("Biri onunla kalır: ameli", z(24, "biri onunla"), 62, AMBER)], "Buhârî, Rikāk 42 · Müslim, Zühd 5", 1.0, koyu=.7,
               zemin=[["k25", z(24, "ailesi, malı")], ["k26", z(24, "malı ve ameli. İkisi")], ["k27", z(24, "ameli. İkisi") + .5]]), "erit"),
@@ -88,10 +88,10 @@ S = {
     44: (g("k44"), "karar"),
     45: (kart("k44", [("BUNU NEREDEN", .05, 124, AMBER), ("BİLİYORSUN?", z(45, "biliyorsun"), 124, AMBER)], koyu=.9, aralik=1.3, orta=540), "kes"),
     46: (g("k46", isik=[640, 330, 900, "#FFB45A", .13, "alev"], alt=[["“Allah'ın kitabını okudum.", z(46, "Allah'ın")], ["Ona inandım ve onu doğruladım.”", z(46, "Ona")]], kaynak="Ebû Dâvûd, Sünnet 27 · Ahmed bin Hanbel, 18534"), "karar"),
-    47: (g("k47"), "karar"), 48: (g("k48", isik=[1258, 640, 420, "#FFB45A", .42, "alev"], kaynak="Buhârî, Cenâiz 67", kaynak_an=.5), "kes"),
+    47: (g("k47"), "karar"), 48: (f(11), "kes"), "48b": (g("k44", kaynak="Buhârî, Cenâiz 67", kaynak_an=.2), "karar"),
     49: (kart("k47", [("“Bilmiyorum.", z(49, "Bilmiyorum"), 120, GRI), ("İnsanların söylediğini", z(49, "İnsanların"), 66, GRI), ("ben de söylüyordum.”", z(49, "ben de"), 66, GRI)], "Buhârî, Cenâiz 67", 3.2, koyu=.88), "erit"),
-    50: (g("k50"), "kes"), 51: (g("k51"), "kes"), 52: (g("k52", kaynak="Ebû Dâvûd, Sünnet 27"), "karar"),
-    53: (kart("k54", [("“Kulum doğru söyledi.”", .05, 104, AMBER)], koyu=.72, orta=540), "erit"), 54: (g("k54", toz=True), "erit"), 55: (f(7), "erit"), 56: (g("k56"), "kes"),
+    50: (f(12), "kes"), 51: (g("k51"), "kes"), 52: (g("k52", kaynak="Ebû Dâvûd, Sünnet 27"), "karar"),
+    53: (kart("k54", [("“Kulum doğru söyledi.”", .05, 104, AMBER)], koyu=.72, orta=540), "erit"), 54: (f(13), "erit"), 55: (f(7), "erit"), 56: (g("k56"), "kes"),
     57: (kart("k58", [("Allah, iman edenleri", z(57, "Allah"), 62), ("hem dünya hayatında hem de ahirette", z(57, "hem dünya"), 62), ("sabit bir sözle sağlamlaştırır.", z(57, "sabit"), 62, AMBER)], "İbrâhim Sûresi, 27 · Diyanet meali", 1.0, orta=690,
               arapca={"m": "يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ", "y": 330, "an": .15}), "erit"),
     58: (g("k58", isik=[795, 860, 420, "#FFB45A", .42, "alev"]), "erit"), 59: (g("k59", sis=[.3, 470], kaynak="Ahmed bin Hanbel, 18534", kaynak_an=1.0), "erit"), 60: (g("k60", toz=True), "kes"),
@@ -103,7 +103,7 @@ S = {
     69: (g("k69", sis=[.25, 560]), "karar"), 70: (g("k70", isik=[940, 590, 560, "#FFF0C8", .22, "nefes"], kaynak="Buhârî, Vudû 55", kaynak_an=1.0), "kes"),
     71: (kart("k70", [("“Büyük bir şey yüzünden", z(71, "Büyük"), 66, KREM, Z[72][0] - Z[71][0] + z(72, "Evet")), ("azap görmüyorlar.”", z(71, "azap"), 66, KREM, Z[72][0] - Z[71][0] + z(72, "Evet")), ("“EVET, ASLINDA BÜYÜKTÜR.”", Z[72][0] - Z[71][0] + z(72, "Evet"), 92, AMBER)],
                      "Buhârî, Vudû 55", .6, koyu=.86), "erit"),
-    73: (g("k73"), "karar"), 74: (g("k74"), "kes"), 75: (g("k75", toz=True), "kes"), 76: (g("k76y"), "kes"), 77: (g("k77", isik=[1310, 850, 480, "#FFF0C8", .22, "nefes"]), "karar"), 78: (f(8), "kes"),
+    73: (f(14), "karar"), 74: (f(15), "kes"), 75: (g("k75", toz=True), "kes"), 76: (g("k76y"), "kes"), 77: (g("k77", isik=[1310, 850, 480, "#FFF0C8", .22, "nefes"]), "karar"), 78: (f(8), "kes"),
     79: (kart("k80", [("“Bunlar kurumadıkça,", z(79, "Bunlar"), 72), ("azaplarının hafifletilmesi", z(79, "azaplarının"), 72), ("umulur.”", z(79, "umulur"), 72, AMBER)], "Buhârî, Vudû 55", .5), "erit"), 80: (g("k80", sis=[.25, 620]), "erit"),
     81: (g("k81", isik=[1280, 680, 230, "#FFC46A", .4, "nefes"]), "karar"),
     82: (kart("k81", [("“İnsan ölünce ameli kesilir.", z(82, "İnsan"), 60), ("Üç şey bundan ayrıdır:", z(82, "Üç şey"), 60), ("devam eden sadaka,", z(82, "devam"), 78, AMBER), ("faydalanılan ilim", z(82, "faydalanılan"), 78, AMBER), ("ve kendisine dua eden hayırlı evlat.”", z(82, "ve kendisine"), 78, AMBER)], "Müslim, Vasiyyet 14", 1.0, koyu=.72, zemin=[["k62", z(82, "devam")], ["k58", z(82, "faydalanılan")], ["k87", z(82, "ve kendisine")]]), "erit"),
@@ -111,11 +111,11 @@ S = {
     84: (kart("k83", [("“Kardeşiniz için", z(84, "Kardeşiniz"), 66), ("bağışlanma dileyin.", z(84, "bağışlanma"), 66), ("Allah'tan ona sebat isteyin.", z(84, "Allah'tan"), 66), ("Çünkü o şu anda sorguya çekiliyor.”", z(84, "Çünkü"), 66, AMBER)], "Ebû Dâvûd, Cenâiz 69", 1.0, koyu=.86), "erit"),
     85: (g("k85", toz=True), "karar"),
     86: (kart("k85", [("Allah'ım!", z(86, "Allah'ım"), 84, AMBER), ("Cehennem azabından, kabir azabından,", z(86, "Cehennem"), 62), ("hayatın ve ölümün fitnesinden,", z(86, "hayatın"), 62), ("Mesih Deccâl'in fitnesinden", z(86, "Mesih"), 62), ("sana sığınırım.", z(86, "sana"), 84, AMBER)], "Müslim, Mesâcid 128", 1.0, koyu=.72, zemin=[["k94", z(86, "hayatın")]]), "erit"),
-    87: (g("k87", toz=True), "erit"), 88: (g("k88"), "karar"), 89: (g("k89"), "karar"), 90: (g("k90"), "kes"), 91: (g("k91"), "kes"), 92: (g("k92"), "kes"), 93: (g("k93"), "kes"), 94: (g("k94", toz=True), "erit"),
+    87: (g("k87", toz=True), "erit"), 88: (g("k88"), "karar"), 89: (g("k89"), "karar"), 90: (f(16), "kes"), 91: (g("k91"), "kes"), 92: (g("k92"), "kes"), 93: (g("k93"), "kes"), 94: (g("k94", toz=True), "erit"),
     95: (kart("k90", [("Bugün ertelediğin", z(95, "Bugün"), 92, AMBER), ("hangi işi yapacaksın?", z(95, "hangi"), 92, AMBER), ("Yorumlara yaz.", z(95, "Yorumlara"), 62)], koyu=.8, orta=520), "erit"),
     96: (kart("k96", [("En doğrusunu Allah (c.c.) bilir.", .1, 72, KREM), ("Nur Yolu'na abone olun, birlikte devam edelim.", 4.3, 46, KREM)], koyu=.42, orta=250), "erit"),
 }
-ARA = {"3b": (3, "uzaklaşan"), "65b": (65, "Ben senin")}  # sahne içinden ayrılan ek sahneler: (sahne no, başladığı söz)
+ARA = {"3b": (3, "uzaklaşan"), "65b": (65, "Ben senin"), "48b": (48, "Ona")}  # sahne içinden ayrılan ek sahneler: (sahne no, başladığı söz)
 no = list(S); bas = [0.0 if n == 1 else round((Z[ARA[n][0]][0] + z(*ARA[n]) if n in ARA else Z[n][0]) + ON, 3) for n in no] + [SURE]
 assert bas == sorted(bas)
 B = dict(zip(no, bas)); BITIS = dict(zip(no, bas[1:]))
@@ -135,24 +135,22 @@ def oku(yol):
     return np.frombuffer(r, "<i2").astype(np.float32) / 32768
 
 
-tt = np.arange(N) / SR
+MUZ_KAT, MUZ_PAY = .06, 1
 
 
-def akor(fr):
-    return sum(a * np.sin(2 * np.pi * h * tt + .25 * np.sin(2 * np.pi * .06 * tt + h)) for h, a in zip(fr, (.4, .3, .24, .14, .07)))
-
-
-# dört yumuşak akor 9 sn'de bir dönüşür (tek ses uğultusu olmasın)
-AK = [(110, 164.81, 220, 261.63, 329.63), (87.31, 174.61, 220, 261.63, 349.23), (130.81, 164.81, 196, 261.63, 392), (98, 146.83, 196, 246.94, 293.66)]
-faz = (tt / 9) % 4
-pad = sum(akor(a) * np.clip(1 - np.abs((faz - i + 2) % 4 - 2), 0, 1) for i, a in enumerate(AK))
-pad = sosfilt(butter(2, 900, "lp", fs=SR, output="sos"), pad); pad /= np.abs(pad).max()
-env = np.zeros(N)
-# müzik yalnız bu aralıklarda; sorularda, âyet ve hadis kartlarında yok; sonda belirgin
-for a, b, kat in ((7, 14, 1), (15, 17, .6), (20, 23, .8), (25, 30, .8), (31, 33, .7), (50, 53, .7), (54, 57, 1), (58, 61, 1), (62, 64, 1), (69, 71, .6), (73, 79, .7), (80, 82, .9), (87, 88, .9), (89, None, 1.35)):
-    x, y = B[a], (B[b] if b else SURE - .5)
-    env = np.maximum(env, kat * np.clip((tt - x) / 1.8, 0, 1) * np.clip((y + .2 - tt) / (1.2 if b else 4), 0, 1))
-fon = pad * .028 * env
+# müzik (CC0, Andrewkn; muzik-adaylari.json 4 ve 5): "ferah" günlük hayat, ferahlık ve kapanışta, "derin" ağır bölümlerde. Sorularda, âyet ve hadis kartlarında yok
+MUZ = {}
+for ad in ("ferah", "derin"):
+    x = oku(f"../../ses-kutuphanesi/muzik_{ad}.mp3"); x = x[int(20 * SR):]  # sessiz giriş atlanır
+    MUZ[ad] = x / np.sqrt(np.mean(x ** 2)); YER = {"ferah": 0, "derin": 0}
+muzik, fon = np.zeros(N), np.zeros(N)
+for ad, a, b, kat in (("ferah", 7, 14, 1), ("derin", 15, 17, .8), ("derin", 20, 23, .9), ("derin", 25, 30, .9), ("derin", 31, 33, .8), ("derin", 50, 53, .8), ("ferah", 54, 57, 1.1), ("ferah", 58, 61, 1), ("ferah", 62, 64, 1),
+                      ("derin", 69, 71, .7), ("derin", 73, 79, .8), ("derin", 80, 82, .9), ("ferah", 87, 88, .9), ("ferah", 89, None, 1.1)):
+    i, j = int(B[a] * SR), int(((B[b] + .6) if b else SURE - .2) * SR); m = j - i; x = MUZ[ad]; k = YER[ad]
+    if k + m > len(x):
+        k = 0
+    y = x[k:k + m] * kat * np.clip(np.arange(m) / SR / 1.5, 0, 1) * np.clip((m - np.arange(m)) / SR / (1.4 if b else 4.5), 0, 1); YER[ad] = k + m
+    muzik[i:j] += y * MUZ_KAT
 
 
 def ekle(t0, x, kat):
@@ -188,7 +186,8 @@ def ortam(ad, a, b, kat):
     ekle(B[a], sonum(y[:m], .5, .5), kat)
 
 
-for n, s, kat in ((1, 1, .30), (2, 2, .30), (3, 11, .16), (4, 14, .24), (5, 21, .22), (6, 36, .03), (7, 55, .10), (8, 78, .16)):
+for n, s, kat in ((1, 1, .30), (2, 2, .30), (3, 11, .16), (4, 14, .24), (5, 21, .22), (6, 36, .03), (7, 55, .10), (8, 78, .16),
+                  (9, 16, .07), (10, 23, .12), (11, 48, .05), (12, 50, .12), (14, 73, .12), (15, 74, .12)):
     klip(n, s, kat)
 adim_ = oku("klip-ses/f2.wav")[int(.9 * SR):int(2.35 * SR)]
 adim_ = sonum(np.tanh(adim_ / np.percentile(np.abs(adim_), 98) * .6), b=.1)
@@ -196,13 +195,13 @@ for i, kat in enumerate((.17, .09, .045)):  # boş yolda uzaklaşan adımlar
     ekle(B[3] + i * 1.45, sosfilt(butter(2, 2600 - 700 * i, "lp", fs=SR, output="sos"), adim_), kat)
 for i, kat in enumerate((.26, .2, .14, .09, .05)):  # 35: aynı adımlar geri döner, uzaklaşır; 36'da kesilmiş olur
     ekle(B[35] + 2.2 + i * 1.5, sosfilt(butter(2, 2600 - 420 * i, "lp", fs=SR, output="sos"), adim_), kat)
-for a, b, kat in ((17, 19, .05), (23, 23, .05), (27, 29, .05), (31, 32, .06), (66, 66, .05), (69, 70, .05), (77, 77, .05), (80, 80, .05), (83, 83, .05)):
+for a, b, kat in ((17, 19, .05), (27, 29, .05), (31, 32, .06), (66, 66, .05), (69, 70, .05), (77, 77, .05), (80, 80, .05), (83, 83, .05)):
     ortam("col_ruzgari", a, b, kat)
 for a, b, kat in ((34, 34, .05), (62, 62, .05), (81, 81, .05)):
     ortam("gece_col", a, b, kat)
-ortam("sehir_uzak", 7, 13, .05); ortam("sehir_uzak", 25, 26, .05); ortam("kalabalik", 50, 50, .09)
+ortam("sehir_uzak", 7, 13, .05); ortam("sehir_uzak", 25, 26, .05); ortam("sehir_uzak", 91, 91, .03)
 ortam("sabah_kuslari", 89, 89, .09); ortam("sabah_kuslari", 94, 96, .042)
-kut("kagit_zarf", B[12] + .3, .14); kut("kagit_zarf", B[92] + .2, .12, 1.2); kut("ahsap_kapi", B[28] + .1, .16); kut("telefon_calma", B[91] + .1, .07); kut("tas_yerlestirme", B[73] + 1.5, .10, 1.5)
+kut("kagit_zarf", B[12] + .3, .14); kut("kagit_zarf", B[92] + .2, .12, 1.2); kut("ahsap_kapi", B[28] + .1, .16); kut("telefon_calma", B[91] + .1, .07)
 d4 = B[5] + S[5][0]["p"]["dort"]
 kut("vurgu_gizem", d4, .12, 2.2); kut("vurgu_gizem", B[44] + .3, .12, 2.4); kut("vurgu_ilahi_isik", B[52] + .6, .08, 3.6)
 e = np.arange(int(.5 * SR)) / SR
@@ -219,12 +218,19 @@ def duzey(x, sn=.05):
     return 20 * np.log10(np.pad(o, (m // 2, len(x) - len(o) - m // 2), "edge") + 1e-6)
 
 
-# anlatım baskın: konuşma varken fon + efekt en az 20 dB altında (3. bölümdeki kural)
+# anlatım baskın: konuşma varken fon + efekt belirgin altında
 ses = np.zeros(N); x = oku("ses_kurgu.mp3"); ses[:min(N, len(x))] = x[:N]; adim = SR // 100
 sv = maximum_filter1d(duzey(ses)[::adim], 45); kon = sv > -40
-kaz = np.where(kon, np.minimum(0, (sv - 20) - maximum_filter1d(duzey(fon)[::adim], 9)), 0)
-kaz = uniform_filter1d(np.minimum(kaz, uniform_filter1d(kaz, 25)), 13)
-fon *= np.interp(np.arange(N), np.arange(len(kaz)) * adim, 10 ** (kaz / 20))
+
+
+def kis(x, pay):
+    """x'i konuşma sürerken sesin en az `pay` dB altına indirir"""
+    k = np.where(kon, np.minimum(0, (sv - pay) - maximum_filter1d(duzey(x)[::adim], 9)), 0)
+    k = uniform_filter1d(np.minimum(k, uniform_filter1d(k, 25)), 13)
+    return x * np.interp(np.arange(N), np.arange(len(k)) * adim, 10 ** (k / 20))
+
+
+fon = kis(fon, 20) + kis(muzik, MUZ_PAY)  # MUZ_PAY: bitmiş karışımda konuşmanın ~15 dB altı (yan zincir ayrıca indirir)
 fark = (sv - duzey(fon)[::adim])[kon]
 print("konuşma-fon farkı dB: en az", round(float(np.percentile(fark, .5)), 1), "medyan", round(float(np.median(fark)), 1))
 with wave.open("/tmp/fon.wav", "wb") as h:

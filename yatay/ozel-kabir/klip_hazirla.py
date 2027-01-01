@@ -78,10 +78,15 @@ def esitle(n):
 
 esnet(7, 3.95, 3.95); esitle(7)
 esnet(8, 3.25, 4.6)  # 3,3. sn'den sonra sol dalda parlama var
-for n in (1, 2, 3, 4, 5, 6):
+for n, son, sure in ((10, 5.95, 5.9), (11, 4.95, 5.2), (14, 4.95, 4.6), (15, 3.95, 4.0)):  # 2. tur klipleri, doğal hıza yakın
+    esnet(n, son, sure); esitle(n)
+for n in (1, 2, 3, 4, 5, 6, 9, 12, 13, 16):
     F = kareler(f"klip/f{n}.mp4"); h, w = F[0].shape[:2]
     if n == 1:  # kamera geri çekilince kenarda çıkan çerçeve kadraj dışında kalır
         F = [F[0]] * BAS[1] + [yakinlas(f, 1 + .28 * min(i / 70, 1)) for i, f in enumerate(F)]
+    if n == 12:
+        from kalabalik_duzelt import duzelt
+        F = duzelt(F)
     if n == 3:
         F = annem_ariyor(F)
         kara = next(i for i, f in enumerate(F) if f[200:400, 480:600].mean() < 60)
