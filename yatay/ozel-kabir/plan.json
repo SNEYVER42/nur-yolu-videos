@@ -1,5 +1,5 @@
 {
- "ad": "kabir_acilis",
+ "ad": "nur_yolu_kabir",
  "ses": "ses_kurgu.mp3",
  "kelimeler": "ses_kurgu.json",
  "fon": "fon.mp3",
@@ -11,9 +11,10 @@
  "altyazi": {
   "acik": false
  },
- "sure": 47.74,
+ "sure": 439.64,
  "sahneler": [
   {
+   "no": 1,
    "bas": 0.0,
    "son": 4.0,
    "gecis": "kes",
@@ -21,6 +22,7 @@
    "dosya": "klip-30/f1.mp4"
   },
   {
+   "no": 2,
    "bas": 4.0,
    "son": 5.86,
    "gecis": "kes",
@@ -28,13 +30,14 @@
    "dosya": "klip-30/f2.mp4"
   },
   {
+   "no": 3,
    "bas": 5.86,
    "son": 9.22,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "dosya": "gorsel/gemini/k03.jpg",
+    "ad": "k03",
     "kb": [
      1.0,
      1.05
@@ -43,13 +46,14 @@
    }
   },
   {
+   "no": "3b",
    "bas": 9.22,
    "son": 12.1,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "dosya": "gorsel/gemini/kapak-b.jpg",
+    "ad": "kapak-b",
     "kb": [
      1.05,
      1.0
@@ -58,13 +62,14 @@
    }
   },
   {
+   "no": 4,
    "bas": 12.1,
    "son": 15.96,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "dosya": "gorsel/gemini/k04.jpg",
+    "ad": "k04",
     "kb": [
      1.0,
      1.05
@@ -73,54 +78,43 @@
    }
   },
   {
+   "no": 5,
    "bas": 15.96,
    "son": 23.44,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "sorular",
    "p": {
-    "dosya": "gorsel/gemini/k04.jpg",
+    "ad": "k04",
     "uc": 2.24,
     "dort": 5.140000000000001
    }
   },
   {
+   "no": 7,
    "bas": 23.44,
    "son": 26.56,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "dosya": "gorsel/gemini/k07.jpg",
+    "ad": "k07",
     "kb": [
-     1.05,
-     1.0
+     1.0,
+     1.05
     ],
     "yazi": "Temsilî karakter"
    }
   },
   {
+   "no": 8,
    "bas": 26.56,
    "son": 29.54,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "dosya": "gorsel/gemini/k08.jpg",
-    "kb": [
-     1.0,
-     1.05
-    ]
-   }
-  },
-  {
-   "bas": 29.54,
-   "son": 31.14,
-   "gecis": "kes",
-   "tip": "kod",
-   "fonk": "gor",
-   "p": {
-    "dosya": "gorsel/gemini/k09.jpg",
+    "ad": "k08",
     "kb": [
      1.05,
      1.0
@@ -128,27 +122,44 @@
    }
   },
   {
+   "no": 9,
+   "bas": 29.54,
+   "son": 31.14,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k09",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 10,
    "bas": 31.14,
    "son": 34.68,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "dosya": "gorsel/gemini/k10.jpg",
+    "ad": "k10",
     "kb": [
-     1.0,
-     1.05
+     1.05,
+     1.0
     ],
     "rozet": [
      1385,
      170,
      62,
      "17",
-     1.5999999999999979
+     1.6
     ]
    }
   },
   {
+   "no": 11,
    "bas": 34.68,
    "son": 37.88,
    "gecis": "kes",
@@ -156,27 +167,14 @@
    "dosya": "klip-30/f3.mp4"
   },
   {
+   "no": 12,
    "bas": 37.88,
    "son": 41.24,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "dosya": "gorsel/gemini/k12.jpg",
-    "kb": [
-     1.05,
-     1.0
-    ]
-   }
-  },
-  {
-   "bas": 41.24,
-   "son": 44.62,
-   "gecis": "kes",
-   "tip": "kod",
-   "fonk": "gor",
-   "p": {
-    "dosya": "gorsel/gemini/k13.jpg",
+    "ad": "k12",
     "kb": [
      1.0,
      1.05
@@ -184,11 +182,1858 @@
    }
   },
   {
+   "no": 13,
+   "bas": 41.24,
+   "son": 44.62,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k13",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 14,
    "bas": 44.62,
    "son": 47.74,
    "gecis": "kes",
    "tip": "klip",
    "dosya": "klip-30/f4.mp4"
+  },
+  {
+   "no": 15,
+   "bas": 47.74,
+   "son": 51.18,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k15",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 16,
+   "bas": 51.18,
+   "son": 53.84,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k16",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 17,
+   "bas": 53.84,
+   "son": 59.84,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k17",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "isik": [
+     960,
+     560,
+     330,
+     "#FF9A3C",
+     0.5,
+     "alev"
+    ],
+    "kaynak": "Ahmed bin Hanbel, 18534",
+    "kaynak_an": 1.0
+   }
+  },
+  {
+   "no": 18,
+   "bas": 59.84,
+   "son": 62.8,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k18",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "sis": [
+     0.35,
+     760
+    ]
+   }
+  },
+  {
+   "no": 19,
+   "bas": 62.8,
+   "son": 67.06,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k19",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 20,
+   "bas": 67.06,
+   "son": 69.46,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k20",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "toz": true,
+    "derin": true
+   }
+  },
+  {
+   "no": 21,
+   "bas": 69.46,
+   "son": 73.72,
+   "gecis": "kes",
+   "tip": "klip",
+   "dosya": "klip-30/f5.mp4"
+  },
+  {
+   "no": 22,
+   "bas": 73.72,
+   "son": 78.48,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k22",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 23,
+   "bas": 78.48,
+   "son": 84.08,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k23",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "sis": [
+     0.4,
+     620
+    ]
+   }
+  },
+  {
+   "no": 24,
+   "bas": 84.08,
+   "son": 96.82,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k27",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "Ölünün ardından üç şey gider",
+      "an": 0.0,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 287
+     },
+     {
+      "m": "ailesi",
+      "an": 2.72,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 404,
+      "son": 9.36
+     },
+     {
+      "m": "malı",
+      "an": 3.84,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 530,
+      "son": 9.86
+     },
+     {
+      "m": "ameli",
+      "an": 4.8,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 656
+     },
+     {
+      "m": "Biri onunla kalır: ameli",
+      "an": 7.44,
+      "b": 62,
+      "r": "#F0A93A",
+      "y": 758
+     }
+    ],
+    "kaynak": "Buhârî, Rikāk 42 · Müslim, Zühd 5",
+    "kaynak_an": 1.0
+   }
+  },
+  {
+   "no": 25,
+   "bas": 96.82,
+   "son": 98.82,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k25",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 26,
+   "bas": 98.82,
+   "son": 101.86,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k26",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 27,
+   "bas": 101.86,
+   "son": 105.16,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k27",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 28,
+   "bas": 105.16,
+   "son": 108.04,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k28",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "derin": true
+   }
+  },
+  {
+   "no": 29,
+   "bas": 108.04,
+   "son": 114.44,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k29",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 30,
+   "bas": 114.44,
+   "son": 122.32,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "cizelge",
+   "p": {
+    "ad": "k29",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "dirilis": 1.28,
+    "engel": 2.8,
+    "berzah": 6.16,
+    "kaynak": "Mü'minûn Sûresi, 99-100"
+   }
+  },
+  {
+   "no": 31,
+   "bas": 122.32,
+   "son": 127.92,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k31",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 32,
+   "bas": 127.92,
+   "son": 132.08,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k32",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 33,
+   "bas": 132.08,
+   "son": 139.22,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k32",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Kabir, ahiret",
+      "an": 0.0,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 374
+     },
+     {
+      "m": "duraklarının ilkidir.",
+      "an": 1.2,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 500
+     },
+     {
+      "m": "Kişi ondan kurtulursa",
+      "an": 3.28,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 602
+     },
+     {
+      "m": "sonrası daha kolaydır.”",
+      "an": 5.04,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 695
+     }
+    ],
+    "kaynak": "Tirmizî, Zühd 5",
+    "kaynak_an": 1.0
+   }
+  },
+  {
+   "no": 34,
+   "bas": 139.22,
+   "son": 141.94,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k34",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 35,
+   "bas": 141.94,
+   "son": 152.52,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k03",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Kul kabrine konulup",
+      "an": 0.0,
+      "b": 64,
+      "r": "#F2EAD3",
+      "y": 322
+     },
+     {
+      "m": "yakınları dönüp gittiğinde",
+      "an": 1.6,
+      "b": 64,
+      "r": "#F2EAD3",
+      "y": 418
+     },
+     {
+      "m": "onların ayak seslerini işitir.",
+      "an": 3.6,
+      "b": 76,
+      "r": "#F0A93A",
+      "y": 527
+     },
+     {
+      "m": "O sırada yanına iki melek gelir",
+      "an": 6.24,
+      "b": 64,
+      "r": "#F2EAD3",
+      "y": 628
+     },
+     {
+      "m": "ve onu oturturlar.”",
+      "an": 8.56,
+      "b": 64,
+      "r": "#F2EAD3",
+      "y": 724
+     }
+    ],
+    "kaynak": "Buhârî, Cenâiz 67 · Müslim, Cennet 70",
+    "kaynak_an": 1.2,
+    "koyu": 0.78
+   }
+  },
+  {
+   "no": 36,
+   "bas": 152.52,
+   "son": 157.96,
+   "gecis": "karar",
+   "tip": "klip",
+   "dosya": "klip-30/f6.mp4"
+  },
+  {
+   "no": 37,
+   "bas": 157.96,
+   "son": 166.7,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k36",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "1. SORU",
+      "an": 0.05,
+      "b": 44,
+      "r": "#F0A93A",
+      "y": 391
+     },
+     {
+      "m": "Rabbin kim?",
+      "an": 1.36,
+      "b": 104,
+      "r": "#F2EAD3",
+      "y": 542,
+      "son": 6.347
+     },
+     {
+      "m": "“Rabbim Allah'tır.”",
+      "an": 6.347,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 700
+     }
+    ],
+    "koyu": 0.9
+   }
+  },
+  {
+   "no": 39,
+   "bas": 166.7,
+   "son": 173.52,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k36",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "2. SORU",
+      "an": 0.05,
+      "b": 44,
+      "r": "#F0A93A",
+      "y": 391
+     },
+     {
+      "m": "Dinin ne?",
+      "an": 1.36,
+      "b": 104,
+      "r": "#F2EAD3",
+      "y": 542,
+      "son": 4.32
+     },
+     {
+      "m": "“Dinim İslam'dır.”",
+      "an": 4.32,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 700
+     }
+    ],
+    "koyu": 0.9
+   }
+  },
+  {
+   "no": 41,
+   "bas": 173.52,
+   "son": 182.02,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k36",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "3. SORU",
+      "an": 0.05,
+      "b": 44,
+      "r": "#F0A93A",
+      "y": 409
+     },
+     {
+      "m": "Size gönderilen bu zat kimdir?",
+      "an": 1.44,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 535,
+      "son": 5.76
+     },
+     {
+      "m": "“O, Allah'ın elçisidir.”",
+      "an": 5.76,
+      "b": 84,
+      "r": "#F2EAD3",
+      "y": 682
+     }
+    ],
+    "koyu": 0.9
+   }
+  },
+  {
+   "no": 43,
+   "bas": 182.02,
+   "son": 185.46,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k36",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "1   Rabbin kim?",
+      "an": 0.05,
+      "b": 66,
+      "r": "#F2EAD3",
+      "y": 438,
+      "sol": 430
+     },
+     {
+      "m": "2   Dinin ne?",
+      "an": 0.35,
+      "b": 66,
+      "r": "#F2EAD3",
+      "y": 564,
+      "sol": 430
+     },
+     {
+      "m": "3   Size gönderilen bu zat kimdir?",
+      "an": 0.65,
+      "b": 66,
+      "r": "#F2EAD3",
+      "y": 689,
+      "sol": 430
+     }
+    ],
+    "koyu": 0.9,
+    "kapan": 2.4
+   }
+  },
+  {
+   "no": 44,
+   "bas": 185.46,
+   "son": 187.7,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k44",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "derin": true
+   }
+  },
+  {
+   "no": 45,
+   "bas": 187.7,
+   "son": 192.3,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k44",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "BUNU NEREDEN",
+      "an": 0.05,
+      "b": 124,
+      "r": "#F0A93A",
+      "y": 504
+     },
+     {
+      "m": "BİLİYORSUN?",
+      "an": 0.853,
+      "b": 124,
+      "r": "#F0A93A",
+      "y": 665
+     }
+    ],
+    "koyu": 0.9
+   }
+  },
+  {
+   "no": 46,
+   "bas": 192.3,
+   "son": 201.26,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k46",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "isik": [
+     640,
+     330,
+     900,
+     "#FFB45A",
+     0.13,
+     "alev"
+    ],
+    "alt": [
+     [
+      "“Allah'ın kitabını okudum.",
+      2.0
+     ],
+     [
+      "Ona inandım ve onu doğruladım.”",
+      4.16
+     ]
+    ],
+    "kaynak": "Ebû Dâvûd, Sünnet 27 · Ahmed bin Hanbel, 18534"
+   }
+  },
+  {
+   "no": 47,
+   "bas": 201.26,
+   "son": 203.42,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k47",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "derin": true
+   }
+  },
+  {
+   "no": 48,
+   "bas": 203.42,
+   "son": 211.34,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k48",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "isik": [
+     1258,
+     640,
+     420,
+     "#FFB45A",
+     0.42,
+     "alev"
+    ],
+    "kaynak": "Buhârî, Cenâiz 67",
+    "kaynak_an": 0.5
+   }
+  },
+  {
+   "no": 49,
+   "bas": 211.34,
+   "son": 218.02,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k47",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Bilmiyorum.",
+      "an": 0.0,
+      "b": 120,
+      "r": "#8C949C",
+      "y": 444
+     },
+     {
+      "m": "İnsanların söylediğini",
+      "an": 1.12,
+      "b": 66,
+      "r": "#8C949C",
+      "y": 564
+     },
+     {
+      "m": "ben de söylüyordum.”",
+      "an": 2.48,
+      "b": 66,
+      "r": "#8C949C",
+      "y": 663
+     }
+    ],
+    "kaynak": "Buhârî, Cenâiz 67",
+    "kaynak_an": 3.2,
+    "koyu": 0.88
+   }
+  },
+  {
+   "no": 50,
+   "bas": 218.02,
+   "son": 221.08,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k50",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 51,
+   "bas": 221.08,
+   "son": 226.4,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k51",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 52,
+   "bas": 226.4,
+   "son": 230.08,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k52",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "kaynak": "Ebû Dâvûd, Sünnet 27",
+    "derin": true
+   }
+  },
+  {
+   "no": 53,
+   "bas": 230.08,
+   "son": 232.58,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k54",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Kulum doğru söyledi.”",
+      "an": 0.05,
+      "b": 104,
+      "r": "#F0A93A",
+      "y": 577
+     }
+    ],
+    "koyu": 0.72
+   }
+  },
+  {
+   "no": 54,
+   "bas": 232.58,
+   "son": 234.9,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k54",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 55,
+   "bas": 234.9,
+   "son": 238.6,
+   "gecis": "erit",
+   "tip": "klip",
+   "dosya": "klip-30/f7.mp4"
+  },
+  {
+   "no": 56,
+   "bas": 238.6,
+   "son": 242.68,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k56",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 57,
+   "bas": 242.68,
+   "son": 250.22,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k58",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "Allah, iman edenleri",
+      "an": 0.0,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 619
+     },
+     {
+      "m": "hem dünya hayatında hem de ahirette",
+      "an": 2.0,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 712
+     },
+     {
+      "m": "sabit bir sözle sağlamlaştırır.",
+      "an": 4.88,
+      "b": 62,
+      "r": "#F0A93A",
+      "y": 805
+     }
+    ],
+    "kaynak": "İbrâhim Sûresi, 27 · Diyanet meali",
+    "kaynak_an": 1.0,
+    "arapca": {
+     "m": "يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ",
+     "y": 330,
+     "an": 0.15
+    }
+   }
+  },
+  {
+   "no": 58,
+   "bas": 250.22,
+   "son": 254.98,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k58",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "isik": [
+     795,
+     860,
+     420,
+     "#FFB45A",
+     0.42,
+     "alev"
+    ]
+   }
+  },
+  {
+   "no": 59,
+   "bas": 254.98,
+   "son": 261.62,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k59",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "sis": [
+     0.3,
+     470
+    ],
+    "kaynak": "Ahmed bin Hanbel, 18534",
+    "kaynak_an": 1.0,
+    "derin": true
+   }
+  },
+  {
+   "no": 60,
+   "bas": 261.62,
+   "son": 265.62,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k60",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 61,
+   "bas": 265.62,
+   "son": 268.28,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k60",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Ben senin",
+      "an": 0.05,
+      "b": 108,
+      "r": "#F0A93A",
+      "y": 509
+     },
+     {
+      "m": "salih amelinim.”",
+      "an": 0.96,
+      "b": 108,
+      "r": "#F0A93A",
+      "y": 649
+     }
+    ],
+    "koyu": 0.74
+   }
+  },
+  {
+   "no": 62,
+   "bas": 268.28,
+   "son": 271.16,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k62",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 63,
+   "bas": 271.16,
+   "son": 273.82,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k63",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 64,
+   "bas": 273.82,
+   "son": 276.38,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k64",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "derin": true
+   }
+  },
+  {
+   "no": 65,
+   "bas": 276.38,
+   "son": 282.16,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k64",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Ben senin kötü amelinim.”",
+      "an": 3.12,
+      "b": 84,
+      "r": "#8C949C",
+      "y": 570
+     }
+    ],
+    "kaynak": "Ahmed bin Hanbel, 18534",
+    "kaynak_an": 3.52,
+    "koyu": 0.84
+   }
+  },
+  {
+   "no": 66,
+   "bas": 282.16,
+   "son": 289.36,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k66",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "isik": [
+     960,
+     520,
+     560,
+     "#FFF0C8",
+     0.22,
+     "nefes"
+    ]
+   }
+  },
+  {
+   "no": 67,
+   "bas": 289.36,
+   "son": 292.42,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k66",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Kabir azabından",
+      "an": 0.05,
+      "b": 92,
+      "r": "#F2EAD3",
+      "y": 471
+     },
+     {
+      "m": "Allah'a sığının.”",
+      "an": 1.36,
+      "b": 92,
+      "r": "#F0A93A",
+      "y": 595
+     }
+    ],
+    "kaynak": "Ebû Dâvûd, Sünnet 27",
+    "kaynak_an": 0.3,
+    "koyu": 0.86
+   }
+  },
+  {
+   "no": 68,
+   "bas": 292.42,
+   "son": 299.82,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "ikili",
+   "p": {
+    "sol": "k96",
+    "sag": "k81",
+    "aksam": 0.96,
+    "yazi_an": 1.92,
+    "yazi": "Kıyamette gideceği yer gösterilir.",
+    "kaynak": "Buhârî, Cenâiz 89 · Müslim, Cennet 65"
+   }
+  },
+  {
+   "no": 69,
+   "bas": 299.82,
+   "son": 305.12,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k69",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "sis": [
+     0.25,
+     560
+    ]
+   }
+  },
+  {
+   "no": 70,
+   "bas": 305.12,
+   "son": 311.04,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k70",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "isik": [
+     940,
+     590,
+     560,
+     "#FFF0C8",
+     0.22,
+     "nefes"
+    ],
+    "kaynak": "Buhârî, Vudû 55",
+    "kaynak_an": 1.0
+   }
+  },
+  {
+   "no": 71,
+   "bas": 311.04,
+   "son": 318.44,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k70",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Büyük bir şey yüzünden",
+      "an": 0.0,
+      "b": 66,
+      "r": "#F2EAD3",
+      "y": 405,
+      "son": 4.82
+     },
+     {
+      "m": "azap görmüyorlar.”",
+      "an": 1.48,
+      "b": 66,
+      "r": "#F2EAD3",
+      "y": 504,
+      "son": 4.82
+     },
+     {
+      "m": "“EVET, ASLINDA BÜYÜKTÜR.”",
+      "an": 4.82,
+      "b": 92,
+      "r": "#F0A93A",
+      "y": 632
+     }
+    ],
+    "kaynak": "Buhârî, Vudû 55",
+    "kaynak_an": 0.6,
+    "koyu": 0.86
+   }
+  },
+  {
+   "no": 73,
+   "bas": 318.44,
+   "son": 322.84,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k73",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 74,
+   "bas": 322.84,
+   "son": 326.6,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k74",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 75,
+   "bas": 326.6,
+   "son": 330.78,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k75",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 76,
+   "bas": 330.78,
+   "son": 335.76,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k76",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 77,
+   "bas": 335.76,
+   "son": 340.8,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k77",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "isik": [
+     1310,
+     850,
+     480,
+     "#FFF0C8",
+     0.22,
+     "nefes"
+    ]
+   }
+  },
+  {
+   "no": 78,
+   "bas": 340.8,
+   "son": 345.28,
+   "gecis": "kes",
+   "tip": "klip",
+   "dosya": "klip-30/f8.mp4"
+  },
+  {
+   "no": 79,
+   "bas": 345.28,
+   "son": 349.78,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k80",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Bunlar kurumadıkça,",
+      "an": 0.0,
+      "b": 72,
+      "r": "#F2EAD3",
+      "y": 418
+     },
+     {
+      "m": "azaplarının hafifletilmesi",
+      "an": 1.68,
+      "b": 72,
+      "r": "#F2EAD3",
+      "y": 526
+     },
+     {
+      "m": "umulur.”",
+      "an": 3.44,
+      "b": 72,
+      "r": "#F0A93A",
+      "y": 634
+     }
+    ],
+    "kaynak": "Buhârî, Vudû 55",
+    "kaynak_an": 0.5
+   }
+  },
+  {
+   "no": 80,
+   "bas": 349.78,
+   "son": 355.34,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k80",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "sis": [
+     0.25,
+     620
+    ]
+   }
+  },
+  {
+   "no": 81,
+   "bas": 355.34,
+   "son": 359.9,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k81",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "isik": [
+     1280,
+     680,
+     230,
+     "#FFC46A",
+     0.4,
+     "nefes"
+    ]
+   }
+  },
+  {
+   "no": 82,
+   "bas": 359.9,
+   "son": 371.44,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k81",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“İnsan ölünce ameli kesilir.",
+      "an": 0.0,
+      "b": 60,
+      "r": "#F2EAD3",
+      "y": 301
+     },
+     {
+      "m": "Üç şey bundan ayrıdır:",
+      "an": 2.8,
+      "b": 60,
+      "r": "#F2EAD3",
+      "y": 391
+     },
+     {
+      "m": "devam eden sadaka,",
+      "an": 4.88,
+      "b": 78,
+      "r": "#F0A93A",
+      "y": 501
+     },
+     {
+      "m": "faydalanılan ilim",
+      "an": 6.64,
+      "b": 78,
+      "r": "#F0A93A",
+      "y": 618
+     },
+     {
+      "m": "ve kendisine dua eden hayırlı evlat.”",
+      "an": 8.24,
+      "b": 78,
+      "r": "#F0A93A",
+      "y": 735
+     }
+    ],
+    "kaynak": "Müslim, Vasiyyet 14",
+    "kaynak_an": 1.0
+   }
+  },
+  {
+   "no": 83,
+   "bas": 371.44,
+   "son": 377.84,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k83",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "isik": [
+     960,
+     560,
+     560,
+     "#FFF0C8",
+     0.22,
+     "nefes"
+    ]
+   }
+  },
+  {
+   "no": 84,
+   "bas": 377.84,
+   "son": 386.1,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k83",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "“Kardeşiniz için",
+      "an": 0.0,
+      "b": 66,
+      "r": "#F2EAD3",
+      "y": 375
+     },
+     {
+      "m": "bağışlanma dileyin.",
+      "an": 1.12,
+      "b": 66,
+      "r": "#F2EAD3",
+      "y": 474
+     },
+     {
+      "m": "Allah'tan ona sebat isteyin.",
+      "an": 2.8,
+      "b": 66,
+      "r": "#F2EAD3",
+      "y": 573
+     },
+     {
+      "m": "Çünkü o şu anda sorguya çekiliyor.”",
+      "an": 5.2,
+      "b": 66,
+      "r": "#F0A93A",
+      "y": 672
+     }
+    ],
+    "kaynak": "Ebû Dâvûd, Cenâiz 69",
+    "kaynak_an": 1.0,
+    "koyu": 0.86
+   }
+  },
+  {
+   "no": 85,
+   "bas": 386.1,
+   "son": 391.7,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k85",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 86,
+   "bas": 391.7,
+   "son": 401.88,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k85",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "Allah'ım!",
+      "an": 0.0,
+      "b": 84,
+      "r": "#F0A93A",
+      "y": 328
+     },
+     {
+      "m": "Cehennem azabından, kabir azabından,",
+      "an": 1.04,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 429
+     },
+     {
+      "m": "hayatın ve ölümün fitnesinden,",
+      "an": 4.24,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 522
+     },
+     {
+      "m": "Mesih Deccâl'in fitnesinden",
+      "an": 6.72,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 615
+     },
+     {
+      "m": "sana sığınırım.",
+      "an": 8.64,
+      "b": 84,
+      "r": "#F0A93A",
+      "y": 733
+     }
+    ],
+    "kaynak": "Müslim, Mesâcid 128",
+    "kaynak_an": 1.0,
+    "koyu": 0.82
+   }
+  },
+  {
+   "no": 87,
+   "bas": 401.88,
+   "son": 406.48,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k87",
+    "kb": [
+     1.05,
+     1.0
+    ],
+    "toz": true
+   }
+  },
+  {
+   "no": 88,
+   "bas": 406.48,
+   "son": 408.8,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k88",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 89,
+   "bas": 408.8,
+   "son": 410.42,
+   "gecis": "karar",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k89",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 90,
+   "bas": 410.42,
+   "son": 412.58,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k90",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 91,
+   "bas": 412.58,
+   "son": 414.9,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k91",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 92,
+   "bas": 414.9,
+   "son": 416.94,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k92",
+    "kb": [
+     1.0,
+     1.05
+    ]
+   }
+  },
+  {
+   "no": 93,
+   "bas": 416.94,
+   "son": 419.16,
+   "gecis": "kes",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k93",
+    "kb": [
+     1.05,
+     1.0
+    ]
+   }
+  },
+  {
+   "no": 94,
+   "bas": 419.16,
+   "son": 423.5,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "gor",
+   "p": {
+    "ad": "k94",
+    "kb": [
+     1.0,
+     1.05
+    ],
+    "toz": true,
+    "derin": true
+   }
+  },
+  {
+   "no": 95,
+   "bas": 423.5,
+   "son": 427.68,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k90",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "Bugün ertelediğin",
+      "an": 0.0,
+      "b": 92,
+      "r": "#F0A93A",
+      "y": 438
+     },
+     {
+      "m": "hangi işi yapacaksın?",
+      "an": 1.28,
+      "b": 92,
+      "r": "#F0A93A",
+      "y": 576
+     },
+     {
+      "m": "Yorumlara yaz.",
+      "an": 2.76,
+      "b": 62,
+      "r": "#F2EAD3",
+      "y": 680
+     }
+    ],
+    "koyu": 0.8
+   }
+  },
+  {
+   "no": 96,
+   "bas": 427.68,
+   "son": 439.64,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k96",
+    "kb": [
+     1.02,
+     1.06
+    ],
+    "satir": [
+     {
+      "m": "En doğrusunu Allah (c.c.) bilir.",
+      "an": 0.1,
+      "b": 72,
+      "r": "#F2EAD3",
+      "y": 241
+     },
+     {
+      "m": "Nur Yolu'na abone olun, birlikte devam edelim.",
+      "an": 4.3,
+      "b": 46,
+      "r": "#F2EAD3",
+      "y": 321
+     }
+    ],
+    "koyu": 0.42
+   }
   }
  ]
 }
