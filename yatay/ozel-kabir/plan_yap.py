@@ -69,6 +69,10 @@ def ekle(t0, x, kat):
 
 for n, s, kat in ((1, 0, .30), (2, 1, .30), (3, 10, .16), (4, 13, .24)):
     x = oku(f"klip-ses/f{n}.wav")
+    if n in (1, 2):  # toprak ve adım sesi tek tek tıkırtı: sıkıştırılmazsa duyulmuyor
+        x = np.tanh(x / np.percentile(np.abs(x[np.abs(x) > 0]), 98) * .6)
+    if n == 1:  # duran ilk karede ses boşluğu kalmasın: klibin kendi ortam sesi başa da yayılır
+        b = int(.8 * SR); o = x[b:2 * b][::-1].copy(); x[:b] = o * np.linspace(0, .7, b)
     if s:
         x = x[:int((bas[s + 1] - bas[s]) * SR)].copy()
         x[-4000:] *= np.linspace(1, 0, 4000)
