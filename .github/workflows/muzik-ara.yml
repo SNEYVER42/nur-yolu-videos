@@ -1,17 +1,23 @@
 name: muzik-ara
-# Openverse'te yalnız CC0 / kamu malı müzik arar (anahtarsız). Adayların 30 sn'lik örneği + liste artifact olur. Seçilen dosya ses-kutuphanesi/'ne elle alınır.
+# Openverse'te yalnız CC0 / kamu malı müzik arar (anahtarsız). Adayların 30 sn'lik örneği + liste Release muzik-aday'a konur. Seçilen dosya ses-kutuphanesi/'ne elle alınır.
 on:
   workflow_dispatch:
     inputs:
       sorgular: {description: "| ile ayrılmış aramalar", required: true}
       en_az: {description: "en az süre (sn)", default: "60"}
+      kosu: {description: "aramadan, bu koşunun sonucunu Release'e koy (koşu no)", default: ""}
+permissions: {contents: write, actions: read}
 jobs:
   ara:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - env: {SORGULAR: "${{ inputs.sorgular }}", EN_AZ: "${{ inputs.en_az }}"}
+      - if: inputs.kosu != ''
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh run download "${{ inputs.kosu }}" -R "$GITHUB_REPOSITORY" -n muzik -D cikti
+      - if: inputs.kosu == ''
+        env: {SORGULAR: "${{ inputs.sorgular }}", EN_AZ: "${{ inputs.en_az }}"}
         run: |
           python3 - <<'P'
           import json, os, re, subprocess, time, urllib.parse, urllib.request
@@ -40,5 +46,8 @@ jobs:
           json.dump(L, open("cikti/liste.json", "w"), ensure_ascii=False, indent=1)
           for x in L: print("ADAY", json.dumps(x, ensure_ascii=False))
           P
-      - uses: actions/upload-artifact@v4
-        with: {name: muzik, path: cikti, retention-days: 7}
+      - env: {GH_TOKEN: "${{ github.token }}"}  # artifact adresi Claude ağında kapalı, Release açık
+        run: |
+          (cd cikti && zip -q ../muzik.zip *)
+          gh release view muzik-aday -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create muzik-aday -R "$GITHUB_REPOSITORY" -t "Müzik adayları (CC0)" -n "Yalnız CC0 / kamu malı örnekler"
+          gh release upload muzik-aday muzik.zip --clobber -R "$GITHUB_REPOSITORY"
