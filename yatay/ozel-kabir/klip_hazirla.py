@@ -86,7 +86,8 @@ for n in (1, 2, 3, 4, 5, 6, 9, 12, 13, 16):
         F = [F[0]] * BAS[1] + [yakinlas(f, 1 + .28 * min(i / 70, 1)) for i, f in enumerate(F)]
     if n == 12:
         from kalabalik_duzelt import duzelt
-        F = duzelt(F)
+        h, w = F[0].shape[:2]; a, b = round(w / 1.2), round(h / 1.2); x = (w - a) // 2  # alt kenar dışarıda: kayan ayaklar görünmez
+        F = [cv2.resize(k[:b, x:x + a], (w, h), interpolation=cv2.INTER_LANCZOS4) for k in duzelt(F)]
     if n == 3:
         F = annem_ariyor(F)
         kara = next(i for i, f in enumerate(F) if f[200:400, 480:600].mean() < 60)
