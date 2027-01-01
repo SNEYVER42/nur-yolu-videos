@@ -6,6 +6,7 @@ on:
       sorgular: {description: "| ile ayrılmış aramalar", required: true}
       en_az: {description: "en az süre (sn)", default: "60"}
       kosu: {description: "aramadan, bu koşunun sonucunu Release'e koy (koşu no)", default: ""}
+      indir: {description: "aramadan, seçilenleri ses-kutuphanesi'ne al: ad=url ad=url", default: ""}
 permissions: {contents: write, actions: read}
 jobs:
   ara:
@@ -16,7 +17,16 @@ jobs:
       - if: inputs.kosu != ''
         env: {GH_TOKEN: "${{ github.token }}"}
         run: gh run download "${{ inputs.kosu }}" -R "$GITHUB_REPOSITORY" -n muzik -D cikti
-      - if: inputs.kosu == ''
+      - if: inputs.indir != ''
+        uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: ses-kutuphanesi, path: depo}
+      - if: inputs.indir != ''
+        env: {INDIR: "${{ inputs.indir }}"}
+        run: |
+          cd depo; for x in $INDIR; do curl -fsSL --retry 3 -o "ses-kutuphanesi/${x%%=*}.mp3" "${x#*=}"; ffprobe -v error -show_entries format=duration -of csv=p=0 "ses-kutuphanesi/${x%%=*}.mp3"; done
+          git config user.name "sfx-bot"; git config user.email "sfx-bot@users.noreply.github.com"
+          git add ses-kutuphanesi; git commit -m "muzik: $INDIR"; git pull --rebase; git push
+      - if: inputs.kosu == '' && inputs.indir == ''
         env: {SORGULAR: "${{ inputs.sorgular }}", EN_AZ: "${{ inputs.en_az }}"}
         run: |
           python3 - <<'P'
@@ -46,7 +56,8 @@ jobs:
           json.dump(L, open("cikti/liste.json", "w"), ensure_ascii=False, indent=1)
           for x in L: print("ADAY", json.dumps(x, ensure_ascii=False))
           P
-      - env: {GH_TOKEN: "${{ github.token }}"}  # artifact adresi Claude ağında kapalı, Release açık
+      - if: inputs.indir == ''
+        env: {GH_TOKEN: "${{ github.token }}"}  # artifact adresi Claude ağında kapalı, Release açık
         run: |
           (cd cikti && zip -q ../muzik.zip *)
           gh release view muzik-aday -R "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create muzik-aday -R "$GITHUB_REPOSITORY" -t "Müzik adayları (CC0)" -n "Yalnız CC0 / kamu malı örnekler"
