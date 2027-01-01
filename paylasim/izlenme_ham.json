@@ -518,8 +518,18 @@
 "u": "2027-01-01T02:22:54.183Z"
 }
 ],
-"plan_zaman": "2027-01-01T07:00+03:00",
-"plan": [],
+"plan_zaman": "2027-01-01T10:06+03:00",
+"plan": [
+{
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Ölünün ardından ailesi, malı ve ameli gider. Ailesi ve malı geri döner, mezarda ",
+"f": "EV4-M6zM5gI",
+"t": "2027-01-01T09:00+03:00"
+}
+],
 "profil": {
 "6b2aa0b701be4a856cb420cf": {
 "s": "youtube",
