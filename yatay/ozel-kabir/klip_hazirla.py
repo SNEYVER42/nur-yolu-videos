@@ -28,6 +28,31 @@ def ekran_karart(f, a):
     return (f * (1 - m) + np.minimum(f, np.array([20, 17, 15])) * m).astype(np.uint8)
 
 
+def annem_ariyor(F):
+    """f3: boş ekrana "Annem arıyor" yazar; telefonun kenar noktaları kare kare izlenir, ekran kararınca yazı da söner"""
+    from ekran_yaz import duz, ekrana_bas
+    G = [cv2.cvtColor(f, cv2.COLOR_BGR2GRAY) for f in F]
+    m = np.zeros_like(G[0]); cv2.fillConvexPoly(m, np.int32([[372, 110], [565, 82], [738, 520], [560, 592]]), 255)
+    ic = np.zeros_like(m); cv2.fillConvexPoly(ic, np.int32([[412, 150], [560, 128], [712, 490], [562, 545]]), 255); m[ic > 0] = 0; m[190:480, 620:] = 0
+    p = p0 = cv2.goodFeaturesToTrack(G[0], 150, .01, 5, mask=m)
+    Q = np.float32([[399, 128], [572, 98], [729, 517], [560, 566]])[:, None]
+    koyu = (34, 48, 56, 255)
+    kat = duz(600, 1300, [("Annem", 300, 360, 112, 700, koyu, "mm"), ("arıyor...", 300, 470, 56, 560, koyu, "mm")], [(165, 1090, 62, (224, 66, 58, 255)), (435, 1090, 62, (52, 178, 92, 255))])
+    S, M = [], np.float32([[1, 0, 0], [0, 1, 0]])
+    Ms = [M]
+    for a, b in zip(G, G[1:]):
+        p, st, _ = cv2.calcOpticalFlowPyrLK(a, b, p, None, winSize=(21, 21)); ok = st.ravel() == 1; p, p0 = p[ok], p0[ok]
+        M2, _ = cv2.estimateAffinePartial2D(p0, p, ransacReprojThreshold=2.0); Ms.append(M2)
+    A = np.array(Ms, np.float32).reshape(len(F), 6); k = np.hanning(7); k /= k.sum()
+    A = np.stack([np.convolve(np.pad(A[:, i], 3, "edge"), k, "valid") for i in range(6)], 1).reshape(-1, 2, 3)  # izleme titremesi alınır
+    ilk = np.mean([f[200:400, 480:600].mean() for f in F[:30]])
+    for f, M in zip(F, A):
+        guc = float(np.clip((f[200:400, 480:600].mean() / ilk - .35) / .4, 0, 1))
+        S.append(ekrana_bas(f, kat, cv2.transform(Q, M)[:, 0], guc * .92) if guc else f)
+    print("f3 izlenen nokta", len(p), "en çok kayma", np.abs(A[:, :, 2]).max().round(1))
+    return S
+
+
 def esnet(n, son, sure):
     """f7, f8: klibin ilk `son` saniyesini `sure` saniyeye yayar (ara kare optik akışla), 30 kare/sn"""
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f"klip/f{n}.mp4", "-vf", f"trim=0:{son},setpts=(PTS-STARTPTS)*{sure / son:.4f},minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1:scd=none",
@@ -58,6 +83,7 @@ for n in (1, 2, 3, 4, 5, 6):
     if n == 1:  # kamera geri çekilince kenarda çıkan çerçeve kadraj dışında kalır
         F = [F[0]] * BAS[1] + [yakinlas(f, 1 + .28 * min(i / 70, 1)) for i, f in enumerate(F)]
     if n == 3:
+        F = annem_ariyor(F)
         kara = next(i for i, f in enumerate(F) if f[200:400, 480:600].mean() < 60)
         F = [ekran_karart(f, min(1, (i - kara + 1) / 2)) if i >= kara else f for i, f in enumerate(F)]
     if n == 6:  # Flow duvar dokusunu 32 karede bir sıçratıyordu: doku net görselden, yalnız ışık değişimi klipten alınır

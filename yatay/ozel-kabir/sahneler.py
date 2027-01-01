@@ -58,10 +58,10 @@ def _sis(c, t, a, y=700):
 
 def _bant(c, s, a, renk=KREM):
     """Sol altta küçük yazı (kaynak ya da not), koyu bant üstünde"""
-    c.select_font_face("Montserrat", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(36)
+    c.select_font_face("Montserrat", cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(44)
     w = tx(c, s).x_advance
-    box(c, 60, H - 122, w + 56, 66, "#0b0f14", .66 * a)
-    text(c, s, 88, H - 77, 36, renk, family="Montserrat", a=a, align="l")
+    box(c, 60, H - 136, w + 56, 80, "#0b0f14", .66 * a)
+    text(c, s, 88, H - 80, 44, renk, family="Montserrat", a=a, align="l")
 
 
 def gor(c, t, d, p):
@@ -84,12 +84,12 @@ def gor(c, t, d, p):
     if p.get("yazi"):
         _bant(c, p["yazi"], ease(seg(t, .3, .8)))
     if p.get("alt"):
-        b = 58; sa = 82; h = 90 + sa * len(p["alt"]) + (56 if p.get("kaynak") else 0)
+        b = 58; sa = 82; h = 90 + sa * len(p["alt"]) + (66 if p.get("kaynak") else 0)
         box(c, 0, H - h, W, h, "#0b0f14", .8 * ease(seg(t, p["alt"][0][1] - .2, p["alt"][0][1] + .3)))
         for i, (s, an) in enumerate(p["alt"]):
             text(c, s, CX, H - h + 92 + i * sa, b, KREM, family="Montserrat", a=ease(seg(t, an, an + .4)))
         if p.get("kaynak"):
-            text(c, p["kaynak"], CX, H - 36, 32, AMBER, family="Montserrat", a=ease(seg(t, p["alt"][-1][1] + .3, p["alt"][-1][1] + .8)))
+            text(c, p["kaynak"], CX, H - 34, 42, AMBER, family="Montserrat", a=ease(seg(t, p["alt"][-1][1] + .3, p["alt"][-1][1] + .8)))
     elif p.get("kaynak"):
         _bant(c, p["kaynak"], ease(seg(t, p.get("kaynak_an", .3), p.get("kaynak_an", .3) + .5)), AMBER)
     if p.get("rozet"):
@@ -117,7 +117,7 @@ def kart(c, t, d, p):
         if a:
             text(c, s["m"], s.get("sol", CX), s["y"], s["b"], s["r"], family="Montserrat", a=a, align="l" if "sol" in s else "c")
     if p.get("kaynak"):
-        text(c, p["kaynak"], CX, H - 78, 32, AMBER, family="Montserrat", a=.92 * ease(seg(t, p["kaynak_an"], p["kaynak_an"] + .5)))
+        text(c, p["kaynak"], CX, H - 74, 44, AMBER, family="Montserrat", a=.92 * ease(seg(t, p["kaynak_an"], p["kaynak_an"] + .5)))
     if p.get("kapan"):
         box(c, 0, 0, W, H, "#000000", ease(seg(t, p["kapan"], p["kapan"] + .6)))
 
@@ -154,7 +154,7 @@ def ikili(c, t, d, p):
         text(c, s, x, 500, 104, KREM, family="Montserrat", a=ease(seg(t, an, an + .4)), stroke="#0b0f14", sw=12)
     a = ease(seg(t, p["yazi_an"], p["yazi_an"] + .5))
     box(c, 0, H - 236, W, 236, "#0b0f14", .8 * a)
-    text(c, p["yazi"], CX, H - 136, 58, KREM, family="Montserrat", a=a); text(c, p["kaynak"], CX, H - 52, 32, AMBER, family="Montserrat", a=a)
+    text(c, p["yazi"], CX, H - 136, 58, KREM, family="Montserrat", a=a); text(c, p["kaynak"], CX, H - 48, 42, AMBER, family="Montserrat", a=a)
 
 
 def sorular(c, t, d, p):

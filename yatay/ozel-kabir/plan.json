@@ -11,28 +11,28 @@
  "altyazi": {
   "acik": false
  },
- "sure": 439.64,
+ "sure": 441.06,
  "sahneler": [
   {
    "no": 1,
    "bas": 0.0,
-   "son": 4.0,
+   "son": 3.84,
    "gecis": "kes",
    "tip": "klip",
    "dosya": "klip-30/f1.mp4"
   },
   {
    "no": 2,
-   "bas": 4.0,
-   "son": 5.86,
+   "bas": 3.84,
+   "son": 5.78,
    "gecis": "kes",
    "tip": "klip",
    "dosya": "klip-30/f2.mp4"
   },
   {
    "no": 3,
-   "bas": 5.86,
-   "son": 9.22,
+   "bas": 5.78,
+   "son": 9.14,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -47,8 +47,8 @@
   },
   {
    "no": "3b",
-   "bas": 9.22,
-   "son": 12.1,
+   "bas": 9.14,
+   "son": 12.02,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -63,8 +63,8 @@
   },
   {
    "no": 4,
-   "bas": 12.1,
-   "son": 15.96,
+   "bas": 12.02,
+   "son": 15.88,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -79,21 +79,21 @@
   },
   {
    "no": 5,
-   "bas": 15.96,
-   "son": 23.44,
+   "bas": 15.88,
+   "son": 23.36,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "sorular",
    "p": {
     "ad": "k04",
     "uc": 2.24,
-    "dort": 5.140000000000001
+    "dort": 5.140000000000002
    }
   },
   {
    "no": 7,
-   "bas": 23.44,
-   "son": 26.56,
+   "bas": 23.36,
+   "son": 26.48,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -108,8 +108,8 @@
   },
   {
    "no": 8,
-   "bas": 26.56,
-   "son": 29.54,
+   "bas": 26.48,
+   "son": 29.46,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -123,8 +123,8 @@
   },
   {
    "no": 9,
-   "bas": 29.54,
-   "son": 31.14,
+   "bas": 29.46,
+   "son": 31.06,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -138,13 +138,13 @@
   },
   {
    "no": 10,
-   "bas": 31.14,
-   "son": 34.68,
+   "bas": 31.06,
+   "son": 34.6,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "ad": "k10",
+    "ad": "k10y",
     "kb": [
      1.05,
      1.0
@@ -160,16 +160,16 @@
   },
   {
    "no": 11,
-   "bas": 34.68,
-   "son": 37.88,
+   "bas": 34.6,
+   "son": 37.8,
    "gecis": "kes",
    "tip": "klip",
    "dosya": "klip-30/f3.mp4"
   },
   {
    "no": 12,
-   "bas": 37.88,
-   "son": 41.24,
+   "bas": 37.8,
+   "son": 41.16,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -183,8 +183,8 @@
   },
   {
    "no": 13,
-   "bas": 41.24,
-   "son": 44.62,
+   "bas": 41.16,
+   "son": 44.54,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -198,16 +198,16 @@
   },
   {
    "no": 14,
-   "bas": 44.62,
-   "son": 47.74,
+   "bas": 44.54,
+   "son": 47.66,
    "gecis": "kes",
    "tip": "klip",
    "dosya": "klip-30/f4.mp4"
   },
   {
    "no": 15,
-   "bas": 47.74,
-   "son": 51.18,
+   "bas": 47.66,
+   "son": 51.1,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -221,8 +221,8 @@
   },
   {
    "no": 16,
-   "bas": 51.18,
-   "son": 53.84,
+   "bas": 51.1,
+   "son": 53.76,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -237,8 +237,8 @@
   },
   {
    "no": 17,
-   "bas": 53.84,
-   "son": 59.84,
+   "bas": 53.76,
+   "son": 59.76,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -262,8 +262,8 @@
   },
   {
    "no": 18,
-   "bas": 59.84,
-   "son": 62.8,
+   "bas": 59.76,
+   "son": 62.72,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -281,8 +281,8 @@
   },
   {
    "no": 19,
-   "bas": 62.8,
-   "son": 67.06,
+   "bas": 62.72,
+   "son": 66.98,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -296,8 +296,8 @@
   },
   {
    "no": 20,
-   "bas": 67.06,
-   "son": 69.46,
+   "bas": 66.98,
+   "son": 69.38,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -313,16 +313,16 @@
   },
   {
    "no": 21,
-   "bas": 69.46,
-   "son": 73.72,
+   "bas": 69.38,
+   "son": 73.64,
    "gecis": "kes",
    "tip": "klip",
    "dosya": "klip-30/f5.mp4"
   },
   {
    "no": 22,
-   "bas": 73.72,
-   "son": 78.48,
+   "bas": 73.64,
+   "son": 78.4,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -336,8 +336,8 @@
   },
   {
    "no": 23,
-   "bas": 78.48,
-   "son": 84.08,
+   "bas": 78.4,
+   "son": 84.0,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -355,8 +355,8 @@
   },
   {
    "no": 24,
-   "bas": 84.08,
-   "son": 96.82,
+   "bas": 84.0,
+   "son": 96.74,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -411,8 +411,8 @@
   },
   {
    "no": 25,
-   "bas": 96.82,
-   "son": 98.82,
+   "bas": 96.74,
+   "son": 98.74,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -426,8 +426,8 @@
   },
   {
    "no": 26,
-   "bas": 98.82,
-   "son": 101.86,
+   "bas": 98.74,
+   "son": 101.78,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -441,8 +441,8 @@
   },
   {
    "no": 27,
-   "bas": 101.86,
-   "son": 105.16,
+   "bas": 101.78,
+   "son": 105.08,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -457,8 +457,8 @@
   },
   {
    "no": 28,
-   "bas": 105.16,
-   "son": 108.04,
+   "bas": 105.08,
+   "son": 107.96,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -473,8 +473,8 @@
   },
   {
    "no": 29,
-   "bas": 108.04,
-   "son": 114.44,
+   "bas": 107.96,
+   "son": 114.36,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -489,8 +489,8 @@
   },
   {
    "no": 30,
-   "bas": 114.44,
-   "son": 122.32,
+   "bas": 114.36,
+   "son": 122.24,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "cizelge",
@@ -508,8 +508,8 @@
   },
   {
    "no": 31,
-   "bas": 122.32,
-   "son": 127.92,
+   "bas": 122.24,
+   "son": 127.84,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -524,8 +524,8 @@
   },
   {
    "no": 32,
-   "bas": 127.92,
-   "son": 132.08,
+   "bas": 127.84,
+   "son": 132.0,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -539,8 +539,8 @@
   },
   {
    "no": 33,
-   "bas": 132.08,
-   "son": 139.22,
+   "bas": 132.0,
+   "son": 138.9,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -567,14 +567,14 @@
      },
      {
       "m": "Kişi ondan kurtulursa",
-      "an": 3.28,
+      "an": 3.2,
       "b": 62,
       "r": "#F2EAD3",
       "y": 602
      },
      {
       "m": "sonrası daha kolaydır.”",
-      "an": 5.04,
+      "an": 4.88,
       "b": 62,
       "r": "#F2EAD3",
       "y": 695
@@ -586,8 +586,8 @@
   },
   {
    "no": 34,
-   "bas": 139.22,
-   "son": 141.94,
+   "bas": 138.9,
+   "son": 141.62,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -601,8 +601,8 @@
   },
   {
    "no": 35,
-   "bas": 141.94,
-   "son": 152.52,
+   "bas": 141.62,
+   "son": 152.2,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -656,16 +656,16 @@
   },
   {
    "no": 36,
-   "bas": 152.52,
-   "son": 157.96,
+   "bas": 152.2,
+   "son": 157.64,
    "gecis": "karar",
    "tip": "klip",
    "dosya": "klip-30/f6.mp4"
   },
   {
    "no": 37,
-   "bas": 157.96,
-   "son": 166.7,
+   "bas": 157.64,
+   "son": 166.38,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -704,8 +704,8 @@
   },
   {
    "no": 39,
-   "bas": 166.7,
-   "son": 173.52,
+   "bas": 166.38,
+   "son": 173.28,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "kart",
@@ -729,11 +729,11 @@
       "b": 104,
       "r": "#F2EAD3",
       "y": 542,
-      "son": 4.32
+      "son": 4.4
      },
      {
       "m": "“Dinim İslam'dır.”",
-      "an": 4.32,
+      "an": 4.4,
       "b": 84,
       "r": "#F2EAD3",
       "y": 700
@@ -744,8 +744,8 @@
   },
   {
    "no": 41,
-   "bas": 173.52,
-   "son": 182.02,
+   "bas": 173.28,
+   "son": 181.78,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "kart",
@@ -784,8 +784,8 @@
   },
   {
    "no": 43,
-   "bas": 182.02,
-   "son": 185.46,
+   "bas": 181.78,
+   "son": 185.22,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "kart",
@@ -827,8 +827,8 @@
   },
   {
    "no": 44,
-   "bas": 185.46,
-   "son": 187.7,
+   "bas": 185.22,
+   "son": 187.46,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -843,8 +843,8 @@
   },
   {
    "no": 45,
-   "bas": 187.7,
-   "son": 192.3,
+   "bas": 187.46,
+   "son": 192.06,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "kart",
@@ -875,8 +875,8 @@
   },
   {
    "no": 46,
-   "bas": 192.3,
-   "son": 201.26,
+   "bas": 192.06,
+   "son": 201.02,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -909,8 +909,8 @@
   },
   {
    "no": 47,
-   "bas": 201.26,
-   "son": 203.42,
+   "bas": 201.02,
+   "son": 203.18,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -925,8 +925,8 @@
   },
   {
    "no": 48,
-   "bas": 203.42,
-   "son": 211.34,
+   "bas": 203.18,
+   "son": 211.1,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -950,8 +950,8 @@
   },
   {
    "no": 49,
-   "bas": 211.34,
-   "son": 218.02,
+   "bas": 211.1,
+   "son": 217.78,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -991,8 +991,8 @@
   },
   {
    "no": 50,
-   "bas": 218.02,
-   "son": 221.08,
+   "bas": 217.78,
+   "son": 220.84,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1006,8 +1006,8 @@
   },
   {
    "no": 51,
-   "bas": 221.08,
-   "son": 226.4,
+   "bas": 220.84,
+   "son": 226.16,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1021,8 +1021,8 @@
   },
   {
    "no": 52,
-   "bas": 226.4,
-   "son": 230.08,
+   "bas": 226.16,
+   "son": 229.84,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1038,8 +1038,8 @@
   },
   {
    "no": 53,
-   "bas": 230.08,
-   "son": 232.58,
+   "bas": 229.84,
+   "son": 232.34,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1063,8 +1063,8 @@
   },
   {
    "no": 54,
-   "bas": 232.58,
-   "son": 234.9,
+   "bas": 232.34,
+   "son": 234.66,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -1079,16 +1079,16 @@
   },
   {
    "no": 55,
-   "bas": 234.9,
-   "son": 238.6,
+   "bas": 234.66,
+   "son": 238.36,
    "gecis": "erit",
    "tip": "klip",
    "dosya": "klip-30/f7.mp4"
   },
   {
    "no": 56,
-   "bas": 238.6,
-   "son": 242.68,
+   "bas": 238.36,
+   "son": 242.44,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1102,8 +1102,8 @@
   },
   {
    "no": 57,
-   "bas": 242.68,
-   "son": 250.22,
+   "bas": 242.44,
+   "son": 249.98,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1147,8 +1147,8 @@
   },
   {
    "no": 58,
-   "bas": 250.22,
-   "son": 254.98,
+   "bas": 249.98,
+   "son": 254.74,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -1170,8 +1170,8 @@
   },
   {
    "no": 59,
-   "bas": 254.98,
-   "son": 261.62,
+   "bas": 254.74,
+   "son": 261.38,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -1192,8 +1192,8 @@
   },
   {
    "no": 60,
-   "bas": 261.62,
-   "son": 265.62,
+   "bas": 261.38,
+   "son": 265.38,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1208,8 +1208,8 @@
   },
   {
    "no": 61,
-   "bas": 265.62,
-   "son": 268.28,
+   "bas": 265.38,
+   "son": 268.04,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1240,8 +1240,8 @@
   },
   {
    "no": 62,
-   "bas": 268.28,
-   "son": 271.16,
+   "bas": 268.04,
+   "son": 270.92,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -1255,8 +1255,8 @@
   },
   {
    "no": 63,
-   "bas": 271.16,
-   "son": 273.82,
+   "bas": 270.92,
+   "son": 273.58,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1270,8 +1270,8 @@
   },
   {
    "no": 64,
-   "bas": 273.82,
-   "son": 276.38,
+   "bas": 273.58,
+   "son": 276.14,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1286,8 +1286,8 @@
   },
   {
    "no": 65,
-   "bas": 276.38,
-   "son": 282.16,
+   "bas": 276.14,
+   "son": 280.78,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1297,24 +1297,41 @@
      1.02,
      1.06
     ],
+    "satir": [],
+    "koyu": 0.5
+   }
+  },
+  {
+   "no": "65b",
+   "bas": 280.78,
+   "son": 283.66,
+   "gecis": "erit",
+   "tip": "kod",
+   "fonk": "kart",
+   "p": {
+    "ad": "k64",
+    "kb": [
+     1.06,
+     1.08
+    ],
     "satir": [
      {
       "m": "“Ben senin kötü amelinim.”",
-      "an": 3.12,
-      "b": 84,
-      "r": "#8C949C",
-      "y": 570
+      "an": 0.1,
+      "b": 92,
+      "r": "#F2EAD3",
+      "y": 573
      }
     ],
     "kaynak": "Ahmed bin Hanbel, 18534",
-    "kaynak_an": 3.52,
-    "koyu": 0.84
+    "kaynak_an": 0.5,
+    "koyu": 0.74
    }
   },
   {
    "no": 66,
-   "bas": 282.16,
-   "son": 289.36,
+   "bas": 283.66,
+   "son": 290.86,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1336,8 +1353,8 @@
   },
   {
    "no": 67,
-   "bas": 289.36,
-   "son": 292.42,
+   "bas": 290.86,
+   "son": 293.92,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1370,8 +1387,8 @@
   },
   {
    "no": 68,
-   "bas": 292.42,
-   "son": 299.82,
+   "bas": 293.92,
+   "son": 301.32,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "ikili",
@@ -1386,8 +1403,8 @@
   },
   {
    "no": 69,
-   "bas": 299.82,
-   "son": 305.12,
+   "bas": 301.32,
+   "son": 306.62,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1405,8 +1422,8 @@
   },
   {
    "no": 70,
-   "bas": 305.12,
-   "son": 311.04,
+   "bas": 306.62,
+   "son": 312.54,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1430,8 +1447,8 @@
   },
   {
    "no": 71,
-   "bas": 311.04,
-   "son": 318.44,
+   "bas": 312.54,
+   "son": 319.94,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1473,8 +1490,8 @@
   },
   {
    "no": 73,
-   "bas": 318.44,
-   "son": 322.84,
+   "bas": 319.94,
+   "son": 324.34,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1488,8 +1505,8 @@
   },
   {
    "no": 74,
-   "bas": 322.84,
-   "son": 326.6,
+   "bas": 324.34,
+   "son": 328.1,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1503,8 +1520,8 @@
   },
   {
    "no": 75,
-   "bas": 326.6,
-   "son": 330.78,
+   "bas": 328.1,
+   "son": 332.28,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1519,13 +1536,13 @@
   },
   {
    "no": 76,
-   "bas": 330.78,
-   "son": 335.76,
+   "bas": 332.28,
+   "son": 337.26,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
    "p": {
-    "ad": "k76",
+    "ad": "k76y",
     "kb": [
      1.05,
      1.0
@@ -1534,8 +1551,8 @@
   },
   {
    "no": 77,
-   "bas": 335.76,
-   "son": 340.8,
+   "bas": 337.26,
+   "son": 342.3,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1557,16 +1574,16 @@
   },
   {
    "no": 78,
-   "bas": 340.8,
-   "son": 345.28,
+   "bas": 342.3,
+   "son": 346.78,
    "gecis": "kes",
    "tip": "klip",
    "dosya": "klip-30/f8.mp4"
   },
   {
    "no": 79,
-   "bas": 345.28,
-   "son": 349.78,
+   "bas": 346.78,
+   "son": 351.28,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1605,8 +1622,8 @@
   },
   {
    "no": 80,
-   "bas": 349.78,
-   "son": 355.34,
+   "bas": 351.28,
+   "son": 356.84,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -1624,8 +1641,8 @@
   },
   {
    "no": 81,
-   "bas": 355.34,
-   "son": 359.9,
+   "bas": 356.84,
+   "son": 361.4,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1647,8 +1664,8 @@
   },
   {
    "no": 82,
-   "bas": 359.9,
-   "son": 371.44,
+   "bas": 361.4,
+   "son": 372.94,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1701,8 +1718,8 @@
   },
   {
    "no": 83,
-   "bas": 371.44,
-   "son": 377.84,
+   "bas": 372.94,
+   "son": 379.34,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1724,8 +1741,8 @@
   },
   {
    "no": 84,
-   "bas": 377.84,
-   "son": 386.1,
+   "bas": 379.34,
+   "son": 387.6,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1772,8 +1789,8 @@
   },
   {
    "no": 85,
-   "bas": 386.1,
-   "son": 391.7,
+   "bas": 387.6,
+   "son": 393.12,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1788,8 +1805,8 @@
   },
   {
    "no": 86,
-   "bas": 391.7,
-   "son": 401.88,
+   "bas": 393.12,
+   "son": 403.3,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -1843,8 +1860,8 @@
   },
   {
    "no": 87,
-   "bas": 401.88,
-   "son": 406.48,
+   "bas": 403.3,
+   "son": 407.9,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -1859,8 +1876,8 @@
   },
   {
    "no": 88,
-   "bas": 406.48,
-   "son": 408.8,
+   "bas": 407.9,
+   "son": 410.22,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1874,8 +1891,8 @@
   },
   {
    "no": 89,
-   "bas": 408.8,
-   "son": 410.42,
+   "bas": 410.22,
+   "son": 411.84,
    "gecis": "karar",
    "tip": "kod",
    "fonk": "gor",
@@ -1889,8 +1906,8 @@
   },
   {
    "no": 90,
-   "bas": 410.42,
-   "son": 412.58,
+   "bas": 411.84,
+   "son": 414.0,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1904,8 +1921,8 @@
   },
   {
    "no": 91,
-   "bas": 412.58,
-   "son": 414.9,
+   "bas": 414.0,
+   "son": 416.32,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1919,8 +1936,8 @@
   },
   {
    "no": 92,
-   "bas": 414.9,
-   "son": 416.94,
+   "bas": 416.32,
+   "son": 418.36,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1934,8 +1951,8 @@
   },
   {
    "no": 93,
-   "bas": 416.94,
-   "son": 419.16,
+   "bas": 418.36,
+   "son": 420.58,
    "gecis": "kes",
    "tip": "kod",
    "fonk": "gor",
@@ -1949,8 +1966,8 @@
   },
   {
    "no": 94,
-   "bas": 419.16,
-   "son": 423.5,
+   "bas": 420.58,
+   "son": 424.92,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "gor",
@@ -1966,8 +1983,8 @@
   },
   {
    "no": 95,
-   "bas": 423.5,
-   "son": 427.68,
+   "bas": 424.92,
+   "son": 429.1,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",
@@ -2005,8 +2022,8 @@
   },
   {
    "no": 96,
-   "bas": 427.68,
-   "son": 439.64,
+   "bas": 429.1,
+   "son": 441.06,
    "gecis": "erit",
    "tip": "kod",
    "fonk": "kart",

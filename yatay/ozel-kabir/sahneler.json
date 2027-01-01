@@ -2,22 +2,22 @@
 {
 "no": 1,
 "bas": 0,
-"sure": 2.16,
+"sure": 2.0,
 "arac": "Flow 1",
 "goruntu": "Kabrin içinden yukarı bakış, son toprak dökülür, ışık daralır (kapakla aynı kadraj)",
 "ses": "toprak dökülmesi"
 },
 {
 "no": 2,
-"bas": 2.16,
-"sure": 1.86,
+"bas": 2.0,
+"sure": 1.94,
 "arac": "Flow 2",
 "goruntu": "Uzaklaşan ayaklar, yalnız diz altı, arkadan",
 "ses": "4 adım, uzaklaşır"
 },
 {
 "no": 3,
-"bas": 4.02,
+"bas": 3.94,
 "sure": 6.24,
 "arac": "Gemini",
 "goruntu": "Taze toprağın kenarı, boş yolda ayak izleri",
@@ -25,7 +25,7 @@
 },
 {
 "no": 4,
-"bas": 10.26,
+"bas": 10.18,
 "sure": 3.86,
 "arac": "Parallax",
 "goruntu": "Boş toprak duvar, ortam ışığı hafif değişir, varlık yok",
@@ -33,7 +33,7 @@
 },
 {
 "no": 5,
-"bas": 14.12,
+"bas": 14.04,
 "sure": 4.24,
 "arac": "Kod",
 "goruntu": "Koyu zeminde üç sade çizgi sırayla belirir",
@@ -41,7 +41,7 @@
 },
 {
 "no": 6,
-"bas": 18.36,
+"bas": 18.28,
 "sure": 3.24,
 "arac": "Kod",
 "goruntu": "Dördüncü çizgi amber renkle belirir: BİR SORU DAHA",
@@ -49,7 +49,7 @@
 },
 {
 "no": 7,
-"bas": 21.6,
+"bas": 21.52,
 "sure": 3.12,
 "arac": "Gemini",
 "goruntu": "Kerem evden çıkıyor, yüzü görünür. Ekranda küçük yazı: temsilî karakter",
@@ -57,7 +57,7 @@
 },
 {
 "no": 8,
-"bas": 24.72,
+"bas": 24.64,
 "sure": 2.98,
 "arac": "Gemini",
 "goruntu": "Mutfak tezgâhında yarım çay, askıdan alınan ceket",
@@ -65,7 +65,7 @@
 },
 {
 "no": 9,
-"bas": 27.7,
+"bas": 27.62,
 "sure": 1.6,
 "arac": "Gemini",
 "goruntu": "Kerem merdivenlerden hızlı iniyor",
@@ -73,7 +73,7 @@
 },
 {
 "no": 10,
-"bas": 29.3,
+"bas": 29.22,
 "sure": 3.54,
 "arac": "Gemini + kod",
 "goruntu": "Telefon yakın plan, \"17\" yazısı kodla",
@@ -81,7 +81,7 @@
 },
 {
 "no": 11,
-"bas": 32.84,
+"bas": 32.76,
 "sure": 3.2,
 "arac": "Flow 3",
 "goruntu": "Kerem'in başparmağı aramayı sessize alır, yüz görünmez",
@@ -89,7 +89,7 @@
 },
 {
 "no": 12,
-"bas": 36.04,
+"bas": 35.96,
 "sure": 3.36,
 "arac": "Gemini",
 "goruntu": "Zarfı çekmeceye koyan el",
@@ -97,7 +97,7 @@
 },
 {
 "no": 13,
-"bas": 39.4,
+"bas": 39.32,
 "sure": 3.38,
 "arac": "Gemini",
 "goruntu": "Ofis penceresi, ikindi ışığı, Kerem masada",
@@ -105,7 +105,7 @@
 },
 {
 "no": 14,
-"bas": 42.78,
+"bas": 42.7,
 "sure": 3.12,
 "arac": "Flow 4",
 "goruntu": "Boş masada titreşen telefon",
@@ -113,7 +113,7 @@
 },
 {
 "no": 15,
-"bas": 45.9,
+"bas": 45.82,
 "sure": 3.44,
 "arac": "Gemini",
 "goruntu": "Kapı eşiğinden oda, yakınları arkadan, yatak kadraj dışında",
@@ -121,7 +121,7 @@
 },
 {
 "no": 16,
-"bas": 49.34,
+"bas": 49.26,
 "sure": 2.66,
 "arac": "Gemini",
 "goruntu": "Hafif kıpırdayan tül perde",
@@ -129,7 +129,7 @@
 },
 {
 "no": 17,
-"bas": 52.0,
+"bas": 51.92,
 "sure": 6.0,
 "arac": "Gemini",
 "goruntu": "Halka hâlinde oturan sahabeler, tam arkadan",
@@ -137,7 +137,7 @@
 },
 {
 "no": 18,
-"bas": 58.0,
+"bas": 57.92,
 "sure": 2.96,
 "arac": "Gemini",
 "goruntu": "Yalnız gün doğan ufuk, figür ve huzme yok",
@@ -145,7 +145,7 @@
 },
 {
 "no": 19,
-"bas": 60.96,
+"bas": 60.88,
 "sure": 4.26,
 "arac": "Gemini",
 "goruntu": "Katlanmış temiz beyaz kumaş ve birkaç taze çiçek",
@@ -153,7 +153,7 @@
 },
 {
 "no": 20,
-"bas": 65.22,
+"bas": 65.14,
 "sure": 2.4,
 "arac": "Parallax",
 "goruntu": "Pencere yanında boş sandalye, akşam ışığı",
@@ -161,7 +161,7 @@
 },
 {
 "no": 21,
-"bas": 67.62,
+"bas": 67.54,
 "sure": 4.26,
 "arac": "Flow 5",
 "goruntu": "Toprak testinin ağzından tek damla süzülür",
@@ -169,7 +169,7 @@
 },
 {
 "no": 22,
-"bas": 71.88,
+"bas": 71.8,
 "sure": 4.76,
 "arac": "Gemini",
 "goruntu": "Bulutlu, sakin akşam göğü",
@@ -177,7 +177,7 @@
 },
 {
 "no": 23,
-"bas": 76.64,
+"bas": 76.56,
 "sure": 5.6,
 "arac": "Gemini",
 "goruntu": "Ağaçlı yolda cemaat, çok uzaktan ve arkadan",
@@ -185,7 +185,7 @@
 },
 {
 "no": 24,
-"bas": 82.24,
+"bas": 82.16,
 "sure": 12.74,
 "arac": "Kod",
 "goruntu": "Hadis kartı: ailesi, malı, ameli; ilk ikisi solar, üçüncüsü kalır",
@@ -193,7 +193,7 @@
 },
 {
 "no": 25,
-"bas": 94.98,
+"bas": 94.9,
 "sure": 2.0,
 "arac": "Gemini",
 "goruntu": "Ev kapısının önünde dizili ayakkabılar",
@@ -201,7 +201,7 @@
 },
 {
 "no": 26,
-"bas": 96.98,
+"bas": 96.9,
 "sure": 3.04,
 "arac": "Gemini",
 "goruntu": "Park hâlinde boş araba, koltukta telefon",
@@ -209,7 +209,7 @@
 },
 {
 "no": 27,
-"bas": 100.02,
+"bas": 99.94,
 "sure": 3.3,
 "arac": "Gemini",
 "goruntu": "Tek başına uzanan toprak yol",
@@ -217,7 +217,7 @@
 },
 {
 "no": 28,
-"bas": 103.32,
+"bas": 103.24,
 "sure": 2.88,
 "arac": "Parallax",
 "goruntu": "Kapanmış eski ahşap kapı",
@@ -225,7 +225,7 @@
 },
 {
 "no": 29,
-"bas": 106.2,
+"bas": 106.12,
 "sure": 6.4,
 "arac": "Gemini",
 "goruntu": "Toprak yolda bir yerde biten ayak izleri, insan yok",
@@ -233,7 +233,7 @@
 },
 {
 "no": 30,
-"bas": 112.6,
+"bas": 112.52,
 "sure": 7.88,
 "arac": "Kod",
 "goruntu": "Zaman çizgisi: dünya, berzah, diriliş",
@@ -241,7 +241,7 @@
 },
 {
 "no": 31,
-"bas": 120.48,
+"bas": 120.4,
 "sure": 5.6,
 "arac": "Gemini",
 "goruntu": "Kabrin başında tek kişi, tam arkadan, uzak plan",
@@ -249,7 +249,7 @@
 },
 {
 "no": 32,
-"bas": 126.08,
+"bas": 126.0,
 "sure": 4.16,
 "arac": "Gemini",
 "goruntu": "Aynı yer, yandan geniş açı, iki kişi uzakta, yüz seçilmez",
@@ -257,15 +257,15 @@
 },
 {
 "no": 33,
-"bas": 130.24,
-"sure": 7.14,
+"bas": 130.16,
+"sure": 6.9,
 "arac": "Kod",
 "goruntu": "Hadis kartı",
 "ses": "müzik yok"
 },
 {
 "no": 34,
-"bas": 137.38,
+"bas": 137.06,
 "sure": 2.72,
 "arac": "Gemini",
 "goruntu": "Gece, kabrin ağzı yukarıdan",
@@ -273,7 +273,7 @@
 },
 {
 "no": 35,
-"bas": 140.1,
+"bas": 139.78,
 "sure": 10.58,
 "arac": "Kod",
 "goruntu": "Hadis kartı, altta soluk ayak izleri",
@@ -281,7 +281,7 @@
 },
 {
 "no": 36,
-"bas": 150.68,
+"bas": 150.36,
 "sure": 5.44,
 "arac": "Flow 6",
 "goruntu": "Kabir duvarı, ortam ışığı soğuktan ılığa çok yavaş döner",
@@ -289,7 +289,7 @@
 },
 {
 "no": 37,
-"bas": 156.12,
+"bas": 155.8,
 "sure": 4.56,
 "arac": "Kod",
 "goruntu": "RABBİN KİM? tek başına, ekran neredeyse siyah",
@@ -297,7 +297,7 @@
 },
 {
 "no": 38,
-"bas": 160.68,
+"bas": 160.36,
 "sure": 4.18,
 "arac": "Kod",
 "goruntu": "Cevap krem renkle altta",
@@ -305,15 +305,15 @@
 },
 {
 "no": 39,
-"bas": 164.86,
-"sure": 4.32,
+"bas": 164.54,
+"sure": 4.4,
 "arac": "Kod",
 "goruntu": "DİNİN NE?",
 "ses": "sessizlik"
 },
 {
 "no": 40,
-"bas": 169.18,
+"bas": 168.94,
 "sure": 2.5,
 "arac": "Kod",
 "goruntu": "Cevap",
@@ -321,7 +321,7 @@
 },
 {
 "no": 41,
-"bas": 171.68,
+"bas": 171.44,
 "sure": 5.76,
 "arac": "Kod",
 "goruntu": "SİZE GÖNDERİLEN BU ZAT KİMDİR?",
@@ -329,7 +329,7 @@
 },
 {
 "no": 42,
-"bas": 177.44,
+"bas": 177.2,
 "sure": 2.74,
 "arac": "Kod",
 "goruntu": "Cevap",
@@ -337,7 +337,7 @@
 },
 {
 "no": 43,
-"bas": 180.18,
+"bas": 179.94,
 "sure": 3.44,
 "arac": "Kod",
 "goruntu": "Üç çizgi tamamlanır, sonra ekran kararır",
@@ -345,7 +345,7 @@
 },
 {
 "no": 44,
-"bas": 183.62,
+"bas": 183.38,
 "sure": 2.24,
 "arac": "Parallax",
 "goruntu": "Aynı duvar, çok yakın doku, ışık durur",
@@ -353,7 +353,7 @@
 },
 {
 "no": 45,
-"bas": 185.86,
+"bas": 185.62,
 "sure": 4.6,
 "arac": "Kod",
 "goruntu": "BUNU NEREDEN BİLİYORSUN? amber, tek başına",
@@ -361,7 +361,7 @@
 },
 {
 "no": 46,
-"bas": 190.46,
+"bas": 190.22,
 "sure": 8.96,
 "arac": "Gemini",
 "goruntu": "Gece lambası altında, rahlede kapalı Kur'an, yazı okunmaz",
@@ -369,7 +369,7 @@
 },
 {
 "no": 47,
-"bas": 199.42,
+"bas": 199.18,
 "sure": 2.16,
 "arac": "Parallax",
 "goruntu": "Soğuk, dar toprak geçit",
@@ -377,7 +377,7 @@
 },
 {
 "no": 48,
-"bas": 201.58,
+"bas": 201.34,
 "sure": 7.92,
 "arac": "Gemini",
 "goruntu": "Masada kapalı, deri ciltli hadis kitabı",
@@ -385,7 +385,7 @@
 },
 {
 "no": 49,
-"bas": 209.5,
+"bas": 209.26,
 "sure": 6.68,
 "arac": "Kod",
 "goruntu": "BİLMİYORUM kartı, sönük gri",
@@ -393,7 +393,7 @@
 },
 {
 "no": 50,
-"bas": 216.18,
+"bas": 215.94,
 "sure": 3.06,
 "arac": "Gemini",
 "goruntu": "Akan kalabalıkta duran tek kişi, arkadan",
@@ -401,7 +401,7 @@
 },
 {
 "no": 51,
-"bas": 219.24,
+"bas": 219.0,
 "sure": 5.32,
 "arac": "Gemini",
 "goruntu": "Gece camda şehir ışıkları, camda belli belirsiz yansıma",
@@ -409,7 +409,7 @@
 },
 {
 "no": 52,
-"bas": 224.56,
+"bas": 224.32,
 "sure": 3.68,
 "arac": "Parallax",
 "goruntu": "Toprak duvar yavaşça ısınır",
@@ -417,7 +417,7 @@
 },
 {
 "no": 53,
-"bas": 228.24,
+"bas": 228.0,
 "sure": 2.5,
 "arac": "Kod",
 "goruntu": "KULUM DOĞRU SÖYLEDİ, altın yazı",
@@ -425,7 +425,7 @@
 },
 {
 "no": 54,
-"bas": 230.74,
+"bas": 230.5,
 "sure": 2.32,
 "arac": "Gemini",
 "goruntu": "Aralıktan görünen yeşillik ve sabah ışığı",
@@ -433,7 +433,7 @@
 },
 {
 "no": 55,
-"bas": 233.06,
+"bas": 232.82,
 "sure": 3.7,
 "arac": "Flow 7",
 "goruntu": "Mekân derinleşir, ufuk açılır; duvarlar oynamaz",
@@ -441,7 +441,7 @@
 },
 {
 "no": 56,
-"bas": 236.76,
+"bas": 236.52,
 "sure": 4.08,
 "arac": "Gemini",
 "goruntu": "Kökleri derine inen büyük ağaç",
@@ -449,7 +449,7 @@
 },
 {
 "no": 57,
-"bas": 240.84,
+"bas": 240.6,
 "sure": 7.54,
 "arac": "Kod",
 "goruntu": "Âyet kartı: Arapça metin, altında meal",
@@ -457,7 +457,7 @@
 },
 {
 "no": 58,
-"bas": 248.38,
+"bas": 248.14,
 "sure": 4.76,
 "arac": "Gemini",
 "goruntu": "Kandil ışığında deri ciltli el yazmaları, yazı okunmaz",
@@ -465,7 +465,7 @@
 },
 {
 "no": 59,
-"bas": 253.14,
+"bas": 252.9,
 "sure": 6.64,
 "arac": "Parallax",
 "goruntu": "Aydınlık ufka uzanan patika, kimse yok",
@@ -473,7 +473,7 @@
 },
 {
 "no": 60,
-"bas": 259.78,
+"bas": 259.54,
 "sure": 4.0,
 "arac": "Gemini",
 "goruntu": "Açık kapı eşiği, içeri düşen ışık, kimse yok",
@@ -481,7 +481,7 @@
 },
 {
 "no": 61,
-"bas": 263.78,
+"bas": 263.54,
 "sure": 2.66,
 "arac": "Kod",
 "goruntu": "BEN SENİN SALİH AMELİNİM",
@@ -489,7 +489,7 @@
 },
 {
 "no": 62,
-"bas": 266.44,
+"bas": 266.2,
 "sure": 2.88,
 "arac": "Gemini",
 "goruntu": "Gece bir kapı önüne bırakılmış ekmek torbası",
@@ -497,7 +497,7 @@
 },
 {
 "no": 63,
-"bas": 269.32,
+"bas": 269.08,
 "sure": 2.66,
 "arac": "Gemini",
 "goruntu": "İki elin tokalaşması, yüz yok",
@@ -505,7 +505,7 @@
 },
 {
 "no": 64,
-"bas": 271.98,
+"bas": 271.74,
 "sure": 2.56,
 "arac": "Parallax",
 "goruntu": "İki koyu taş duvar arasında daralan yol",
@@ -513,15 +513,15 @@
 },
 {
 "no": 65,
-"bas": 274.54,
-"sure": 5.78,
+"bas": 274.3,
+"sure": 7.52,
 "arac": "Kod",
 "goruntu": "Koyu ekranda soluk yazı: kötü amel",
 "ses": "sessizlik"
 },
 {
 "no": 66,
-"bas": 280.32,
+"bas": 281.82,
 "sure": 7.2,
 "arac": "Gemini",
 "goruntu": "Sahabeler arkadan; ortadaki boş yerden yükselen kenarsız nur",
@@ -529,7 +529,7 @@
 },
 {
 "no": 67,
-"bas": 287.52,
+"bas": 289.02,
 "sure": 3.06,
 "arac": "Kod",
 "goruntu": "Hadis kartı",
@@ -537,7 +537,7 @@
 },
 {
 "no": 68,
-"bas": 290.58,
+"bas": 292.08,
 "sure": 7.4,
 "arac": "Kod",
 "goruntu": "İkiye bölünmüş ekran: SABAH ve AKŞAM",
@@ -545,7 +545,7 @@
 },
 {
 "no": 69,
-"bas": 297.98,
+"bas": 299.48,
 "sure": 5.3,
 "arac": "Gemini",
 "goruntu": "Uzakta sade mezarlığa giden toprak yol",
@@ -553,7 +553,7 @@
 },
 {
 "no": 70,
-"bas": 303.28,
+"bas": 304.78,
 "sure": 5.92,
 "arac": "Gemini",
 "goruntu": "İki alçak kabir; yolun boş yerinde kenarsız nur",
@@ -561,7 +561,7 @@
 },
 {
 "no": 71,
-"bas": 309.2,
+"bas": 310.7,
 "sure": 3.3,
 "arac": "Kod",
 "goruntu": "Hadis kartı, ilk cümle",
@@ -569,7 +569,7 @@
 },
 {
 "no": 72,
-"bas": 312.5,
+"bas": 314.0,
 "sure": 4.1,
 "arac": "Kod",
 "goruntu": "Aynı kart, ikinci cümle amber: EVET, ASLINDA BÜYÜKTÜR",
@@ -577,7 +577,7 @@
 },
 {
 "no": 73,
-"bas": 316.6,
+"bas": 318.1,
 "sure": 4.4,
 "arac": "Gemini",
 "goruntu": "Terazide küçük taş ağır basıyor",
@@ -585,7 +585,7 @@
 },
 {
 "no": 74,
-"bas": 321.0,
+"bas": 322.5,
 "sure": 3.76,
 "arac": "Gemini",
 "goruntu": "Toprak ibrik ve temiz su, yalnız temizlik eşyası",
@@ -593,7 +593,7 @@
 },
 {
 "no": 75,
-"bas": 324.76,
+"bas": 326.26,
 "sure": 4.18,
 "arac": "Gemini",
 "goruntu": "İki komşu ev arasında çatlayan duvar, insan yok",
@@ -601,7 +601,7 @@
 },
 {
 "no": 76,
-"bas": 328.94,
+"bas": 330.44,
 "sure": 4.98,
 "arac": "Gemini",
 "goruntu": "Karanlıkta telefon, yazısız mesaj balonları",
@@ -609,7 +609,7 @@
 },
 {
 "no": 77,
-"bas": 333.92,
+"bas": 335.42,
 "sure": 5.04,
 "arac": "Gemini",
 "goruntu": "Yaş dallı hurma ağacı, altındaki boş yerde kenarsız nur",
@@ -617,7 +617,7 @@
 },
 {
 "no": 78,
-"bas": 338.96,
+"bas": 340.46,
 "sure": 4.48,
 "arac": "Flow 8",
 "goruntu": "İki kabrin üstüne konmuş yaş dallar rüzgârda kıpırdar; el ve kişi YOK",
@@ -625,7 +625,7 @@
 },
 {
 "no": 79,
-"bas": 343.44,
+"bas": 344.94,
 "sure": 4.5,
 "arac": "Kod",
 "goruntu": "Hadis kartı",
@@ -633,7 +633,7 @@
 },
 {
 "no": 80,
-"bas": 347.94,
+"bas": 349.44,
 "sure": 5.56,
 "arac": "Gemini",
 "goruntu": "Gün batımında iki kabir ve yeşil dallar, uzak plan",
@@ -641,7 +641,7 @@
 },
 {
 "no": 81,
-"bas": 353.5,
+"bas": 355.0,
 "sure": 4.56,
 "arac": "Gemini",
 "goruntu": "Gece tek penceresi yanan ev",
@@ -649,7 +649,7 @@
 },
 {
 "no": 82,
-"bas": 358.06,
+"bas": 359.56,
 "sure": 11.54,
 "arac": "Kod",
 "goruntu": "Hadis kartı: sadaka, ilim, evlat",
@@ -657,7 +657,7 @@
 },
 {
 "no": 83,
-"bas": 369.6,
+"bas": 371.1,
 "sure": 6.4,
 "arac": "Gemini",
 "goruntu": "Kabir başında arkadan sahabeler, önlerindeki boş yerde kenarsız nur",
@@ -665,7 +665,7 @@
 },
 {
 "no": 84,
-"bas": 376.0,
+"bas": 377.5,
 "sure": 8.26,
 "arac": "Kod",
 "goruntu": "Hadis kartı",
@@ -673,15 +673,15 @@
 },
 {
 "no": 85,
-"bas": 384.26,
-"sure": 5.6,
+"bas": 385.76,
+"sure": 5.52,
 "arac": "Gemini",
 "goruntu": "Akşam ışığında serilmiş seccade",
 "ses": "oda tonu"
 },
 {
 "no": 86,
-"bas": 389.86,
+"bas": 391.28,
 "sure": 10.18,
 "arac": "Kod",
 "goruntu": "Dua kartı, dört satır, okundukça belirir",
@@ -689,7 +689,7 @@
 },
 {
 "no": 87,
-"bas": 400.04,
+"bas": 401.46,
 "sure": 4.6,
 "arac": "Gemini",
 "goruntu": "Namazda oturan erkek, arkadan",
@@ -697,7 +697,7 @@
 },
 {
 "no": 88,
-"bas": 404.64,
+"bas": 406.06,
 "sure": 2.32,
 "arac": "Gemini",
 "goruntu": "Kerem'in boş masası, sönmüş telefon",
@@ -705,7 +705,7 @@
 },
 {
 "no": 89,
-"bas": 406.96,
+"bas": 408.38,
 "sure": 1.62,
 "arac": "Gemini",
 "goruntu": "Güne uyanan mahalle",
@@ -713,7 +713,7 @@
 },
 {
 "no": 90,
-"bas": 408.58,
+"bas": 410.0,
 "sure": 2.16,
 "arac": "Gemini",
 "goruntu": "Ters çevrilmiş telefon, yanında çay",
@@ -721,7 +721,7 @@
 },
 {
 "no": 91,
-"bas": 410.74,
+"bas": 412.16,
 "sure": 2.32,
 "arac": "Gemini",
 "goruntu": "Telefonu kulağına götüren yaşlı eller, yüz yok",
@@ -729,7 +729,7 @@
 },
 {
 "no": 92,
-"bas": 413.06,
+"bas": 414.48,
 "sure": 2.04,
 "arac": "Gemini",
 "goruntu": "Zarf uzatan el",
@@ -737,7 +737,7 @@
 },
 {
 "no": 93,
-"bas": 415.1,
+"bas": 416.52,
 "sure": 2.22,
 "arac": "Gemini",
 "goruntu": "Kapıda ayakkabısını giyen kişi, yalnız ayaklar",
@@ -745,7 +745,7 @@
 },
 {
 "no": 94,
-"bas": 417.32,
+"bas": 418.74,
 "sure": 4.34,
 "arac": "Parallax",
 "goruntu": "Sabah güneşi dolan oda",
@@ -753,7 +753,7 @@
 },
 {
 "no": 95,
-"bas": 421.66,
+"bas": 423.08,
 "sure": 4.18,
 "arac": "Kod",
 "goruntu": "Soru yazısı, sade zemin",
@@ -761,7 +761,7 @@
 },
 {
 "no": 96,
-"bas": 425.84,
+"bas": 427.26,
 "sure": 3.96,
 "arac": "Gemini",
 "goruntu": "Sabah göğü, geniş ve boş; ardından bitiş ekranı yerleri",

@@ -53,7 +53,7 @@ def kart(ad, satir, kaynak=None, kaynak_an=.6, aralik=1.5, orta=500, sol=None, *
     for m, an, b, r, son in satir:
         y += b * aralik
         L.append({"m": m, "an": round(an, 3), "b": b, "r": r, "y": round(y - b * (aralik - 1) / 2 - b * .14), **({"son": round(son, 3)} if son is not None else {}), **({"sol": sol} if sol else {})})
-    return {"tip": "kod", "fonk": "kart", "p": {"ad": ad, "kb": [1.02, 1.06], "satir": L, **({"kaynak": kaynak, "kaynak_an": round(kaynak_an, 3)} if kaynak else {}), **p}}
+    return {"tip": "kod", "fonk": "kart", "p": {"ad": ad, "kb": p.pop("kb", [1.02, 1.06]), "satir": L, **({"kaynak": kaynak, "kaynak_an": round(kaynak_an, 3)} if kaynak else {}), **p}}
 
 
 def soru(no, sira, metin, cevap, capa):
@@ -66,7 +66,7 @@ TIK, YAS = "“", "”"
 S = {
     1: (f(1), "kes"), 2: (f(2), "kes"), 3: (g("k03", toz=True), "kes"), "3b": (g("kapak-b", toz=True), "kes"), 4: (g("k04", toz=True, kb=[1.0, 1.05]), "kes"),
     5: ({"tip": "kod", "fonk": "sorular", "p": {"ad": "k04", "uc": z(5, "Üç"), "dort": Z[6][0] - Z[5][0] + .9}}, "kes"),
-    7: (g("k07", yazi="Temsilî karakter"), "karar"), 8: (g("k08"), "kes"), 9: (g("k09"), "kes"), 10: (g("k10", rozet=[1385, 170, 62, "17", z(10, "on yedi")]), "kes"),
+    7: (g("k07", yazi="Temsilî karakter"), "karar"), 8: (g("k08"), "kes"), 9: (g("k09"), "kes"), 10: (g("k10y", rozet=[1385, 170, 62, "17", z(10, "on yedi")]), "kes"),
     11: (f(3), "kes"), 12: (g("k12"), "kes"), 13: (g("k13"), "kes"), 14: (f(4), "kes"),
     15: (g("k15"), "karar"), 16: (g("k16", toz=True), "kes"),
     17: (g("k17", isik=[960, 560, 330, "#FF9A3C", .5, "alev"], kaynak="Ahmed bin Hanbel, 18534", kaynak_an=1.0), "karar"), 18: (g("k18", sis=[.35, 760]), "erit"), 19: (g("k19"), "kes"), 20: (g("k20", toz=True), "kes"), 21: (f(5), "kes"), 22: (g("k22"), "erit"),
@@ -95,13 +95,14 @@ S = {
               arapca={"m": "يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ فِي الْحَيَاةِ الدُّنْيَا وَفِي الْآخِرَةِ", "y": 330, "an": .15}), "erit"),
     58: (g("k58", isik=[795, 860, 420, "#FFB45A", .42, "alev"]), "erit"), 59: (g("k59", sis=[.3, 470], kaynak="Ahmed bin Hanbel, 18534", kaynak_an=1.0), "erit"), 60: (g("k60", toz=True), "kes"),
     61: (kart("k60", [("“Ben senin", .05, 108, AMBER), ("salih amelinim.”", z(61, "salih"), 108, AMBER)], koyu=.74, aralik=1.3, orta=540), "erit"), 62: (g("k62"), "erit"), 63: (g("k63"), "kes"), 64: (g("k64"), "karar"),
-    65: (kart("k64", [("“Ben senin kötü amelinim.”", z(65, "Ben senin"), 84, GRI)], "Ahmed bin Hanbel, 18534", z(65, "Ben senin") + .4, koyu=.84, orta=540), "erit"),
+    65: (kart("k64", [], koyu=.5), "erit"),
+    "65b": (kart("k64", [("“Ben senin kötü amelinim.”", .1, 92, KREM)], "Ahmed bin Hanbel, 18534", .5, koyu=.74, orta=540, kb=[1.06, 1.08]), "erit"),
     66: (g("k66", isik=[960, 520, 560, "#FFF0C8", .22, "nefes"]), "karar"), 67: (kart("k66", [("“Kabir azabından", .05, 92), ("Allah'a sığının.”", z(67, "Allah'a"), 92, AMBER)], "Ebû Dâvûd, Sünnet 27", .3, koyu=.86, aralik=1.35), "erit"),
     68: ({"tip": "kod", "fonk": "ikili", "p": {"sol": "k96", "sag": "k81", "aksam": z(68, "her akşam"), "yazi_an": z(68, "kişiye"), "yazi": "Kıyamette gideceği yer gösterilir.", "kaynak": "Buhârî, Cenâiz 89 · Müslim, Cennet 65"}}, "karar"),
     69: (g("k69", sis=[.25, 560]), "karar"), 70: (g("k70", isik=[940, 590, 560, "#FFF0C8", .22, "nefes"], kaynak="Buhârî, Vudû 55", kaynak_an=1.0), "kes"),
     71: (kart("k70", [("“Büyük bir şey yüzünden", z(71, "Büyük"), 66, KREM, Z[72][0] - Z[71][0] + z(72, "Evet")), ("azap görmüyorlar.”", z(71, "azap"), 66, KREM, Z[72][0] - Z[71][0] + z(72, "Evet")), ("“EVET, ASLINDA BÜYÜKTÜR.”", Z[72][0] - Z[71][0] + z(72, "Evet"), 92, AMBER)],
                      "Buhârî, Vudû 55", .6, koyu=.86), "erit"),
-    73: (g("k73"), "karar"), 74: (g("k74"), "kes"), 75: (g("k75", toz=True), "kes"), 76: (g("k76"), "kes"), 77: (g("k77", isik=[1310, 850, 480, "#FFF0C8", .22, "nefes"]), "karar"), 78: (f(8), "kes"),
+    73: (g("k73"), "karar"), 74: (g("k74"), "kes"), 75: (g("k75", toz=True), "kes"), 76: (g("k76y"), "kes"), 77: (g("k77", isik=[1310, 850, 480, "#FFF0C8", .22, "nefes"]), "karar"), 78: (f(8), "kes"),
     79: (kart("k80", [("“Bunlar kurumadıkça,", z(79, "Bunlar"), 72), ("azaplarının hafifletilmesi", z(79, "azaplarının"), 72), ("umulur.”", z(79, "umulur"), 72, AMBER)], "Buhârî, Vudû 55", .5), "erit"), 80: (g("k80", sis=[.25, 620]), "erit"),
     81: (g("k81", isik=[1280, 680, 230, "#FFC46A", .4, "nefes"]), "karar"),
     82: (kart("k81", [("“İnsan ölünce ameli kesilir.", z(82, "İnsan"), 60), ("Üç şey bundan ayrıdır:", z(82, "Üç şey"), 60), ("devam eden sadaka,", z(82, "devam"), 78, AMBER), ("faydalanılan ilim", z(82, "faydalanılan"), 78, AMBER), ("ve kendisine dua eden hayırlı evlat.”", z(82, "ve kendisine"), 78, AMBER)], "Müslim, Vasiyyet 14", 1.0), "erit"),
@@ -113,7 +114,8 @@ S = {
     95: (kart("k90", [("Bugün ertelediğin", z(95, "Bugün"), 92, AMBER), ("hangi işi yapacaksın?", z(95, "hangi"), 92, AMBER), ("Yorumlara yaz.", z(95, "Yorumlara"), 62)], koyu=.8, orta=520), "erit"),
     96: (kart("k96", [("En doğrusunu Allah (c.c.) bilir.", .1, 72, KREM), ("Nur Yolu'na abone olun, birlikte devam edelim.", 4.3, 46, KREM)], koyu=.42, orta=250), "erit"),
 }
-no = list(S); bas = [0.0 if n == 1 else round((Z[3][0] + z(3, "uzaklaşan") if n == "3b" else Z[n][0]) + ON, 3) for n in no] + [SURE]
+ARA = {"3b": (3, "uzaklaşan"), "65b": (65, "Ben senin")}  # sahne içinden ayrılan ek sahneler: (sahne no, başladığı söz)
+no = list(S); bas = [0.0 if n == 1 else round((Z[ARA[n][0]][0] + z(*ARA[n]) if n in ARA else Z[n][0]) + ON, 3) for n in no] + [SURE]
 assert bas == sorted(bas)
 B = dict(zip(no, bas)); BITIS = dict(zip(no, bas[1:]))
 sahneler = [{"no": n, "bas": B[n], "son": BITIS[n], "gecis": S[n][1], **S[n][0]} for n in no]
@@ -198,7 +200,7 @@ for a, b, kat in ((17, 19, .05), (23, 23, .05), (27, 29, .05), (31, 32, .06), (6
 for a, b, kat in ((34, 34, .05), (62, 62, .05), (81, 81, .05)):
     ortam("gece_col", a, b, kat)
 ortam("sehir_uzak", 7, 13, .05); ortam("sehir_uzak", 25, 26, .05); ortam("kalabalik", 50, 50, .09)
-ortam("sabah_kuslari", 89, 89, .09); ortam("sabah_kuslari", 94, 96, .08)
+ortam("sabah_kuslari", 89, 89, .09); ortam("sabah_kuslari", 94, 96, .042)
 kut("kagit_zarf", B[12] + .3, .14); kut("kagit_zarf", B[92] + .2, .12, 1.2); kut("ahsap_kapi", B[28] + .1, .16); kut("telefon_calma", B[91] + .1, .07); kut("tas_yerlestirme", B[73] + 1.5, .10, 1.5)
 d4 = B[5] + S[5][0]["p"]["dort"]
 kut("vurgu_gizem", d4, .12, 2.2); kut("vurgu_gizem", B[44] + .3, .12, 2.4); kut("vurgu_ilahi_isik", B[52] + .6, .08, 3.6)
