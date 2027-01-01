@@ -1,0 +1,44 @@
+name: muzik-ara
+# Openverse'te yalnız CC0 / kamu malı müzik arar (anahtarsız). Adayların 30 sn'lik örneği + liste artifact olur. Seçilen dosya ses-kutuphanesi/'ne elle alınır.
+on:
+  workflow_dispatch:
+    inputs:
+      sorgular: {description: "| ile ayrılmış aramalar", required: true}
+      en_az: {description: "en az süre (sn)", default: "60"}
+jobs:
+  ara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - env: {SORGULAR: "${{ inputs.sorgular }}", EN_AZ: "${{ inputs.en_az }}"}
+        run: |
+          python3 - <<'P'
+          import json, os, re, subprocess, time, urllib.parse, urllib.request
+          os.makedirs("cikti", exist_ok=True); UA = {"User-Agent": "nur-yolu-muzik/1.0"}; gor, L = set(), []
+          al = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90).read()
+          for q in os.environ["SORGULAR"].split("|"):
+              try:
+                  r = json.loads(al("https://api.openverse.org/v1/audio/?" + urllib.parse.urlencode({"q": q.strip(), "license": "cc0,pdm", "page_size": 20})))["results"]
+              except Exception as e:
+                  print("arama hatası", q, e); continue
+              n = 0
+              for x in r:
+                  sn = (x.get("duration") or 0) / 1000
+                  if x["id"] in gor or sn < float(os.environ["EN_AZ"]) or x["license"] not in ("cc0", "pdm"):
+                      continue
+                  gor.add(x["id"]); i = len(L) + 1
+                  try:
+                      open("ham", "wb").write(al(x["url"]))
+                      bas = min(20, max(0, sn / 2 - 15))
+                      subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(bas), "-t", "30", "-i", "ham", "-af", "loudnorm=I=-18:TP=-2,afade=t=in:d=0.5,afade=t=out:st=28:d=2", "-b:a", "128k", f"cikti/{i:02d}.mp3"], check=True)
+                  except Exception as e:
+                      print("indirilemedi", x["title"], e); gor.discard(x["id"]); continue
+                  L.append({"no": i, "arama": q.strip(), "ad": x["title"], "sahip": x.get("creator"), "sn": round(sn), "lisans": x["license"], "kaynak": x.get("source"), "sayfa": x.get("foreign_landing_url"), "url": x["url"], "etiket": [t["name"] for t in x.get("tags") or []][:14]})
+                  n += 1; time.sleep(1)
+                  if n >= 6: break
+          json.dump(L, open("cikti/liste.json", "w"), ensure_ascii=False, indent=1)
+          for x in L: print("ADAY", json.dumps(x, ensure_ascii=False))
+          P
+      - uses: actions/upload-artifact@v4
+        with: {name: muzik, path: cikti, retention-days: 7}
