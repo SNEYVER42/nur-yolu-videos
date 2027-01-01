@@ -68,3 +68,15 @@ h=f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" c
 for y in ('/home/claude/Kabirde İlk Gece - Flow 17 Görsel.html',O+'flow-17-gorsel.html'): open(y,'w').write(h)
 print(h.count('<section>'),SIRA); assert "Ekteki" not in o and "k14'teki" not in o
 print(tek('k66',top['k66'])[:600])
+T4=open(O+'flow-son-4.txt').read()
+bas,gor=T4.split('GÖRSELLER:\n\n'); ort=bas.split('\n\n',1)[1]
+G4=re.findall(r'GÖRSEL \d \((k\d+)\): (.*)',gor); assert [k for k,_ in G4]==['k17','k31','k66','k83']
+o='<h1>Kabirde İlk Gece: kalan işler</h1><p>4 görsel ve 8 klip kaldı. Başka iş yok.</p><p class="git"><a href="#a">4 görsel birden</a><a href="#b">4 görsel tek tek</a><a href="#c">8 klip</a></p>'
+o+='<h1 id="a">1. Dört görsel, tek prompt</h1><p>Flow\'da Agent açık ya da Gemini\'de. Bu çalışırsa 2. bölümü atla.</p>'+sec('Dördü birden','k17, k31, k66, k83. Ek yok.',T4.strip(),0)
+o+='<h1 id="b">2. Aynı dört görsel, tek tek</h1><p>Yalnız toplu prompt dördünü ayrı vermezse. Flow normal mod, 16:9.</p>'
+for k,d in G4: o+=sec(f'{k}: {SOZ[k][1]}',f'Söz: {e(SOZ[k][0])}. Ek yok.',TEK+ort.strip().replace('Yalnız maddede "nur" yazıyorsa','Yalnız sahnede "nur" yazıyorsa')+'\n\nSAHNE: '+d+'\n\nEn yüksek çözünürlükte ver.',k)
+o+='<h1 id="c">3. Sekiz Flow klibi</h1><p>Kırmızı yazan görsel başlangıç karesi olarak eklenir; sekizi de "Flow Başlangıç Görselleri" ZIP\'inde. Önce 360p dene, tutarsa 720p üret.</p>'
+for no,k,s,p in FL: o+=sec(f'f{no}: {SOZ[k][1]}',f'Flow, <b>{s} saniye</b>, {R(k)}',p,no)
+h=f'<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kabirde İlk Gece: kalan işler</title><style>{css}</style>{o}<script>{js}</script></html>'
+for y in ('/home/claude/Kabirde İlk Gece - Kalan İşler.html',O+'kalan-isler.html'): open(y,'w').write(h)
+print('kalan',h.count('<section>'),[(f[1],f[2]) for f in FL])
