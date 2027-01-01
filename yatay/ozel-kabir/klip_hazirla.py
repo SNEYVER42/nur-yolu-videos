@@ -60,9 +60,13 @@ for n in (1, 2, 3, 4, 5, 6):
     if n == 3:
         kara = next(i for i, f in enumerate(F) if f[200:400, 480:600].mean() < 60)
         F = [ekran_karart(f, min(1, (i - kara + 1) / 2)) if i >= kara else f for i, f in enumerate(F)]
-    if n == 6:  # duran duvar, yalnız ışık değişir: 5,5 sn'ye yayılır
-        x = np.linspace(0, len(F) - 1, 165)
-        F = [cv2.addWeighted(F[int(i)], 1 - i % 1, F[min(int(i) + 1, len(F) - 1)], i % 1, 0) for i in x]
+    if n == 6:  # Flow duvar dokusunu 32 karede bir sıçratıyordu: doku net görselden, yalnız ışık değişimi klipten alınır
+        D = cv2.resize(cv2.imread("gorsel/gemini/k36.jpg"), (2560, 1440), interpolation=cv2.INTER_AREA).astype(np.float32); h, w = 1440, 2560
+        yum = lambda f: cv2.GaussianBlur(cv2.resize(f, (320, 180), interpolation=cv2.INTER_AREA).astype(np.float32), (0, 0), 14) + 2
+        ilk = np.mean([yum(f) for f in F[:6]], 0); kat = cv2.resize(np.mean([yum(f) for f in F[-20:]], 0) / ilk, (w, h), interpolation=cv2.INTER_CUBIC)
+        u = np.clip((np.arange(165) - 15) / 120, 0, 1); u = u * u * (3 - 2 * u)
+        r = np.random.default_rng(1).random((h, w, 1), np.float32)  # sabit serpme: koyu geçişte bant olmaz
+        F = [np.clip(D * (1 + (kat - 1) * x) + r, 0, 255).astype(np.uint8) for x in u]
     p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{w}x{h}", "-r", "30", "-i", "-", *E, f"klip-30/f{n}.mp4"], stdin=subprocess.PIPE)
     for f in F:
         p.stdin.write(f.tobytes())
