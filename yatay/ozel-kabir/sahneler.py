@@ -17,9 +17,9 @@ def _toz(c, t, n=70):
 
 
 def _im(ad):
-    """Görselin 2 kat boyda kaynağı (bellekte en çok 3)"""
+    """Görselin 2 kat boyda kaynağı (bellekte en çok 4)"""
     if ad not in _G:
-        if len(_G) > 2:
+        if len(_G) > 3:
             _G.pop(next(iter(_G)))
         _G[ad] = gorsel.yukle2(os.path.join(_K, "gorsel", "gemini", ad + ".jpg"))
     return _G[ad]
@@ -102,9 +102,13 @@ def gor(c, t, d, p):
 
 
 def kart(c, t, d, p):
-    """Kararmış görsel üstünde yazılar. p: ad, kb, koyu, satir [{m, y, b, r, an, sol, son}], arapca {m, y, an}, kaynak, kaynak_an, kapan
+    """Kararmış görsel üstünde yazılar. p: ad, kb, koyu, satir [{m, y, b, r, an, sol, son}], arapca {m, y, an}, kaynak, kaynak_an, kapan, zemin [[görsel, çıkış sn], ...]
     an: çıkış sn, son: geri çekilme sn, sol: sola dayalı x, kapan: ekranın karardığı sn"""
     gor(c, t, d, {"ad": p["ad"], "kb": p["kb"]})
+    for ad, an in p.get("zemin", []):  # söz ilerledikçe arkadaki görüntü değişir
+        a = ease(seg(t, an - .2, an + .5))
+        if a:
+            c.push_group(); gor(c, t, d, {"ad": ad, "kb": p["kb"]}); c.pop_group_to_source(); c.paint_with_alpha(a)
     box(c, 0, 0, W, H, ZEMIN, p.get("koyu", .84) * (1 if p.get("ani") else .6 + .4 * ease(seg(t, 0, .5))))
     if p.get("arapca"):
         a = p["arapca"]
