@@ -1,0 +1,7 @@
+{"efektler": [
+ {"ad": "sabah_kuslari", "metin": "Calm early morning in an old neighborhood, soft sparrows chirping, gentle air, no voices, no music, no hiss", "sure": 8, "etki": 0.7},
+ {"ad": "sehir_uzak", "metin": "Distant city street ambience heard from inside a quiet apartment, soft traffic, no voices, no horns, no music", "sure": 8, "etki": 0.7},
+ {"ad": "kagit_zarf", "metin": "Paper envelope sliding into a wooden drawer, soft close foley, dry, no music", "sure": 2, "etki": 0.8},
+ {"ad": "ahsap_kapi", "metin": "Old heavy wooden door closing slowly and gently, soft thud, dry, no echo, no music", "sure": 3, "etki": 0.8},
+ {"ad": "telefon_calma", "metin": "Single soft phone ringback tone heard from an earpiece, one ring only, quiet", "sure": 2, "etki": 0.8}
+]}

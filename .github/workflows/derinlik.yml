@@ -1,0 +1,35 @@
+name: derinlik
+# Seçilen görsellerin derinlik haritasını çıkarır (gri, açık = yakın) -> <klasor>/gorsel/derinlik/<ad>.png. Kurguda hafif parallax için.
+on:
+  workflow_dispatch:
+    inputs:
+      klasor: {description: "yatay/<ad>", required: true}
+      adlar: {description: "k20 k28 ...", required: true}
+permissions: {contents: write}
+jobs:
+  derinlik:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: {filter: "blob:none", sparse-checkout: "${{ inputs.klasor }}"}
+      - run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers opencv-python-headless pillow
+      - env: {K: "${{ inputs.klasor }}", ADLAR: "${{ inputs.adlar }}"}
+        run: |
+          python3 - <<'P'
+          import os, cv2, numpy as np
+          from PIL import Image
+          from transformers import pipeline
+          k = os.environ["K"]; os.makedirs(f"{k}/gorsel/derinlik", exist_ok=True)
+          m = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device="cpu")
+          for a in os.environ["ADLAR"].split():
+              d = m(Image.open(f"{k}/gorsel/gemini/{a}.jpg").convert("RGB"))["predicted_depth"].squeeze().numpy()
+              d = (d - d.min()) / (d.max() - d.min())
+              cv2.imwrite(f"{k}/gorsel/derinlik/{a}.png", (cv2.resize(d, (960, 540), interpolation=cv2.INTER_AREA).clip(0, 1) * 255).astype(np.uint8))
+              print(a, flush=True)
+          P
+      - run: |
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git add "${{ inputs.klasor }}/gorsel/derinlik"; git commit -m "derinlik: ${{ inputs.klasor }}"; git pull --rebase && git push
