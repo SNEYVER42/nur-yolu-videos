@@ -626,7 +626,7 @@
 "u": "2027-01-01T16:31:53.606Z"
 }
 ],
-"plan_zaman": "2027-01-01T20:32+03:00",
+"plan_zaman": "2027-01-01T21:31+03:00",
 "plan": [
 {
 "d": "sent",
@@ -681,6 +681,15 @@
 "m": "Peygamber Efendimiz, onu ömrü boyunca ziyaret etti: Hz. Ümmü Eymen. Babası vefat",
 "f": "J2Ar4yAGV7A",
 "t": "2027-01-01T19:30+03:00"
+},
+{
+"d": "sent",
+"s": "tiktok",
+"h": "nuryolutr",
+"k": "6b2a66c401be4a856cb04123",
+"m": "Peygamber Efendimiz, onu ömrü boyunca ziyaret etti: Hz. Ümmü Eymen. Babası vefat",
+"f": "7725886466311703815",
+"t": "2027-01-01T20:05+03:00"
 }
 ],
 "profil": {
