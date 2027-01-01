@@ -33,7 +33,7 @@ def buyut(img, model, S):
     return (res[0].clamp(0, 1).permute(1, 2, 0).numpy()[:, :, ::-1] * 255).round().astype(np.uint8)
 
 
-fs = [f for f in sorted(glob.glob(os.path.join(src, "[cghkm]*.png"))) if cv2.imread(f).shape[1] < 2000]
+fs = [f for f in sorted(glob.glob(os.path.join(src, "[cghkm]*.png")) + glob.glob(os.path.join(src, "[cghkm]*.jpg"))) if cv2.imread(f).shape[1] < 2000]
 fs = fs[i_::m_]
 print(len(fs), "görsel", flush=True)
 for f in fs:

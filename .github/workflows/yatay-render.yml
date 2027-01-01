@@ -46,7 +46,7 @@ jobs:
           gh release download "$A" -p gorsel_x2.zip -D /tmp 2>/dev/null || { echo "x2 yok, orijinaller"; exit 0; }
           unzip -oq /tmp/gorsel_x2.zip -d /tmp/x2
           # yalnız boyutu hâlâ küçük olanların yerine konur (sonradan yeniden üretilmiş büyük görselin üstüne yazılmaz)
-          for f in /tmp/x2/*.jpg; do b=$(basename "$f" .jpg); g="$K/gorsel/gemini/$b.png"
+          for f in /tmp/x2/*.jpg; do b=$(basename "$f" .jpg); g="$K/gorsel/gemini/$b.png"; [ -f "$g" ] || g="$K/gorsel/gemini/$b.jpg"
             [ -f "$g" ] && python3 -c "import cv2,sys;sys.exit(0 if cv2.imread('$g').shape[1]<2000 else 1)" && cp "$f" "$g"; done
           echo "x2 uygulandı"
       - name: Render parça
