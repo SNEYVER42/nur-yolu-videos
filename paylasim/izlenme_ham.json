@@ -638,8 +638,18 @@
 "u": "2027-01-02T01:24:35.918Z"
 }
 ],
-"plan_zaman": "2027-01-02T07:00+03:00",
-"plan": [],
+"plan_zaman": "2027-01-02T09:37+03:00",
+"plan": [
+{
+"d": "sent",
+"s": "youtube",
+"h": "NUR YOLU",
+"k": "6b2aa0b701be4a856cb420cf",
+"m": "Efendimiz \"Yarım hurmayla da olsa ateşten korunun\" buyurdu. Onu da bulamayan içi",
+"f": "2MafgpxM5Nc",
+"t": "2027-01-02T09:00+03:00"
+}
+],
 "profil": {
 "6b2aa0b701be4a856cb420cf": {
 "s": "youtube",
